@@ -40,7 +40,8 @@ async function cancelArticleReminderNotifications(): Promise<void> {
   try {
     const scheduled = await Notifications.getAllScheduledNotificationsAsync();
     for (const n of scheduled) {
-      if ((n.content.data as any)?.type !== 'motivation') {
+      const t = (n.content.data as any)?.type;
+      if (t !== 'motivation' && t !== 'monthly-recap') {
         await Notifications.cancelScheduledNotificationAsync(n.identifier);
       }
     }

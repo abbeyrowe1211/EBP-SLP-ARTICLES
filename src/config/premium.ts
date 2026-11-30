@@ -59,6 +59,10 @@ export function setCustomerInfo(info: CustomerInfo | null) {
   notifyPremiumListeners();
 }
 
+export function getCustomerInfoCached(): CustomerInfo | null {
+  return _customerInfo;
+}
+
 export function isPremium(): boolean {
   if (_customerInfo === null) return _lastKnownPremium ?? false;
   return !!_customerInfo.entitlements.active[ENTITLEMENT_ID];

@@ -53,14 +53,29 @@ export const useArticles = () => useContext(ArticlesContext);
 // of the Week / motivational reminders) — this code path never prompts for
 // permission on its own, since that'd be a surprising place to ask.
 
-async function notifyNewArticles(count: number): Promise<void> {
+function describeNewArticles(newArticles: Article[]): string {
+  const count = newArticles.length;
+  const areaCounts = new Map<string, number>();
+  newArticles.forEach((a) => {
+    const area = a.areas[0] === 'Language' ? 'Aphasia & language' : a.areas[0];
+    if (area) areaCounts.set(area, (areaCounts.get(area) ?? 0) + 1);
+  });
+  const areas = [...areaCounts.entries()].sort((x, y) => y[1] - x[1]).map(([a]) => a);
+  const lead = `${count} new article${count > 1 ? 's' : ''} just landed`;
+  if (areas.length === 0) return `${lead} in EBP-SLP.`;
+  const shown = areas.slice(0, 3).join(', ');
+  const more = areas.length > 3 ? ` + ${areas.length - 3} more` : '';
+  return `${lead}: ${shown}${more}. Tap to explore.`;
+}
+
+async function notifyNewArticles(newArticles: Article[]): Promise<void> {
   try {
     const { status } = await Notifications.getPermissionsAsync();
     if (status !== 'granted') return;
     await Notifications.scheduleNotificationAsync({
       content: {
         title: '📚 New research added',
-        body: `${count} new article${count > 1 ? 's' : ''} just added to EBP SLP.`,
+        body: describeNewArticles(newArticles),
         data: { type: 'newArticles' },
       },
       trigger: null, // fire immediately
@@ -108,7 +123,7 @@ export const ArticlesProvider: React.FC<{ children: React.ReactNode }> = ({
           // needed when new articles are pushed.
           const newlyAppeared = await detectNewArticles(fresh);
           if (!cancelled && newlyAppeared.length > 0) {
-            notifyNewArticles(newlyAppeared.length);
+            notifyNewArticles(newlyAppeared);
           }
         } else {
           setFetchError(true);

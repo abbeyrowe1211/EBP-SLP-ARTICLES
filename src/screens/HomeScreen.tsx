@@ -42,6 +42,11 @@ import { NEW_ARTICLES_SEEN_KEY, getPendingNewArticleIds } from '@/data/newArticl
 import { getArticleOfWeek } from '@/services/articleOfWeekService';
 import { getDraft, type SessionDraft } from '@/services/sessionDraftStorage';
 import { hapticMedium } from '@/utils/haptics';
+import { MonthlyRecapCard } from '@/components/MonthlyRecapCard';
+import { NewThisMonthSection } from '@/components/NewThisMonthSection';
+import { AnnualUpgradeCard } from '@/components/AnnualUpgradeCard';
+import { TopicRequestCard } from '@/components/TopicRequestCard';
+import { scheduleNextRecapNotification } from '@/services/monthlyRecap';
 
 const KEY_PROFILE    = 'ebp_slp_profile_v1';
 const KEY_DAYS       = 'ebp_slp_days_active_v1';
@@ -393,6 +398,9 @@ export const HomeScreen = () => {
 
   useFocusEffect(useCallback(() => { load().catch(() => {}); }, [load]));
 
+  // Keep next month's recap notification queued (no-op without permission)
+  useEffect(() => { scheduleNextRecapNotification(); }, []);
+
   // Recompute article of the week whenever articles load
   useEffect(() => {
     if (articles.length > 0) setWeekArticle(getArticleOfWeek(articles));
@@ -531,6 +539,9 @@ export const HomeScreen = () => {
           </Pressable>
         )}
 
+        {/* Last month's recap (first days of each month) */}
+        <MonthlyRecapCard />
+
         {/* Article of the week */}
         {weekArticle && (() => {
           const evColor = EVIDENCE_COLORS[weekArticle.evidenceLevel];
@@ -562,6 +573,9 @@ export const HomeScreen = () => {
             </Pressable>
           );
         })()}
+
+        {/* Latest monthly research drop */}
+        <NewThisMonthSection articles={articles} />
 
         {/* Continue reading */}
         {lastArticle && (
@@ -616,6 +630,9 @@ export const HomeScreen = () => {
             </ScrollView>
           </>
         )}
+
+        {/* Monthly → annual nudge (only for long-time monthly subscribers) */}
+        <AnnualUpgradeCard />
 
         {/* Browse by area */}
         <View style={styles.sectionLabel}>
@@ -731,6 +748,9 @@ export const HomeScreen = () => {
         )}
 
         {/* Foundations */}
+        {/* Ask for research on a topic */}
+        <TopicRequestCard />
+
         <View style={styles.sectionLabel}>
           <Text allowFontScaling={false} style={styles.sectionLabelText}>Foundations of practice</Text>
         </View>

@@ -47,6 +47,9 @@ export interface Article {
   // Optional: YYYY-MM-DD of the Monday this article is featured as Article of
   // the Week. Set by the monthly launch so every new article gets a turn.
   aowWeek?: string;
+  // Optional: YYYY-MM of the monthly research drop this article arrived in.
+  // Set by the monthly launch; powers "New this month" on Home.
+  addedMonth?: string;
 }
 
 // ─── Bundled article list ─────────────────────────────────────────────────────

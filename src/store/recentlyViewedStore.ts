@@ -2,6 +2,7 @@
 // Tracks the last 5 articles the user has opened, newest first.
 
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { logArticleRead } from '@/services/activityLog';
 
 const KEY = 'ebp_recently_viewed_v1';
 const MAX = 5;
@@ -23,6 +24,7 @@ export async function loadRecentlyViewed(): Promise<string[]> {
 }
 
 export async function pushRecentlyViewed(id: string): Promise<void> {
+  logArticleRead(id);
   try {
     const val = await AsyncStorage.getItem(KEY);
     let entries: ViewedEntry[] = val ? JSON.parse(val) : [];
