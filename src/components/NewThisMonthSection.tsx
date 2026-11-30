@@ -9,38 +9,14 @@ import { useRouter } from 'expo-router';
 import { colors } from '@/theme/colors';
 import { text } from '@/theme/typography';
 import { type Article, EVIDENCE_LABELS, EVIDENCE_COLORS } from '@/data/articles';
-import { monthKey } from '@/services/activityLog';
-
-const MONTH_NAMES = [
-  'January', 'February', 'March', 'April', 'May', 'June',
-  'July', 'August', 'September', 'October', 'November', 'December',
-];
-const MAX_AGE_MONTHS = 1; // show this month's drop, or last month's until the next one lands
-
-function monthsBetween(a: string, b: string): number {
-  const [ay, am] = a.split('-').map(Number);
-  const [by, bm] = b.split('-').map(Number);
-  return (by - ay) * 12 + (bm - am);
-}
+import { getLatestDrop } from '@/data/latestDrop';
 
 export const NewThisMonthSection: React.FC<{ articles: Article[] }> = ({ articles }) => {
   const router = useRouter();
 
   const { items, heading } = useMemo(() => {
-    const months = articles
-      .map((a) => a.addedMonth)
-      .filter((m): m is string => !!m && /^\d{4}-\d{2}$/.test(m))
-      .sort();
-    const latest = months[months.length - 1];
-    const current = monthKey();
-    if (!latest || monthsBetween(latest, current) > MAX_AGE_MONTHS || monthsBetween(latest, current) < 0) {
-      return { items: [] as Article[], heading: '' };
-    }
-    const name = MONTH_NAMES[Number(latest.split('-')[1]) - 1];
-    return {
-      items: articles.filter((a) => a.addedMonth === latest),
-      heading: latest === current ? 'New this month' : `New in ${name}`,
-    };
+    const drop = getLatestDrop(articles);
+    return { items: drop?.articles ?? [], heading: drop?.heading ?? '' };
   }, [articles]);
 
   if (items.length === 0) return null;
@@ -49,9 +25,11 @@ export const NewThisMonthSection: React.FC<{ articles: Article[] }> = ({ article
     <>
       <View style={styles.sectionLabel}>
         <Text allowFontScaling={false} style={styles.sectionLabelText}>✨ {heading}</Text>
-        <Text allowFontScaling={false} style={styles.count}>
-          {items.length} new article{items.length === 1 ? '' : 's'}
-        </Text>
+        <Pressable hitSlop={8} onPress={() => router.push('/new-research')}>
+          <Text allowFontScaling={false} style={styles.count}>
+            See all {items.length} ›
+          </Text>
+        </Pressable>
       </View>
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.scroll}>
         {items.map((a) => {

@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { Tabs } from 'expo-router';
+import { Tabs, useRouter } from 'expo-router';
+import * as Notifications from 'expo-notifications';
 import { View, StyleSheet } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import {
@@ -26,7 +27,39 @@ const styles = StyleSheet.create({
   },
 });
 
+// Tapping a "new research" / article-reminder notification opens the New
+// research screen directly; the monthly recap opens Home (recap card + new
+// research row), instead of wherever the app happened to be.
+const NOTIF_ROUTES: Record<string, string> = {
+  newArticles: '/new-research',
+  'article-reminder': '/new-research',
+  'monthly-recap': '/(tabs)',
+};
+const KEY_LAST_HANDLED_NOTIF = 'ebp_slp_last_handled_notif_v1';
+
+function useOpenNewResearchFromNotifications() {
+  const router = useRouter();
+  const last = Notifications.useLastNotificationResponse();
+
+  useEffect(() => {
+    if (!last) return;
+    const req = last.notification.request;
+    const type = (req.content.data as any)?.type;
+    const route = NOTIF_ROUTES[type];
+    if (!route) return;
+    (async () => {
+      try {
+        // Only handle each tap once (the last response survives restarts).
+        if ((await AsyncStorage.getItem(KEY_LAST_HANDLED_NOTIF)) === req.identifier) return;
+        await AsyncStorage.setItem(KEY_LAST_HANDLED_NOTIF, req.identifier);
+        router.navigate(route as any);
+      } catch {}
+    })();
+  }, [last, router]);
+}
+
 export default function TabLayout() {
+  useOpenNewResearchFromNotifications();
   const [hasNewArticles, setHasNewArticles] = useState(false);
 
   useEffect(() => {
