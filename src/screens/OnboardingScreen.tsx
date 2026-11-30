@@ -19,6 +19,8 @@ import { colors } from '@/theme/colors';
 import { text } from '@/theme/typography';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useArticles } from '@/context/ArticlesContext';
+import { PEDS_ENABLED } from '@/peds/flags';
+import { PracticeModePicker } from '@/peds/components/PracticeModePicker';
 import {
   type NotifFrequency,
   getNotifFrequency,
@@ -80,13 +82,18 @@ const WelcomeSlide: React.FC<{ articleCount: number }> = ({ articleCount }) => (
       <Text allowFontScaling={false} style={styles.iconEmoji}>🧠</Text>
     </LinearGradient>
     <Text allowFontScaling={false} style={styles.slideTitle}>Welcome to EBP-SLP</Text>
-    <Text allowFontScaling={false} style={styles.slideSubtitle}>Evidence-based practice for SLPs who work with adults</Text>
+    <Text allowFontScaling={false} style={styles.slideSubtitle}>
+      {PEDS_ENABLED ? 'Evidence-based practice for adult and pediatric SLPs' : 'Evidence-based practice for SLPs who work with adults'}
+    </Text>
     <Text allowFontScaling={false} style={styles.slideBody}>
       EBP-SLP puts peer-reviewed research directly into your clinical workflow. Browse articles by area, generate evidence-based session plans with AI, and track real session data — all in one place.
     </Text>
     <View style={styles.featureList}>
       {[
-        ['📚', `Browse ${articleCountLabel(articleCount)} peer-reviewed articles across ASHA areas`],
+        PEDS_ENABLED
+          ? ['📚', 'Browse peer-reviewed adult and pediatric research, including school-based practice, across ASHA areas']
+          : ['📚', `Browse ${articleCountLabel(articleCount)} peer-reviewed articles across ASHA areas`],
+        ...(PEDS_ENABLED ? [['🔀', 'Switch between Adult, Pediatric or Both anytime']] : []),
         ['⚡', 'Generate session plans grounded in the research you select'],
         ['📊', 'Collect trial-by-trial data with cue tracking'],
         ['📁', 'Organize your plans and review session history'],
@@ -129,6 +136,7 @@ const PhiSlide: React.FC<{ acknowledged: boolean; onAcknowledge: () => void }> =
         'Dates of birth or ages',
         'Medical record numbers',
         'Diagnosis codes or specific diagnoses tied to an individual',
+        ...(PEDS_ENABLED ? ['Student names, student ID numbers, or school / classroom names'] : []),
         'Any information that could identify a specific patient',
       ].map((item) => (
         <View key={item} style={styles.phiRow}>
@@ -177,7 +185,7 @@ const EvidenceSlide: React.FC = () => (
 
     <Text allowFontScaling={false} style={styles.sectionHeading}>Sources</Text>
     <Text allowFontScaling={false} style={styles.slideBody}>
-      All articles are drawn from peer-reviewed journals indexed in PubMed, aligned with ASHA's scope of practice for adult speech-language pathology, from medical settings to private practice. Each article is selected for its direct clinical applicability — not just academic interest. Every article in the app has been personally reviewed by the creator, a licensed medical SLP, before being included.
+      All articles are drawn from peer-reviewed journals indexed in PubMed, aligned with ASHA's scope of practice for ${PEDS_ENABLED ? 'adult and pediatric speech-language pathology — from medical settings and private practice to early intervention and schools' : 'adult speech-language pathology, from medical settings to private practice'}. Each article is selected for its direct clinical applicability — not just academic interest. Every article in the app has been personally reviewed by the creator, a licensed medical SLP, before being included.
     </Text>
 
     <View style={styles.accessNote}>
@@ -310,6 +318,25 @@ const NotificationsSlide: React.FC<{
   </ScrollView>
 );
 
+const PracticeModeSlide: React.FC = () => (
+  <ScrollView contentContainerStyle={styles.slideScroll} showsVerticalScrollIndicator={false}>
+    <LinearGradient colors={[colors.pastelYellow, colors.pastelPink]} style={styles.iconCircle}>
+      <Text allowFontScaling={false} style={styles.iconEmoji}>🔀</Text>
+    </LinearGradient>
+    <Text allowFontScaling={false} style={styles.slideTitle}>Adult, pediatric, or both?</Text>
+    <Text allowFontScaling={false} style={styles.slideSubtitle}>Pick who you work with — you can change it anytime</Text>
+    <Text allowFontScaling={false} style={styles.slideBody}>
+      Adult mode covers medical and private-practice adult care. Pediatric mode covers birth to 21 — early intervention, preschool, schools, clinics and hospitals — with ASHA's Big Nine areas, age-range filters and pediatric cueing. Both shows everything side by side.
+    </Text>
+    <View style={{ width: '100%', marginTop: 16 }}>
+      <PracticeModePicker />
+    </View>
+    <Text allowFontScaling={false} style={styles.slideBody}>
+      To switch later: Profile tab → "Who do you work with?"
+    </Text>
+  </ScrollView>
+);
+
 const GetStartedSlide: React.FC = () => (
   <ScrollView contentContainerStyle={styles.slideScroll} showsVerticalScrollIndicator={false}>
     <LinearGradient
@@ -343,6 +370,11 @@ const GetStartedSlide: React.FC = () => (
           title: 'Organize your article library',
           body: 'Save session plans to your Plans library, grouped by patient label. Review session history and track accuracy trends over time.',
         },
+        ...(PEDS_ENABLED ? [{
+          icon: '🔀',
+          title: 'Switch Adult ⇄ Pediatric',
+          body: 'Change who you work with anytime: Profile tab → "Who do you work with?" → Adult, Pediatric or Both. Home updates right away.',
+        }] : []),
         {
           icon: '👤',
           title: 'Set up your profile',
@@ -415,7 +447,9 @@ export const OnboardingScreen: React.FC = () => {
     }
   };
 
-  const slides = ['welcome', 'phi', 'evidence', 'mypatient', 'notifications', 'getstarted'];
+  const slides = PEDS_ENABLED
+    ? ['welcome', 'phi', 'mode', 'evidence', 'mypatient', 'notifications', 'getstarted']
+    : ['welcome', 'phi', 'evidence', 'mypatient', 'notifications', 'getstarted'];
   const isLast = currentIndex === slides.length - 1;
   const isPhiSlide = currentIndex === 1;
   const canAdvance = !isPhiSlide || phiAcknowledged;
@@ -442,6 +476,7 @@ export const OnboardingScreen: React.FC = () => {
       switch (item) {
         case 'welcome':    return <WelcomeSlide articleCount={articles.length} />;
         case 'phi':        return <PhiSlide acknowledged={phiAcknowledged} onAcknowledge={() => setPhiAcknowledged(true)} />;
+        case 'mode':       return <PracticeModeSlide />;
         case 'evidence':   return <EvidenceSlide />;
         case 'mypatient':  return <MyPatientSlide />;
         case 'notifications': return (

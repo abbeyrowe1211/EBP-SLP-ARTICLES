@@ -11,6 +11,7 @@ import {
 } from 'react-native';
 import { colors } from '@/theme/colors';
 import { text } from '@/theme/typography';
+import { PEDS_ENABLED } from '@/peds/flags';
 
 const STEPS = [
   {
@@ -18,6 +19,11 @@ const STEPS = [
     title: 'Welcome to EBP-SLP!',
     body: "You're in. Let's take a quick tour so you know exactly where everything lives.",
   },
+  ...(PEDS_ENABLED ? [{
+    icon: '🔀',
+    title: 'Adult, Pediatric or Both',
+    body: 'Home shows the areas for the population you picked. To switch, go to Profile → "Who do you work with?" and tap Adult, Pediatric or Both.',
+  }] : []),
   {
     icon: '⚡',
     title: 'Generate session plans',
