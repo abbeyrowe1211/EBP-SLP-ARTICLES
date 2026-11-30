@@ -23,6 +23,7 @@ const AREAS = [
   'Motor Speech',
   'Voice & Resonance',
   'Cognitive-Communication',
+  'Social Communication',
   'AAC',
   'Fluency',
   'General Practice',

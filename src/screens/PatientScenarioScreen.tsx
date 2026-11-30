@@ -60,6 +60,14 @@ const AREA_KEYWORDS: Record<string, string[]> = {
     'reasoning', 'problem solving', 'social communication', 'pragmatics',
     'frontal lobe', 'right hemisphere', 'acquired brain',
   ],
+  'Social Communication': [
+    'social communication', 'social skills', 'pragmatics', 'pragmatic', 'conversation',
+    'autism', 'autistic', 'asd', 'down syndrome', 'trisomy 21', 'intellectual disability',
+    'developmental disability', 'idd', 'neurodivergent', 'theory of mind', 'social cognition',
+    'perspective taking', 'turn taking', 'topic maintenance', 'peer interaction',
+    'workplace communication', 'job interview', 'self-advocacy', 'tbi social',
+    'right hemisphere', 'social anxiety', 'emotion recognition',
+  ],
   Fluency: [
     'stuttering', 'fluency', 'cluttering', 'disfluency', 'stammering',
     'stutter', 'prolongation', 'repetition', 'block', 'fluency shaping',
@@ -196,6 +204,7 @@ const AREA_ICONS: Record<string, string> = {
   'Motor Speech': '🗣️',
   'General Practice': '📋',
   'Cognitive-Communication': '🧠',
+  'Social Communication': '🤝',
   'Fluency': '🔄',
   'AAC': '📱',
 };

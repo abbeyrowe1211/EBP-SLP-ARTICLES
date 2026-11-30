@@ -16,6 +16,7 @@ export type AshaArea =
   | 'Cognitive-Communication'
   | 'AAC'
   | 'Fluency'
+  | 'Social Communication'
   | 'General Practice';
 
 export interface Article {
