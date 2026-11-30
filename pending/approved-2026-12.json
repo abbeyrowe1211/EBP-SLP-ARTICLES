@@ -39,7 +39,8 @@
       "Penetration or aspiration documented on instrumental assessment",
       "Able to take part in active exercise; NMES access is a plus"
     ],
-    "aowWeek": "2026-12-07"
+    "aowWeek": "2026-12-07",
+    "addedMonth": "2026-12"
   },
   {
     "id": "hula-2026-sfa-many-vs-few",
@@ -85,7 +86,8 @@
       "Word-finding difficulty as a primary treatment target",
       "Clinicians who want to fit more naming trials into limited session time"
     ],
-    "aowWeek": "2026-12-14"
+    "aowWeek": "2026-12-14",
+    "addedMonth": "2026-12"
   },
   {
     "id": "barsties-2026-voice-nma",
@@ -133,7 +135,8 @@
       "Voice disorders that are primary (functional) or secondary to benign, non-surgical vocal fold pathology.",
       "Not a substitute for medical/laryngoscopic evaluation to rule out structural or neurological pathology requiring other management."
     ],
-    "aowWeek": "2026-12-21"
+    "aowWeek": "2026-12-21",
+    "addedMonth": "2026-12"
   },
   {
     "id": "chi-2025",
@@ -178,7 +181,8 @@
       "Clients with access to computer or VR platforms who can tolerate and engage with a digital interface.",
       "Not a substitute for functional/compensatory strategy training when memory support or ADL independence is the primary treatment goal."
     ],
-    "aowWeek": "2026-12-28"
+    "aowWeek": "2026-12-28",
+    "addedMonth": "2026-12"
   },
   {
     "id": "zhang-2026-oral-cancer-personalized-swallow",
@@ -223,7 +227,8 @@
       "Post-surgical dysphagia or feeding-tube dependence",
       "Medically cleared to begin swallowing rehabilitation"
     ],
-    "aowWeek": "2027-01-04"
+    "aowWeek": "2027-01-04",
+    "addedMonth": "2026-12"
   },
   {
     "id": "cherney-2026-script-training-dose",
@@ -271,7 +276,8 @@
       "A specific, functional conversational situation to target",
       "Able to do computer-based or structured home practice"
     ],
-    "aowWeek": "2027-01-11"
+    "aowWeek": "2027-01-11",
+    "addedMonth": "2026-12"
   },
   {
     "id": "min-2026-accent-method-pd",
@@ -317,7 +323,8 @@
       "Reduced loudness, voice quality or intelligibility",
       "Able to commit to a multi-month program"
     ],
-    "aowWeek": "2027-01-18"
+    "aowWeek": "2027-01-18",
+    "addedMonth": "2026-12"
   },
   {
     "id": "alodan-2025-icu-aac",
@@ -365,7 +372,8 @@
       "Settings where SLPs can provide bedside consultation and staff/family training on AAC use.",
       "Not a substitute for assessment of candidacy for higher-technology AAC in patients with longer-term or permanent voicelessness."
     ],
-    "aowWeek": "2027-01-25"
+    "aowWeek": "2027-01-25",
+    "addedMonth": "2026-12"
   },
   {
     "id": "tong-2026",
@@ -409,7 +417,8 @@
       "Best candidates are earlier in the dysphagia trajectory \u2014 effect sizes shrank as severity increased.",
       "Caution: methodological quality of underlying trials was moderate (weak randomization/blinding in several); patients with advanced dementia who cannot participate in active exercise need compensatory strategies instead."
     ],
-    "aowWeek": "2027-02-01"
+    "aowWeek": "2027-02-01",
+    "addedMonth": "2026-12"
   },
   {
     "id": "lowell-2025-rlvt",
@@ -456,7 +465,8 @@
       "Settings with access to respiratory biofeedback equipment (respiratory inductive plethysmography or similar) needed to deliver the RLVT protocol as studied.",
       "Best used as an adjunct to, not a replacement for, resonant voice or SOVT therapy targeting laryngeal-level hyperfunction directly."
     ],
-    "aowWeek": "2027-02-08"
+    "aowWeek": "2027-02-08",
+    "addedMonth": "2026-12"
   },
   {
     "id": "esfandeh-2026",
@@ -501,7 +511,8 @@
       "Setting must have tDCS equipment and appropriately trained/credentialed staff to deliver stimulation safely.",
       "Best used as an adjunct to, not a replacement for, behavioral fluency-shaping therapy and psychosocial/OASES-informed counseling."
     ],
-    "aowWeek": "2027-02-15"
+    "aowWeek": "2027-02-15",
+    "addedMonth": "2026-12"
   },
   {
     "id": "luo-2026-feeding-temperature-psd",
@@ -543,7 +554,8 @@
       "Eating orally (alone or with partial tube feeding)",
       "Able to tolerate temperature variation safely"
     ],
-    "aowWeek": "2027-02-22"
+    "aowWeek": "2027-02-22",
+    "addedMonth": "2026-12"
   },
   {
     "id": "yang-2026-aphasia-nma",
@@ -590,7 +602,8 @@
       "CIAT: clients with some verbal output who can tolerate constraint and high intensity; M-MAT: clients who benefit from multimodal cueing.",
       "Caution: sparse network and published/preprint discrepancies; rankings should not override individual candidacy and goals."
     ],
-    "aowWeek": "2027-03-01"
+    "aowWeek": "2027-03-01",
+    "addedMonth": "2026-12"
   },
   {
     "id": "hassan-2026-steroid-vs-voice-therapy",
@@ -637,7 +650,8 @@
       "Clients or referring physicians weighing voice therapy vs. a procedural/injection approach as first-line treatment.",
       "Not yet validated for long-standing fibrotic nodules or male populations \u2014 the study sample was female patients with early lesions."
     ],
-    "aowWeek": "2027-03-08"
+    "aowWeek": "2027-03-08",
+    "addedMonth": "2026-12"
   },
   {
     "id": "selvaraj-2026",
@@ -682,7 +696,8 @@
       "Services deciding between supervised and home-based PSE models, especially resource-limited settings.",
       "Caution: the outcome was adherence, not swallow function or feeding-tube dependence. Single-centre study in South India."
     ],
-    "aowWeek": "2027-03-15"
+    "aowWeek": "2027-03-15",
+    "addedMonth": "2026-12"
   },
   {
     "id": "puangdech-2026-video-swallow-adherence",
@@ -727,6 +742,7 @@
       "Access to a smartphone or tablet (patient or caregiver)",
       "Prescribed a home exercise program"
     ],
-    "aowWeek": "2027-03-22"
+    "aowWeek": "2027-03-22",
+    "addedMonth": "2026-12"
   }
 ]
