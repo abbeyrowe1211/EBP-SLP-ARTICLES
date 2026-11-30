@@ -547,7 +547,7 @@ export const HomeScreen = () => {
         <MonthlyRecapCard />
 
         {/* Article of the week */}
-        {weekArticle && (() => {
+        {showsAdult(practiceMode) && weekArticle && (() => {
           const evColor = EVIDENCE_COLORS[weekArticle.evidenceLevel];
           return (
             <Pressable
@@ -579,7 +579,7 @@ export const HomeScreen = () => {
         })()}
 
         {/* Latest monthly research drop */}
-        <NewThisMonthSection articles={articles} />
+        {showsAdult(practiceMode) && <NewThisMonthSection articles={articles} />}
 
         {/* Continue reading */}
         {lastArticle && (
@@ -774,10 +774,12 @@ export const HomeScreen = () => {
         {/* Ask for research on a topic */}
         <TopicRequestCard />
 
+        {showsAdult(practiceMode) && (<>
         <View style={styles.sectionLabel}>
           <Text allowFontScaling={false} style={styles.sectionLabelText}>Foundations of practice</Text>
         </View>
         <FoundationsCard onPressArticle={(id) => router.push({ pathname: '/article/[id]', params: { id } })} />
+        </>)}
 
         <View style={{ height: 24 }} />
       </ScrollView>

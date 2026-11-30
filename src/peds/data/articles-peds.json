@@ -1,1 +1,543 @@
-[]
+[
+  {
+    "id": "allen-2013-multiple-oppositions-intensity",
+    "title": "Intervention Efficacy and Intensity for Children With Speech Sound Disorder",
+    "shortTitle": "Multiple oppositions: 3x/week beats 1x/week",
+    "authors": "Allen, M. M.",
+    "authorShort": "Allen",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2013,
+    "url": "https://doi.org/10.1044/1092-4388(2012/11-0076)",
+    "evidenceLevel": "1b",
+    "evidenceType": "RCT",
+    "areas": [
+      "Speech Sound Disorders"
+    ],
+    "ageRanges": [
+      "preschool"
+    ],
+    "tags": [
+      "phonological disorder",
+      "multiple oppositions",
+      "dose frequency",
+      "intensity",
+      "contrastive approach"
+    ],
+    "summary": "54 preschoolers with speech sound disorder were randomized to the multiple oppositions approach 3 times a week for 8 weeks, once a week for 24 weeks, or a storybook control. With the same total number of sessions, the more frequent schedule produced bigger gains.",
+    "researchFindings": [
+      "Multiple oppositions 3x/week for 8 weeks outperformed both 1x/week and the storybook control at 8 weeks (percentage of consonants correct)",
+      "After 24 sessions, the 3x/week group still outperformed the 1x/week group",
+      "Once-weekly multiple oppositions did not differ significantly from the storybook control",
+      "Both multiple-oppositions groups kept similar gains during a 6-week maintenance period"
+    ],
+    "clinicalApplication": "Multiple oppositions is a contrastive phonological approach for moderate\u2013severe phonological impairment: one error sound the child collapses several targets into is contrasted with those targets at the same time (e.g., a child who says /t/ for /k/, /s/ and /\u0283/ practices tea\u2013key\u2013see\u2013she). Children hear and produce the contrasting words in meaningful, communicative tasks where saying the wrong word changes the meaning. Key takeaway for scheduling: the same number of sessions delivered closer together (3x/week) worked better than spreading them out weekly \u2014 when caseloads allow, cluster sessions in shorter, more frequent blocks.",
+    "sessionStats": {
+      "frequency": "3 sessions per week",
+      "dose": "24 sessions over 8 weeks (most effective arm)",
+      "bestFit": "Preschoolers with moderate\u2013severe phonological impairment"
+    },
+    "bestFitCriteria": [
+      "Preschool age",
+      "Phonological (rule-based) speech sound disorder",
+      "Child collapses multiple target sounds into one substitute",
+      "Service schedule can allow 2\u20133 sessions per week"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "murray-2015-rest-vs-ndp3-cas",
+    "title": "A Randomized Controlled Trial for Children With Childhood Apraxia of Speech Comparing Rapid Syllable Transition Treatment and the Nuffield Dyspraxia Programme\u2013Third Edition",
+    "shortTitle": "ReST vs NDP3 for childhood apraxia of speech",
+    "authors": "Murray, E., McCabe, P., & Ballard, K. J.",
+    "authorShort": "Murray et al.",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2015,
+    "pmid": "25807891",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25807891/",
+    "evidenceLevel": "1b",
+    "evidenceType": "RCT",
+    "areas": [
+      "Speech Sound Disorders"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "CAS",
+      "childhood apraxia of speech",
+      "ReST",
+      "NDP3",
+      "motor learning",
+      "intensive"
+    ],
+    "summary": "26 children aged 4\u201312 with mild to severe CAS received either ReST or the Nuffield Dyspraxia Programme in an intensive 3-week block. Both produced large treatment effects; ReST held its gains better at 4 months.",
+    "researchFindings": [
+      "Both ReST and NDP3 produced large treatment effects for children with CAS",
+      "ReST maintained gains from 1 week to 4 months post-treatment more effectively than NDP3",
+      "Treatment was 1-hour sessions, 4 days a week for 3 weeks (12 sessions)",
+      "Delivered by trained, supervised speech-language pathology students in a university clinic"
+    ],
+    "clinicalApplication": "Rapid Syllable Transition Treatment (ReST) uses multisyllabic nonwords that vary sounds and stress pattern (e.g., BAtigu vs baTIgu) so the child practices accurate sounds, smooth transitions between syllables, and correct lexical stress together. Sessions follow motor learning principles: a short pre-practice phase to establish correct productions, then high-volume practice with random ordering of items and reduced, delayed feedback. NDP3 instead builds from single sounds up through words and sentences with picture-based materials. For school-age children with CAS, an intensive block (4x/week for 3 weeks) of either approach is supported; choose ReST when long-term retention is the priority and the child can work with nonwords.",
+    "sessionStats": {
+      "frequency": "4 days per week for 3 weeks",
+      "sessionLength": "60 min",
+      "dose": "12 sessions",
+      "bestFit": "Children 4\u201312 with CAS"
+    },
+    "bestFitCriteria": [
+      "Diagnosis of childhood apraxia of speech",
+      "Age 4\u201312",
+      "Can attend to structured, high-repetition practice",
+      "Intensive block scheduling is possible"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "roberts-2019-parent-training-language-meta",
+    "title": "Association of Parent Training With Child Language Development: A Systematic Review and Meta-analysis",
+    "shortTitle": "Parent training and child language: meta-analysis",
+    "authors": "Roberts, M. Y., Curtis, P. R., Sone, B. J., & Hampton, L. H.",
+    "authorShort": "Roberts et al.",
+    "journal": "JAMA Pediatrics",
+    "year": 2019,
+    "pmid": "31107508",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31107508/",
+    "evidenceLevel": "1a",
+    "evidenceType": "Systematic review & meta-analysis",
+    "areas": [
+      "Language",
+      "Social Communication"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool"
+    ],
+    "tags": [
+      "parent coaching",
+      "caregiver training",
+      "early intervention",
+      "late talkers",
+      "autism",
+      "naturalistic"
+    ],
+    "summary": "Across 76 studies (59 RCTs) of children under 6, teaching parents to use language-support strategies was associated with moderate gains in child communication, engagement and language, and strong changes in what parents did.",
+    "researchFindings": [
+      "Moderate overall association between parent training and child communication, engagement and language outcomes (Hedges g \u2248 0.33)",
+      "Effects held across children with or at risk for language impairment, including autistic children",
+      "Strong associations were found for parent outcomes \u2014 parents reliably learned and used the strategies",
+      "Included only studies where the parent was the primary implementer of the intervention"
+    ],
+    "clinicalApplication": "For birth-to-5 caseloads, coaching caregivers is an evidence-based core of language intervention, not an add-on. Pick 1\u20132 language-support strategies at a time (for example responding to and following the child's lead, modeling and expanding the child's words, and pausing to give turns), explain and demonstrate them, have the caregiver practice during a real routine or play while you coach, and give specific feedback. Plan carryover around routines the family already has (meals, bath, books) so practice happens every day.",
+    "sessionStats": {
+      "bestFit": "Children under 6 with or at risk for language impairment; caregiver available to participate"
+    },
+    "bestFitCriteria": [
+      "Birth to 5 years",
+      "Late talkers, language delay/disorder, autism, or environmental risk",
+      "A caregiver can participate in sessions",
+      "Early intervention or home-based service model"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "joffe-2019-secondary-narrative-vocabulary-rct",
+    "title": "Improving Storytelling and Vocabulary in Secondary School Students With Language Disorder: A Randomized Controlled Trial",
+    "shortTitle": "Narrative & vocabulary intervention in secondary school",
+    "authors": "Joffe, V. L., Rixon, L., & Hulme, C.",
+    "authorShort": "Joffe et al.",
+    "journal": "International Journal of Language & Communication Disorders",
+    "year": 2019,
+    "pmid": "30924581",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30924581/",
+    "evidenceLevel": "1b",
+    "evidenceType": "RCT",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "middle",
+      "high"
+    ],
+    "settings": [
+      "School"
+    ],
+    "tags": [
+      "adolescents",
+      "DLD",
+      "narrative",
+      "vocabulary",
+      "teaching assistants",
+      "secondary school"
+    ],
+    "summary": "358 secondary students (mean age 12.8) with language disorder in 21 mainstream schools received teaching-assistant\u2013delivered narrative, vocabulary, or combined programs (18 sessions over 6 weeks) or waited. All three programs improved narrative skills.",
+    "researchFindings": [
+      "All three intervention groups improved on a standardized narrative measure (ERRNI-based latent variable, d \u2248 0.30) compared with waiting controls",
+      "No significant improvement on the overall standardized vocabulary measure",
+      "Each program improved the specific skills it taught (narrative tasks for narrative, taught vocabulary for vocabulary; the combined group improved on both)",
+      "Programs ran 3 times a week, 45\u201360 minutes, for 6 weeks (18 sessions), delivered by trained teaching assistants"
+    ],
+    "clinicalApplication": "Language intervention still works in middle and high school, and it can be delivered by trained paraprofessionals under SLP guidance. Build sessions around story structure (characters, setting, problem, events, resolution) using retell and generation tasks, and teach curriculum vocabulary with explicit word-learning strategies. Expect gains mainly on the skills you directly target, so pick targets tied to the student's classes and IEP goals, and measure progress with task-specific probes as well as standardized tests.",
+    "sessionStats": {
+      "frequency": "3 sessions per week for 6 weeks",
+      "sessionLength": "45\u201360 min",
+      "dose": "18 sessions",
+      "bestFit": "Secondary students with language disorder in mainstream schools"
+    },
+    "bestFitCriteria": [
+      "Ages ~11\u201316",
+      "Language disorder affecting narrative and/or vocabulary",
+      "School-based, small-group delivery",
+      "Paraprofessional support available"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "jones-2005-lidcombe-rct",
+    "title": "Randomised Controlled Trial of the Lidcombe Programme of Early Stuttering Intervention",
+    "shortTitle": "Lidcombe Program RCT for preschool stuttering",
+    "authors": "Jones, M., Onslow, M., Packman, A., Williams, S., Ormond, T., Schwarz, I., & Gebski, V.",
+    "authorShort": "Jones et al.",
+    "journal": "BMJ",
+    "year": 2005,
+    "pmid": "16096286",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16096286/",
+    "evidenceLevel": "1b",
+    "evidenceType": "RCT",
+    "areas": [
+      "Fluency"
+    ],
+    "ageRanges": [
+      "preschool"
+    ],
+    "tags": [
+      "stuttering",
+      "Lidcombe",
+      "parent-delivered",
+      "verbal contingencies",
+      "early intervention"
+    ],
+    "summary": "54 preschoolers (3\u20136 years) who stutter were randomized to the Lidcombe Program or no formal treatment. At 9 months, stuttering was 1.5% of syllables with Lidcombe versus 3.9% in controls.",
+    "researchFindings": [
+      "At 9 months, mean stuttering was 1.5% syllables stuttered with Lidcombe vs 3.9% for controls (P = .003)",
+      "Effect size of 2.3% syllables stuttered \u2014 more than double the minimum clinically worthwhile difference",
+      "Outcomes were measured from parent-collected recordings of everyday conversation, with blinded assessment",
+      "Supports early, direct intervention rather than waiting for natural recovery"
+    ],
+    "clinicalApplication": "The Lidcombe Program is parent-delivered: the SLP trains the parent to give positive verbal responses to stutter-free speech (e.g., praise, 'that was smooth') and occasional gentle responses to stuttering (e.g., acknowledging it or inviting a self-correction), first in short daily structured conversations and then in natural conversation. Weekly clinic visits review the parent's severity ratings, check the parent's technique, and adjust practice. Keep contingencies mostly positive and the practice fun and brief.",
+    "sessionStats": {
+      "bestFit": "Preschool children who stutter (3\u20136 years) with a parent available for daily practice"
+    },
+    "bestFitCriteria": [
+      "Age 3\u20136",
+      "Stuttering \u22652% syllables stuttered",
+      "Parent can do short daily practice and weekly visits"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "desonneville-koedoot-2015-restart-rct",
+    "title": "Direct versus Indirect Treatment for Preschool Children who Stutter: The RESTART Randomized Trial",
+    "shortTitle": "Lidcombe vs RESTART-DCM (RESTART trial)",
+    "authors": "de Sonneville-Koedoot, C., Stolk, E., Rietveld, T., & Franken, M.-C.",
+    "authorShort": "de Sonneville-Koedoot et al.",
+    "journal": "PLoS ONE",
+    "year": 2015,
+    "pmid": "26218228",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26218228/",
+    "evidenceLevel": "1b",
+    "evidenceType": "RCT",
+    "areas": [
+      "Fluency"
+    ],
+    "ageRanges": [
+      "preschool"
+    ],
+    "tags": [
+      "stuttering",
+      "Lidcombe",
+      "Demands and Capacities Model",
+      "indirect treatment",
+      "parent"
+    ],
+    "summary": "199 preschoolers who stutter were randomized to direct treatment (Lidcombe) or indirect treatment (RESTART-DCM). Lidcombe reduced stuttering faster in the first 3 months, but at 18 months outcomes were comparable (about 3 in 4 children no longer stuttering in both groups).",
+    "researchFindings": [
+      "At 18 months, 76.5% (direct/Lidcombe) vs 71.4% (indirect/RESTART-DCM) of children were not stuttering \u2014 no significant difference",
+      "Direct treatment reduced stuttering frequency more quickly over the first 3 months",
+      "Secondary outcomes (severity ratings, quality of life, speech attitude) did not differ significantly",
+      "Inclusion: ages 3\u20136, \u22653% syllables stuttered, stuttering for at least 6 months"
+    ],
+    "clinicalApplication": "Both a direct (Lidcombe) and an indirect (Demands and Capacities\u2013based) approach are reasonable for preschoolers who stutter, so family fit can guide the choice. Lidcombe trains parents to respond to the child's fluent and stuttered speech; RESTART-DCM coaches parents to reduce communicative demands (e.g., slower, simpler talk, fewer questions, calm turn-taking) while supporting the child's speech and language capacities. Consider direct treatment when faster early change is a priority, and indirect treatment when families prefer not to comment on stuttering directly.",
+    "sessionStats": {
+      "bestFit": "Preschoolers (3\u20136) stuttering for 6+ months"
+    },
+    "bestFitCriteria": [
+      "Age 3\u20136",
+      "Stuttering for at least 6 months",
+      "\u22653% syllables stuttered",
+      "Parents able to take part in treatment"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "hartnick-2018-voice-therapy-nodules-rct",
+    "title": "Indirect vs Direct Voice Therapy for Children With Vocal Nodules: A Randomized Clinical Trial",
+    "shortTitle": "Direct vs indirect voice therapy for vocal nodules",
+    "authors": "Hartnick, C., Ballif, C., De Guzman, V., Sataloff, R., Campisi, P., Kerschner, J., Shembel, A., Reda, D., Shi, H., Sheryka Zacny, E., & Bunting, G.",
+    "authorShort": "Hartnick et al.",
+    "journal": "JAMA Otolaryngology\u2013Head & Neck Surgery",
+    "year": 2018,
+    "pmid": "29270612",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29270612/",
+    "evidenceLevel": "1b",
+    "evidenceType": "RCT",
+    "areas": [
+      "Voice & Resonance"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "vocal fold nodules",
+      "pediatric voice",
+      "PVRQOL",
+      "direct therapy",
+      "vocal hygiene"
+    ],
+    "summary": "114 children aged 6\u201310 with vocal fold nodules were randomized to direct or indirect voice therapy for 8\u201312 weeks. Both improved voice-related quality of life; direct therapy showed a slightly larger, non-significant advantage.",
+    "researchFindings": [
+      "Both direct and indirect therapy significantly improved Pediatric Voice-Related Quality of Life (PVRQOL) scores",
+      "Mean PVRQOL gain: 19.2 points with direct therapy vs 14.7 with indirect (difference not significant)",
+      "61% of the direct group vs 53% of the indirect group reached a clinically meaningful improvement",
+      "Indirect therapy focused on education and voice principles; direct therapy used a stimulus\u2013response\u2013antecedent paradigm"
+    ],
+    "clinicalApplication": "Voice therapy helps school-age children with nodules. Indirect therapy teaches the child and family about the voice and how to reduce phonotrauma (yelling, throat clearing, loud play); direct therapy adds hands-on practice of healthy voice production with a clear model, the child's response, and feedback, built into games and carried over to classroom, recess and home. Use child-friendly language, involve parents and teachers in carryover, and track voice-related quality of life as an outcome, not just perceptual voice quality.",
+    "sessionStats": {
+      "dose": "8\u201312 weeks of therapy",
+      "bestFit": "Children 6\u201310 with vocal fold nodules and dysphonia >12 weeks"
+    },
+    "bestFitCriteria": [
+      "Age ~6\u201310",
+      "Vocal fold nodules confirmed by ENT",
+      "Dysphonia for more than 12 weeks",
+      "Voice affects quality of life"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "oneill-2018-aided-aac-input-meta",
+    "title": "Effects of Interventions That Include Aided Augmentative and Alternative Communication Input on the Communication of Individuals With Complex Communication Needs: A Meta-Analysis",
+    "shortTitle": "Aided AAC input (modeling) meta-analysis",
+    "authors": "O'Neill, T., Light, J., & Pope, L.",
+    "authorShort": "O'Neill et al.",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2018,
+    "pmid": "29931287",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29931287/",
+    "evidenceLevel": "1a",
+    "evidenceType": "Meta-analysis",
+    "areas": [
+      "AAC",
+      "Language"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "aided language modeling",
+      "aided language stimulation",
+      "augmented input",
+      "complex communication needs",
+      "expectant delay"
+    ],
+    "summary": "Across 26 single-case and 2 group studies (191 participants), AAC interventions that included partners modeling on the AAC system were highly effective for both comprehension and expression.",
+    "researchFindings": [
+      "Interventions including aided AAC input were highly effective across ages, disabilities and language levels",
+      "Gains were seen in both comprehension and expression, across pragmatics, semantics and morphosyntax",
+      "Aided input was typically combined with expectant delay, prompting (spoken or gestural), contingent responding and open-ended questions",
+      "Evidence base: 26 single-case designs (88 participants) and 2 group designs (103 participants)"
+    ],
+    "clinicalApplication": "Talk with the child's AAC, not just about it: as you speak, point to or select key words on the child's own system during real activities. Pair your models with an expectant pause (wait and look), respond meaningfully to whatever the child communicates, use open-ended questions, and add prompts only as needed. Teach families, teachers and paraprofessionals to model across the day so the child sees the AAC system used by others, not just tested.",
+    "sessionStats": {
+      "bestFit": "Children and youth with complex communication needs who use aided AAC"
+    },
+    "bestFitCriteria": [
+      "Uses or is starting an aided AAC system (board, book or device)",
+      "Complex communication needs",
+      "Partners available to model across settings"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "biggs-2018-aided-aac-modeling-review",
+    "title": "Systematic Review of Interventions Involving Aided AAC Modeling for Children With Complex Communication Needs",
+    "shortTitle": "Aided AAC modeling: three approaches (review)",
+    "authors": "Biggs, E. E., Carter, E. W., et al.",
+    "authorShort": "Biggs et al.",
+    "journal": "American Journal on Intellectual and Developmental Disabilities",
+    "year": 2018,
+    "pmid": "30198767",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30198767/",
+    "evidenceLevel": "1a",
+    "evidenceType": "Systematic review",
+    "areas": [
+      "AAC"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "aided AAC modeling",
+      "augmented input",
+      "prompting",
+      "complex communication needs",
+      "birth to 21"
+    ],
+    "summary": "Review of 48 studies (267 children and youth, birth to 21) showing that aided AAC modeling generally improved expressive communication, across three ways of using models.",
+    "researchFindings": [
+      "48 experimental studies with 267 participants from birth to age 21",
+      "Three approaches identified: augmented input, models used as prompts, and models within instructional demonstrations",
+      "Interventions were generally effective at improving expressive communication",
+      "Procedures varied widely between studies"
+    ],
+    "clinicalApplication": "Choose the type of modeling to fit the moment: augmented input (model naturally while you talk, with no expectation the child copies), models as prompts (model a specific message when the child needs help in the moment), or instructional demonstrations (show how to build a message before the child tries). Start with frequent augmented input during preferred activities, then add brief prompts and demonstrations for specific targets such as combining symbols.",
+    "sessionStats": {
+      "bestFit": "Children and youth (birth\u201321) with complex communication needs"
+    },
+    "bestFitCriteria": [
+      "Uses aided AAC",
+      "Birth to 21",
+      "Goal is expressive communication with AAC"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "chang-2016-jasper-classroom-rct",
+    "title": "Preschool Deployment of Evidence-Based Social Communication Intervention: JASPER in the Classroom",
+    "shortTitle": "JASPER delivered by preschool teachers",
+    "authors": "Chang, Y.-C., Shire, S. Y., Shih, W., Gelfand, C., & Kasari, C.",
+    "authorShort": "Chang et al.",
+    "journal": "Journal of Autism and Developmental Disorders",
+    "year": 2016,
+    "pmid": "26936161",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26936161/",
+    "evidenceLevel": "1b",
+    "evidenceType": "RCT (classroom-randomized)",
+    "areas": [
+      "Social Communication",
+      "Language"
+    ],
+    "ageRanges": [
+      "preschool"
+    ],
+    "settings": [
+      "Preschool",
+      "School"
+    ],
+    "tags": [
+      "autism",
+      "JASPER",
+      "joint attention",
+      "play",
+      "joint engagement",
+      "teacher-implemented"
+    ],
+    "summary": "66 autistic preschoolers in 12 classrooms were randomized to have their teachers trained in JASPER right away or after a 3-month wait. Children of trained teachers showed more joint engagement, joint attention gestures and language, and play.",
+    "researchFindings": [
+      "Children whose teachers were trained improved in initiating joint engagement, joint attention gestures and language, and play skills versus waitlist",
+      "Standardized cognitive measures also improved for the immediate-training group",
+      "Teachers reached and maintained high fidelity",
+      "Shows JASPER can be delivered by classroom staff in real preschool programs"
+    ],
+    "clinicalApplication": "JASPER is a play-based, naturalistic developmental behavioral approach: the adult follows the child's interests at the child's play level, imitates and expands play, models language just above the child's level, and creates shared moments around toys to build joint attention and engagement. In schools, the SLP can coach teachers and aides to embed short JASPER-style play routines into the classroom day. Keep the focus on shared engagement and communication in the child's own way \u2014 no forced eye contact or compliance targets.",
+    "sessionStats": {
+      "dose": "Teacher training followed by daily classroom implementation (3-month intervention phase)",
+      "bestFit": "Autistic preschoolers in classroom programs"
+    },
+    "bestFitCriteria": [
+      "Autistic children ages 3\u20135",
+      "Preschool or early-childhood classroom",
+      "Teachers or aides available for coaching",
+      "Goals in joint attention, engagement and play"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "ching-2017-hearing-loss-age-intervention",
+    "title": "Age at Intervention for Permanent Hearing Loss and 5-Year Language Outcomes",
+    "shortTitle": "Earlier hearing intervention, better language at 5",
+    "authors": "Ching, T. Y. C., Dillon, H., Button, L., Seeto, M., Van Buynder, P., Marnane, V., Cupples, L., & Leigh, G.",
+    "authorShort": "Ching et al.",
+    "journal": "Pediatrics",
+    "year": 2017,
+    "pmid": "28864712",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28864712/",
+    "evidenceLevel": "2",
+    "evidenceType": "Prospective population cohort",
+    "areas": [
+      "Hearing",
+      "Language"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool"
+    ],
+    "isTreatmentFocused": false,
+    "tags": [
+      "permanent childhood hearing loss",
+      "hearing aids",
+      "cochlear implants",
+      "early intervention",
+      "LOCHI"
+    ],
+    "summary": "In a prospective study of 350 Australian children with permanent hearing loss, earlier fitting of hearing aids or cochlear implants predicted better language at age 5 \u2014 and the benefit grew as hearing loss became more severe.",
+    "researchFindings": [
+      "Earlier intervention (device fitting) was associated with better 5-year language outcomes",
+      "The benefit of early intervention increased as degree of hearing loss increased",
+      "No significant effect of newborn screening itself once age at intervention was accounted for",
+      "Analysis controlled for nonverbal IQ, degree of loss, sex, birth weight, maternal education, additional disabilities and communication mode"
+    ],
+    "clinicalApplication": "Use this study to support urgency: when a young child has permanent hearing loss, push for prompt amplification or cochlear implant referral and early language intervention rather than waiting. In early intervention and preschool, help families keep devices on consistently, and pair device use with caregiver coaching on rich spoken and/or signed language input.",
+    "sessionStats": {
+      "bestFit": "Infants and young children with permanent hearing loss"
+    },
+    "bestFitCriteria": [
+      "Permanent childhood hearing loss",
+      "Birth to 5",
+      "Family deciding on or using hearing technology"
+    ],
+    "population": "pediatric",
+    "isFoundation": false
+  }
+]
