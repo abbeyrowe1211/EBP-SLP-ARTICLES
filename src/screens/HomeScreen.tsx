@@ -48,6 +48,8 @@ import { NewThisMonthSection } from '@/components/NewThisMonthSection';
 import { AnnualUpgradeCard } from '@/components/AnnualUpgradeCard';
 import { TopicRequestCard } from '@/components/TopicRequestCard';
 import { scheduleNextRecapNotification } from '@/services/monthlyRecap';
+import { PedsHomeSection } from '@/peds/components/PedsHomeSection';
+import { usePracticeMode, showsAdult } from '@/peds/practiceMode';
 
 const KEY_PROFILE    = 'ebp_slp_profile_v1';
 const KEY_DAYS       = 'ebp_slp_days_active_v1';
@@ -327,6 +329,7 @@ export const HomeScreen = () => {
   const router = useRouter();
   const { articles } = useArticles();
   const areaCount = (area: AshaArea) => articles.filter((a) => a.areas.includes(area)).length;
+  const practiceMode = usePracticeMode(); // always 'adult' unless the pediatric build flag is on
   const [lastArticle, setLastArticle]       = useState<Article | null>(null);
   const [lastOpenedAt, setLastOpenedAt]     = useState<number | undefined>(undefined);
   const [recentIds, setRecentIds]           = useState<string[]>([]);
@@ -635,7 +638,11 @@ export const HomeScreen = () => {
         {/* Monthly → annual nudge (only for long-time monthly subscribers) */}
         <AnnualUpgradeCard />
 
+        {/* Pediatric Big Nine (renders nothing in the adult App Store build) */}
+        <PedsHomeSection />
+
         {/* Browse by area */}
+        {showsAdult(practiceMode) && (<>
         <View style={styles.sectionLabel}>
           <Text allowFontScaling={false} style={styles.sectionLabelText}>Browse by area</Text>
           <Pressable onPress={() => goToBrowse()}>
@@ -734,6 +741,7 @@ export const HomeScreen = () => {
           </View>
           )}
         </View>
+        </>)}
 
         {/* My notes summary */}
         {notedArticles.length > 0 && (

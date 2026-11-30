@@ -134,7 +134,7 @@ CRITICAL: Your entire response must be ONLY the JSON object below — no other t
 
 // ─── Plan validation & normalization ─────────────────────────────────────────
 // Ensures every field exists even if Claude returned a partial response.
-function normalizePlan(raw: Partial<GeneratedPlan>, params: SessionParams): GeneratedPlan {
+export function normalizePlan(raw: Partial<GeneratedPlan>, params: { sessionLength: string }): GeneratedPlan {
   const steps: SessionStep[] = Array.isArray(raw.steps)
     ? raw.steps.map((s: Partial<SessionStep>, i: number) => ({
         number: typeof s.number === 'number' ? s.number : i + 1,
@@ -156,7 +156,7 @@ function normalizePlan(raw: Partial<GeneratedPlan>, params: SessionParams): Gene
   };
 }
 
-function extractJson(rawText: string): string {
+export function extractJson(rawText: string): string {
   const firstBrace = rawText.indexOf('{');
   const lastBrace = rawText.lastIndexOf('}');
   if (firstBrace !== -1 && lastBrace > firstBrace) {
@@ -165,7 +165,7 @@ function extractJson(rawText: string): string {
   return rawText.trim();
 }
 
-async function callClaude(prompt: string): Promise<string> {
+export async function callClaude(prompt: string): Promise<string> {
   const response = await fetch(PROXY_URL, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },

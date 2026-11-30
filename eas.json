@@ -27,6 +27,15 @@
         "resourceClass": "m-medium",
         "image": "macos-sequoia-15.6-xcode-26.2"
       }
+    },
+    "peds-preview": {
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_ENABLE_PEDS": "1"
+      },
+      "ios": {
+        "simulator": false
+      }
     }
   },
   "submit": {

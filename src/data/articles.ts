@@ -70,6 +70,13 @@ export function setRemoteArticleCache(articles: Article[]): void {
   _remoteCache = articles;
 }
 
+// Optional extra lookup (registered by src/peds when pediatrics is enabled) so
+// shared screens — session plan, data collection — can find pediatric articles.
+let _extraLookup: ((id: string) => Article | undefined) | null = null;
+export function registerExtraArticleLookup(fn: (id: string) => Article | undefined): void {
+  _extraLookup = fn;
+}
+
 export function getArticleById(id: string): Article | undefined {
   if (_remoteCache) {
     const found = _remoteCache.find((a) => a.id === id);
@@ -78,7 +85,7 @@ export function getArticleById(id: string): Article | undefined {
     // (e.g. GitHub hasn't been pushed yet since the last articles.json update).
     if (found) return found;
   }
-  return ARTICLES.find((a) => a.id === id);
+  return ARTICLES.find((a) => a.id === id) ?? _extraLookup?.(id);
 }
 
 export function getArticlesByArea(area: AshaArea): Article[] {

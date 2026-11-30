@@ -21,6 +21,7 @@ import { text } from '@/theme/typography';
 import { getSavedPlans } from '@/services/storage';
 import { getAllSessionData } from '@/services/sessionDataStorage';
 import { PROFILE_WORK_SETTINGS } from '@/data/sessionOptions';
+import { PracticeModePicker } from '@/peds/components/PracticeModePicker';
 import { exportBackup, importBackup } from '@/services/backupService';
 import {
   type NotifFrequency,
@@ -701,6 +702,9 @@ export const ProfileScreen: React.FC = () => {
             </Pressable>
           </View>
         </Section>
+
+        {/* Adult / Pediatric / Both — renders nothing unless the pediatric build flag is on */}
+        <PracticeModePicker />
 
         {/* ── App settings ── */}
         <Section title="APP SETTINGS">
