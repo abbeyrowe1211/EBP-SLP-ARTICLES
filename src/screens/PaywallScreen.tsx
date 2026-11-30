@@ -12,6 +12,7 @@ import {
   Image,
   ActivityIndicator,
   Alert,
+  Linking,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter, useLocalSearchParams } from 'expo-router';
@@ -227,6 +228,22 @@ export const PaywallScreen: React.FC = () => {
         <Text allowFontScaling={false} style={styles.legalText}>
           Subscriptions auto-renew unless cancelled at least 24 hours before the end of the current period. Manage subscriptions in your Apple ID settings.
         </Text>
+
+        <View style={styles.legalLinksRow}>
+          <Pressable
+            onPress={() => Linking.openURL('https://www.apple.com/legal/internet-services/itunes/dev/stdeula/')}
+            accessibilityRole="link"
+          >
+            <Text allowFontScaling={false} style={styles.legalLink}>Terms of Use (EULA)</Text>
+          </Pressable>
+          <Text allowFontScaling={false} style={styles.legalLinkDivider}>·</Text>
+          <Pressable
+            onPress={() => Linking.openURL('https://ebpslp.app/privacy.html')}
+            accessibilityRole="link"
+          >
+            <Text allowFontScaling={false} style={styles.legalLink}>Privacy Policy</Text>
+          </Pressable>
+        </View>
       </ScrollView>
     </SafeAreaView>
   );
@@ -437,5 +454,22 @@ const styles = StyleSheet.create({
     textAlign: 'center',
     lineHeight: 15,
     fontFamily: 'Quicksand_400Regular',
+  },
+  legalLinksRow: {
+    flexDirection: 'row',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginTop: 10,
+    gap: 8,
+  },
+  legalLink: {
+    fontSize: 11,
+    color: colors.textMuted,
+    fontFamily: 'Quicksand_600SemiBold',
+    textDecorationLine: 'underline',
+  },
+  legalLinkDivider: {
+    fontSize: 11,
+    color: colors.textMuted,
   },
 });

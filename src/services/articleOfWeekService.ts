@@ -25,6 +25,18 @@ const AOW_REFILL_AT   = 3;  // refill when fewer than this remain queued
 
 export function getArticleOfWeek(articles: Article[], weekOffset: number = 0): Article | null {
   if (!articles.length) return null;
+  // Anchor week boundaries to Monday 00:00 UTC. Jan 1 1970 was a Thursday,
+  // so a flat epoch-ms/week division rotates on Thursdays instead -- this
+  // +3 day offset shifts the boundary to Monday.
+  const daysSinceEpoch = Math.floor(Date.now() / (24 * 60 * 60 * 1000));
+  const weekIdx = Math.floor((daysSinceEpoch + 3) / 7) + weekOffset;
+  // Scheduled features win: an article whose aowWeek (YYYY-MM-DD of the
+  // Monday that starts its week) matches this week is always the pick. This
+  // is how newly launched articles enter the Article of the Week cycle --
+  // the monthly launch assigns each new article its own upcoming Monday.
+  const mondayIso = new Date((weekIdx * 7 - 3) * 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
+  const scheduled = articles.find((a) => a.aowWeek === mondayIso);
+  if (scheduled) return scheduled;
   const eligible = articles.filter((a) => a.isTreatmentFocused !== false);
   if (!eligible.length) return null;
   const evScore: Record<string, number> = { '1a': 4, '1b': 3, '2': 2, '3': 1 };
@@ -35,11 +47,6 @@ export function getArticleOfWeek(articles: Article[], weekOffset: number = 0): A
       + Math.max(0, 3 - Math.floor((curYear - a.year) / 5)),
   }));
   const top = scored.sort((a, b) => b.score - a.score).slice(0, 24);
-  // Anchor week boundaries to Monday 00:00 UTC. Jan 1 1970 was a Thursday,
-  // so a flat epoch-ms/week division rotates on Thursdays instead -- this
-  // +3 day offset shifts the boundary to Monday.
-  const daysSinceEpoch = Math.floor(Date.now() / (24 * 60 * 60 * 1000));
- const weekIdx = Math.floor((daysSinceEpoch + 3) / 7) + weekOffset;
   return top[((weekIdx % top.length) + top.length) % top.length].article;
 }
 

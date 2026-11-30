@@ -27,6 +27,7 @@ import {
   getPatientLabels,
   deleteSavedPlan,
 } from '@/services/storage';
+import { recordPlanSavedAndMaybeAskForReview } from '@/services/reviewPrompt';
 
 // ─── Sub-components ───────────────────────────────────────────────────────────
 
@@ -599,6 +600,7 @@ export const SessionPlanScreen: React.FC = () => {
       setSavedLabel(label);
       setSavedPlanId(saved.id);
       setModalVisible(false);
+      recordPlanSavedAndMaybeAskForReview();
     } catch {
       Alert.alert('Save failed', 'Something went wrong. Try again.');
     } finally {

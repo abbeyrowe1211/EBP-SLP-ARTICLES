@@ -44,6 +44,9 @@ export interface Article {
     bestFit?: string;
   };
   bestFitCriteria: string[];
+  // Optional: YYYY-MM-DD of the Monday this article is featured as Article of
+  // the Week. Set by the monthly launch so every new article gets a turn.
+  aowWeek?: string;
 }
 
 // ─── Bundled article list ─────────────────────────────────────────────────────
