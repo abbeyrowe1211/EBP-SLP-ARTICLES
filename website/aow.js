@@ -4,6 +4,7 @@
   // no manual updates, no redeploys, it just tracks the same live data.
   var AOW_URL = 'https://raw.githubusercontent.com/abbeyrowe1211/EBP-SLP-ARTICLES/main/articles.json';
   var PAST_WEEKS = 3;
+  var ALL_ARTICLES = [];
   var EV_SCORE = { '1a': 4, '1b': 3, '2': 2, '3': 1 };
 
   function scoreArticle(a, curYear) {
@@ -24,7 +25,15 @@
     return Math.floor((daysSinceEpoch + 3) / 7) + offset;
   }
 
+  function scheduledForOffset(articles, offset) {
+    var mondayIso = new Date((weekIndex(offset) * 7 - 3) * 86400000).toISOString().slice(0, 10);
+    for (var i = 0; i < articles.length; i++) { if (articles[i].aowWeek === mondayIso) return articles[i]; }
+    return null;
+  }
+
   function articleForOffset(pool, offset) {
+    var scheduled = scheduledForOffset(ALL_ARTICLES, offset);
+    if (scheduled) return scheduled;
     if (!pool.length) return null;
     var idx = weekIndex(offset);
     return pool[((idx % pool.length) + pool.length) % pool.length];
@@ -92,6 +101,7 @@
   fetch(AOW_URL, { cache: 'no-store' })
     .then(function (r) { return r.json(); })
     .then(function (articles) {
+      ALL_ARTICLES = articles;
       var pool = topPool(articles);
       renderCurrent(articleForOffset(pool, 0));
       renderArchive(pool);
