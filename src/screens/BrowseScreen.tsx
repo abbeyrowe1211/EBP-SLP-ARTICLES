@@ -44,7 +44,6 @@ const AREAS: { label: string; value: AshaArea | 'All' }[] = [
   { label: 'Voice & Resonance', value: 'Voice & Resonance' },
   { label: 'Motor Speech', value: 'Motor Speech' },
   { label: 'Cognitive-Comm', value: 'Cognitive-Communication' },
-  { label: 'Social Comm', value: 'Social Communication' },
   { label: 'Fluency', value: 'Fluency' },
   { label: 'AAC', value: 'AAC' },
   { label: 'General Practice', value: 'General Practice' },
@@ -57,7 +56,6 @@ const AREA_ORDER: AshaArea[] = [
   'Voice & Resonance',
   'Motor Speech',
   'Cognitive-Communication',
-  'Social Communication',
   'Fluency',
   'AAC',
   'General Practice',
@@ -460,7 +458,7 @@ export const BrowseScreen: React.FC = () => {
           alwaysBounceHorizontal={false}
           keyboardShouldPersistTaps="handled"
         >
-          {AREAS.filter((a) => a.value !== 'Social Communication' || ARTICLES.some((x) => x.areas.includes('Social Communication'))).map((a) => (
+          {AREAS.map((a) => (
             <Pressable
               key={a.value}
               style={[styles.chip, selectedArea === a.value && styles.chipActive]}

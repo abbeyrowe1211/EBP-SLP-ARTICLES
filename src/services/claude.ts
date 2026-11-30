@@ -72,11 +72,7 @@ function buildPrompt(article: Article, params: SessionParams): string {
   const sessionMinutes = parseInt(params.sessionLength) || 45;
   const targetSteps = sessionMinutes <= 30 ? 3 : sessionMinutes <= 45 ? 4 : sessionMinutes <= 60 ? 5 : 6;
 
-  const socialCommNote = article.areas.includes('Social Communication')
-    ? `\n8. This is social communication work with an adult. If the person is autistic or has an intellectual/developmental disability, keep goals neurodiversity-affirming: build self-advocacy, mutual understanding, conversation repair and communication-partner skills around the person's own goals. Never target suppressing autistic traits (e.g. forced eye contact, "appropriate" body language) or masking.`
-    : '';
-
-  return `You are generating a clinical session plan for a speech-language pathologist who works with adults (medical, outpatient, private practice or community settings).
+  return `You are generating a clinical session plan for a medical speech-language pathologist.
 
 ${FOUNDATION_PRINCIPLES}
 
@@ -109,7 +105,7 @@ INSTRUCTIONS:
 4. Adapt cueing density and complexity to ${params.severity} severity
 5. Use ONLY the listed materials
 6. Final step must be a functional carryover activity tied to the goal
-7. Every drill step must specify trial count and feedback schedule (motor learning principles)${socialCommNote}
+7. Every drill step must specify trial count and feedback schedule (motor learning principles)
 
 CRITICAL: Your entire response must be ONLY the JSON object below — no other text, no markdown, no code fences.
 

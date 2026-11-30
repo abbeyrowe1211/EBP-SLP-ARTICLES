@@ -28,7 +28,6 @@ import {
   AacIcon,
   MotorSpeechIcon,
   GeneralPracticeIcon,
-  SocialCommIcon,
 } from '@/components/icons/AreaIcons';
 import { BellIcon, SearchIcon } from '@/components/icons/NavIcons';
 import { AreaCard } from '@/components/AreaCard';
@@ -719,20 +718,6 @@ export const HomeScreen = () => {
               onPress={() => goToBrowse('General Practice')}
             />
           </View>
-          {areaCount('Social Communication') > 0 && (
-          <View style={styles.areaRow}>
-            <AreaCard
-              title="Social Communication"
-              subtitle={`${areaCount('Social Communication')} articles`}
-              iconBg={colors.pastelSky}
-              iconColor={colors.pastelSkyDeep}
-              Icon={SocialCommIcon}
-              onPress={() => goToBrowse('Social Communication')}
-            />
-            <View style={{ width: 10 }} />
-            <View style={{ flex: 1 }} />
-          </View>
-          )}
         </View>
 
         {/* My notes summary */}

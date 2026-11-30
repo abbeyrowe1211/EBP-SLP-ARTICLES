@@ -2,7 +2,7 @@ import { type AshaArea } from './articles';
 
 export const SESSION_LENGTHS = ['30 min', '45 min', '60 min', '90 min'];
 export const SEVERITIES = ['Mild', 'Moderate', 'Severe'];
-export const SETTINGS = ['Acute', 'IPR', 'SNF', 'Home health', 'Outpatient', 'Private practice', 'Day program', 'Telepractice'];
+export const SETTINGS = ['Acute', 'IPR', 'SNF', 'Home health', 'Outpatient', 'Private practice', 'Telepractice'];
 
 // The fixed list of options on the Profile screen's "Primary work setting"
 // picker (plus an 'Other' chip there that lets someone type their own).
@@ -14,7 +14,6 @@ export const PROFILE_WORK_SETTINGS = [
   'Outpatient',
   'School',
   'Private practice',
-  'Day program',
   'Telepractice',
 ];
 
@@ -26,7 +25,6 @@ const PROFILE_SETTING_MAP: Record<string, string> = {
   'Home health':       'Home health',
   'Outpatient':        'Outpatient',
   'Private practice':  'Private practice',
-  'Day program':       'Day program',
   'Telepractice':      'Telepractice',
 };
 
@@ -45,7 +43,7 @@ export function profileSettingToBuilderSetting(profileSetting: string | undefine
 export function isCustomWorkSetting(profileSetting: string | undefined): boolean {
   return !!profileSetting && !PROFILE_WORK_SETTINGS.includes(profileSetting);
 }
-export const TIME_POST_ONSET = ['Acute (<1 mo)', 'Subacute (1–6 mo)', 'Chronic (>6 mo)', 'Lifelong / developmental'];
+export const TIME_POST_ONSET = ['Acute (<1 mo)', 'Subacute (1–6 mo)', 'Chronic (>6 mo)'];
 export const MATERIALS = [
   'Whiteboard',
   'Picture cards',
@@ -107,14 +105,6 @@ export const GOALS_BY_AREA: Record<AshaArea, string[]> = {
     'Aided language stimulation with communication partner',
     'AAC use for novel utterances in community settings',
     'Communication partner training for AAC support',
-  ],
-  'Social Communication': [
-    'Self-advocacy: explaining communication needs and preferences',
-    'Conversation repair when a breakdown happens',
-    'Workplace / community communication (e.g. interviews, appointments)',
-    'Interpreting tone, intent and indirect language in context',
-    'Communication partner training for family, staff or coworkers',
-    'Initiating and maintaining topics of personal interest',
   ],
   Fluency: [
     'Fluency-enhancing techniques in structured conversation',

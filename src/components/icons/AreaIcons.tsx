@@ -113,14 +113,3 @@ export const PillarsIcon: React.FC<IconProps> = ({ color = '#5B21B6', size = 26 
     <Path d="M 3 22 L 21 22" {...baseProps(color)} />
   </Svg>
 );
-
-// Two overlapping speech bubbles — conversation / social communication.
-export const SocialCommIcon: React.FC<IconProps> = ({ color = '#0369A1', size = 26 }) => (
-  <Svg width={size} height={size} viewBox="0 0 32 32">
-    <Path d="M 5 7 H 19 Q 21 7 21 9 V 15 Q 21 17 19 17 H 11 L 7 20.5 V 17 H 5 Q 3 17 3 15 V 9 Q 3 7 5 7 Z" {...baseProps(color)} />
-    <Path d="M 23.5 12 H 27 Q 29 12 29 14 V 20 Q 29 22 27 22 H 25 V 25.5 L 21 22 H 13 Q 11 22 11 20 V 19.5" {...baseProps(color)} />
-    <Circle cx="8" cy="12" r="1" fill={color} />
-    <Circle cx="12" cy="12" r="1" fill={color} />
-    <Circle cx="16" cy="12" r="1" fill={color} />
-  </Svg>
-);

@@ -23,8 +23,6 @@ export const colors = {
   pastelTealDeep: '#0F766E',
   pastelIndigo: '#E0E7FF',
   pastelIndigoDeep: '#4338CA',
-  pastelSky: '#E0F2FE',
-  pastelSkyDeep: '#0369A1',
 
   // Neutrals
   bg: '#FAFAFC',
