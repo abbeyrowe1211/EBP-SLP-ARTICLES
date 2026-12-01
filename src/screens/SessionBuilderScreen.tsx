@@ -24,6 +24,8 @@ import {
   SETTINGS,
   TIME_POST_ONSET,
   MATERIALS,
+  CUE_TYPES,
+  getDefaultCuesForAreas,
   getGoalsForAreas,
   profileSettingToBuilderSetting,
   isCustomWorkSetting,
@@ -31,7 +33,7 @@ import {
 import { generateSessionPlan, type SessionParams } from '@/services/claude';
 
 // ─── Pill selector (single) ───────────────────────────────────────────────────
-const PillGroup: React.FC<{
+export const PillGroup: React.FC<{
   options: string[];
   selected: string;
   onSelect: (v: string) => void;
@@ -52,7 +54,7 @@ const PillGroup: React.FC<{
 );
 
 // ─── Multi-select pill group ──────────────────────────────────────────────────
-const MultiPillGroup: React.FC<{
+export const MultiPillGroup: React.FC<{
   options: string[];
   selected: string[];
   onToggle: (v: string) => void;
@@ -79,7 +81,7 @@ const MultiPillGroup: React.FC<{
 );
 
 // ─── Dropdown (simple scroll list) ───────────────────────────────────────────
-const DropdownSelect: React.FC<{
+export const DropdownSelect: React.FC<{
   options: string[];
   selected: string;
   onSelect: (v: string) => void;
@@ -102,6 +104,34 @@ const DropdownSelect: React.FC<{
   </View>
 );
 
+// ─── Checklist (multi-select rows, optional hint line) ───────────────────────
+export const CheckList: React.FC<{
+  options: { label: string; hint?: string }[];
+  selected: string[];
+  onToggle: (v: string) => void;
+}> = ({ options, selected, onToggle }) => (
+  <View style={styles.dropdownWrap}>
+    {options.map((o, i) => {
+      const active = selected.includes(o.label);
+      return (
+        <Pressable
+          key={o.label}
+          style={[styles.dropdownRow, active && styles.dropdownRowActive, i === options.length - 1 && { borderBottomWidth: 0 }]}
+          onPress={() => onToggle(o.label)}
+        >
+          <View style={[styles.checkBox, active && styles.checkBoxActive]}>
+            {active && <Text allowFontScaling={false} style={styles.checkMark}>✓</Text>}
+          </View>
+          <View style={{ flex: 1 }}>
+            <Text allowFontScaling={false} style={[styles.dropdownText, active && styles.dropdownTextActive]}>{o.label}</Text>
+            {!!o.hint && <Text allowFontScaling={false} style={styles.checkHint}>{o.hint}</Text>}
+          </View>
+        </Pressable>
+      );
+    })}
+  </View>
+);
+
 // ─── Progress bar (fake animated) ────────────────────────────────────────────
 
 const LOADING_MESSAGES = [
@@ -112,7 +142,7 @@ const LOADING_MESSAGES = [
   'Almost there…',
 ];
 
-const GeneratingBar: React.FC<{ visible: boolean }> = ({ visible }) => {
+export const GeneratingBar: React.FC<{ visible: boolean }> = ({ visible }) => {
   const progress = useRef(new Animated.Value(0)).current;
   const [msgIndex, setMsgIndex] = useState(0);
 
@@ -172,6 +202,7 @@ export const SessionBuilderScreen: React.FC = () => {
   const [selectedGoals, setSelectedGoals] = useState<string[]>(goals[0] ? [goals[0]] : []);
   const [timePostOnset, setTimePostOnset] = useState('Chronic (>6 mo)');
   const [materials, setMaterials] = useState<string[]>(['Picture cards', 'Worksheets']);
+  const [cueTypes, setCueTypes] = useState<string[]>(article ? getDefaultCuesForAreas(article.areas) : []);
   const [customMaterials, setCustomMaterials] = useState<string[]>([]);
   const [customMaterialInput, setCustomMaterialInput] = useState('');
   const [customSetting, setCustomSetting] = useState<string | null>(null);
@@ -267,6 +298,7 @@ export const SessionBuilderScreen: React.FC = () => {
       functionalGoal: selectedGoals.join(', '),
       timePostOnset,
       materials,
+      cueTypes,
     };
 
     setLoading(true);
@@ -410,6 +442,19 @@ export const SessionBuilderScreen: React.FC = () => {
           />
         </View>
 
+        {/* Cue types */}
+        <View style={styles.formGroup}>
+          <Text allowFontScaling={false} style={styles.label}>Cue types to use</Text>
+          <Text allowFontScaling={false} style={[styles.helperText, { marginBottom: 10 }]}>
+            Pick the cues you want to use. The plan orders them into a cueing hierarchy and shows when to fade them.
+          </Text>
+          <CheckList
+            options={CUE_TYPES}
+            selected={cueTypes}
+            onToggle={(c) => setCueTypes((prev) => (prev.includes(c) ? prev.filter((x) => x !== c) : [...prev, c]))}
+          />
+        </View>
+
         {/* Materials */}
         <View style={styles.formGroup}>
           <Text allowFontScaling={false} style={styles.label}>Materials available</Text>
@@ -476,6 +521,7 @@ export const SessionBuilderScreen: React.FC = () => {
 
 // ─── Styles ───────────────────────────────────────────────────────────────────
 const styles = StyleSheet.create({
+  checkHint: { ...text.caption, color: colors.textMuted, marginTop: 2 },
   container: { flex: 1, backgroundColor: colors.bg },
   topBar: {
     flexDirection: 'row',
@@ -648,3 +694,7 @@ const styles = StyleSheet.create({
     borderRadius: 999,
   },
 });
+
+
+// Shared with the pediatric builder so both look identical.
+export const builderStyles = styles;

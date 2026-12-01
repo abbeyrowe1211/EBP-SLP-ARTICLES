@@ -11,6 +11,7 @@ export interface SessionParams {
   functionalGoal: string;      // selected goal string
   timePostOnset: string;       // "Acute (<1 mo)" | "Subacute (1–6 mo)" | "Chronic (>6 mo)"
   materials: string[];         // e.g. ["Whiteboard", "Picture cards"]
+  cueTypes?: string[];         // clinician-selected cue types for the hierarchy
 }
 
 export interface SessionStep {
@@ -73,7 +74,7 @@ function buildPrompt(article: Article, params: SessionParams): string {
   const targetSteps = sessionMinutes <= 30 ? 3 : sessionMinutes <= 45 ? 4 : sessionMinutes <= 60 ? 5 : 6;
 
   const socialCommNote = article.areas.includes('Social Communication')
-    ? `\n8. This is social communication work with an adult. If the person is autistic or has an intellectual/developmental disability, keep goals neurodiversity-affirming: build self-advocacy, mutual understanding, conversation repair and communication-partner skills around the person's own goals. Never target suppressing autistic traits (e.g. forced eye contact, "appropriate" body language) or masking.`
+    ? `\n9. This is social communication work with an adult. If the person is autistic or has an intellectual/developmental disability, keep goals neurodiversity-affirming: build self-advocacy, mutual understanding, conversation repair and communication-partner skills around the person's own goals. Never target suppressing autistic traits (e.g. forced eye contact, "appropriate" body language) or masking.`
     : '';
 
   return `You are generating a clinical session plan for a speech-language pathologist who works with adults (medical, outpatient, private practice or community settings).
@@ -101,6 +102,7 @@ PATIENT PARAMETERS:
 - Time post-onset: ${params.timePostOnset}
 - Functional goal target: ${params.functionalGoal}
 - Materials available: ${materialsStr}
+- Cue types to use: ${params.cueTypes && params.cueTypes.length ? params.cueTypes.join('; ') : 'clinician did not specify — choose cues appropriate to the protocol'}
 
 INSTRUCTIONS:
 1. Stay faithful to the protocol — only use clinical techniques described in the evidence above
@@ -109,7 +111,8 @@ INSTRUCTIONS:
 4. Adapt cueing density and complexity to ${params.severity} severity
 5. Use ONLY the listed materials
 6. Final step must be a functional carryover activity tied to the goal
-7. Every drill step must specify trial count and feedback schedule (motor learning principles)${socialCommNote}
+7. Every drill step must specify trial count and feedback schedule (motor learning principles)
+8. Build the cueing hierarchy from ONLY the listed cue types (when given), ordered least-to-most supportive for ${params.severity} severity, and say when to fade cues${socialCommNote}
 
 CRITICAL: Your entire response must be ONLY the JSON object below — no other text, no markdown, no code fences.
 
