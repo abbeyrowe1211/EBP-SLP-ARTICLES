@@ -9209,25 +9209,26 @@
       "dose",
       "chronic stroke"
     ],
-    "summary": "In a blinded RCT of 41 adults with chronic post-stroke aphasia, asking for 11 semantic features per SFA trial worked no better than asking for 5. Both versions produced large gains on treated words and modest gains on untreated words.",
+    "summary": "Blinded RCT of 41 adults with chronic post-stroke aphasia comparing semantic feature analysis (SFA) that required 11 features per trial with SFA that required 5. Both groups received 42 hours of SFA over 3 weeks and made large gains on treated items and small gains on untreated, related items; the number of features didn't affect outcomes.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "41 adults at least 6 months after left-hemisphere stroke were randomized 1:1 to many-features (11 per trial) or few-features (5 per trial) SFA; 40 completed.",
-      "Treatment was intensive: about 42 hours over 3 weeks, with total treatment time equated between groups.",
-      "Naming of treated items improved substantially and reliably in both groups; untreated items improved reliably but modestly.",
-      "The number of features required per trial did not meaningfully change any outcome."
+      "41 adults at least 6 months after left-hemisphere stroke were randomized 1:1 to many-features (11 per trial) or few-features (5 per trial) SFA; one dropped out.",
+      "Randomization was stratified by aphasia severity; the study team, except three treating clinicians, was blind to group.",
+      "Participants received 42 hours of SFA over 3 weeks and were tested twice at baseline, at treatment end and at 2\u20133-month follow-up.",
+      "Naming accuracy improved substantially for treated items and reliably but modestly for untreated, semantically related items.",
+      "Group assignment (many vs few features) didn't robustly affect any outcome."
     ],
-    "clinicalApplication": "You don't need to push clients to produce long feature lists for SFA to work. Asking for around 5 features per word keeps each trial shorter, so you get through the target list more often in the same session time, which also gives more practice saying the target word. Use the standard SFA chart (category, use, action, properties, location, association), stop at about 5 good features, have the client say the target again, and move on. Spend your time on dose instead: this trial delivered about 14 hours a week. Expect clear gains on practiced words and smaller spread to untrained words, so choose functional, personally relevant targets.",
+    "clinicalApplication": "Within the range of 5 to 11 features per trial, requiring more features doesn't improve SFA results, so there's no need to push clients for long feature lists. Expect clear gains on practiced words and smaller gains on related untrained words, and choose targets that matter to the client.",
     "sessionStats": {
-      "frequency": "Intensive (about 42 hours over 3 weeks)",
-      "dose": "5 features per trial is as effective as 11",
+      "frequency": "42 hours over 3 weeks",
+      "dose": "5 and 11 features per trial were equally effective",
       "bestFit": "Chronic post-stroke aphasia with anomia"
     },
     "bestFitCriteria": [
-      "Chronic post-stroke aphasia (6+ months post onset)",
-      "Word-finding difficulty as a primary treatment target",
-      "Clinicians who want to fit more naming trials into limited session time"
+      "Adults with aphasia 6+ months after left-hemisphere stroke.",
+      "Word-finding (naming) as a treatment target.",
+      "Clinicians using semantic feature analysis."
     ],
     "aowWeek": "2026-12-07",
     "addedMonth": "2026-12"
@@ -9255,28 +9256,25 @@
       "Resonant Voice",
       "Treatment Ranking"
     ],
-    "summary": "First network meta-analysis ranking 24 voice therapy approaches (30 RCTs, n=1,210) for auditory-perceptual voice quality in functional voice disorders. Found 10 of 24 approaches produced significant improvement, with an eclectic multi-component approach (vocal hygiene + manual therapy + facilitating techniques \u00b1 TENS) showing the largest effect, alongside Vocal Function Exercises, Water Resistance Therapy, and traditional one-on-one voice therapy.",
+    "summary": "Network meta-analysis of 30 RCTs (1,210 patients) comparing 24 voice therapy approaches with no treatment or placebo for functional voice disorders with dysphonia, using perceptual ratings of overall voice quality. Ten approaches significantly reduced dysphonia; the largest effect was an eclectic approach combining vocal hygiene, manual therapy, facilitating techniques and TENS.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Network meta-analysis of 30 RCTs (N=1,210) compared 24 voice therapy approaches plus a no-treatment/placebo control on auditory-perceptual overall voice quality ratings (4-point equal-appearing interval scale).",
-      "The most effective approach was an eclectic combination of vocal hygiene, manual therapy, facilitating techniques, and transcutaneous electrical nerve stimulation (TENS) (mean difference \u22121.97, 95% CI \u22122.97 to \u22120.97).",
-      "Variants without TENS, plus Manual Circumlaryngeal Therapy, the Comprehensive Voice Rehabilitation Program, Vocal Function Exercises, Tube-in-Air Phonation, Water Resistance Therapy (alone and combined with Accent Method), and traditional one-on-one voice therapy also produced statistically significant improvement.",
-      "10 of 24 evaluated approaches significantly reduced dysphonia; the remaining approaches did not reach significance versus control.",
-      "Certainty of evidence ranged from high to very low across comparisons; no significant publication bias was detected."
+      "30 RCTs (N = 1,210) comparing 24 voice treatments and a no-treatment or placebo control were included (searched to June 2025).",
+      "Outcome: perceptual ratings of overall voice quality, converted to a 0\u20133 scale.",
+      "The most effective approach combined vocal hygiene, manual therapy, facilitating techniques and TENS (mean difference \u22121.97, 95% CI \u22122.97 to \u22120.97).",
+      "Also significant: the same combination without TENS, facilitating techniques, manual circumlaryngeal therapy, the Comprehensive Voice Rehabilitation Program, Vocal Function Exercises, tube-in-air phonation, water resistance therapy, water resistance therapy plus Accent Method, and traditional one-on-one voice therapy.",
+      "10 of 24 approaches significantly reduced dysphonia.",
+      "Risk of bias ranged from low to high; certainty of evidence ranged from high to very low; no significant publication bias was detected."
     ],
-    "clinicalApplication": "When multiple voice therapy options are available and time/resources allow, favor a multi-component ('eclectic') program combining vocal hygiene counseling, manual circumlaryngeal/manual therapy techniques, and facilitating techniques (e.g., resonant voice, SOVT) \u2014 this combination showed the largest effect in the ranking. Where an eclectic program isn't feasible, well-supported single-modality options include Vocal Function Exercises, Water Resistance Therapy (straw phonation in water), Manual Circumlaryngeal Therapy, and standard one-on-one voice therapy \u2014 all showed significant benefit. Use this ranking to guide approach selection for functional voice disorders (muscle tension dysphonia, phonotrauma without a lesion requiring surgery), and to justify combining techniques within a single treatment plan rather than relying on one modality alone, particularly for clients who haven't fully responded to a single-approach trial.",
+    "clinicalApplication": "For functional voice disorders with dysphonia, several approaches have RCT support. A multi-component program (vocal hygiene, manual therapy and facilitating techniques) ranked highest, and Vocal Function Exercises, water resistance therapy, manual circumlaryngeal therapy and traditional voice therapy were also effective. Certainty varies by comparison, so weigh client fit alongside the ranking.",
     "sessionStats": {
-      "frequency": "Varies by approach (pooled across differing protocols)",
-      "sessionLength": "Varies by approach",
-      "dose": "Varies across the 30 pooled RCTs",
-      "bestFit": "Functional voice disorders / dysphonia (muscle tension dysphonia, phonotrauma)"
+      "bestFit": "Functional voice disorders with dysphonia"
     },
     "bestFitCriteria": [
-      "Adults with functional voice disorders and audible dysphonia as a primary symptom.",
-      "Clients for whom a single-modality approach has been tried without full resolution \u2014 consider stepping up to a combined/eclectic program.",
-      "Voice disorders that are primary (functional) or secondary to benign, non-surgical vocal fold pathology.",
-      "Not a substitute for medical/laryngoscopic evaluation to rule out structural or neurological pathology requiring other management."
+      "Adults with functional voice disorders and dysphonia.",
+      "Choosing among voice therapy approaches.",
+      "After laryngeal examination has guided the diagnosis."
     ],
     "aowWeek": "2026-12-14",
     "addedMonth": "2026-12"
@@ -9303,26 +9301,24 @@
       "Computer-Based Therapy",
       "Executive Function"
     ],
-    "summary": "This meta-analysis of 16 studies (9 computer-based, 7 virtual-reality-based) found that digital cognitive interventions significantly improved global cognitive function, executive function, attention, and social cognitive function in patients with TBI. VR-based interventions outperformed traditional/computer-based cognitive therapy and also improved depression, though neither modality significantly improved memory, processing speed, or daily-living outcomes.",
+    "summary": "Meta-analysis of 16 studies (9 computer-based, 7 virtual-reality-based) of digital cognitive intervention after traumatic brain injury. Digital interventions improved global cognition, executive function, attention and social cognition, but not memory, processing speed, daily living or psychosocial outcomes. VR-based interventions were more effective than traditional cognitive therapy and helped depression; more sessions may increase benefit.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Digital cognitive interventions significantly improved global cognitive function (SMD = 0.64), executive function (SMD = 0.32), attention (SMD = 0.40), and social cognitive function (SMD = 0.46) across 16 studies.",
-      "No significant group-level improvement was found for memory, processing speed, activities of daily living, or psychosocial outcomes (self-efficacy, anxiety/depression).",
-      "Subgroup analysis found VR-based interventions outperformed traditional computer-based cognitive therapy, and VR specifically produced improvements in depression symptoms.",
-      "A greater number of training sessions was associated with larger cognitive gains, suggesting a dose-response relationship."
+      "16 studies were included (searched to April 2025): 9 computer-based and 7 VR-based interventions.",
+      "Significant improvements: global cognition (SMD 0.64), executive function (SMD 0.32), attention (SMD 0.40) and social cognition (SMD 0.46).",
+      "No significant improvement in memory, processing speed, activities of daily living, self-efficacy or anxiety/depression overall.",
+      "In subgroup analysis, VR-based interventions were more effective than traditional cognitive therapy, and VR improved depression.",
+      "A greater number of training sessions may further enhance cognitive benefits."
     ],
-    "clinicalApplication": "For adults with TBI-related cognitive-communication deficits, digital cognitive training (computer-based or, where available, VR-based) can be incorporated as an adjunct to traditional therapy for goals targeting executive function, attention, and social cognition \u2014 areas where this meta-analysis shows the clearest evidence. VR-based tools showed larger effects than standard computer programs and carried an added benefit for mood, so consider VR options when access and client tolerance allow. Because digital interventions did not show group-level gains for memory, processing speed, or ADL independence, continue to pair digital cognitive training with traditional functional/compensatory strategy training when those are the primary goals. Since more sessions correlated with better outcomes, prioritize consistent dosage over sporadic use when building a home practice or clinic-based digital cognitive protocol.",
+    "clinicalApplication": "Digital cognitive training, especially VR-based, can support attention, executive function and social cognition goals after TBI. It didn't improve memory, processing speed or daily living at group level, so keep functional and compensatory strategy work for those goals. Individualize the program.",
     "sessionStats": {
-      "frequency": "3\u20135x/week (varied across included studies)",
-      "sessionLength": "20\u201345 min",
-      "dose": "4\u201312 weeks (varied across included studies)",
-      "bestFit": "Moderate\u2013Severe TBI, Cognitive-Communication Deficits"
+      "bestFit": "Adults with cognitive deficits after TBI"
     },
     "bestFitCriteria": [
-      "Adults with TBI presenting with executive function, attention, or social cognition deficits.",
-      "Clients with access to computer or VR platforms who can tolerate and engage with a digital interface.",
-      "Not a substitute for functional/compensatory strategy training when memory support or ADL independence is the primary treatment goal."
+      "Adults with TBI with attention, executive function or social cognition deficits.",
+      "Clients able to use computer or VR programs.",
+      "An adjunct to, not a replacement for, functional strategy training."
     ],
     "aowWeek": "2026-12-21",
     "addedMonth": "2026-12"
@@ -9351,24 +9347,25 @@
       "MDADI",
       "feeding tube"
     ],
-    "summary": "In a 300-patient RCT after oral cancer resection with free-flap reconstruction, a personalized swallowing program beat standard care at 6 months: better oral intake, better swallowing quality of life, less aspiration, and far less feeding-tube dependence.",
+    "summary": "Single-center RCT of 300 patients after oral cancer resection with free-flap reconstruction. A personalized program (NMES, sEMG biofeedback, tongue pressure resistance training and individualized exercises) outperformed conventional swallowing exercises at 6 months: higher FOIS (median 7 vs 6), better MDADI, less aspiration (12.0% vs 21.3%), faster return to oral feeding and less tube dependence (8.7% vs 28.7%).",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "300 patients with oral squamous cell carcinoma after resection and free-flap reconstruction were randomized 1:1 to a personalized program (n = 150) or standard care (n = 150).",
-      "At 6 months, FOIS was higher in the personalized group (median 7 vs. 6, P < 0.001).",
-      "Swallowing-related quality of life was better (MDADI 75.57 vs. 65.80).",
-      "Aspiration was lower (12.0% vs. 21.3%), and feeding-tube dependence fell from 28.7% to 8.7% (P < 0.001)."
+      "300 patients with oral squamous cell carcinoma after resection and free-flap reconstruction were randomized 1:1 (150 per group).",
+      "Intervention: neuromuscular electrical stimulation, surface EMG biofeedback, tongue pressure resistance training and individualized exercises; control: conventional swallowing exercises.",
+      "FOIS at 6 months: median 7 vs 6 (P < 0.001).",
+      "MDADI composite: median 75.6 vs 65.8 (P < 0.001); aspiration 12.0% vs 21.3% (RR 0.56, P = 0.044).",
+      "Time to oral feeding: median 15.8 vs 19.8 days; feeding tube dependence at 6 months: 8.7% vs 28.7% (both P < 0.001).",
+      "Benefits were consistent across tumor sites, stages and reconstruction types but weaker with adjuvant chemoradiotherapy; mean adherence was 79%."
     ],
-    "clinicalApplication": "After oral cancer surgery with free-flap reconstruction, tailor swallowing rehab to the resection and reconstruction rather than handing out a generic exercise sheet. Base exercise selection on the patient's specific deficits (tongue base, oral transit, laryngeal elevation) from instrumental assessment, adjust as the flap heals, and track FOIS, MDADI and tube status. The size of the drop in tube dependence supports early, structured SLP involvement for this group.",
+    "clinicalApplication": "After oral cancer surgery with free-flap reconstruction, an individualized, multimodal swallowing program can improve oral intake, safety and quality of life over generic exercises. The program combined NMES, sEMG biofeedback and tongue pressure training; benefit was smaller in patients who also had chemoradiotherapy.",
     "sessionStats": {
-      "dose": "Outcomes measured at 6 months",
-      "bestFit": "Post-surgical dysphagia after oral cancer resection with free flap"
+      "bestFit": "Dysphagia after oral cancer resection with free-flap reconstruction"
     },
     "bestFitCriteria": [
-      "Oral cavity cancer after resection with free-flap reconstruction",
-      "Post-surgical dysphagia or feeding-tube dependence",
-      "Medically cleared to begin swallowing rehabilitation"
+      "Adults after oral cancer resection with free-flap reconstruction.",
+      "Post-surgical dysphagia or feeding tube dependence.",
+      "Settings with NMES, sEMG biofeedback or tongue pressure equipment."
     ],
     "aowWeek": "2026-12-28",
     "addedMonth": "2026-12"
@@ -9397,27 +9394,27 @@
       "chronic stroke",
       "computer-based therapy"
     ],
-    "summary": "In an 85-person factorial RCT, 10 one-hour sessions of computer-based script training helped every group. Massed practice (5x/week for 2 weeks) beat distributed practice (2x/week for 5 weeks) overall, though distributed practice worked better for long scripts and short scripts were maintained better.",
+    "summary": "Single-blind 2\u00d72 factorial RCT of 85 people with chronic post-stroke aphasia, each completing 10 one-hour sessions of computer-based script training. Massed sessions beat distributed sessions; script length alone made no difference, but long scripts did better with distributed sessions and short scripts were better maintained at 6 weeks. All groups improved and generally maintained gains.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "85 adults with chronic post-stroke aphasia were randomized to long (10-turn) or short (5-turn) scripts, delivered massed (5 sessions/week \u00d7 2 weeks) or distributed (2 sessions/week \u00d7 5 weeks); all received 10 one-hour sessions.",
-      "All four groups improved significantly from baseline to post-treatment, and gains were generally maintained at 6 weeks.",
-      "Massed practice outperformed distributed practice overall (p = .007).",
-      "There was a significant interaction (p = .022): for long scripts, distributed practice did better; short scripts were maintained better at 6-week follow-up.",
-      "Script length alone did not produce a significant group difference (p = .493)."
+      "85 people with chronic post-stroke aphasia were randomized to distributed/short, distributed/long, massed/short or massed/long script training, stratified by aphasia severity.",
+      "All completed 10 one-hour sessions of computer-based script training, with script complexity matched to severity.",
+      "Primary outcome: performance on the trained script in a simulated conversation with a familiar SLP; secondary: maintenance at 3 and 6 weeks and generalization to conversation with an unfamiliar partner.",
+      "Massed practice outperformed distributed practice; script length (stimulus repetition) showed no overall difference.",
+      "Long scripts improved more with distributed sessions; short scripts were better maintained than long scripts at 6 weeks.",
+      "All groups improved from baseline to post-treatment, and gains were generally maintained at 6 weeks."
     ],
-    "clinicalApplication": "When you can schedule it, deliver script training in a concentrated block (for example, daily sessions for 2 weeks) instead of spreading the same number of sessions across a month. If the client needs a longer, 10-turn script, spacing sessions out may suit it better. For durable carryover, keep scripts short (about 5 turns) and practice each line many times. Write scripts around a real situation the client cares about (ordering at a favorite restaurant, a phone call to family), use home or computer practice between sessions, and probe the script in a conversation with a familiar partner to check generalization.",
+    "clinicalApplication": "Script training works for chronic aphasia. When possible, schedule sessions close together (massed), and consider shorter scripts for better maintenance; if using long scripts, spacing sessions out may help. The full text gives the exact schedules and script lengths.",
     "sessionStats": {
-      "frequency": "5x/week for 2 weeks (massed) vs. 2x/week for 5 weeks",
-      "sessionLength": "60 min",
-      "dose": "10 sessions total",
+      "sessionLength": "60 minutes",
+      "dose": "10 sessions",
       "bestFit": "Chronic post-stroke aphasia"
     },
     "bestFitCriteria": [
-      "Chronic post-stroke aphasia (mild to severe; arms stratified by WAB-R AQ)",
-      "A specific, functional conversational situation to target",
-      "Able to do computer-based or structured home practice"
+      "Adults with chronic aphasia after stroke.",
+      "A functional conversation to practice as a script.",
+      "Able to use computer-based practice."
     ],
     "aowWeek": "2027-01-04",
     "addedMonth": "2026-12"
@@ -9445,28 +9442,24 @@
       "Low-Technology",
       "Critical Care"
     ],
-    "summary": "Systematic review of 32 studies (quantitative, qualitative, and mixed-methods) on low-technology AAC \u2014 communication boards, pen/paper \u2014 for nonverbal, mechanically ventilated ICU patients. Low-tech AAC improved patient satisfaction and met communication needs, but use was inconsistent due to tool availability, patient medical status, and staff attitudes; mixed-content boards (pictures + words + letters) were preferred.",
+    "summary": "Mixed-methods systematic review of 32 studies on low-tech AAC (communication boards, pen and paper) for nonverbal, mechanically ventilated adult ICU patients and their partners. Low-tech AAC improved satisfaction, eased communication and met physical and psychological needs. Mixed-content boards were preferred but used less than unaided strategies because of medical status, tool availability and staff attitudes.",
     "isFoundation": false,
-    "isTreatmentFocused": true,
+    "isTreatmentFocused": false,
     "researchFindings": [
-      "Systematic review (PRISMA methodology, PROSPERO-registered, CRD42022331566) synthesizing 32 studies on low-technology AAC with adult, nonverbal, mechanically ventilated ICU patients and their communication partners.",
-      "Low-technology AAC (communication boards, symbol/picture boards, alphabet boards, pen and paper) improved patient satisfaction, facilitated communication, and helped meet patients' physical and psychological needs.",
-      "Communication boards combining mixed content (pictures, words, and letters) were the most preferred format by patients and staff.",
-      "Despite preference and demonstrated benefit, low-tech AAC tools were used less often than unaided strategies (gesture, lip-reading, head nods) due to tool availability, patients' medical status, and staff attitudes/training gaps.",
-      "Boards were most effective when user-friendly, individually tailored, included a pen-and-paper option, and were introduced to patients preoperatively/pre-intervention \u2014 before the patient became nonverbal \u2014 to build familiarity."
+      "32 quantitative, qualitative and mixed-methods studies of adult ICU patients who were nonverbal due to mechanical ventilation were included.",
+      "Low-tech AAC improved patient satisfaction, facilitated communication and met physical and psychological needs.",
+      "Mixed-content communication boards (pictures, words and letters) were preferred.",
+      "Boards were used less than unaided strategies because of patients' medical status, tool availability and staff attitudes.",
+      "Boards should be user-friendly and tailored, include pen and paper, and be introduced before surgery to increase comfort using them afterward."
     ],
-    "clinicalApplication": "In ICU settings, proactively introduce low-technology AAC \u2014 a mixed-content communication board including pictures, common words/phrases, and letters, plus a pen-and-paper backup \u2014 before a patient is expected to become nonverbal, for example preoperatively for planned intubation or before elective tracheostomy, rather than waiting until the patient can no longer speak. Advocate for board availability at bedside and brief staff/family training, since underuse is driven more by access and staff attitudes than by patient inability to benefit. Individualize board content to the patient (relevant needs, family names, pain descriptors) rather than relying on a generic template alone. SLPs consulting in critical care can use this evidence to justify bedside AAC assessment and staff education as a standard part of care for ventilated or tracheostomized patients, independent of whether higher-tech AAC is eventually indicated.",
+    "clinicalApplication": "Keep a tailored, mixed-content communication board with pen and paper at the bedside for ventilated ICU patients, and introduce it before planned surgery when possible. Address availability and staff attitudes, which limit use more than patient need.",
     "sessionStats": {
-      "frequency": "As needed / continuous bedside availability",
-      "sessionLength": "N/A \u2014 environmental/tool-based intervention",
-      "dose": "N/A",
       "bestFit": "Nonverbal, mechanically ventilated adult ICU patients"
     },
     "bestFitCriteria": [
-      "Adult ICU patients who are nonverbal due to mechanical ventilation (endotracheal intubation or tracheostomy) but alert enough to participate in communication.",
-      "Patients anticipated to become nonverbal (e.g., pre-intubation, pre-tracheostomy) who would benefit from pre-familiarization with a board.",
-      "Settings where SLPs can provide bedside consultation and staff/family training on AAC use.",
-      "Not a substitute for assessment of candidacy for higher-technology AAC in patients with longer-term or permanent voicelessness."
+      "Adult ICU patients who can't speak because of intubation or tracheostomy.",
+      "Patients expected to be ventilated after planned surgery.",
+      "ICU teams setting up bedside communication tools."
     ],
     "aowWeek": "2027-01-11",
     "addedMonth": "2026-12"
@@ -9493,28 +9486,26 @@
       "Speech Breathing",
       "Hyperfunctional Voice"
     ],
-    "summary": "RCT (n=24) testing whether Respiratory Lung Volume Training (RLVT) \u2014 biofeedback-guided training to increase lung volume initiation and termination during speech \u2014 improves speech breathing, voice, and vocal function in primary muscle tension dysphonia (pMTD) compared to sham control training. RLVT produced significantly greater improvement across speech breathing, voice, and speaking-effort measures, with gains maintained at 6 months.",
+    "summary": "RCT of 24 people with primary muscle tension dysphonia comparing Respiratory Lung Volume Training (RLVT), which targets higher lung volumes with real-time visual biofeedback, against a sham expiratory trainer, each in six 1-hour sessions. RLVT produced greater gains in speech breathing, acoustic and perceptual voice severity and speaking effort, maintained at 6 months; both groups reduced self-rated voice handicap.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "24 adults with primary muscle tension dysphonia (pMTD) were randomized to RLVT or a sham control training (ConT) condition using a placebo Expiratory Muscle Strength Trainer device.",
-      "Both groups completed six 1-hour training sessions; RLVT used real-time visual biofeedback of lung volumes to target increased lung volume initiation and termination during speech breathing.",
-      "Speech breathing, voice, and speaking-effort outcomes all showed significantly greater improvement after RLVT than after ConT.",
-      "Gains were maintained at 6-month follow-up in the RLVT group, indicating a durable treatment effect rather than a short-term training artifact.",
-      "Findings extend earlier preliminary/pilot RLVT data to a fully randomized, controlled, blinded-rater design \u2014 a meaningfully stronger evidence tier than prior work on this approach."
+      "24 participants with primary muscle tension dysphonia were randomized to RLVT or control training (sham Expiratory Muscle Strength Trainer); each completed six 1-hour sessions.",
+      "RLVT targeted higher lung volume initiations and terminations using real-time visual biofeedback, measured with respiratory inductive plethysmography.",
+      "Lung volume initiation, termination, excursion and volume per syllable increased significantly more after RLVT than control, with gains maintained at 3 and 6 months.",
+      "Acoustic and auditory-perceptual voice severity improved more after RLVT, with gains maintained at both follow-ups.",
+      "Speaking effort dropped more after RLVT; both groups showed similar significant reductions in self-rated voice handicap."
     ],
-    "clinicalApplication": "RLVT offers a respiratory-focused alternative or adjunct to standard resonant voice/SOVT approaches for muscle tension dysphonia, particularly for clients whose evaluation suggests inefficient or maladaptive speech-breathing patterns (shallow lung volume initiation, poor respiratory-laryngeal timing coordination) rather than purely laryngeal-level hyperfunction. Because RLVT depends on real-time visual biofeedback of lung volume, it requires respiratory inductive plethysmography or comparable biofeedback equipment \u2014 it is not yet a low-tech home exercise like Vocal Function Exercises. Where this equipment is available (voice labs, university clinics, some ENT-affiliated voice centers), consider RLVT as a 6-session (1 hr/session) protocol for pMTD clients who have not fully responded to resonant voice therapy alone, or as a complementary approach addressing the respiratory component of vocal hyperfunction. Track patient-reported speaking effort alongside acoustic and perceptual measures, since effort was a key outcome domain in this trial.",
+    "clinicalApplication": "For primary muscle tension dysphonia, training speech breathing at higher lung volumes with visual biofeedback can improve voice and reduce speaking effort in just six sessions, with lasting gains. The trial used respiratory biofeedback equipment.",
     "sessionStats": {
-      "frequency": "6 sessions total (schedule not further specified in available abstract)",
-      "sessionLength": "60 min",
-      "dose": "6 sessions; gains maintained at 6-month follow-up",
-      "bestFit": "Primary muscle tension dysphonia with a speech-breathing component"
+      "sessionLength": "60 minutes",
+      "dose": "6 sessions",
+      "bestFit": "Primary muscle tension dysphonia"
     },
     "bestFitCriteria": [
-      "Adults with primary muscle tension dysphonia (pMTD) without underlying structural vocal fold pathology.",
-      "Clients whose voice evaluation suggests a respiratory-support or breath-coordination component contributing to vocal hyperfunction.",
-      "Settings with access to respiratory biofeedback equipment (respiratory inductive plethysmography or similar) needed to deliver the RLVT protocol as studied.",
-      "Best used as an adjunct to, not a replacement for, resonant voice or SOVT therapy targeting laryngeal-level hyperfunction directly."
+      "Adults with primary muscle tension dysphonia.",
+      "Clients with high speaking effort or speech-breathing issues.",
+      "Settings with access to lung volume biofeedback."
     ],
     "aowWeek": "2027-01-18",
     "addedMonth": "2026-12"
@@ -9541,23 +9532,24 @@
       "acute stroke",
       "sensory input"
     ],
-    "summary": "In 180 acute stroke patients with moderate dysphagia, feeding cold or hot food led to better swallowing outcomes and fewer coughing episodes than moderate-temperature food; hot food was also rated most comfortable and led to the most intake.",
+    "summary": "RCT of 180 acute stroke patients with moderate dysphagia (water swallow test grades 2\u20134) fed at cold (15\u201325\u00b0C), moderate (35\u201345\u00b0C) or hot (45\u201355\u00b0C) temperatures alongside viscosity-adjusted diets and feeding training. Cold and hot groups improved more than the moderate group in swallowing grade, tube duration and coughing; the hot group had the highest comfort and intake, and the cold group the most gastric retention and diarrhea.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "180 acute stroke patients with moderate dysphagia were randomized to cold, moderate or hot feeding temperatures.",
-      "Cold and hot groups improved more than the moderate-temperature group in swallowing function and gastric tube duration, with fewer coughing episodes.",
-      "Water Swallow Test grade at 3 months was about 1.1 in the cold and hot groups vs. 1.83 in the moderate group (p < 0.05).",
-      "The hot-food group reported the highest eating comfort and the greatest food intake."
+      "180 acute stroke patients with moderate dysphagia were assigned to cold, moderate-temperature or hot feeding; all received viscosity-adjusted diets and standardized feeding training.",
+      "WST grade at 3 months: cold 1.15 and hot 1.12 vs moderate 1.83 (p < 0.05).",
+      "Gastric tube duration: cold 9.8 and hot 8.2 days vs moderate 13.1 days (p < 0.05); cold and hot groups also had fewer coughing episodes.",
+      "The hot group had the highest eating comfort score and food intake.",
+      "Gastric retention and diarrhea were highest in the cold group (6.6% and 8.3%); gastric retention was lowest in the hot group (3.3%)."
     ],
-    "clinicalApplication": "Temperature is a cheap sensory lever. For acute stroke patients with moderate dysphagia, ask for meals and trial items served clearly cold or clearly warm instead of lukewarm, within safe limits for burns and the patient's preferences. Warm food may also help intake and comfort. Combine this with your usual compensatory strategies and texture recommendations rather than using it alone, and note this was a single study in one setting.",
+    "clinicalApplication": "In acute post-stroke dysphagia, serving food clearly cold or hot, rather than near body temperature, may support swallowing recovery; hot food also improved comfort and intake. Watch for GI effects with cold feeding. This is a single trial.",
     "sessionStats": {
       "bestFit": "Acute post-stroke moderate dysphagia"
     },
     "bestFitCriteria": [
-      "Acute stroke with moderate oropharyngeal dysphagia",
-      "Eating orally (alone or with partial tube feeding)",
-      "Able to tolerate temperature variation safely"
+      "Adults with moderate dysphagia in the acute phase after stroke.",
+      "Patients on oral or mixed oral and tube feeding.",
+      "Inpatient teams adjusting mealtime protocols."
     ],
     "aowWeek": "2027-01-25",
     "addedMonth": "2026-12"
@@ -9586,26 +9578,24 @@
       "Quality of Life",
       "Network Meta-Analysis"
     ],
-    "summary": "This network meta-analysis of 17 RCTs (931 people with poststroke aphasia) compared named speech therapies, including CIAT, M-MAT, MIT, PACE, computerised SLT, and conventional therapy. CIAT and multimodality aphasia therapy significantly improved quality of life, but no single approach was statistically superior to no intervention across specific language domains. For SLPs, the result supports choosing an approach based on the person's goals and profile, not on a belief that one branded method is clearly best.",
+    "summary": "Network meta-analysis of 17 RCTs (931 patients) comparing speech therapies for post-stroke aphasia. Multimodality aphasia therapy and constraint-induced aphasia therapy significantly improved quality of life, but no single therapy was significantly better than no intervention on specific language domains.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "17 RCTs involving 931 patients with poststroke aphasia were pooled (PROSPERO-registered; PubMed, EMBASE, and Cochrane searched to September 2023).",
-      "Both multimodality aphasia therapy (M-MAT) and constraint-induced aphasia therapy (CIAT) produced significant improvements in quality of life.",
-      "No single speech therapy was statistically superior to no intervention across specific language domains in the published analysis.",
-      "The evidence network was sparse, with many approaches supported by only 1\u20133 trials and variable dose, timing post-onset, and outcome timing, which limits the precision of rankings."
+      "17 articles with 931 patients with post-stroke aphasia (any phase) were included (searched to September 2023).",
+      "Trials compared speech therapy with no intervention or another speech therapy, reporting quality of life or language outcomes.",
+      "Multimodality aphasia therapy and constraint-induced aphasia therapy produced significant, clinically meaningful improvements in quality of life.",
+      "No specific therapy was statistically superior to no intervention for isolated language domains.",
+      "No significant inconsistency was found between direct and indirect comparisons."
     ],
-    "clinicalApplication": "Use this review to set realistic expectations and justify approach selection, not to crown a winner. When the goal is quality of life and communicative participation in chronic poststroke aphasia, both CIAT (constraint to spoken output, massed practice) and M-MAT (multimodal cueing including gesture, writing, and drawing) have QoL support. Choose between them based on the person. CIAT suits clients who can tolerate being pushed toward verbal output and a high-intensity schedule. M-MAT suits clients who benefit from multimodal cues or who become frustrated when non-verbal routes are blocked. Because no approach clearly outperformed others on impairment-level language measures, factors known to drive gains (sufficient dose/intensity, functionally relevant targets, home practice) likely matter as much as the named method. Include a QoL or participation outcome in your measurement plan, not just naming or WAB scores.",
+    "clinicalApplication": "Multimodality and constraint-induced aphasia therapy have network meta-analytic support for improving quality of life after stroke. This analysis found no single approach clearly best for specific language domains, so choose based on client goals and track quality of life as an outcome.",
     "sessionStats": {
-      "frequency": "Varies by approach (CIAT/M-MAT trials typically intensive, e.g. 3\u20135x/week)",
-      "sessionLength": "Varies (commonly 1\u20133 hr/day in CIAT/M-MAT trials)",
-      "dose": "Varies across included trials",
-      "bestFit": "Poststroke aphasia (mostly chronic, >6 months)"
+      "bestFit": "Post-stroke aphasia"
     },
     "bestFitCriteria": [
-      "Adults with poststroke aphasia, particularly in the chronic phase where most included trials sat.",
-      "CIAT: clients with some verbal output who can tolerate constraint and high intensity; M-MAT: clients who benefit from multimodal cueing.",
-      "Caution: sparse network and published/preprint discrepancies; rankings should not override individual candidacy and goals."
+      "Adults with aphasia after stroke.",
+      "Goals that include quality of life.",
+      "Comparing aphasia therapy approaches."
     ],
     "aowWeek": "2027-02-01",
     "addedMonth": "2026-12"
@@ -9633,27 +9623,25 @@
       "VHI",
       "Phonotrauma"
     ],
-    "summary": "RCT of 50 female patients with early vocal fold nodules randomized to intralesional steroid (triamcinolone) injection or Accent method voice therapy. Both improved nodule size, mucosal wave, and glottic gap over 6 months, but voice therapy outperformed injection on most videoendoscopic, subjective, and objective measures by 3 months, and on nodule size reduction by 6 months.",
+    "summary": "RCT of 50 women with vocal fold nodules comparing percutaneous intralesional triamcinolone injection with Accent method voice therapy, followed for 6 months. Both groups improved significantly in nodule size, mucosal wave, glottic gap and most voice measures, but voice therapy outperformed injection on most measures by 3 months and on nodule size by 6 months.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "50 female patients with early (non-fibrotic) vocal fold nodules were randomized to intralesional triamcinolone injection or Accent method voice therapy.",
-      "Both groups showed significant reductions in nodule size and improvements in mucosal wave and glottic gap over 6 months of follow-up.",
-      "Voice therapy outperformed steroid injection on most videoendoscopic, auditory-perceptual, VHI, and acoustic/aerodynamic measures by the 3-month assessment.",
-      "By 6 months, voice therapy also produced greater nodule size reduction than steroid injection.",
-      "Findings support voice therapy as the more effective and durable first-line option compared to a procedural injection-based alternative for early nodules."
+      "50 female patients with vocal fold nodules were randomized to intralesional triamcinolone injection or Accent method voice therapy.",
+      "Assessments at baseline, 1 week and 1, 2, 3 and 6 months: videoendoscopy (nodule size, mucosal wave, glottic gap), perceptual ratings, VHI, acoustic and aerodynamic measures.",
+      "Both groups showed significant reductions in nodule size and improvements in mucosal wave and glottic gap over 6 months (p < 0.05).",
+      "Most subjective and objective measures improved significantly in both groups.",
+      "Voice therapy outperformed injection on most videoendoscopic, subjective and objective measures by 3 months (p < 0.05) and on nodule size reduction at 6 months (p = 0.049).",
+      "The authors note voice therapy better prevented recurrence; follow-up voice therapy or repeat injections may extend injection benefits."
     ],
-    "clinicalApplication": "For clients presenting with early, non-fibrotic vocal fold nodules, this trial supports recommending voice therapy (Accent method or comparable semi-occluded/resonant voice approaches) as the primary intervention ahead of intralesional steroid injection \u2014 voice therapy produced faster and, by 6 months, larger improvements across videoendoscopic, perceptual, and acoustic measures. Use this evidence when counseling clients or coordinating with ENT colleagues who may be considering injection as a first step: voice therapy is non-invasive, carries no procedural risk, and outperformed injection in this RCT. For clients who have already had or are planning an injection, voice therapy still adds value and should be recommended concurrently or as follow-up care.",
+    "clinicalApplication": "For women with vocal fold nodules, Accent method voice therapy gave better results than steroid injection by 3\u20136 months. Injection works quickly, so if a patient has one, follow-up voice therapy may help maintain the benefit.",
     "sessionStats": {
-      "frequency": "Per Accent method protocol (commonly 1-2x/week clinic + daily home practice)",
-      "sessionLength": "45-60 min",
-      "dose": "6-month follow-up window in study",
-      "bestFit": "Early, non-fibrotic vocal fold nodules"
+      "bestFit": "Women with vocal fold nodules"
     },
     "bestFitCriteria": [
-      "Adult females with early, benign, non-fibrotic vocal fold nodules confirmed via videoendoscopy.",
-      "Clients or referring physicians weighing voice therapy vs. a procedural/injection approach as first-line treatment.",
-      "Not yet validated for long-standing fibrotic nodules or male populations \u2014 the study sample was female patients with early lesions."
+      "Adult women with vocal fold nodules.",
+      "Counseling patients considering steroid injection versus voice therapy.",
+      "Planning voice therapy after an injection."
     ],
     "aowWeek": "2027-02-08",
     "addedMonth": "2026-12"
@@ -9682,24 +9670,27 @@
       "CTAR",
       "Masako"
     ],
-    "summary": "For stroke patients doing home swallowing exercises, video instructions on a phone or tablet roughly doubled adherence compared with a paper handbook (median 42.9% vs. 19.4%). Swallowing function (FOIS) improved in both groups.",
+    "summary": "RCT of 44 stroke patients with dysphagia comparing a video-guided swallowing exercise program on mobile devices with a handbook. Exercises (lip, tongue range of motion and strengthening, CTAR and Masako; 3 sets of 10 daily) were the same. Adherence over 1 month was higher with video (median 42.9% vs 19.4%); FOIS improved in both groups with no difference.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "44 adults with post-stroke dysphagia were randomized to a video-guided program on a mobile device (n = 23) or a handbook with the same exercises (n = 21); 40 completed the 1-month follow-up.",
-      "Adherence was higher in the video group (median 42.9%) than the handbook group (19.4%; p = 0.009).",
-      "Both groups improved on the FOIS, with no significant difference between groups at 1 month.",
-      "Satisfaction with the instruction format did not differ between groups."
+      "44 stroke patients with dysphagia were randomized to video-guided exercise on mobile devices (n = 23) or a handbook (n = 21); 40 completed.",
+      "Prescribed exercises: lip exercises, tongue range of motion and strengthening, chin tuck against resistance and Masako, 3 sets of 10 repetitions daily.",
+      "Self-reported adherence (logbooks) was higher with video: median 42.9% vs 19.4% (p = 0.009).",
+      "FOIS improved in both groups with no significant between-group difference at 1 month.",
+      "Satisfaction with the media did not differ.",
+      "The video group had more left hemiparesis and longer time since stroke at baseline."
     ],
-    "clinicalApplication": "If you send stroke patients home with swallowing exercises, give them short demonstration videos (record them yourself on the patient's phone if needed) instead of only a printed sheet. Adherence was still under 50% even with video, so pair the videos with reminders, a simple log, and a follow-up check. One month wasn't long enough to show a difference in swallowing function between formats, so present this as a tool for adherence.",
+    "clinicalApplication": "Give stroke patients exercise videos on their phone or tablet rather than only a handout \u2014 it roughly doubled home exercise adherence in this trial. Adherence was still under half, so keep monitoring and encouraging practice.",
     "sessionStats": {
-      "dose": "Home exercise program; 1-month follow-up",
+      "frequency": "Daily home exercises",
+      "dose": "3 sets of 10 repetitions per exercise; 1-month follow-up",
       "bestFit": "Post-stroke dysphagia on a home exercise program"
     },
     "bestFitCriteria": [
-      "Post-stroke dysphagia discharged home or to outpatient care",
-      "Access to a smartphone or tablet (patient or caregiver)",
-      "Prescribed a home exercise program"
+      "Adults with dysphagia after stroke doing home exercises.",
+      "Patients or caregivers with a smartphone or tablet.",
+      "Clinicians concerned about home program adherence."
     ],
     "aowWeek": "2027-02-15",
     "addedMonth": "2026-12"
@@ -9727,24 +9718,25 @@
       "chronic stroke",
       "telepractice"
     ],
-    "summary": "278 adults with chronic post-stroke aphasia were randomized to 6 months of daily self-managed computer word-finding practice plus usual care, usual care alone, or an attention control. Computer practice improved naming of personally relevant words by about 16% more than usual care, but did not change conversation.",
+    "summary": "Big CACTUS: UK multicenter RCT of 278 adults with aphasia at least 4 months after stroke, comparing 6 months of daily self-managed computerized therapy (CSLT) plus usual care with usual care alone or attention control. CSLT improved personally relevant word finding by about 16 percentage points over usual care, but conversation (functional communication) did not improve.",
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Word-finding improved 16.2% more with computer therapy than usual care, and 14.4% more than attention control (p<0.0001)",
-      "No significant improvement in conversation or in patient-perceived communication",
-      "Participants were at least 4 months post-stroke, recruited from 21 UK speech and language therapy departments",
-      "Practice was tailored by SLTs and supported by volunteers or SLT assistants"
+      "278 adults with aphasia \u22654 months post-stroke from 21 UK services were randomized to usual care (101), daily self-managed CSLT plus usual care (97) or attention control plus usual care (80) for 6 months.",
+      "Mean improvement in naming personally relevant words: 1.1% usual care, 16.4% CSLT, 2.4% attention control.",
+      "CSLT word finding was 16.2 percentage points higher than usual care (95% CI 12.7\u201319.6; p < 0.0001) and 14.4 points higher than attention control.",
+      "Functional communication in video-rated conversation (TOMs) did not differ between CSLT and usual care (difference \u22120.03, p = 0.709).",
+      "Serious adverse events were rare and not attributed to the trial."
     ],
-    "clinicalApplication": "Self-managed computer naming practice is an effective way to add practice time for people with chronic aphasia. Choose personally relevant target words with the client, set up the software at the right level, train the client and a helper to use it daily, and check in periodically to update targets. Because gains stay specific to practised words and do not spread to conversation on their own, pair home computer practice with session time on using those words in real conversation.",
+    "clinicalApplication": "Self-managed computer naming practice can produce meaningful gains on personally chosen words for people with chronic aphasia, adding therapy beyond what services can provide. Gains didn't carry over to conversation, so plan separate work on using new words in conversation.",
     "sessionStats": {
-      "dose": "Daily self-managed practice for 6 months",
+      "frequency": "Daily self-managed practice",
+      "dose": "6 months",
       "bestFit": "Chronic aphasia (4+ months post-stroke) with word-finding difficulty"
     },
     "bestFitCriteria": [
-      "Chronic post-stroke aphasia",
-      "Word-finding / naming difficulty",
-      "Able to use a computer or tablet with support",
-      "Volunteer, family or assistant available to support practice"
+      "Adults with word-finding difficulty 4+ months after stroke.",
+      "Clients able to practice on a computer independently or with support.",
+      "Services wanting to extend therapy with self-managed practice."
     ],
     "isFoundation": false,
     "aowWeek": "2027-02-22",
@@ -9773,22 +9765,25 @@
       "pharyngeal electrical stimulation",
       "pneumonia"
     ],
-    "summary": "Cochrane review of 41 trials (2,660 people) with dysphagia within 6 months of stroke. Swallowing therapy did not change death or disability, but reduced the proportion of people still dysphagic at the end of treatment, with some therapies also lowering chest infection and length of stay.",
+    "summary": "Cochrane review of 41 RCTs (2,660 participants) of swallowing therapy within 6 months of stroke, covering acupuncture, behavioral interventions, drugs, NMES, PES, physical stimulation, tDCS and TMS. Therapy didn't change death or dependency, case fatality or penetration-aspiration scores, but probably shortened hospital stay and may have reduced dysphagia and chest infections and improved swallowing ability, based on evidence of variable quality.",
     "isTreatmentFocused": false,
     "researchFindings": [
-      "Covered acupuncture, behavioural interventions, drug therapy, NMES, pharyngeal electrical stimulation, physical stimulation, tDCS and rTMS",
-      "No effect on death or dependency/disability, or on case fatality",
-      "Fewer participants had dysphagia at the end of the trial with swallowing therapy (OR 0.42; 23 RCTs, 1,487 people; low-certainty evidence)",
-      "Some individual therapies reduced length of stay and chest infection/pneumonia, but overall evidence quality was low to moderate"
+      "41 RCTs (2,660 participants) with dysphagia within 6 months of stroke were included (searched to June 2018).",
+      "Interventions: acupuncture (11 studies), behavioral (9), drugs (3), NMES (6), PES (4), physical stimulation (3), tDCS (2) and TMS (9).",
+      "No effect on death or dependency (OR 1.05) or case fatality (OR 1.00) \u2014 moderate-quality evidence.",
+      "Probably reduced length of stay (MD \u22122.9 days; moderate quality).",
+      "May have reduced dysphagia at trial end (OR 0.42; low quality) and chest infection or pneumonia (OR 0.36; very low quality), and may have improved swallowing ability (SMD \u22120.66; very low quality).",
+      "Did not reduce penetration-aspiration scores (SMD \u22120.37, P = 0.05; low quality).",
+      "The authors call for high-quality trials of specific interventions."
     ],
-    "clinicalApplication": "Use this review to set expectations and guide choices in acute and subacute stroke: swallowing therapy helps more people recover a safer, functional swallow, but the evidence does not yet show which specific approach is best. Base treatment selection on instrumental findings, deliver it early and consistently, monitor for chest infection, and choose specific techniques supported by more targeted trials.",
+    "clinicalApplication": "Swallowing therapy after stroke may reduce dysphagia, pneumonia and length of stay, though the evidence quality is low to moderate and spans many different interventions. This review has since been updated (Cochrane 2026, CD000323.pub4).",
     "sessionStats": {
       "bestFit": "Adults with dysphagia within 6 months of stroke"
     },
     "bestFitCriteria": [
-      "Dysphagia within 6 months of stroke",
-      "Acute or subacute rehab setting",
-      "Clinician choosing between treatment approaches"
+      "Adults with dysphagia in the acute or subacute phase after stroke.",
+      "Teams reviewing the overall evidence for swallowing therapy.",
+      "Explaining expected benefits of therapy to patients and teams."
     ],
     "isFoundation": false,
     "aowWeek": "2027-03-01",
@@ -9817,26 +9812,26 @@
       "vocal loudness",
       "intensive treatment"
     ],
-    "summary": "People with Parkinson's were randomized to 1 month of LSVT LOUD (voice), LSVT ARTIC (articulation, same intensive dose) or no treatment. Only LSVT LOUD increased loudness more than both other groups at 1 and 7 months, and only LSVT LOUD kept its everyday-communication gains at 7 months.",
+    "summary": "RCT of 64 people with Parkinson disease comparing 1 month of LSVT LOUD (voice), LSVT ARTIC (articulation, matched in intensity and effort) and no treatment. LSVT LOUD increased loudness more than both other groups at 1 and 7 months. Both treatments improved self-rated communication effectiveness at 1 month, but only LSVT LOUD maintained it at 7 months.",
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Vocal loudness (SPL) improved more with LSVT LOUD (n=22) than LSVT ARTIC (n=20) or no treatment (n=22) at 1 and 7 months",
-      "Both active treatments improved caregiver-rated communicative effectiveness (CETI-M) vs no treatment at 1 month",
-      "Only LSVT LOUD maintained communicative effectiveness gains through 7 months",
-      "The two treatments were matched in intensive dosage and high-effort delivery, differing only in target (voice vs articulation)"
+      "People with PD were randomized to LSVT LOUD (n = 22), LSVT ARTIC (n = 20) or no treatment (n = 22); 20 matched healthy controls were also assessed.",
+      "Both treatments were matched in intensive dosage and high-effort delivery and differed in target: voice vs articulation.",
+      "Sound pressure level improved more with LSVT LOUD than LSVT ARTIC or no treatment at 1 and 7 months (P < 0.05); LSVT ARTIC didn't differ from no treatment.",
+      "Self-rated communication effectiveness (CETI-M) improved more with both treatments than no treatment at 1 month (P = 0.02 each).",
+      "Only LSVT LOUD maintained CETI-M gains at 7 months (within-group P = 0.0011)."
     ],
-    "clinicalApplication": "For hypokinetic dysarthria in Parkinson's, target vocal loudness rather than articulation alone. LSVT LOUD is delivered intensively (16 individual 1-hour sessions over 4 weeks, plus daily home practice): high-effort sustained phonation, pitch range tasks and functional phrases at a healthy loud voice, then carrying 'think loud' into conversation. The key ingredients are intensity, high effort and recalibrating the person's sense of their own loudness. LSVT LOUD requires certification; the trial supports the loudness-focused, high-intensity approach.",
+    "clinicalApplication": "For speech in Parkinson disease, targeting voice (LSVT LOUD) gave greater and longer-lasting gains in loudness and self-rated communication than an equally intensive articulation program.",
     "sessionStats": {
-      "frequency": "4 sessions per week for 4 weeks",
-      "sessionLength": "60 min",
-      "dose": "16 sessions + daily home practice",
-      "bestFit": "Mild\u2013moderate Parkinson's with reduced loudness"
+      "frequency": "1 month of intensive treatment (standard LSVT protocol: 4 sessions/week for 4 weeks)",
+      "sessionLength": "60 minutes (standard LSVT protocol)",
+      "dose": "16 sessions",
+      "bestFit": "Parkinson disease with speech and loudness changes"
     },
     "bestFitCriteria": [
-      "Idiopathic Parkinson's disease",
-      "Reduced vocal loudness / hypokinetic dysarthria",
-      "Can attend an intensive 4-week block",
-      "Adequate cognition to follow high-effort practice"
+      "Adults with Parkinson disease and reduced loudness or speech changes.",
+      "Clients able to commit to intensive 4-week treatment.",
+      "Clinicians choosing between voice- and articulation-focused treatment."
     ],
     "isFoundation": false,
     "aowWeek": "2027-03-08",
@@ -9865,24 +9860,26 @@
       "tongue strengthening",
       "CTAR"
     ],
-    "summary": "148 people with oropharyngeal cancer having (chemo)radiotherapy did 4 weeks of preventive swallowing exercises supported by a paper diary, an app, or a speech-language therapist. Therapist-supported patients had the highest adherence with the least drop-off; the app group had the lowest.",
+    "summary": "PRESTO trial: 148 oropharyngeal cancer patients having (chemo)radiotherapy did a 4-week prophylactic swallowing exercise program (5 days/week, alternating tongue strengthening and chin tuck against resistance) supported by a paper diary, an app or a therapist. Adherence dropped in all groups over 4 weeks, but therapist support gave the highest adherence throughout, and the app the lowest.",
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Adherence differed significantly by how exercises were supported: therapist group highest, app group lowest",
-      "Therapist-supported adherence declined the least over the 4 weeks of radiotherapy",
-      "Patients practised 5 days/week, alternating tongue-strengthening exercises with chin tuck against resistance",
-      "Paper n=49, app n=49, therapist-supported n=50"
+      "148 oropharyngeal cancer patients treated with primary (chemo)radiotherapy were randomized to diary-supported (n = 49), app-supported (n = 49) or therapist-supported (n = 50) exercise.",
+      "The 4-week program was practiced 5 days/week, alternating daily between tongue strengthening and chin tuck against resistance.",
+      "Adherence was measured as the percentage of exercise repetitions completed each week.",
+      "Adherence and its change over time differed significantly between groups (p < .001).",
+      "Adherence decreased in all groups over the 4 weeks (p < .001).",
+      "The therapist-supported group had the highest adherence every week, with a limited decline; the app group had the lowest."
     ],
-    "clinicalApplication": "Preventive swallowing exercises only help if patients do them, and adherence drops during radiotherapy. Build in regular face-to-face SLP contact during treatment rather than relying on a handout or app alone. A practical program: alternate tongue-strengthening exercises and chin tuck against resistance on alternate days, 5 days a week, with the SLP checking technique, logging repetitions and troubleshooting barriers such as pain and fatigue at each visit.",
+    "clinicalApplication": "To keep head and neck cancer patients doing prophylactic swallowing exercises during radiotherapy, provide face-to-face SLP contact \u2014 it outperformed both a paper diary and an app for adherence.",
     "sessionStats": {
       "frequency": "5 days per week during radiotherapy",
-      "dose": "4-week program with SLP support",
+      "dose": "4-week program",
       "bestFit": "Oropharyngeal cancer patients having (chemo)radiotherapy"
     },
     "bestFitCriteria": [
-      "Head and neck cancer receiving radiotherapy or chemoradiotherapy",
-      "Able to do daily exercises",
-      "SLP access during radiotherapy"
+      "Adults with oropharyngeal cancer starting (chemo)radiotherapy.",
+      "Programs delivering prophylactic swallowing exercises.",
+      "Services deciding how to support exercise adherence."
     ],
     "isFoundation": false,
     "aowWeek": "2027-03-15",
@@ -9911,22 +9908,24 @@
       "FOIS",
       "quality of life"
     ],
-    "summary": "60 people having chemoradiotherapy for head and neck cancer were randomized to prophylactic swallowing exercises or usual care and followed for 2 years. Exercises showed possible early benefits for swallowing, but these were not significant in the longer term.",
+    "summary": "RCT of 60 head and neck cancer patients having chemoradiotherapy, comparing prophylactic swallowing exercises (twice daily) with control. Oral intake at 3 months was 10% better with exercise but not significantly; exercise gave significant early (3\u20136 month) gains in oromotor function, pharyngeal impairment, swallow efficiency and mouth opening that did not persist long term.",
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Outcomes included diet level (FOIS), feeding tube use, swallow physiology and quality of life",
-      "Data were collected at baseline, 3, 6, 12 and 24 months; swallow physiology at baseline and 3 months",
-      "Possible early improvements in swallow function were associated with exercises",
-      "Improvements were not significant in the longer term"
+      "60 head and neck cancer patients undergoing chemoradiotherapy were randomized to swallowing exercises or control.",
+      "Exercises were done twice daily; data were collected at baseline, 3, 6, 12 and 24 months, with instrumental swallow assessment at baseline and 3 months.",
+      "Oral intake at 3 months was 10% better in the exercise group, which wasn't statistically significant (p = 0.49).",
+      "Oromotor function, pharyngeal impairment, oropharyngeal swallow efficiency and incisal opening were significantly better in the exercise group at early time points (3\u20136 months).",
+      "These improvements were not significant longer term."
     ],
-    "clinicalApplication": "Prophylactic exercises during chemoradiotherapy may help early swallowing, but this trial did not show lasting differences, so set realistic expectations with patients. Keep patients eating and drinking by mouth as much as safely possible during treatment, monitor diet level and feeding tube use, and continue to follow swallowing for months after treatment, when late effects can appear.",
+    "clinicalApplication": "Prophylactic swallowing exercises during chemoradiotherapy may give early gains in swallow function and mouth opening, but this trial didn't show a significant effect on diet level or long-term benefit.",
     "sessionStats": {
-      "bestFit": "Adults with head and neck cancer starting chemoradiotherapy"
+      "frequency": "Twice daily during treatment",
+      "bestFit": "Head and neck cancer patients having chemoradiotherapy"
     },
     "bestFitCriteria": [
-      "Head and neck cancer",
-      "Starting chemoradiotherapy",
-      "Able to do exercises during treatment"
+      "Adults with head and neck cancer starting chemoradiotherapy.",
+      "Counseling about the expected benefit of prophylactic exercises.",
+      "Programs designing prophylactic swallowing protocols."
     ],
     "isFoundation": false,
     "aowWeek": "2027-03-22",
