@@ -517,5 +517,228 @@
     ],
     "aowWeek": "2027-02-15",
     "addedMonth": "2026-12"
+  },
+  {
+    "id": "palmer-2019-big-cactus-rct",
+    "title": "Self-managed, computerised speech and language therapy for patients with chronic aphasia post-stroke compared with usual care or attention control (Big CACTUS): a multicentre, single-blinded, randomised controlled trial",
+    "shortTitle": "Big CACTUS: Self-Managed Computer Aphasia Therapy (RCT)",
+    "authors": "Palmer, R., Dimairo, M., Cooper, C., Enderby, P., Brady, M., Bowen, A., Latimer, N., Julious, S., Cross, E., Alshreef, A., Harrison, M., Bradley, E., Witts, H., & Chater, T.",
+    "authorShort": "Palmer et al.",
+    "journal": "The Lancet Neurology",
+    "year": 2019,
+    "pmid": "31397288",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6700375/",
+    "evidenceLevel": "1b",
+    "evidenceType": "RCT",
+    "areas": [
+      "Language"
+    ],
+    "tags": [
+      "aphasia",
+      "word finding",
+      "computer therapy",
+      "self-managed practice",
+      "chronic stroke",
+      "telepractice"
+    ],
+    "summary": "278 adults with chronic post-stroke aphasia were randomized to 6 months of daily self-managed computer word-finding practice plus usual care, usual care alone, or an attention control. Computer practice improved naming of personally relevant words by about 16% more than usual care, but did not change conversation.",
+    "isTreatmentFocused": true,
+    "researchFindings": [
+      "Word-finding improved 16.2% more with computer therapy than usual care, and 14.4% more than attention control (p<0.0001)",
+      "No significant improvement in conversation or in patient-perceived communication",
+      "Participants were at least 4 months post-stroke, recruited from 21 UK speech and language therapy departments",
+      "Practice was tailored by SLTs and supported by volunteers or SLT assistants"
+    ],
+    "clinicalApplication": "Self-managed computer naming practice is an effective way to add practice time for people with chronic aphasia. Choose personally relevant target words with the client, set up the software at the right level, train the client and a helper to use it daily, and check in periodically to update targets. Because gains stay specific to practised words and do not spread to conversation on their own, pair home computer practice with session time on using those words in real conversation.",
+    "sessionStats": {
+      "dose": "Daily self-managed practice for 6 months",
+      "bestFit": "Chronic aphasia (4+ months post-stroke) with word-finding difficulty"
+    },
+    "bestFitCriteria": [
+      "Chronic post-stroke aphasia",
+      "Word-finding / naming difficulty",
+      "Able to use a computer or tablet with support",
+      "Volunteer, family or assistant available to support practice"
+    ],
+    "isFoundation": false,
+    "aowWeek": "2027-02-22"
+  },
+  {
+    "id": "bath-2018-cochrane-swallowing-therapy-stroke",
+    "title": "Swallowing therapy for dysphagia in acute and subacute stroke",
+    "shortTitle": "Swallowing Therapy After Stroke (Cochrane Review)",
+    "authors": "Bath, P. M., Lee, H. S., & Everton, L. F.",
+    "authorShort": "Bath et al.",
+    "journal": "Cochrane Database of Systematic Reviews",
+    "year": 2018,
+    "pmid": "30376602",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6516809/",
+    "evidenceLevel": "1a",
+    "evidenceType": "Systematic review & meta-analysis (Cochrane)",
+    "areas": [
+      "Swallowing"
+    ],
+    "tags": [
+      "post-stroke dysphagia",
+      "acute stroke",
+      "behavioural therapy",
+      "NMES",
+      "pharyngeal electrical stimulation",
+      "pneumonia"
+    ],
+    "summary": "Cochrane review of 41 trials (2,660 people) with dysphagia within 6 months of stroke. Swallowing therapy did not change death or disability, but reduced the proportion of people still dysphagic at the end of treatment, with some therapies also lowering chest infection and length of stay.",
+    "isTreatmentFocused": false,
+    "researchFindings": [
+      "Covered acupuncture, behavioural interventions, drug therapy, NMES, pharyngeal electrical stimulation, physical stimulation, tDCS and rTMS",
+      "No effect on death or dependency/disability, or on case fatality",
+      "Fewer participants had dysphagia at the end of the trial with swallowing therapy (OR 0.42; 23 RCTs, 1,487 people; low-certainty evidence)",
+      "Some individual therapies reduced length of stay and chest infection/pneumonia, but overall evidence quality was low to moderate"
+    ],
+    "clinicalApplication": "Use this review to set expectations and guide choices in acute and subacute stroke: swallowing therapy helps more people recover a safer, functional swallow, but the evidence does not yet show which specific approach is best. Base treatment selection on instrumental findings, deliver it early and consistently, monitor for chest infection, and choose specific techniques supported by more targeted trials.",
+    "sessionStats": {
+      "bestFit": "Adults with dysphagia within 6 months of stroke"
+    },
+    "bestFitCriteria": [
+      "Dysphagia within 6 months of stroke",
+      "Acute or subacute rehab setting",
+      "Clinician choosing between treatment approaches"
+    ],
+    "isFoundation": false,
+    "aowWeek": "2027-03-01"
+  },
+  {
+    "id": "ramig-2018-lsvt-loud-vs-artic-rct",
+    "title": "Speech treatment in Parkinson's disease: Randomized controlled trial (RCT)",
+    "shortTitle": "LSVT LOUD vs LSVT ARTIC in Parkinson's (RCT)",
+    "authors": "Ramig, L. A., Halpern, A. E., Spielman, J. L., Fox, C., & Freeman, K. D.",
+    "authorShort": "Ramig et al.",
+    "journal": "Movement Disorders",
+    "year": 2018,
+    "pmid": "30264896",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261685/",
+    "evidenceLevel": "1b",
+    "evidenceType": "RCT",
+    "areas": [
+      "Voice & Resonance",
+      "Motor Speech"
+    ],
+    "tags": [
+      "Parkinson's disease",
+      "LSVT LOUD",
+      "hypokinetic dysarthria",
+      "vocal loudness",
+      "intensive treatment"
+    ],
+    "summary": "People with Parkinson's were randomized to 1 month of LSVT LOUD (voice), LSVT ARTIC (articulation, same intensive dose) or no treatment. Only LSVT LOUD increased loudness more than both other groups at 1 and 7 months, and only LSVT LOUD kept its everyday-communication gains at 7 months.",
+    "isTreatmentFocused": true,
+    "researchFindings": [
+      "Vocal loudness (SPL) improved more with LSVT LOUD (n=22) than LSVT ARTIC (n=20) or no treatment (n=22) at 1 and 7 months",
+      "Both active treatments improved caregiver-rated communicative effectiveness (CETI-M) vs no treatment at 1 month",
+      "Only LSVT LOUD maintained communicative effectiveness gains through 7 months",
+      "The two treatments were matched in intensive dosage and high-effort delivery, differing only in target (voice vs articulation)"
+    ],
+    "clinicalApplication": "For hypokinetic dysarthria in Parkinson's, target vocal loudness rather than articulation alone. LSVT LOUD is delivered intensively (16 individual 1-hour sessions over 4 weeks, plus daily home practice): high-effort sustained phonation, pitch range tasks and functional phrases at a healthy loud voice, then carrying 'think loud' into conversation. The key ingredients are intensity, high effort and recalibrating the person's sense of their own loudness. LSVT LOUD requires certification; the trial supports the loudness-focused, high-intensity approach.",
+    "sessionStats": {
+      "frequency": "4 sessions per week for 4 weeks",
+      "sessionLength": "60 min",
+      "dose": "16 sessions + daily home practice",
+      "bestFit": "Mild\u2013moderate Parkinson's with reduced loudness"
+    },
+    "bestFitCriteria": [
+      "Idiopathic Parkinson's disease",
+      "Reduced vocal loudness / hypokinetic dysarthria",
+      "Can attend an intensive 4-week block",
+      "Adequate cognition to follow high-effort practice"
+    ],
+    "isFoundation": false,
+    "aowWeek": "2027-03-08"
+  },
+  {
+    "id": "baudelet-2022-presto-adherence-rct",
+    "title": "Increasing Adherence to Prophylactic Swallowing Exercises During Head and Neck Radiotherapy: The Multicenter, Randomized Controlled PRESTO-Trial",
+    "shortTitle": "PRESTO: Therapist vs App vs Paper Support for Swallow Exercises",
+    "authors": "Baudelet, M., Duprez, F., Van den Steen, L., Nuyts, S., Nevens, D., Goeleven, A., Vandenbruaene, C., Massonet, H., Vergauwen, A., Bollen, H., Deschuymer, S., Wouters, K., Peeters, M., Van Laer, C., Mari\u00ebn, S., Van den Brekel, M., van der Molen, L., Vauterin, T., van Dinther, J., Verstraete, H., Hutsebaut, I., Meersschout, S., Vanderveken, O., De Bodt, M., & Van Nuffelen, G.",
+    "authorShort": "Baudelet et al.",
+    "journal": "Dysphagia",
+    "year": 2022,
+    "pmid": "36121560",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9484351/",
+    "evidenceLevel": "1b",
+    "evidenceType": "RCT",
+    "areas": [
+      "Swallowing"
+    ],
+    "tags": [
+      "head and neck cancer",
+      "radiotherapy",
+      "prophylactic swallowing exercises",
+      "adherence",
+      "tongue strengthening",
+      "CTAR"
+    ],
+    "summary": "148 people with oropharyngeal cancer having (chemo)radiotherapy did 4 weeks of preventive swallowing exercises supported by a paper diary, an app, or a speech-language therapist. Therapist-supported patients had the highest adherence with the least drop-off; the app group had the lowest.",
+    "isTreatmentFocused": true,
+    "researchFindings": [
+      "Adherence differed significantly by how exercises were supported: therapist group highest, app group lowest",
+      "Therapist-supported adherence declined the least over the 4 weeks of radiotherapy",
+      "Patients practised 5 days/week, alternating tongue-strengthening exercises with chin tuck against resistance",
+      "Paper n=49, app n=49, therapist-supported n=50"
+    ],
+    "clinicalApplication": "Preventive swallowing exercises only help if patients do them, and adherence drops during radiotherapy. Build in regular face-to-face SLP contact during treatment rather than relying on a handout or app alone. A practical program: alternate tongue-strengthening exercises and chin tuck against resistance on alternate days, 5 days a week, with the SLP checking technique, logging repetitions and troubleshooting barriers such as pain and fatigue at each visit.",
+    "sessionStats": {
+      "frequency": "5 days per week during radiotherapy",
+      "dose": "4-week program with SLP support",
+      "bestFit": "Oropharyngeal cancer patients having (chemo)radiotherapy"
+    },
+    "bestFitCriteria": [
+      "Head and neck cancer receiving radiotherapy or chemoradiotherapy",
+      "Able to do daily exercises",
+      "SLP access during radiotherapy"
+    ],
+    "isFoundation": false,
+    "aowWeek": "2027-03-15"
+  },
+  {
+    "id": "messing-2017-prophylactic-swallow-hnc-rct",
+    "title": "Prophylactic Swallow Therapy for Patients with Head and Neck Cancer Undergoing Chemoradiotherapy: A Randomized Trial",
+    "shortTitle": "Prophylactic Swallow Exercises in HNC Chemoradiation (RCT)",
+    "authors": "Messing, B. P., Ward, E. C., Lazarus, C. L., Kim, M., Zhou, X., Silinonte, J., Gold, D., Harrer, K., Ulmer, K., Merritt, S., Neuner, G., Levine, M., Blanco, R., Saunders, J., & Califano, J.",
+    "authorShort": "Messing et al.",
+    "journal": "Dysphagia",
+    "year": 2017,
+    "pmid": "28444488",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5515964/",
+    "evidenceLevel": "1b",
+    "evidenceType": "RCT",
+    "areas": [
+      "Swallowing"
+    ],
+    "tags": [
+      "head and neck cancer",
+      "chemoradiotherapy",
+      "prophylactic swallowing exercises",
+      "feeding tube",
+      "FOIS",
+      "quality of life"
+    ],
+    "summary": "60 people having chemoradiotherapy for head and neck cancer were randomized to prophylactic swallowing exercises or usual care and followed for 2 years. Exercises showed possible early benefits for swallowing, but these were not significant in the longer term.",
+    "isTreatmentFocused": true,
+    "researchFindings": [
+      "Outcomes included diet level (FOIS), feeding tube use, swallow physiology and quality of life",
+      "Data were collected at baseline, 3, 6, 12 and 24 months; swallow physiology at baseline and 3 months",
+      "Possible early improvements in swallow function were associated with exercises",
+      "Improvements were not significant in the longer term"
+    ],
+    "clinicalApplication": "Prophylactic exercises during chemoradiotherapy may help early swallowing, but this trial did not show lasting differences, so set realistic expectations with patients. Keep patients eating and drinking by mouth as much as safely possible during treatment, monitor diet level and feeding tube use, and continue to follow swallowing for months after treatment, when late effects can appear.",
+    "sessionStats": {
+      "bestFit": "Adults with head and neck cancer starting chemoradiotherapy"
+    },
+    "bestFitCriteria": [
+      "Head and neck cancer",
+      "Starting chemoradiotherapy",
+      "Able to do exercises during treatment"
+    ],
+    "isFoundation": false,
+    "aowWeek": "2027-03-22"
   }
 ]
