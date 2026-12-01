@@ -298,12 +298,12 @@
     "id": "constant-therapy-2025",
     "title": "The Efficacy and Utility of Constant Therapy in Poststroke Aphasia Rehabilitation",
     "shortTitle": "Constant Therapy Digital App for Post-Stroke Aphasia",
-    "authors": "Kurland, J., Liu, A., & Stokes, P.",
-    "authorShort": "Kurland et al.",
+    "authors": "Kiran S, Smith ZM",
+    "authorShort": "Kiran & Smith",
     "journal": "Perspectives of the ASHA Special Interest Groups",
     "year": 2025,
-    "evidenceLevel": "2",
-    "evidenceType": "Pilot trial (Level II)",
+    "evidenceLevel": "3",
+    "evidenceType": "Clinical tutorial (narrative review)",
     "areas": [
       "Language"
     ],
@@ -316,29 +316,30 @@
       "Home practice",
       "Self-managed"
     ],
-    "summary": "Pilot trial providing Level II evidence that the Constant Therapy app is effective for post-stroke aphasia rehabilitation. Supports use between sessions and at home to extend treatment intensity.",
+    "summary": "Clinical tutorial on Constant Therapy (CT), a self-managed, adaptive app with 85+ task types across 14 speech, language and cognitive domains. It reviews CT studies, including a 10-week pilot RCT of 32 people with post-stroke aphasia in which CT (30 minutes, 5 days a week) improved WAB-R AQ by 6.75 points vs 0.38 for workbook therapy, and calls for larger RCTs.",
     "isFoundation": false,
     "researchFindings": [
-      "Constant Therapy (a commercially available digital therapeutic app) produced clinically meaningful improvements in post-stroke aphasia on standardized language measures.",
-      "Study provides Level II evidence per the authors \u2014 pilot design with sufficient rigor to support clinical adoption pending larger RCTs.",
-      "The app delivers structured, adaptive language exercises across multiple domains (naming, comprehension, reading, writing) with performance tracking.",
-      "Participants were able to use the app independently at home, extending the effective dose of therapy beyond clinic sessions.",
-      "App-based delivery supports telehealth and home program integration \u2014 clinicians can monitor performance data remotely through the clinician dashboard.",
-      "Digital therapeutic approach addresses the intensity gap: clients needing 8\u20139 hrs/week of aphasia therapy rarely receive it in standard care; between-session app use supplements clinic-based treatment."
+      "CT offers over 85 task types across 14 domains, with an adaptive algorithm that adjusts difficulty based on performance.",
+      "Pilot RCT (Braley et al. 2021): 32 people with post-stroke aphasia (5\u2013288 months post-onset) used CT or a language workbook for 10 weeks; WAB-R AQ improved 6.75 vs 0.38 points, exceeding the 5-point benchmark for clinically significant change.",
+      "Most pilot participants adhered to the prescribed 30 minutes, 5 days a week.",
+      "Retrospective data cited: home users practiced more and mastered tasks faster than in-clinic users, and practicing 4\u20135 times a week was linked to greater gains.",
+      "The authors note limitations of the retrospective studies (non-random selection, non-blinded outcomes) and that generalization may be limited if therapy relies only on the app.",
+      "They call for large-scale RCTs to confirm effectiveness and optimal timing."
     ],
-    "clinicalApplication": "Prescribe Constant Therapy as a structured home program supplement to in-clinic aphasia treatment \u2014 not as a replacement for skilled SLP services. Use the clinician dashboard to assign specific task domains aligned with current treatment targets (e.g., naming tasks if anomia is the focus), and review performance data at each session to guide clinical decision-making. The app is most valuable for clients who are motivated to practice independently and have family or caregiver support for setup. Given the intensity evidence (Bhogal et al., 2003), any tool that reliably extends weekly dose is clinically meaningful. Particularly useful in SNF and outpatient settings where session frequency is constrained.",
+    "clinicalApplication": "Constant Therapy can extend aphasia practice at home between sessions, with clinicians reviewing performance data to adjust goals. Pair app work with SLP sessions to support carryover to real conversation and emotional needs. Evidence so far is a pilot RCT and retrospective data.",
     "sessionStats": {
-      "frequency": "Daily home practice (between sessions)",
-      "sessionLength": "20\u201330 min/day app use recommended",
-      "dose": "Adjunct to standard SLP treatment schedule",
-      "bestFit": "Motivated clients with home support"
+      "frequency": "5 days per week (pilot trial)",
+      "sessionLength": "30 minutes (pilot trial)",
+      "dose": "10 weeks (pilot trial)",
+      "bestFit": "Post-stroke aphasia with home practice"
     },
     "bestFitCriteria": [
-      "Adults with post-stroke aphasia who are medically stable and able to engage with an iPad or tablet independently or with caregiver assistance.",
-      "Clients receiving outpatient, SNF, or home health aphasia treatment where session frequency is below 5x/week.",
-      "Any aphasia client where extending weekly treatment dose beyond in-clinic hours is a goal.",
-      "Telehealth aphasia caseloads where remote monitoring of practice data adds clinical value."
-    ]
+      "Adults with post-stroke aphasia able to use a tablet, independently or with help.",
+      "Clients needing more practice than sessions allow.",
+      "Telepractice caseloads where clinicians monitor practice remotely."
+    ],
+    "url": "https://pubs.asha.org/doi/10.1044/2025_PERSP-24-00260",
+    "isTreatmentFocused": true
   },
   {
     "id": "lee-dysphagia-nma-2025",
@@ -6855,13 +6856,13 @@
     "id": "fees-safety-slp-2025",
     "title": "Safety of FEES Performed by Speech-Language Pathologists and Physicians: Evidence Supporting Task Sharing from a Retrospective Observational Study of 964 Consecutive Examinations",
     "shortTitle": "Safety of FEES Performed by SLPs vs. Physicians",
-    "authors": "Various (PMC12567526)",
-    "authorShort": "PMC12567526 authors",
-    "journal": "PubMed Central Open Access",
+    "authors": "Polit M, Chmielewska-Walczak J, Sobol M, Domitrz I, Niemczyk K",
+    "authorShort": "Polit et al.",
+    "journal": "Nutrients",
     "year": 2025,
-    "pmid": "PMC12567526",
-    "evidenceLevel": "2",
-    "evidenceType": "Retrospective observational study (n=964)",
+    "pmid": "41156446",
+    "evidenceLevel": "3",
+    "evidenceType": "Retrospective observational study",
     "areas": [
       "Swallowing"
     ],
@@ -6873,41 +6874,38 @@
       "Task Sharing",
       "Safety"
     ],
-    "summary": "Large retrospective observational study examining the safety of FEES performed by SLPs compared to physicians across 964 consecutive examinations. Supports SLP-performed FEES as safe and comparable to physician-performed procedures.",
+    "summary": "Retrospective review of 964 consecutive FEES exams done by trained SLPs or physicians. Complications occurred in 1.14% (0.6% minor, 0.5% major), all self-limiting, with no difference between SLPs (1.05%) and physicians (1.23%). Four of the 11 complications occurred in patients with ALS.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "No statistically significant differences in complication rates were found based on examiner professional background (SLP vs. physician).",
-      "No significant differences were found based on level of endoscopic experience.",
-      "Appropriately trained SLPs can safely perform FEES with a complication profile comparable to that reported internationally.",
-      "Task-sharing of FEES between SLPs and physicians is supported by this evidence base.",
-      "The study adds to the growing literature supporting SLP-performed FEES within appropriate training frameworks."
+      "964 consecutive FEES procedures performed by trained SLPs or physicians were analyzed.",
+      "Overall complication rate: 1.14% (11/964) \u2014 0.6% minor (vomiting, poor tolerance, early termination) and 0.5% major (laryngospasm, epistaxis).",
+      "All complications were self-limiting.",
+      "Rates didn't differ between SLPs (1.05%) and physicians (1.23%), or by experience, setting, drug use, PAS score or nasogastric tube.",
+      "Four complications occurred in patients with ALS, suggesting higher risk in this group."
     ],
-    "clinicalApplication": "Use this evidence to support SLP-performed FEES programs in your facility. When advocating for SLP scope in instrumental assessment, this study demonstrates that trained SLPs perform FEES as safely as physicians. Supports workforce efficiency and improved patient access to timely swallowing imaging.",
+    "clinicalApplication": "FEES performed by trained SLPs is as safe as when done by physicians, supporting SLP-performed FEES and shared models that reduce delays. Take extra care with patients with ALS.",
     "sessionStats": {
-      "frequency": "As clinically indicated",
-      "sessionLength": "30\u201345 min",
-      "dose": "Single instrumental session per evaluation",
-      "bestFit": "Adults with dysphagia requiring instrumental assessment"
+      "bestFit": "Adults referred for FEES"
     },
     "bestFitCriteria": [
-      "SLPs seeking to establish or expand a FEES program.",
-      "Adults requiring instrumental swallowing assessment.",
-      "Facilities where physician-only FEES creates access barriers.",
-      "Advocating for SLP scope of practice in instrumental assessment."
-    ]
+      "Services setting up or expanding SLP-performed FEES.",
+      "Advocating for task sharing in dysphagia assessment.",
+      "Planning precautions for higher-risk patients such as those with ALS."
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12567526/"
   },
   {
     "id": "analysis-dietary-snf-2025",
     "title": "Analysis of Patients' Dietary Status/Restrictions Following Instrumental Swallow Evaluations in Skilled Nursing Facilities",
     "shortTitle": "Dietary Status After Instrumental Evals in SNFs",
-    "authors": "Various (PMC11893628)",
-    "authorShort": "PMC11893628 authors",
+    "authors": "Hopkins-Rossabi T, Lenze A, Lindler SC, Hardy C, Temple SL",
+    "authorShort": "Hopkins-Rossabi et al.",
     "journal": "Dysphagia",
-    "year": 2025,
-    "pmid": "PMC11893628",
-    "evidenceLevel": "2",
-    "evidenceType": "Retrospective cohort study",
+    "year": 2024,
+    "pmid": "39214883",
+    "evidenceLevel": "3",
+    "evidenceType": "Retrospective descriptive review",
     "areas": [
       "Swallowing"
     ],
@@ -6919,29 +6917,26 @@
       "Instrumental Assessment",
       "Long-Term Care"
     ],
-    "summary": "Examines dietary status and restrictions for patients following instrumental swallow evaluations in skilled nursing facilities, analyzing patterns of diet liberalization or restriction post-VFSS/FEES.",
+    "summary": "Review of 952 mobile FEES reports from skilled nursing facilities in one month (January 2019). After FEES, 76% of residents on non-oral nutrition were recommended oral intake, 26% of all residents were moved to less restrictive liquids and 43% to less restrictive textures; thin-liquid recommendations rose from 32% to 68% and regular diet from 18% to 34%.",
     "isFoundation": false,
-    "isTreatmentFocused": true,
+    "isTreatmentFocused": false,
     "researchFindings": [
-      "Instrumental swallow evaluation frequently results in diet liberalization rather than restriction in SNF populations.",
-      "Many patients in SNFs are maintained on unnecessarily restrictive diets without current imaging evidence.",
-      "Access to instrumental assessment in SNF settings improves the accuracy of diet recommendations.",
-      "Clinical swallow evaluation alone may over-restrict diets compared to findings on imaging.",
-      "Findings support routine use of instrumental assessment in SNF populations with dysphagia."
+      "952 de-identified FEES reports from a mobile FEES company in SNFs (January 2019) were reviewed.",
+      "209 residents were on non-oral nutrition only before FEES; 76% of them were recommended oral nutrition afterward.",
+      "442 residents (46%) were on thickened liquids before FEES; 244 (26%) were recommended a less restrictive liquid level.",
+      "576 residents (60%) were on altered textures; 413 (43%) were recommended a less restrictive texture.",
+      "Thin-liquid recommendations rose from 32% to 68%, and regular-diet recommendations from 18% to 34%."
     ],
-    "clinicalApplication": "Advocate for instrumental swallowing assessment access in SNF settings. When patients are placed on modified diets based on clinical exam alone, instrumental follow-up may reveal that liberalization is appropriate. This supports quality of life, nutritional status, and patient-centered care in long-term care settings.",
+    "clinicalApplication": "In skilled nursing facilities, access to instrumental swallow evaluation often allowed diet and liquid restrictions to be lifted. Advocate for timely FEES or VFSS before keeping residents on restrictive diets long term.",
     "sessionStats": {
-      "frequency": "As clinically indicated",
-      "sessionLength": "45\u201360 min (instrumental)",
-      "dose": "Single evaluation with follow-up as needed",
-      "bestFit": "Adults with dysphagia in SNF settings"
+      "bestFit": "SNF residents on modified diets or non-oral nutrition"
     },
     "bestFitCriteria": [
-      "Adults with dysphagia in skilled nursing or long-term care settings.",
-      "Patients on modified diets without recent instrumental confirmation.",
-      "SLPs advocating for imaging access in SNF settings.",
-      "Quality improvement efforts targeting diet appropriateness in long-term care."
-    ]
+      "Residents of skilled nursing facilities with dysphagia.",
+      "Residents on thickened liquids, modified textures or tube feeding.",
+      "Advocating for instrumental assessment access."
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11893628/"
   },
   {
     "id": "mcmaster-2024-aphasia-treatment-modification",
@@ -6991,11 +6986,11 @@
     "id": "hong-2024-nmt-aphasia",
     "title": "Neurologic Music Therapy for Non-Fluent Aphasia: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
     "shortTitle": "Neurologic Music Therapy for Non-Fluent Aphasia: Systematic Review",
-    "authors": "Hong, I. S., et al.",
-    "authorShort": "Hong et al.",
+    "authors": "Gu J, Long W, Zeng S, Li C, Fang C, Zhang X",
+    "authorShort": "Gu et al.",
     "journal": "Frontiers in Neurology",
     "year": 2024,
-    "pmid": "PMC11153767",
+    "pmid": "38846040",
     "evidenceLevel": "1a",
     "evidenceType": "Systematic review and meta-analysis of RCTs",
     "areas": [
@@ -7009,41 +7004,39 @@
       "Broca's Aphasia",
       "Neurologic Music Therapy"
     ],
-    "summary": "Systematic review and meta-analysis of RCTs examining neurologic music therapy (NMT) techniques\u2014including melodic intonation therapy and rhythmic speech cueing\u2014for non-fluent aphasia.",
+    "summary": "Meta-analysis of 11 trials (329 patients) of neurologic music therapy for non-fluent aphasia. NMT improved repetition (SMD 0.37), especially with more than 20 hours of intervention (SMD 0.43), but didn't significantly improve naming, comprehension, spontaneous speech or communication.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Neurologic music therapy (NMT) techniques demonstrated significant positive effects on language outcomes in non-fluent aphasia.",
-      "Melodic intonation therapy and rhythmic speech cueing showed the strongest evidence within NMT approaches.",
-      "NMT was associated with improvements in verbal fluency, naming, and repetition in Broca's aphasia.",
-      "RCT-level evidence supports NMT as an adjunctive treatment for non-fluent aphasia.",
-      "The efficacy of NMT for non-fluent aphasia is widely accepted by the rehabilitation medical community."
+      "11 studies (randomized and open-label trials) with 329 patients were included (searched to July 2023).",
+      "NMT improved repetition ability (SMD 0.37, 95% CI 0.12\u20130.62).",
+      "No significant differences in naming, comprehension, spontaneous speech or communication.",
+      "With more than 20 hours of intervention, NMT significantly improved repetition (SMD 0.43).",
+      "The authors call for larger studies to determine optimal dose for different subtypes."
     ],
-    "clinicalApplication": "Neurologic music therapy\u2014particularly melodic intonation therapy and rhythmic speech cueing\u2014has RCT-level support for non-fluent (Broca's) aphasia. Consider NMT as a complement to traditional language therapy, especially for patients with severe non-fluency who are not responsive to standard verbal approaches.",
+    "clinicalApplication": "Music-based techniques can support repetition in non-fluent aphasia, especially with over 20 hours of treatment. Don't expect gains in naming, comprehension or conversation from NMT alone.",
     "sessionStats": {
-      "frequency": "3\u20135x/week",
-      "sessionLength": "30\u201360 min",
-      "dose": "Varies by protocol; intensive approaches show stronger effects",
-      "bestFit": "Non-fluent aphasia, Broca's aphasia, severe aphasia"
+      "dose": "More than 20 hours associated with repetition gains",
+      "bestFit": "Non-fluent aphasia"
     },
     "bestFitCriteria": [
-      "Adults with non-fluent or Broca's aphasia post-stroke.",
-      "Patients with severe aphasia who show limited response to traditional verbal approaches.",
-      "Clinicians interested in melodic intonation or music-based language treatment.",
-      "Settings where adjunctive music-based therapy is feasible."
-    ]
+      "Adults with non-fluent aphasia.",
+      "Repetition as a treatment target.",
+      "Clinicians using melodic or rhythm-based techniques."
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11153767/"
   },
   {
     "id": "voice-lpr-meta-2025",
     "title": "Voice Outcomes in Patients With Laryngopharyngeal Reflux: A Systematic Review and Meta-Analysis",
     "shortTitle": "Voice Outcomes in Laryngopharyngeal Reflux: Meta-Analysis",
-    "authors": "Various (PMC12441754)",
-    "authorShort": "PMC12441754 authors",
+    "authors": "Rajput J, Mballo CS, Elahtem M, Malik A, Mahmood AR, Ahmed SN, Singla B, Cherukuri SP",
+    "authorShort": "Rajput et al.",
     "journal": "Cureus",
     "year": 2025,
-    "pmid": "PMC12441754",
-    "evidenceLevel": "1a",
-    "evidenceType": "Systematic review and meta-analysis (2000\u20132024)",
+    "pmid": "40970052",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review and meta-analysis (8 studies)",
     "areas": [
       "Voice & Resonance"
     ],
@@ -7056,41 +7049,39 @@
       "Dysphonia",
       "Behavioral Intervention"
     ],
-    "summary": "PRISMA-guided systematic review and meta-analysis examining voice outcomes across pharmacological, behavioral, and diagnostic approaches for laryngopharyngeal reflux (LPR). Covers 2000\u20132024.",
+    "summary": "Meta-analysis of 8 studies (2000\u20132024) on voice outcomes in laryngopharyngeal reflux. Behavioral interventions such as voice therapy showed a moderate effect (ES 0.60), while proton pump inhibitors showed negligible effect (ES \u22120.15). Diagnosis based on acoustics or VHI gave more reliable outcomes than symptom-based diagnosis, and long-term benefits were inconsistent.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Behavioral interventions (e.g., voice therapy, LSVT) demonstrated robust efficacy for voice outcomes in LPR patients (ES=0.60).",
-      "Proton pump inhibitors (PPIs) showed negligible effects on voice outcomes (ES = -0.15).",
-      "Adjunctive rikkunshito significantly improved outcomes in refractory LPR cases (ES=0.82).",
-      "Voice therapy addressing muscle tension and laryngeal hygiene is more effective than medication alone for voice complaints in LPR.",
-      "Acoustic voice analysis reliably detects changes in LPR patients, with 27 of 33 studies confirming reproducible acoustic voice changes."
+      "8 studies of pharmacological, behavioral and diagnostic approaches were included.",
+      "Behavioral interventions (e.g., voice therapy, LSVT) had an effect size of 0.60 (95% CI 0.45\u20130.76, I\u00b2 = 0%).",
+      "Proton pump inhibitors showed a negligible effect (ES \u22120.15).",
+      "Adjunctive rikkunshito improved outcomes in refractory LPR (ES 0.82).",
+      "Diagnosis using acoustic analysis or the VHI gave more reliable outcomes (ES 0.56) than clinical symptoms or the RSI (ES 0.32, high heterogeneity).",
+      "Benefits beyond 6 months were inconsistent (ES 0.25, very high heterogeneity)."
     ],
-    "clinicalApplication": "For patients with voice complaints secondary to LPR, behavioral voice therapy is more effective than PPIs alone. Prioritize voice hygiene, manual circumlaryngeal techniques for muscle tension, and resonant voice approaches. Coordinate with ENT regarding medical management, but advocate for concurrent voice therapy rather than waiting for reflux resolution before initiating treatment.",
+    "clinicalApplication": "For voice problems linked to laryngopharyngeal reflux, voice therapy appears more helpful than PPIs alone in this small meta-analysis. Use objective voice measures (acoustics, VHI) to track outcomes. With only 8 studies and inconsistent long-term data, interpret cautiously.",
     "sessionStats": {
-      "frequency": "1\u20132x/week",
-      "sessionLength": "45\u201360 min",
-      "dose": "6\u20138 sessions with home practice",
-      "bestFit": "LPR-related dysphonia, muscle tension dysphonia with reflux"
+      "bestFit": "Adults with voice symptoms and laryngopharyngeal reflux"
     },
     "bestFitCriteria": [
-      "Adults with voice complaints attributed to laryngopharyngeal reflux.",
-      "Patients who have not responded to PPI therapy alone.",
-      "Muscle tension dysphonia with suspected reflux component.",
-      "Multidisciplinary voice clinic patients with ENT/GI referral."
-    ]
+      "Adults with dysphonia attributed to laryngopharyngeal reflux.",
+      "Patients with limited response to reflux medication.",
+      "Teams coordinating ENT and voice therapy care."
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12441754/"
   },
   {
     "id": "dementia-caregiver-communication-2024",
     "title": "Communication Patterns and Characteristics of Family Caregivers and Persons Living With Dementia: Secondary Analysis of Video Observation",
     "shortTitle": "Caregiver Communication Patterns in Dementia",
-    "authors": "Various (PMC10955794)",
-    "authorShort": "PMC10955794 authors",
+    "authors": "Kim S, Liu W, Daack-Hirsch S, Williams KN",
+    "authorShort": "Kim et al.",
     "journal": "Western Journal of Nursing Research",
     "year": 2024,
-    "pmid": "PMC10955794",
-    "evidenceLevel": "2",
-    "evidenceType": "Secondary analysis of video observation data",
+    "pmid": "38400741",
+    "evidenceLevel": "3",
+    "evidenceType": "Secondary analysis of observational video data",
     "areas": [
       "Cognitive-Communication"
     ],
@@ -7102,41 +7093,38 @@
       "Person-Centered Care",
       "Alzheimer's"
     ],
-    "summary": "Secondary analysis of video-observed interactions between family caregivers and persons living with dementia. Examines how caregiver burden, depression, and communication competence relate to interaction quality.",
+    "summary": "Secondary analysis of 75 home video recordings from 19 family caregiver\u2013person with dementia dyads (about 8,300 caregiver and 8,000 care-recipient behaviors). Caregiver communication was coded as facilitative, disabling or neutral, and care-recipient communication as engaging, challenging or neutral; patterns were linked to characteristics such as dementia duration, caregiver competence, burden and depression, and dyad gender differences.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "Caregiver burden, depression, and competence in managing burden are significantly related to communication patterns with persons living with dementia.",
-      "Higher caregiver burden was associated with less person-centered communication.",
-      "Persons with dementia were more communicatively engaged when caregivers used supportive, patient-centered strategies.",
-      "Video observation revealed that many problematic interactions stem from caregiver stress rather than intentional communication failures.",
-      "Findings support the need for SLP involvement in caregiver communication training, not just patient-directed treatment."
+      "75 video-recorded home care observations from 19 family caregiver\u2013person with dementia dyads were coded using a scheme based on Communication Accommodation Theory.",
+      "8,311 caregiver and 8,024 care-recipient communication behaviors were observed.",
+      "Caregiver communication was categorized as facilitative, disabling or neutral; care-recipient communication as engaging, challenging or neutral.",
+      "Caregiver communication was associated with caregiver and care-recipient gender, care-recipient education, dementia duration and type, dyadic gender difference, and caregiver burden, depression and competence.",
+      "Care-recipient communication was associated with dementia duration, caregiver competence, dyadic gender difference and types of communication."
     ],
-    "clinicalApplication": "When working with patients with dementia, routinely assess and address family caregiver communication competence and burden. Provide communication partner training targeting specific interaction strategies (open-ended questions, validation, reduced rate). Screening for caregiver depression may be relevant to treatment planning, as it directly impacts communication quality.",
+    "clinicalApplication": "Communication between family caregivers and people with dementia varies with the characteristics of both partners, including caregiver burden and confidence. This supports dyad-focused communication coaching that also considers caregiver wellbeing. Associations here aren't causal.",
     "sessionStats": {
-      "frequency": "As part of family training component",
-      "sessionLength": "30\u201345 min family sessions",
-      "dose": "Ongoing caregiver support integrated with patient treatment",
-      "bestFit": "Family caregivers of adults with dementia"
+      "bestFit": "Family caregivers of people with dementia"
     },
     "bestFitCriteria": [
-      "Family caregivers of adults living with dementia at any stage.",
-      "SLPs providing communication partner training in home or community settings.",
-      "Patients with dementia whose primary communication partners are family members.",
-      "Memory care or home health settings."
-    ]
+      "People with dementia living at home with a family caregiver.",
+      "Planning caregiver communication training.",
+      "Caregivers reporting strain or low confidence."
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10955794/"
   },
   {
     "id": "cpt-dementia-review-2024",
     "title": "The Effectiveness and Characteristics of Communication Partner Training Programs for Families of People With Dementia: A Systematic Review",
     "shortTitle": "Communication Partner Training in Dementia: Systematic Review",
-    "authors": "Various (PMC10949353)",
-    "authorShort": "PMC10949353 authors",
+    "authors": "Folder N, Power E, Rietdijk R, Christensen I, Togher L, Parker D",
+    "authorShort": "Folder et al.",
     "journal": "The Gerontologist",
     "year": 2024,
-    "pmid": "PMC10949353",
-    "evidenceLevel": "1a",
-    "evidenceType": "Systematic review",
+    "pmid": "37439771",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review (mixed designs)",
     "areas": [
       "Cognitive-Communication"
     ],
@@ -7148,41 +7136,39 @@
       "Alzheimer's",
       "Person-Centered Care"
     ],
-    "summary": "Systematic review of communication partner training (CPT) programs for family members of people with dementia. Examines program characteristics, outcomes, and the evidence base for CPT as an essential component of dementia care.",
+    "summary": "Systematic review of 30 studies (27 programs, 671 family members) of communication partner training for families of people with dementia \u2014 mostly quasi-experimental, with 5 RCTs. Training improved family members' communication skills and knowledge, with mixed results on behavioral and psychosocial outcomes; study quality varied widely.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Communication partner training is essential in dementia care and demonstrates positive outcomes for both caregivers and persons with dementia.",
-      "CPT programs that include both skill-building and emotional support components show stronger outcomes.",
-      "Programs targeting specific communication strategies (e.g., simplifying language, using visual cues) are more effective than general education alone.",
-      "CPT can reduce caregiver burden and improve quality of interactions in persons with dementia.",
-      "SLP-led CPT programs are effective and address a gap in dementia care that medication and medical management cannot fill."
+      "30 studies covering 27 programs and 671 family members were included (1998\u20132021): 10 quasi-experimental, 5 RCTs, 4 mixed methods, 4 case studies, 4 qualitative and 2 protocols.",
+      "7 of 27 programs involved consumers in development; one used telehealth.",
+      "Programs improved communication skills and knowledge.",
+      "Results on behavioral and psychosocial outcomes were mixed.",
+      "Qualitative findings showed improvements in conversation and attitudes.",
+      "Study quality varied significantly; gaps include telehealth, consumer involvement and intervention descriptions."
     ],
-    "clinicalApplication": "Incorporate structured communication partner training as a standard component of dementia treatment, not an add-on. Teach specific strategies: speak slowly, use short sentences, avoid corrections, provide visual cues, allow extra processing time. Program should include both a skill-building component (practice) and emotional support/counseling. CPT is reimbursable when integrated into the treatment plan.",
+    "clinicalApplication": "Train family members, not just paid carers, as communication partners for people with dementia \u2014 it improves their skills and knowledge. Don't promise changes in behavior or caregiver wellbeing, where results are mixed.",
     "sessionStats": {
-      "frequency": "Weekly family sessions",
-      "sessionLength": "45\u201360 min",
-      "dose": "4\u20138 sessions; ongoing reinforcement",
-      "bestFit": "Family caregivers and care partners of adults with dementia"
+      "bestFit": "Families of people with dementia"
     },
     "bestFitCriteria": [
-      "Family members or paid caregivers of adults with dementia at any stage.",
-      "SLPs establishing dementia care programs.",
-      "Memory care units or home health settings.",
-      "Situations where caregiver communication is a barrier to quality interaction."
-    ]
+      "Family caregivers of people with dementia.",
+      "Planning communication partner training programs.",
+      "Community-based dementia care."
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10949353/"
   },
   {
     "id": "als-asr-technology-2025",
     "title": "How People Living With Amyotrophic Lateral Sclerosis Use Personalized Automatic Speech Recognition Technology to Support Communication",
     "shortTitle": "Personalized ASR Technology in ALS Communication",
-    "authors": "Various (PMC12379579)",
-    "authorShort": "PMC12379579 authors",
-    "journal": "PubMed Central Open Access",
-    "year": 2025,
-    "pmid": "PMC12379579",
-    "evidenceLevel": "2",
-    "evidenceType": "Qualitative/descriptive study",
+    "authors": "Cave R",
+    "authorShort": "Cave",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2024,
+    "pmid": "38991167",
+    "evidenceLevel": "3",
+    "evidenceType": "Qualitative case series (conversation and thematic analysis)",
     "areas": [
       "AAC"
     ],
@@ -7195,39 +7181,37 @@
       "Technology",
       "Communication"
     ],
-    "summary": "Examines how individuals living with ALS use personalized automatic speech recognition (ASR) technology to maintain communication as speech deteriorates. Explores user experiences, barriers, and facilitators to AAC technology adoption.",
+    "summary": "Video-based study of 3 people with ALS and their communication partners using personalized automatic speech recognition (Google's Project Relate) for live captions in everyday conversation over up to 12 months. All found accuracy in conversation lower than expected and captions useful only in certain contexts, but liked the idea of live captioning.",
     "isFoundation": false,
-    "isTreatmentFocused": true,
+    "isTreatmentFocused": false,
     "researchFindings": [
-      "Personalized ASR technology supports continued natural-sounding communication for people with ALS as speech intelligibility declines.",
-      "Early adoption of voice banking and ASR technology is critical before speech deterioration reduces voice recording quality.",
-      "Users reported that personalized ASR felt more natural and person-centered than generic text-to-speech voices.",
-      "Barriers to adoption include technological complexity, limited SLP guidance, and cost.",
-      "Integration of ASR technology with existing AAC devices improved functional communication outcomes."
+      "Interactions between 3 people living with ALS and their communication partners were video-recorded over up to 12 months.",
+      "Caption accuracy and preservation of meaning were assessed, with conversation analysis and thematic analysis.",
+      "All participants with ALS reported lower-than-expected ASR accuracy in conversation.",
+      "Captioning was felt to be useful only in certain contexts.",
+      "All participants liked the concept of live captioning and hoped future accuracy improvements would help.",
+      "The author calls for training on customization and practical use, and support for those less confident with technology."
     ],
-    "clinicalApplication": "Introduce voice banking and personalized ASR options early in the disease course\u2014before speech deterioration limits recording quality. Services like ModelTalker, VocaliD, and ALS-specific voice preservation programs allow patients to capture their natural voice. SLPs should guide ALS patients through technology options proactively and monitor communication needs at each visit as disease progresses.",
+    "clinicalApplication": "Personalized speech recognition captioning may help some people with ALS in specific situations, but set realistic expectations about accuracy in conversation. Train clients and partners on setup and limits, and help them avoid blaming the speaker for captioning errors.",
     "sessionStats": {
-      "frequency": "Ongoing monitoring; proactive technology introduction",
-      "sessionLength": "45\u201360 min AAC consultation",
-      "dose": "Initiate voice banking early; reassess at each follow-up",
-      "bestFit": "Adults with ALS or progressive motor neuron disease"
+      "bestFit": "People with ALS and dysarthria who still use speech"
     },
     "bestFitCriteria": [
-      "Adults with ALS at any stage, especially early to mid-stage when speech is still functional.",
-      "Patients with progressive dysarthria approaching the need for AAC.",
-      "SLPs providing AAC services in ALS multidisciplinary clinics.",
-      "Patients and families exploring voice preservation technology."
-    ]
+      "Adults with ALS and dysarthria who want to keep using natural speech.",
+      "Clients and partners comfortable with smartphone apps.",
+      "Exploring captioning as one part of a multimodal plan."
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12379579/"
   },
   {
     "id": "diet-modification-meta-2025",
     "title": "Effectiveness of Diet Modification on Dietary Nutrient Intake, Aspiration, and Fluid Intake for Adults with Dysphagia: A Meta-Analysis of Randomized Controlled Trials",
     "shortTitle": "Diet Modification Outcomes in Dysphagia: Meta-Analysis of RCTs",
-    "authors": "Various (PMC12179983)",
-    "authorShort": "PMC12179983 authors",
-    "journal": "PubMed Central Open Access",
+    "authors": "Chu YH, Chao JC",
+    "authorShort": "Chu & Chao",
+    "journal": "The Journal of Nutrition, Health & Aging",
     "year": 2025,
-    "pmid": "PMC12179983",
+    "pmid": "39817988",
     "evidenceLevel": "1a",
     "evidenceType": "Meta-analysis of randomized controlled trials",
     "areas": [
@@ -7242,41 +7226,37 @@
       "Nutrition",
       "Texture Modified"
     ],
-    "summary": "Meta-analysis of RCTs examining the effectiveness of diet modification (texture modification and liquid thickening) on aspiration rates, nutritional intake, and fluid intake in adults with dysphagia.",
+    "summary": "Meta-analysis of 16 RCTs (1,812 adults with dysphagia). Texture-modified diets increased energy (g 0.37) and protein intake (g 0.56); thickened fluids reduced aspiration risk (OR 0.59); and thickened fluids combined with a water protocol greatly increased fluid intake (g 3.96).",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Diet modification reduced aspiration in adults with dysphagia compared to standard diets in RCT evidence.",
-      "Thickened liquids reduced penetration-aspiration but were associated with reduced fluid intake and dehydration risk.",
-      "Texture-modified food was associated with reduced caloric and nutrient intake compared to regular texture.",
-      "The trade-off between aspiration risk reduction and nutritional/fluid adequacy must be central to diet modification decision-making.",
-      "IDDSI-standardized diet levels improve consistency of diet modification across settings."
+      "16 RCTs with 1,812 adults with dysphagia were included (searched to November 2023).",
+      "Texture-modified diets had a small effect on energy intake (g 0.37, 95% CI 0.05\u20130.68) and a medium effect on protein intake (g 0.56, 95% CI 0.13\u20130.99).",
+      "Thickened fluids reduced the risk of aspiration (OR 0.59, 95% CI 0.44\u20130.79).",
+      "Thickened fluids combined with a water protocol had a large effect on fluid intake (g 3.96, 95% CI 0.75\u20137.16)."
     ],
-    "clinicalApplication": "Diet modification reduces aspiration but carries real risks: dehydration with thickened liquids and malnutrition with texture modification. Use IDDSI levels consistently, monitor hydration and nutritional status in modified diet patients, and reassess regularly. Consider the Frazier Free Water Protocol as an adjunct for patients on thickened liquids who struggle with adequate hydration.",
+    "clinicalApplication": "Texture-modified diets can help adults with dysphagia take in more energy and protein, and thickened fluids reduce aspiration risk. Pairing thickened fluids with a water protocol may protect hydration.",
     "sessionStats": {
-      "frequency": "Ongoing monitoring; diet reassessment as appropriate",
-      "sessionLength": "30\u201345 min for diet counseling/education",
-      "dose": "Reassess diet appropriateness at regular intervals",
-      "bestFit": "Adults with oropharyngeal dysphagia across settings"
+      "bestFit": "Adults with dysphagia on modified diets"
     },
     "bestFitCriteria": [
-      "Adults with dysphagia who are on or being considered for modified diet or thickened liquids.",
-      "SLPs making diet modification recommendations using IDDSI framework.",
-      "Patients at risk for dehydration or malnutrition on modified diets.",
-      "Multidisciplinary nutrition and dysphagia teams."
-    ]
+      "Adults with dysphagia needing diet or fluid modification.",
+      "Patients at risk of poor intake or dehydration.",
+      "Teams considering a free water protocol."
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12179983/"
   },
   {
     "id": "hnc-dysphagia-radiotherapy-2024",
     "title": "Evidence Summary on the Rehabilitative Management of Dysphagia During Radiotherapy for Head and Neck Cancer Patients",
     "shortTitle": "Dysphagia Rehabilitation During Radiotherapy for Head and Neck Cancer",
-    "authors": "Various (PMC11417034)",
-    "authorShort": "PMC11417034 authors",
-    "journal": "PubMed Central Open Access",
+    "authors": "Zhang Y, Wan H, Zhu Y, Wang S, Zheng M, Li X",
+    "authorShort": "Zhang et al.",
+    "journal": "Frontiers in Oncology",
     "year": 2024,
-    "pmid": "PMC11417034",
-    "evidenceLevel": "1a",
-    "evidenceType": "Systematic evidence summary (17 articles, 28 evidence statements)",
+    "pmid": "39314627",
+    "evidenceLevel": "3",
+    "evidenceType": "Evidence summary (JBI)",
     "areas": [
       "Swallowing"
     ],
@@ -7289,29 +7269,25 @@
       "Rehabilitation",
       "Swallowing Exercises"
     ],
-    "summary": "Systematic evidence summary covering rehabilitative management of dysphagia during radiotherapy for head and neck cancer. Reviews 28 evidence statements across six domains.",
+    "summary": "Evidence summary of 17 sources (guidelines, expert articles, evidence summaries and systematic reviews, 2013\u20132023) on managing dysphagia during radiotherapy for head and neck cancer. It distills 28 recommendations across six areas: screening and assessment, physiotherapy, preventive swallowing training, feeding management, pain control and oral care.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Preventive (prophylactic) swallowing exercises initiated before and during radiotherapy reduce long-term dysphagia severity.",
-      "SLP input is core to both assessment and management of dysphagia during and after head and neck cancer radiotherapy.",
-      "Most SLPs provide 1\u20133 pre-radiotherapy sessions, though 3.5 sessions was identified as optimal.",
-      "Integration of device-driven, skill-based, and strengthening exercises with individualized swallow programs yields best outcomes.",
-      "Early and proactive SLP intervention significantly reduces long-term dysphagia burden post-chemoradiation."
+      "17 articles were included: 3 guidelines, 5 expert articles, 1 clinical decision, 1 practice recommendation, 2 evidence summaries and 5 systematic reviews (January 2013\u2013March 2023).",
+      "Evidence quality was graded with the Joanna Briggs Institute pre-grading system.",
+      "28 pieces of evidence were summarized across 6 areas: screening and assessment, physiotherapy, preventive swallowing training, feeding management, pain control and oral care.",
+      "The authors stress applying the evidence in light of the clinical setting and each patient's circumstances."
     ],
-    "clinicalApplication": "Initiate swallowing prehabilitation before radiotherapy begins\u2014not after dysphagia develops. Prophylactic swallowing exercises (jaw opening, tongue base retraction, effortful swallow) during radiation maintain range of motion and reduce fibrosis. Coordinate with oncology and radiation teams to integrate SLP visits throughout the treatment course.",
+    "clinicalApplication": "Use this summary as a framework for a multidisciplinary dysphagia protocol during head and neck radiotherapy, covering screening, preventive swallowing exercises, feeding, pain and oral care. The specific recommendations are in the full text.",
     "sessionStats": {
-      "frequency": "Weekly during radiotherapy; more intensive pre-treatment",
-      "sessionLength": "45\u201360 min",
-      "dose": "3\u20137 sessions pre-radiation; weekly through treatment course",
-      "bestFit": "Adults undergoing radiotherapy or chemoradiation for head and neck cancer"
+      "bestFit": "Head and neck cancer patients during radiotherapy"
     },
     "bestFitCriteria": [
-      "Adults with head and neck cancer undergoing radiotherapy or chemoradiation.",
-      "Patients in the pre-treatment (prehabilitation) phase of head and neck cancer care.",
-      "Multidisciplinary oncology teams including SLP.",
-      "SLPs advocating for early referral in head and neck cancer pathways."
-    ]
+      "Adults with head and neck cancer receiving radiotherapy.",
+      "Teams developing a dysphagia management protocol.",
+      "Multidisciplinary oncology settings."
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11417034/"
   },
   {
     "id": "motor-speech-treatment-review-2024",
@@ -7362,12 +7338,12 @@
     "id": "long-covid-communication-2025",
     "title": "Cognitive Communication, Voice and Swallowing Difficulties Experienced by Adults With Long-COVID: A Scoping Review",
     "shortTitle": "Long-COVID: Cognitive-Communication, Voice, and Swallowing",
-    "authors": "Various (PMC12895204)",
-    "authorShort": "PMC12895204 authors",
-    "journal": "PubMed Central Open Access",
-    "year": 2025,
-    "pmid": "PMC12895204",
-    "evidenceLevel": "2",
+    "authors": "McTiernan K, Hughes C, Gilheaney \u00d3",
+    "authorShort": "McTiernan et al.",
+    "journal": "Health Expectations",
+    "year": 2026,
+    "pmid": "41674460",
+    "evidenceLevel": "3",
     "evidenceType": "Scoping review",
     "areas": [
       "Cognitive-Communication",
@@ -7383,42 +7359,37 @@
       "Voice",
       "Fatigue"
     ],
-    "summary": "Scoping review of cognitive-communication, voice, and swallowing difficulties in adults with long-COVID. Maps the breadth of SLP-relevant symptom presentations and existing evidence for rehabilitation.",
+    "summary": "Scoping review of 19 studies on cognitive-communication, voice and swallowing difficulties in adults with Long COVID. A wide range of assessments and symptoms were reported; the most frequent included memory deficits, incomplete glottic closure, paradoxical vocal fold motion, choking episodes, globus, premature spillage and pyriform sinus residue.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "Adults with long-COVID frequently present with cognitive-communication difficulties including word finding, attention, memory, and processing speed deficits.",
-      "Voice disorders in long-COVID include dysphonia, vocal fatigue, and muscle tension dysphonia patterns.",
-      "Dysphagia is reported in post-COVID populations, particularly those with ICU hospitalization or prolonged intubation history.",
-      "No specific treatments have been validated for long-COVID communication/swallowing symptoms; rehabilitation approaches from similar conditions are applied.",
-      "SLPs remain underutilized in long-COVID multidisciplinary care teams.",
-      "Fatigue management is a critical cross-cutting consideration in all SLP interventions for long-COVID patients."
+      "19 studies met inclusion criteria from four databases.",
+      "A broad range of assessments was used across cognitive-communication, voice and swallowing.",
+      "Frequently reported symptoms: memory deficits, incomplete or inefficient glottic closure, paradoxical vocal fold motion on inspiration, choking episodes, globus sensation, premature spillage and pyriform sinus residue.",
+      "The authors call for more clinical research to develop patient-centered care for this group."
     ],
-    "clinicalApplication": "Long-COVID patients may present to SLP with a combination of cognitive-communication, voice, and swallowing complaints. Assess all domains and coordinate with the patient's long-COVID care team. Fatigue is a major factor\u2014use energy conservation strategies and pace treatment intensity. Apply evidence from similar populations while monitoring for long-COVID-specific response patterns.",
+    "clinicalApplication": "Adults with Long COVID may present with cognitive-communication, voice and swallowing problems at once, so screen across all three areas. Evidence on assessment and treatment is still emerging.",
     "sessionStats": {
-      "frequency": "1\u20132x/week initially; adjust based on fatigue tolerance",
-      "sessionLength": "30\u201345 min (shorter sessions to manage fatigue)",
-      "dose": "Individualized based on symptom profile and fatigue capacity",
-      "bestFit": "Adults with post-COVID cognitive-communication, voice, or swallowing complaints"
+      "bestFit": "Adults with Long COVID"
     },
     "bestFitCriteria": [
-      "Adults with long-COVID presenting with cognitive-communication, voice, or swallowing complaints.",
-      "SLPs in multidisciplinary long-COVID or post-viral rehabilitation programs.",
-      "Patients with post-ICU or post-intubation swallowing or voice sequelae from COVID-19.",
-      "Clinicians navigating treatment selection for post-viral symptom presentations."
-    ]
+      "Adults with ongoing symptoms after COVID-19.",
+      "Complaints of memory, voice, breathing or swallowing difficulty.",
+      "Long COVID clinics planning SLP services."
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12895204/"
   },
   {
     "id": "laryngeal-recalibration-2025",
     "title": "Laryngeal Recalibration Therapy in Clinical Practice for Laryngopharyngeal Symptoms",
     "shortTitle": "Laryngeal Recalibration Therapy for LPR Symptoms",
-    "authors": "Various (PMC12041300)",
-    "authorShort": "PMC12041300 authors",
-    "journal": "PubMed Central Open Access",
-    "year": 2025,
-    "pmid": "PMC12041300",
-    "evidenceLevel": "2",
-    "evidenceType": "Clinical practice review with outcomes data",
+    "authors": "Yadlapati R, Walsh E, Taft T",
+    "authorShort": "Yadlapati et al.",
+    "journal": "The American Journal of Gastroenterology",
+    "year": 2024,
+    "pmid": "39480028",
+    "evidenceLevel": "3",
+    "evidenceType": "Clinical commentary / practice framework",
     "areas": [
       "Voice & Resonance"
     ],
@@ -7430,41 +7401,42 @@
       "Muscle Tension Dysphonia",
       "Behavioral Voice Therapy"
     ],
-    "summary": "Describes Laryngeal Recalibration Therapy (LRT), an SLP-directed approach for chronic laryngopharyngeal symptoms. LRT provides mechanical desensitization and cognitive recalibration to suppress hyper-responsive laryngeal patterns.",
+    "summary": "Clinical framework paper describing Laryngeal Recalibration Therapy (LRT), an SLP-delivered program for chronic laryngopharyngeal symptoms that combines laryngeal biomechanical modification (voice therapy, cough and throat-clear suppression), heart rate variability biofeedback and cognitive recalibration. It cites an initial study in which 85% of 65 patients met the symptom-response endpoint after two or more sessions.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Laryngeal Recalibration Therapy (LRT) is effective for chronic laryngopharyngeal symptoms including chronic cough, globus, throat clearing, and LPR-associated dysphonia.",
-      "LRT reduces laryngeal hypersensitivity through mechanical desensitization and cognitive-behavioral recalibration.",
-      "SLP-directed LRT improves symptom outcomes when incorporated into multidisciplinary management of LPR.",
-      "LRT provides an alternative to or complement for pharmacological management (PPIs) that have limited voice-specific efficacy.",
-      "Cognitive recalibration component addresses the behavioral and sensory hypersensitivity cycle that perpetuates laryngeal symptoms."
+      "Chronic laryngopharyngeal symptoms (voice change, sore throat, throat clearing, cough) often respond poorly to acid suppression, and persistence is often linked to laryngeal-behavioral processes and hypervigilance.",
+      "LRT is delivered by an SLP in 45\u201360-minute sessions with three parts: laryngeal biomechanical modification, HRV biofeedback (slowed, paced breathing) and cognitive recalibration based on Cognitive Remediation Therapy and Acceptance and Commitment Therapy.",
+      "About three sessions are recommended, with 10\u201320 minutes of daily home practice encouraged.",
+      "In a cited initial study (Walsh et al. 2024), 65 patients had two or more sessions and 85% met the symptom-response endpoint, including patients with and without evidence of true LPR.",
+      "With isolated laryngopharyngeal symptoms, early LRT referral may be considered; with esophageal symptoms, about 8 weeks of anti-secretory therapy and lifestyle changes are tried first.",
+      "Patients with active psychiatric conditions should be referred to mental health specialists."
     ],
-    "clinicalApplication": "For patients with chronic laryngopharyngeal symptoms (chronic cough, globus, throat clearing, LPR-related dysphonia), consider LRT as part of the treatment plan. LRT combines manual laryngeal techniques, desensitization hierarchies for sensory triggers, and behavioral modification of maladaptive vocal behaviors. Coordinate with ENT/GI for medical management.",
+    "clinicalApplication": "For adults with chronic throat clearing, cough, voice change or throat discomfort that hasn't responded to reflux medication, consider a short SLP program combining voice and cough-suppression work, paced-breathing biofeedback and cognitive reframing. This paper is a framework, not a trial; the outcome data come from a separate study.",
     "sessionStats": {
-      "frequency": "1\u20132x/week",
-      "sessionLength": "45\u201360 min",
-      "dose": "6\u201310 sessions; home practice for desensitization hierarchy",
-      "bestFit": "Chronic laryngopharyngeal symptoms, LPR-associated dysphonia, chronic cough"
+      "frequency": "About 3 sessions plus daily home practice",
+      "sessionLength": "45\u201360 minutes",
+      "dose": "10\u201320 minutes of home practice daily",
+      "bestFit": "Adults with chronic laryngopharyngeal symptoms open to behavioral treatment"
     },
     "bestFitCriteria": [
-      "Adults with chronic laryngopharyngeal symptoms attributed to LPR or laryngeal hypersensitivity.",
-      "Patients with chronic cough, globus, or throat clearing not responding to medical management.",
-      "Voice patients with dysphonia in the context of reflux disease.",
-      "Multidisciplinary voice clinic patients."
-    ]
+      "Adults with chronic laryngopharyngeal symptoms (throat clearing, cough, voice change, globus).",
+      "Symptoms not relieved by acid suppression.",
+      "Patients open to behavioral treatment without active psychiatric conditions needing referral."
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12041300/"
   },
   {
     "id": "right-hemisphere-pragmatics-2024",
     "title": "Pragmatic Communication Deficit and Functional Outcome in Patients with Right- and Left-Brain Damage: A Pilot Study",
     "shortTitle": "Pragmatic Communication Deficits After Right vs. Left Brain Damage",
-    "authors": "Various (PMC11048654)",
-    "authorShort": "PMC11048654 authors",
-    "journal": "PubMed Central Open Access",
+    "authors": "Spaccavento S, Caliendo S, Galetta R, Picciola E, Losavio E, Glueckauf R",
+    "authorShort": "Spaccavento et al.",
+    "journal": "Brain Sciences",
     "year": 2024,
-    "pmid": "PMC11048654",
-    "evidenceLevel": "2",
-    "evidenceType": "Pilot comparative study",
+    "pmid": "38672036",
+    "evidenceLevel": "3",
+    "evidenceType": "Pilot observational study",
     "areas": [
       "Cognitive-Communication"
     ],
@@ -7476,41 +7448,38 @@
       "Stroke",
       "Functional Outcomes"
     ],
-    "summary": "Pilot study comparing pragmatic communication deficits and functional outcomes in patients with right versus left brain damage.",
+    "summary": "Pilot study of 22 stroke patients (15 left- and 7 right-hemisphere) assessed with pragmatic, language and cognitive tests. Pragmatic performance didn't differ significantly between left- and right-brain damage, and pragmatic abilities correlated with global cognition, pantomime and functional cognitive outcome.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "Pragmatic communication deficits were prominent in both right and left brain damage, but with distinct profiles.",
-      "Right hemisphere damage produced more prominent deficits in nonliteral language, inference, and prosody.",
-      "Pragmatic deficits were significantly associated with functional communication outcomes regardless of lesion side.",
-      "Right hemisphere pragmatic deficits are often underdiagnosed compared to aphasia in left hemisphere damage.",
-      "Assessment of pragmatic communication should be routine for all stroke patients regardless of hemisphere involved."
+      "22 patients with ischemic or hemorrhagic stroke (15 left, 7 right hemisphere) were assessed.",
+      "Pragmatics were measured with the Right Hemisphere Language Battery\u2013Santa Lucia and the Montreal Evaluation of Communication (MEC).",
+      "There were no statistically significant differences between left- and right-brain-damaged groups.",
+      "Pragmatic abilities correlated with global cognitive functioning and pantomime expression and comprehension.",
+      "Pragmatic deficits correlated with functional cognitive outcome."
     ],
-    "clinicalApplication": "Don't limit communication assessment to aphasia screening in stroke patients. Right hemisphere damage produces distinct pragmatic deficits\u2014difficulty with indirect language, humor, sarcasm, prosody, and discourse organization\u2014that significantly impact functional communication. Use standardized pragmatic assessment tools for right hemisphere stroke patients.",
+    "clinicalApplication": "Assess pragmatic communication after stroke in either hemisphere, especially when cognitive deficits are present, since pragmatic problems relate to functional outcome. This is a small pilot study.",
     "sessionStats": {
-      "frequency": "2\u20133x/week",
-      "sessionLength": "45\u201360 min",
-      "dose": "Individualized; pragmatic treatment often requires longer duration",
-      "bestFit": "Adults with right hemisphere stroke and pragmatic communication deficits"
+      "bestFit": "Adults after left- or right-hemisphere stroke"
     },
     "bestFitCriteria": [
-      "Adults with right hemisphere stroke or brain injury.",
-      "Patients presenting with subtle communication complaints post-stroke despite passing aphasia screenings.",
-      "SLPs assessing communication after right hemisphere damage.",
-      "Patients with social communication or discourse deficits post-stroke."
-    ]
+      "Adults after stroke with cognitive deficits.",
+      "Suspected pragmatic or social communication problems.",
+      "Planning cognitive-communication assessment."
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11048654/"
   },
   {
     "id": "right-hemisphere-icd-2024",
     "title": "The Right ICD Code, Right Now: A Call to Action for Pragmatic Language Disorders After Right Hemisphere Stroke",
     "shortTitle": "ICD Coding for Pragmatic Language Disorders: Right Hemisphere Stroke",
-    "authors": "Various (AJSLP 2024)",
-    "authorShort": "AJSLP 2024 authors",
+    "authors": "Minga J, Fullwood SP, Rose D, Fannin DK",
+    "authorShort": "Minga et al.",
     "journal": "American Journal of Speech-Language Pathology",
     "year": 2024,
-    "pmid": "AJSLP-24-00090",
+    "pmid": "39173072",
     "evidenceLevel": "3",
-    "evidenceType": "Clinical practice/expert opinion",
+    "evidenceType": "Viewpoint",
     "areas": [
       "Cognitive-Communication"
     ],
@@ -7522,39 +7491,35 @@
       "Social Communication",
       "Documentation"
     ],
-    "summary": "Clinical advocacy article examining how pragmatic language disorders after right hemisphere stroke are under-coded and under-documented, limiting access to SLP services and insurance coverage.",
+    "summary": "Viewpoint arguing for an ICD code for pragmatic language impairment (apragmatism) after right hemisphere stroke. The authors say the lack of a code reduces clinical and public awareness, limits curriculum content and leads to underdiagnosis.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "Pragmatic language disorders after right hemisphere stroke are frequently undercoded or miscoded in clinical documentation.",
-      "Inadequate ICD-10 coding for right hemisphere communication disorders limits reimbursement and patient access to SLP services.",
-      "Correct diagnosis and coding of pragmatic language disorders is essential for clinical advocacy and service delivery.",
-      "Right hemisphere communication disorders remain underrecognized and undertreated compared to aphasia from left hemisphere damage.",
-      "SLPs play a critical role in accurately diagnosing and documenting pragmatic and social communication disorders post-stroke."
+      "After right hemisphere brain damage, apragmatism can affect comprehension and production of pragmatic language.",
+      "Despite decades of evidence, there is no ICD code for pragmatic language impairment after right hemisphere damage.",
+      "The authors link the missing code to reduced clinical and public awareness, limited curricular content and underdiagnosis.",
+      "They argue an ICD code would improve practitioner knowledge, education and practice and support epidemiological analysis."
     ],
-    "clinicalApplication": "Use ICD-10 code R48.8 (Other symbolic dysfunctions) or R47.89 (Other speech disturbances) for right hemisphere communication disorders when aphasia codes do not apply. Document pragmatic deficits specifically in the evaluation. Accurate documentation and coding supports reimbursement and validates SLP services for this underserved population.",
+    "clinicalApplication": "Screen for pragmatic language problems after right hemisphere stroke even though there's no specific ICD code, and document them clearly so they're recognized and treated.",
     "sessionStats": {
-      "frequency": "Ongoing documentation practice",
-      "sessionLength": "N/A \u2014 coding/documentation guidance",
-      "dose": "N/A",
-      "bestFit": "Adults with right hemisphere stroke and pragmatic language disorders"
+      "bestFit": "Adults after right hemisphere stroke"
     },
     "bestFitCriteria": [
-      "SLPs documenting and billing for right hemisphere communication disorder treatment.",
-      "Adults with right hemisphere stroke and pragmatic or social communication deficits.",
-      "Clinicians in inpatient rehabilitation, outpatient, or home health settings.",
-      "Teams seeking to improve documentation and reimbursement for right hemisphere communication services."
-    ]
+      "Adults with right hemisphere stroke.",
+      "Suspected pragmatic language impairment.",
+      "Documentation and advocacy for cognitive-communication services."
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11547046/"
   },
   {
     "id": "ctar-rct-2022",
     "title": "Effect of Chin Tuck Against Resistance Exercise in Citizens with Oropharyngeal Dysphagia: A Randomised Controlled Study",
     "shortTitle": "Chin Tuck Against Resistance (CTAR) for Oropharyngeal Dysphagia: RCT",
-    "authors": "Various (PMC9680398)",
-    "authorShort": "PMC9680398 authors",
-    "journal": "Geriatrics (MDPI)",
+    "authors": "Jensen D, Bendsen BB, Westmark S, Riis J, Krarup AL, Westergren A, Melgaard D",
+    "authorShort": "Jensen et al.",
+    "journal": "Geriatrics",
     "year": 2022,
-    "pmid": "PMC9680398",
+    "pmid": "36412618",
     "evidenceLevel": "1b",
     "evidenceType": "Randomized controlled trial (n=92)",
     "areas": [
@@ -7568,41 +7533,40 @@
       "Swallowing Exercise",
       "Oropharyngeal Dysphagia"
     ],
-    "summary": "RCT examining the effectiveness of chin tuck against resistance (CTAR) exercise combined with standard care versus standard care alone in 92 patients with oropharyngeal dysphagia.",
+    "summary": "RCT of 92 community-dwelling older adults (median age 78) with oropharyngeal dysphagia in seven Danish municipalities: standard care plus daily chin tuck against resistance (CTAR) for 6 weeks vs standard care alone. Adding CTAR didn't significantly improve dysphagia over standard care; both groups improved in swallowing function and quality of life.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "CTAR exercise combined with standard care showed a nonsignificant effect on dysphagia compared to standard care alone in this RCT.",
-      "CTAR activates the suprahyoid and sternocleidomastoid muscles, which are critical for laryngeal elevation during swallowing.",
-      "Prior studies showed CTAR was more effective than the Shaker exercise in activating suprahyoid musculature.",
-      "The CTAR exercise is well tolerated and easy to instruct in clinical and home settings.",
-      "Supplementary outcome measures suggested trends toward improvement in laryngeal elevation and swallowing efficiency."
+      "92 citizens with oropharyngeal dysphagia (confirmed by V-VST and/or MEOF-II) were randomized to standard care plus daily CTAR for 6 weeks or standard care only.",
+      "The added effect of CTAR over standard care on dysphagia was not significant.",
+      "Both groups improved swallowing function, with the largest effect in the CTAR group; all participants improved from baseline at 12 weeks (p = 0.03).",
+      "Both groups had fewer problems manipulating food in the mouth, swallowing and chewing, and increased appetite.",
+      "Quality of life (DHI-DK) improved significantly in both groups."
     ],
-    "clinicalApplication": "CTAR is a practical suprahyoid strengthening exercise that activates laryngeal elevation musculature. Despite this RCT showing nonsignificant group differences, CTAR remains clinically useful as an adjunct to swallowing rehabilitation\u2014particularly for patients with reduced laryngeal elevation. It can be performed at home with low cost and is well tolerated by older adults.",
+    "clinicalApplication": "For older adults with dysphagia in the community, adding daily CTAR to standard care didn't produce a significant extra benefit in this trial, though both approaches helped. Use CTAR as part of a broader plan rather than as a stand-alone fix.",
     "sessionStats": {
-      "frequency": "Daily home exercise; 3x/week clinic",
-      "sessionLength": "Sets of 30 repetitions; integrated into session",
-      "dose": "30 reps x 3 sets daily recommended in most protocols",
-      "bestFit": "Oropharyngeal dysphagia with reduced laryngeal elevation"
+      "frequency": "Daily",
+      "dose": "6 weeks",
+      "bestFit": "Community-dwelling older adults with oropharyngeal dysphagia"
     },
     "bestFitCriteria": [
-      "Adults with oropharyngeal dysphagia and reduced laryngeal elevation or anterior hyoid movement.",
-      "Patients who need home-based dysphagia exercise programs.",
-      "Post-stroke dysphagia rehabilitation.",
-      "Older adults with dysphagia in community or SNF settings."
-    ]
+      "Older adults with oropharyngeal dysphagia living in the community.",
+      "Clients able to perform chin tuck against resistance.",
+      "Home and community dysphagia programs."
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9680398/"
   },
   {
     "id": "incog2-tbi-cognitive-communication-2023",
     "title": "INCOG 2.0 Guidelines for Cognitive Rehabilitation Following Traumatic Brain Injury, Part IV: Cognitive-Communication and Social Cognition Disorders",
     "shortTitle": "INCOG 2.0 Guidelines: Cognitive-Communication After TBI",
-    "authors": "Meulenbroek, P., et al.",
-    "authorShort": "Meulenbroek et al.",
+    "authors": "Togher L, Douglas J, Turkstra LS, Welch-West P, Janzen S, Harnett A, Kennedy M, Kua A, Patsakos E, Ponsford J, Teasell R, Bayley MT, Wiseman-Hakes C",
+    "authorShort": "Togher et al.",
     "journal": "Journal of Head Trauma Rehabilitation",
     "year": 2023,
-    "pmid": "INCOG2-2023",
+    "pmid": "36594860",
     "evidenceLevel": "1a",
-    "evidenceType": "Clinical practice guideline (systematic evidence review)",
+    "evidenceType": "Clinical practice guideline (expert panel evidence review)",
     "areas": [
       "Cognitive-Communication"
     ],
@@ -7614,42 +7578,39 @@
       "Evidence Based Practice",
       "Clinical Guidelines"
     ],
-    "summary": "Part IV of the INCOG 2.0 updated clinical practice guidelines for cognitive rehabilitation after TBI, focusing on cognitive-communication and social cognition disorders.",
+    "summary": "INCOG 2.0 guideline for cognitive-communication and social cognition disorders after moderate to severe TBI. It has 9 recommendations (5 updated, 4 new on cultural competence training, group interventions, telerehabilitation and social cognition): individualized, goal-oriented, context-relevant treatment with social communication and partner training; group therapy and telerehab for social communication; AAC with partner training for severe disability; and assessment and treatment of social cognition.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "More than 75% of adults who sustain a TBI experience a cognitive-communication disorder post-injury.",
-      "Discourse impairment is a hallmark of TBI and should be a primary treatment target.",
-      "Treatment should be individualized, goal-directed, and include group therapy formats where possible.",
-      "Communication partner training and context-sensitive treatment are recommended components.",
-      "Social communication interventions demonstrate promising evidence for improving functional communication outcomes.",
-      "Cognitive-linguistic strategy training and metacognitive approaches have the strongest evidence for complex communication needs post-TBI."
+      "An expert panel reviewed evidence published since 2014 and produced 9 recommendations, a decision-making algorithm and an audit tool.",
+      "5 recommendations were updated from INCOG 2014; 4 new ones address cultural competence training, group interventions, telerehabilitation and social cognition disorders.",
+      "Treatment should be individualized, goal- and outcome-oriented, fit the person's living context, and include social communication and communication partner training.",
+      "Group therapy and telerehabilitation are recommended to improve social communication.",
+      "AAC should be offered for severe communication disability, with partners trained to use it.",
+      "Social cognition should be assessed and treated in personally relevant contexts; its effect on participation needs more research."
     ],
-    "clinicalApplication": "Use INCOG 2.0 as a clinical reference for TBI cognitive-communication treatment planning. Prioritize discourse-level assessment and treatment. Individualize treatment with explicit goals, use group therapy to practice social communication skills, and train communication partners. Include metacognitive strategy training for executive communication challenges. Address social cognition as a distinct treatment domain.",
+    "clinicalApplication": "After TBI, set individualized, functional cognitive-communication goals in the person's real contexts, train communication partners, and consider group and telehealth sessions for social communication. Offer AAC for severe impairment, and assess and treat social cognition (e.g., emotion recognition).",
     "sessionStats": {
-      "frequency": "3\u20135x/week in acute/subacute; 1\u20132x/week in community",
-      "sessionLength": "45\u201360 min",
-      "dose": "Moderate to high intensity recommended; sufficient dose for plasticity",
-      "bestFit": "Adults with TBI and cognitive-communication or social communication disorders"
+      "bestFit": "Adults with moderate to severe TBI and cognitive-communication disorders"
     },
     "bestFitCriteria": [
-      "Adults with mild, moderate, or severe TBI presenting with cognitive-communication deficits.",
-      "Discourse, social communication, or pragmatic impairments post-TBI.",
-      "SLPs developing or evaluating TBI cognitive-communication treatment programs.",
-      "Inpatient rehabilitation, outpatient, or community-based TBI programs."
-    ]
+      "Adults with moderate to severe TBI.",
+      "Cognitive-communication or social cognition difficulties.",
+      "Programs reviewing TBI treatment against current guidelines."
+    ],
+    "url": "https://doi.org/10.1097/htr.0000000000000835"
   },
   {
     "id": "cochrane-covid-dysphagia-2023",
     "title": "Dysphagia, Dysphonia and Olfactory Disease: A Map of Cochrane Evidence Relevant to Rehabilitation for People with Post COVID-19 Condition",
     "shortTitle": "Cochrane Evidence Map: Dysphagia and Dysphonia in Long-COVID",
-    "authors": "Various (PMC10153549)",
-    "authorShort": "PMC10153549 authors",
-    "journal": "Cochrane Database / PMC Open Access",
-    "year": 2023,
-    "pmid": "PMC10153549",
-    "evidenceLevel": "1a",
-    "evidenceType": "Cochrane evidence mapping review",
+    "authors": "Cordani C, Battel I, Del Furia MJ, Lazzarini SG, Negrini S, Arienti C",
+    "authorShort": "Cordani et al.",
+    "journal": "European Journal of Physical and Rehabilitation Medicine",
+    "year": 2022,
+    "pmid": "36534007",
+    "evidenceLevel": "3",
+    "evidenceType": "Evidence map (overview of Cochrane reviews)",
     "areas": [
       "Swallowing",
       "Voice & Resonance"
@@ -7663,41 +7624,37 @@
       "Cochrane",
       "Rehabilitation"
     ],
-    "summary": "Cochrane evidence mapping review identifying and mapping existing Cochrane evidence relevant to rehabilitation of dysphagia, dysphonia, and olfactory disease in people with post-COVID-19 condition.",
+    "summary": "Evidence map of Cochrane reviews (2016\u20132021) on rehabilitation for dysphagia, dysphonia and smell loss that might apply to post-COVID-19 condition. Of 170 reviews, only one was included \u2014 on dysphagia after acute and subacute stroke (very low- to moderate-quality evidence); none addressed dysphonia or olfactory disorders.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "No Cochrane reviews exist specifically for post-COVID dysphagia or dysphonia rehabilitation.",
-      "Existing Cochrane evidence for dysphagia and dysphonia from other etiologies is applicable but requires adaptation for post-COVID populations.",
-      "Specific SLP interventions for dysphagia and dysphonia are relevant starting points for long-COVID rehabilitation.",
-      "SLPs should draw on best available evidence from stroke, TBI, and functional voice disorder literature when treating long-COVID symptoms.",
-      "A significant research gap exists for RCT-level evidence specific to post-COVID SLP rehabilitation."
+      "170 Cochrane systematic reviews from 2016\u20132021 were screened; 1 was included.",
+      "The included review covered dysphagia in acute and subacute stroke: acupuncture, NMES, TMS, behavioral interventions and swallowing therapy, with very low- to moderate-quality evidence.",
+      "No Cochrane review was found on dysphonia or olfactory disorders.",
+      "The findings informed three recommendations in WHO guidelines for post-COVID-19 condition."
     ],
-    "clinicalApplication": "When treating long-COVID patients with dysphagia or dysphonia, apply evidence from the nearest analogous population. Document treatment rationale clearly given the limited COVID-specific evidence base. Contribute to the evidence base by tracking outcomes systematically.",
+    "clinicalApplication": "There's no direct evidence for treating dysphagia or dysphonia in post-COVID-19 condition. Clinicians must borrow from other populations, such as stroke dysphagia, and use clinical judgment.",
     "sessionStats": {
-      "frequency": "1\u20132x/week adjusted for fatigue",
-      "sessionLength": "30\u201345 min",
-      "dose": "Individualized; fatigue-sensitive pacing essential",
-      "bestFit": "Adults with post-COVID dysphagia or dysphonia"
+      "bestFit": "Adults with post-COVID-19 condition"
     },
     "bestFitCriteria": [
-      "Adults with long-COVID or post-acute COVID-19 syndrome presenting with dysphagia or dysphonia.",
-      "SLPs developing evidence-informed protocols for post-COVID rehabilitation.",
-      "Clinicians navigating treatment decisions for novel post-viral populations.",
-      "Multidisciplinary long-COVID care teams."
-    ]
+      "Adults with swallowing or voice problems after COVID-19.",
+      "Background on the limited evidence base.",
+      "Service planning for post-COVID rehabilitation."
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10153549/"
   },
   {
     "id": "ppa-treatment-review-2025",
     "title": "Safety and Efficacy of Different Therapeutic Interventions for Primary Progressive Aphasia: A Systematic Review",
     "shortTitle": "Therapeutic Interventions for Primary Progressive Aphasia: Systematic Review",
-    "authors": "Various (MDPI JCM 2025)",
-    "authorShort": "MDPI JCM authors",
+    "authors": "Alrasheed AS, Alshamrani RA, Al Ameer AA, Alkahtani RM, AlMohish NM, AlQarni MA, Alabdali MM",
+    "authorShort": "Alrasheed et al.",
     "journal": "Journal of Clinical Medicine",
     "year": 2025,
-    "pmid": "JCM-14-9-3063",
-    "evidenceLevel": "1a",
-    "evidenceType": "Systematic review",
+    "pmid": "40364094",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review (heterogeneous designs)",
     "areas": [
       "Language"
     ],
@@ -7709,30 +7666,27 @@
       "Speech Therapy",
       "Dementia"
     ],
-    "summary": "Systematic review examining the safety and efficacy of behavioral, pharmacological, and neuromodulation interventions for primary progressive aphasia (PPA) across all variants.",
+    "summary": "Systematic review of 57 studies (655 patients) of behavioral and neuromodulation treatments for primary progressive aphasia. Several naming treatments (errorless learning, lexical retrieval cascade, semantic feature training, picture naming, smartphone-based therapy) and rTMS maintained effects up to 6 months; VISTA script training, structured oral reading and rTMS improved fluency; phonological and orthographic treatments improved reading. Heterogeneity and small samples limit firm conclusions.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Behavioral speech-language interventions show the strongest evidence for PPA, particularly for maintaining word retrieval and functional communication.",
-      "Word retrieval treatments (semantic and phonological approaches) demonstrate short-term gains in naming accuracy in PPA.",
-      "Gains from treatment do not halt disease progression but can slow functional decline and improve quality of life.",
-      "Communication partner training and augmentative communication strategies are increasingly important as disease progresses.",
-      "Pharmacological interventions showed limited evidence for language outcomes in PPA.",
-      "Neuromodulation approaches (tDCS combined with speech therapy) show preliminary positive effects in some PPA variants."
+      "57 studies with 655 patients with PPA were included.",
+      "Naming and word finding: errorless learning, lexical retrieval cascade, semantic feature training, smartphone-based cognitive therapy, picture-naming therapy and rTMS maintained effects for up to 6 months.",
+      "Speech fluency improved with rTMS, video-implemented script training for aphasia (VISTA) and structured oral reading therapy.",
+      "tDCS combined with language or cognitive therapy improved repetition; transcranial stimulation alone improved auditory comprehension.",
+      "Phonological and orthographic treatments improved reading accuracy across PPA subtypes.",
+      "Heterogeneous designs, small samples and non-standard measures prevented firm conclusions."
     ],
-    "clinicalApplication": "Treatment for PPA should begin as early as possible after diagnosis. Prioritize word retrieval treatment targeting personally relevant vocabulary, communication partner training for caregivers, and proactive AAC/low-tech communication strategy introduction. As disease progresses, shift emphasis from restorative to compensatory approaches. Set realistic expectations\u2014treatment maintains function and quality of life rather than reversing decline.",
+    "clinicalApplication": "Several behavioral treatments \u2014 naming therapies, script training (VISTA) and reading treatments \u2014 show benefits in PPA lasting up to 6 months, so refer for SLP treatment early. The evidence is mostly from small, varied studies.",
     "sessionStats": {
-      "frequency": "1\u20132x/week; reassess every 3\u20136 months",
-      "sessionLength": "45\u201360 min",
-      "dose": "Ongoing with evolving goals as disease progresses",
-      "bestFit": "Adults with primary progressive aphasia (nonfluent, semantic, logopenic variants)"
+      "bestFit": "Adults with primary progressive aphasia (any variant)"
     },
     "bestFitCriteria": [
-      "Adults diagnosed with primary progressive aphasia (any variant).",
-      "Early to mid-stage PPA where word retrieval treatment has the strongest benefit.",
-      "SLPs providing long-term management across the PPA disease course.",
-      "Multidisciplinary memory clinic or neurology teams."
-    ]
+      "Adults diagnosed with primary progressive aphasia.",
+      "Word-finding, fluency or reading goals.",
+      "Planning long-term PPA management."
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12072502/"
   },
   {
     "id": "chen-2024-postextubation-dysphagia",
@@ -7977,9 +7931,9 @@
     "authorShort": "Gentile et al.",
     "journal": "Tracheostomy",
     "year": 2024,
-    "url": "https://trachjournal.scholasticahq.com/article/115440",
-    "evidenceLevel": "1a",
-    "evidenceType": "Systematic review",
+    "url": "https://doi.org/10.62905/001c.115440",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review (8 studies)",
     "areas": [
       "AAC"
     ],
@@ -7995,30 +7949,25 @@
       "quality of life",
       "decannulation"
     ],
-    "summary": "Systematic review of 8 ICU studies showing speaking valves, tablet-based AAC, and communication boards improve quality of life, speech intelligibility, and voice quality in adults with tracheostomy; earlier device introduction produces better outcomes.",
+    "summary": "Systematic review of 8 studies (from 2016 on) of communication devices, including tracheostomy tube types and speaking valves, for adult ICU patients with a tracheostomy. Voice restoration improved quality of life, though speech intelligibility problems remained. Complications such as air trapping or breathing difficulty occurred in 15% of cases, and early intervention was a key facilitator.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "8 studies included from 9,228 screened; all focused on ICU adults with tracheostomy in acute or critical care.",
-      "Speaking valves improved voice quality, speech intelligibility, and quality of life across included studies.",
-      "Tablet-based AAC and communication boards were effective for patients unable to tolerate cuff deflation.",
-      "Earlier introduction of communication devices led to faster return to voice and improved patient tolerance.",
-      "Multimodal communication approach (combining device types) was associated with the best outcomes.",
-      "SLP-led device selection and trialing was a key feature of effective communication programs."
+      "8 of 9,228 screened studies of adult ICU patients with a tracheostomy were included.",
+      "Devices studied included tracheostomy tube types and speaking valves.",
+      "Voice restoration interventions improved quality of life; speech intelligibility impairments remained a challenge.",
+      "Median time to first communication device use was 11.4 days; speech tolerance ranged from 30\u201360 minutes to 2\u20133 hours across studies.",
+      "Complications such as air trapping or breathing difficulties were reported in 15% of cases; median ICU stay after intervention was 36.5 days.",
+      "Early intervention was a key facilitator; barriers included service variability and physical intolerance."
     ],
-    "clinicalApplication": "Evaluate ICU patients with tracheostomy for speaking valve candidacy early, in collaboration with nursing and respiratory therapy. When the cuff can be safely deflated, trial a Passy Muir Valve under SLP supervision. For patients unable to tolerate cuff deflation, provide communication boards, alphabet boards, or tablet-based AAC apps calibrated to the patient's physical and cognitive status. Document communication method, tolerance, and patient-reported communication success. Advocate for early AAC introduction \u2014 this evidence shows better outcomes when devices are introduced promptly.",
+    "clinicalApplication": "Restore voice early for ICU patients with a tracheostomy (for example, with speaking valves) to improve quality of life, working with the team to monitor for air trapping and breathing difficulty. Tailor the approach to each patient's tolerance.",
     "sessionStats": {
-      "frequency": "Daily evaluation and device trialing",
-      "sessionLength": "20\u201345 min",
-      "dose": "Ongoing throughout ICU stay; reassess with changes in medical status",
-      "bestFit": "Adults in ICU with tracheostomy and impaired verbal communication"
+      "bestFit": "Adult ICU patients with a tracheostomy"
     },
     "bestFitCriteria": [
-      "Adults in ICU with tracheostomy tube in place.",
-      "Unable to verbally communicate due to cuff inflation or other factors.",
-      "Medically stable enough for speaking valve trial or AAC assessment.",
-      "Patients and families expressing distress related to inability to communicate.",
-      "Pre-decannulation planning or as part of weaning protocol."
+      "Adult ICU patients with a tracheostomy who can't speak.",
+      "Candidates for speaking valves or voice restoration.",
+      "ICU teams building communication protocols."
     ]
   },
   {
@@ -8073,13 +8022,13 @@
     "id": "ms-dysphonia-sr-2025",
     "title": "A Systematic Review of Dysphonia in Multiple Sclerosis",
     "shortTitle": "Dysphonia in Multiple Sclerosis: Systematic Review",
-    "authors": "Authors from Journal of Voice (2025)",
-    "authorShort": "Journal of Voice (2025)",
+    "authors": "Gutierrez D, Rinne N",
+    "authorShort": "Gutierrez & Rinne",
     "journal": "Journal of Voice",
     "year": 2025,
-    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0892199725004485",
-    "evidenceLevel": "1a",
-    "evidenceType": "Systematic review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41241603/",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review (vote counting and narrative synthesis)",
     "areas": [
       "Voice & Resonance"
     ],
@@ -8096,31 +8045,26 @@
       "VHI",
       "neurogenic voice disorder"
     ],
-    "summary": "Comprehensive systematic review of 58 studies (from 1,140 screened) characterizing dysphonia in multiple sclerosis across self-reported, perceptual, acoustic, aerodynamic, and laryngoscopic domains; breathiness and increased jitter were the most consistent findings versus controls.",
+    "summary": "Systematic review of 58 studies on voice in people with multiple sclerosis. Vocal presentations were diverse; compared with controls, the only significant findings were greater dysphonia severity, breathiness, jitter and shimmer, and shorter maximum phonation time.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "58 studies included from 1,140 identified; covers vocal self-perception, perceptual assessment, acoustics, aerodynamics, and laryngoscopy.",
-      "People with MS report voice impact on quality of life and communicative participation significantly more than controls.",
-      "Auditory-perceptual assessment revealed increased breathiness, harshness, and overall dysphonia severity versus healthy controls.",
-      "Acoustic measures: increased jitter and shimmer, reduced harmonics-to-noise ratio (HNR) were the most consistently significant findings.",
-      "Aerodynamic findings included reduced maximum phonation time and reduced subglottal pressure support.",
-      "Laryngoscopy revealed vocal fold bowing, incomplete glottal closure, and adductor spasms in subsets of patients."
+      "58 of 1,140 articles were included (searched to August 2025).",
+      "Domains covered: self-perceived voice and quality of life, auditory-perceptual ratings, acoustic and aerodynamic measures, and laryngeal visualization.",
+      "Significant differences vs controls: increased overall dysphonia and breathiness, increased jitter and shimmer, and decreased maximum phonation time.",
+      "It's unclear whether the diverse findings reflect true variability in MS or heterogeneity in methods and study quality.",
+      "The authors call for standardized measures and better reporting of participant and disease details."
     ],
-    "clinicalApplication": "When evaluating voice in adults with MS, conduct a comprehensive assessment: patient-reported measures (VHI, V-RQOL), perceptual ratings (CAPE-V, GRBAS), acoustic analysis (jitter, shimmer, HNR, MPT), and laryngoscopic referral to characterize the dysphonia subtype. MS dysphonia may present as spastic, flaccid, ataxic, or mixed depending on lesion location \u2014 treatment targets differ accordingly. Address breath support for reduced subglottal pressure, coordination exercises for ataxic components, and voice conservation strategies for fatigue-related deterioration. LSVT-LOUD has emerging evidence for neurological voice disorders including MS.",
+    "clinicalApplication": "Include voice in assessments of people with MS, looking especially at breathiness, overall dysphonia and maximum phonation time. Presentations vary, so assess individually.",
     "sessionStats": {
-      "frequency": "1\u20132x/week; reassess with MS relapse or EDSS change",
-      "sessionLength": "45\u201360 min",
-      "dose": "8\u201312 sessions; ongoing monitoring as disease progresses",
-      "bestFit": "Adults with multiple sclerosis presenting with voice complaints affecting communication or quality of life"
+      "bestFit": "Adults with multiple sclerosis"
     },
     "bestFitCriteria": [
-      "Adults diagnosed with multiple sclerosis (any type: RRMS, SPMS, PPMS).",
-      "Reporting voice-related quality-of-life impact (VHI >18) or functional communication difficulty.",
-      "Voice complaints including reduced loudness, breathiness, harshness, or phonatory fatigue.",
-      "Differentiating MS-related dysphonia from reflux, infection, or structural vocal fold pathology.",
-      "Pre-treatment baseline assessment for tracking voice changes with MS disease progression."
-    ]
+      "Adults with multiple sclerosis and voice complaints.",
+      "Planning voice assessment in MS.",
+      "Background on voice changes in MS."
+    ],
+    "pmid": "41241603"
   },
   {
     "id": "ms-dysphagia-prevalence-2023",
@@ -8172,13 +8116,13 @@
     "id": "ms-dysarthria-prevalence-2025",
     "title": "Prevalence of Dysarthria in the Multiple Sclerosis Population: A Systematic Review and Meta-Analysis",
     "shortTitle": "Dysarthria Prevalence in Multiple Sclerosis: Meta-Analysis",
-    "authors": "Authors from Multiple Sclerosis and Related Disorders (2025)",
-    "authorShort": "MSARD authors (2025)",
+    "authors": "Smyrni V, Giannopapas V, Kitsos DK, Stavrogianni K, Chasiotis AK, Papagiannopoulou G, Triantafyllou AS, Vlotinou P, Tsivgoulis G, Bonakis A, Paraskevas GP, Giannopoulos S",
+    "authorShort": "Smyrni et al.",
     "journal": "Multiple Sclerosis and Related Disorders",
     "year": 2025,
-    "url": "https://www.sciencedirect.com/science/article/abs/pii/S2211034825002007",
-    "evidenceLevel": "1a",
-    "evidenceType": "Systematic review and meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40267694/",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review and meta-analysis of prevalence",
     "areas": [
       "Motor Speech"
     ],
@@ -8194,31 +8138,26 @@
       "MS communication",
       "EDSS"
     ],
-    "summary": "Systematic review and meta-analysis quantifying dysarthria prevalence and characteristics in the MS population; findings establish motor speech assessment as a critical component of comprehensive MS clinical care.",
+    "summary": "Meta-analysis of 14 studies (1,833 people with MS) estimating dysarthria prevalence at 44.9% (95% CI 31.9\u201358.2%), with high heterogeneity. Speech disorders were about 8 times more likely than in healthy controls, but no significant link was found with age, disability level or disease duration.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "Meta-analysis quantifying dysarthria prevalence across MS subtypes and disability levels.",
-      "MS dysarthria presents as spastic, ataxic, or mixed (spastic-ataxic) depending on lesion distribution.",
-      "Speech characteristics include imprecise articulation, harsh/strained voice quality, hypernasality, and irregular articulatory breakdowns.",
-      "Dysarthria prevalence increases with disease progression, EDSS disability score, and disease duration.",
-      "Self-reported speech difficulties underestimate objective dysarthria prevalence \u2014 formal SLP assessment is required.",
-      "Motor speech disorders in MS significantly impact communicative participation, employment, and social engagement."
+      "14 studies with 1,833 people with MS were included.",
+      "Pooled dysarthria prevalence was 44.9% (95% CI 31.9\u201358.2%, I\u00b2 = 96.2%).",
+      "Risk ratio for speech disorders vs healthy controls was 8.09 (95% CI 2.40\u201327.26).",
+      "Meta-regression showed no statistically significant association with age, disability level or disease duration.",
+      "The authors call for systematic recording of dysarthria symptoms and causes in MS."
     ],
-    "clinicalApplication": "When evaluating motor speech in adults with MS, conduct a standardized motor speech examination (Mayo Clinic motor speech battery or equivalent) to characterize the dysarthria subtype. Use the Assessment of Intelligibility of Dysarthric Speech (AIDS) or Dysarthria Impact Profile for functional measurement. Treat according to the predominant subtype: for spastic components, support articulatory effort reduction and rate control; for ataxic components, target rhythmic pacing and articulatory precision. Introduce rate reduction strategies, contrastive stress drills, and AAC backup systems proactively \u2014 especially for periods of MS fatigue or relapse. Reassess motor speech status at each clinical visit.",
+    "clinicalApplication": "Nearly half of people with MS have dysarthria, regardless of disability level, so screen speech routinely rather than only in advanced disease.",
     "sessionStats": {
-      "frequency": "1\u20132x/week; reassess with each relapse or EDSS change",
-      "sessionLength": "45\u201360 min",
-      "dose": "8\u201312 sessions; ongoing monitoring with disease progression",
-      "bestFit": "Adults with multiple sclerosis presenting with motor speech disorder affecting functional communication"
+      "bestFit": "Adults with multiple sclerosis"
     },
     "bestFitCriteria": [
-      "Adults diagnosed with multiple sclerosis with reported or observed speech changes.",
-      "Presenting with spastic, ataxic, or mixed dysarthria characteristics.",
-      "Reduced speech intelligibility impacting work, social interaction, or communication partners.",
-      "MS fatigue or relapse causing fluctuations in speech production quality.",
-      "Progressive MS (SPMS, PPMS) where proactive motor speech monitoring is indicated."
-    ]
+      "Adults with multiple sclerosis.",
+      "MS clinics deciding on routine speech screening.",
+      "Explaining dysarthria risk to patients and teams."
+    ],
+    "pmid": "40267694"
   },
   {
     "id": "wilson-2019-autism-adult-expressive-communication",
@@ -8791,10 +8730,10 @@
     "authorShort": "Harvey et al.",
     "journal": "Journal of Rehabilitation Medicine",
     "year": 2025,
-    "pmid": "PMC12427991",
-    "url": "https://doi.org/10.2340/jrm.v57.43538",
-    "evidenceLevel": "1b",
-    "evidenceType": "Randomized controlled trial (sham-controlled pilot, stopped early)",
+    "pmid": "40908833",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12427991/",
+    "evidenceLevel": "3",
+    "evidenceType": "Small randomized sham-controlled trial (stopped early)",
     "areas": [
       "Swallowing"
     ],
@@ -8805,29 +8744,27 @@
       "Neurostimulation",
       "Acute Care"
     ],
-    "summary": "A small, blinded, sham-controlled multicentre pilot RCT found that pharyngeal electrical stimulation (PES) significantly reduced dysphagia severity by day 83 in patients with acute stroke, though the trial was halted early due to low recruitment.",
+    "summary": "PhEED trial of pharyngeal electrical stimulation (10 minutes daily for 3 days) in acute stroke dysphagia (PAS 4\u20138). It stopped early for low recruitment with 17 patients (15 active, 2 sham). Active stimulation was associated with reduced dysphagia severity at day 83 (\u22124, p = 0.027) and better oral intake, with no serious device-related adverse events.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "17 adults with acute ischemic or hemorrhagic stroke and dysphagia (Penetration-Aspiration Scale 4-8 on VFSS) were randomized to active PES (n=15) or sham (n=2); the trial stopped early for low recruitment.",
-      "Active PES was associated with a significantly greater reduction in dysphagia severity at day 83 compared with sham (difference -4, p=0.027).",
-      "Improvements were also seen in diet level, supervision needs, and functional oral intake scores among actively treated patients.",
-      "67% of treated patients were discharged home.",
-      "No serious adverse events attributable to the stimulation occurred in either group, supporting the safety of the approach.",
-      "The very small sample, early termination, heavily imbalanced group sizes (15 active vs. 2 sham), and a mid-study change to the primary outcome all limit how strongly these results can be interpreted; the authors call for larger confirmatory trials."
+      "17 patients with acute ischemic or hemorrhagic stroke and dysphagia (PAS 4\u20138 on videofluoroscopy) were enrolled, including 3 open-label roll-in participants.",
+      "Stimulation or sham was delivered for 10 minutes daily over 3 consecutive days.",
+      "The trial was halted early due to low recruitment: 15 received active stimulation and 2 sham.",
+      "The primary outcome was changed before data lock to change in Dysphagia Severity Rating Scale; active stimulation reduced severity at day 83 (difference \u22124, p = 0.027).",
+      "Diet, supervision and FOIS scores improved; 67% of treated patients were discharged home.",
+      "No serious adverse events were attributed to the intervention."
     ],
-    "clinicalApplication": "For medical SLPs working in acute stroke units where PES (e.g., Phagenyx-type devices) is available, this trial adds early safety and efficacy signal for reducing dysphagia severity and may support advocating for or coordinating PES as an adjunct to standard swallowing therapy in appropriately selected patients with VFSS-confirmed penetration/aspiration. Given the small sample and early stopping, use this as supporting rather than definitive evidence, and discuss with the medical/ENT team whether PES access is realistic at your facility. PES is typically delivered via a transnasal catheter by a trained clinician (often SLP, ENT, or specially trained nursing staff) as a brief daily course alongside \u2014 not instead of \u2014 standard dysphagia rehabilitation (diet modification, compensatory strategies, exercise-based therapy).",
+    "clinicalApplication": "PES appeared safe in acute stroke dysphagia, but with only 2 sham patients and an early stop, this trial can't establish efficacy. Treat it as preliminary.",
     "sessionStats": {
-      "frequency": "Once daily for 3 consecutive days (standard PES protocol)",
-      "sessionLength": "Approximately 10 minutes per session",
-      "dose": "Stimulation intensity individualized to each patient's sensory/pain threshold",
-      "bestFit": "Acute ischemic or hemorrhagic stroke with VFSS-confirmed penetration-aspiration (PAS 4-8)"
+      "frequency": "Daily for 3 consecutive days",
+      "sessionLength": "10 minutes",
+      "bestFit": "Acute stroke with dysphagia (PAS 4\u20138)"
     },
     "bestFitCriteria": [
-      "Adults in the acute phase of stroke with confirmed oropharyngeal dysphagia on instrumental swallow exam.",
-      "Facilities with access to pharyngeal electrical stimulation equipment and trained staff to deliver it.",
-      "Used as an adjunct to, not a replacement for, standard swallowing rehabilitation.",
-      "Clinicians building the case for adopting neurostimulation technology in an acute stroke/inpatient rehab program."
+      "Adults with dysphagia in the acute phase after stroke.",
+      "Penetration or aspiration on videofluoroscopy.",
+      "Settings with access to pharyngeal electrical stimulation."
     ]
   },
   {
