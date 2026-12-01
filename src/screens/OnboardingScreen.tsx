@@ -91,7 +91,7 @@ const WelcomeSlide: React.FC<{ articleCount: number }> = ({ articleCount }) => (
     <View style={styles.featureList}>
       {[
         PEDS_ENABLED
-          ? ['📚', 'Browse peer-reviewed adult and pediatric research, including school-based practice, across ASHA areas']
+          ? ['📚', 'Browse peer-reviewed adult and pediatric research across ASHA areas']
           : ['📚', `Browse ${articleCountLabel(articleCount)} peer-reviewed articles across ASHA areas`],
         ...(PEDS_ENABLED ? [['🔀', 'Switch between Adult, Pediatric or Both anytime']] : []),
         ['⚡', 'Generate session plans grounded in the research you select'],

@@ -1,104 +1,5 @@
 [
   {
-    "id": "allen-2013-multiple-oppositions-intensity",
-    "title": "Intervention Efficacy and Intensity for Children With Speech Sound Disorder",
-    "shortTitle": "Multiple oppositions: 3x/week beats 1x/week",
-    "authors": "Allen, M. M.",
-    "authorShort": "Allen",
-    "journal": "Journal of Speech, Language, and Hearing Research",
-    "year": 2013,
-    "url": "https://doi.org/10.1044/1092-4388(2012/11-0076)",
-    "evidenceLevel": "1b",
-    "evidenceType": "RCT",
-    "areas": [
-      "Speech Sound Disorders"
-    ],
-    "ageRanges": [
-      "preschool"
-    ],
-    "tags": [
-      "phonological disorder",
-      "multiple oppositions",
-      "dose frequency",
-      "intensity",
-      "contrastive approach"
-    ],
-    "summary": "54 preschoolers with speech sound disorder were randomized to the multiple oppositions approach 3 times a week for 8 weeks, once a week for 24 weeks, or a storybook control. With the same total number of sessions, the more frequent schedule produced bigger gains.",
-    "researchFindings": [
-      "Multiple oppositions 3x/week for 8 weeks outperformed both 1x/week and the storybook control at 8 weeks (percentage of consonants correct)",
-      "After 24 sessions, the 3x/week group still outperformed the 1x/week group",
-      "Once-weekly multiple oppositions did not differ significantly from the storybook control",
-      "Both multiple-oppositions groups kept similar gains during a 6-week maintenance period"
-    ],
-    "clinicalApplication": "Multiple oppositions is a contrastive phonological approach for moderate\u2013severe phonological impairment: one error sound the child collapses several targets into is contrasted with those targets at the same time (e.g., a child who says /t/ for /k/, /s/ and /\u0283/ practices tea\u2013key\u2013see\u2013she). Children hear and produce the contrasting words in meaningful, communicative tasks where saying the wrong word changes the meaning. Key takeaway for scheduling: the same number of sessions delivered closer together (3x/week) worked better than spreading them out weekly \u2014 when caseloads allow, cluster sessions in shorter, more frequent blocks.",
-    "sessionStats": {
-      "frequency": "3 sessions per week",
-      "dose": "24 sessions over 8 weeks (most effective arm)",
-      "bestFit": "Preschoolers with moderate\u2013severe phonological impairment"
-    },
-    "bestFitCriteria": [
-      "Preschool age",
-      "Phonological (rule-based) speech sound disorder",
-      "Child collapses multiple target sounds into one substitute",
-      "Service schedule can allow 2\u20133 sessions per week"
-    ],
-    "population": "pediatric",
-    "isFoundation": false,
-    "isTreatmentFocused": true
-  },
-  {
-    "id": "murray-2015-rest-vs-ndp3-cas",
-    "title": "A Randomized Controlled Trial for Children With Childhood Apraxia of Speech Comparing Rapid Syllable Transition Treatment and the Nuffield Dyspraxia Programme\u2013Third Edition",
-    "shortTitle": "ReST vs NDP3 for childhood apraxia of speech",
-    "authors": "Murray, E., McCabe, P., & Ballard, K. J.",
-    "authorShort": "Murray et al.",
-    "journal": "Journal of Speech, Language, and Hearing Research",
-    "year": 2015,
-    "pmid": "25807891",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/25807891/",
-    "evidenceLevel": "1b",
-    "evidenceType": "RCT",
-    "areas": [
-      "Speech Sound Disorders"
-    ],
-    "ageRanges": [
-      "preschool",
-      "k-2",
-      "grades-3-5"
-    ],
-    "tags": [
-      "CAS",
-      "childhood apraxia of speech",
-      "ReST",
-      "NDP3",
-      "motor learning",
-      "intensive"
-    ],
-    "summary": "26 children aged 4\u201312 with mild to severe CAS received either ReST or the Nuffield Dyspraxia Programme in an intensive 3-week block. Both produced large treatment effects; ReST held its gains better at 4 months.",
-    "researchFindings": [
-      "Both ReST and NDP3 produced large treatment effects for children with CAS",
-      "ReST maintained gains from 1 week to 4 months post-treatment more effectively than NDP3",
-      "Treatment was 1-hour sessions, 4 days a week for 3 weeks (12 sessions)",
-      "Delivered by trained, supervised speech-language pathology students in a university clinic"
-    ],
-    "clinicalApplication": "Rapid Syllable Transition Treatment (ReST) uses multisyllabic nonwords that vary sounds and stress pattern (e.g., BAtigu vs baTIgu) so the child practices accurate sounds, smooth transitions between syllables, and correct lexical stress together. Sessions follow motor learning principles: a short pre-practice phase to establish correct productions, then high-volume practice with random ordering of items and reduced, delayed feedback. NDP3 instead builds from single sounds up through words and sentences with picture-based materials. For school-age children with CAS, an intensive block (4x/week for 3 weeks) of either approach is supported; choose ReST when long-term retention is the priority and the child can work with nonwords.",
-    "sessionStats": {
-      "frequency": "4 days per week for 3 weeks",
-      "sessionLength": "60 min",
-      "dose": "12 sessions",
-      "bestFit": "Children 4\u201312 with CAS"
-    },
-    "bestFitCriteria": [
-      "Diagnosis of childhood apraxia of speech",
-      "Age 4\u201312",
-      "Can attend to structured, high-repetition practice",
-      "Intensive block scheduling is possible"
-    ],
-    "population": "pediatric",
-    "isFoundation": false,
-    "isTreatmentFocused": true
-  },
-  {
     "id": "roberts-2019-parent-training-language-meta",
     "title": "Association of Parent Training With Child Language Development: A Systematic Review and Meta-analysis",
     "shortTitle": "Parent training and child language: meta-analysis",
@@ -107,7 +8,7 @@
     "journal": "JAMA Pediatrics",
     "year": 2019,
     "pmid": "31107508",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/31107508/",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6537769/",
     "evidenceLevel": "1a",
     "evidenceType": "Systematic review & meta-analysis",
     "areas": [
@@ -156,7 +57,7 @@
     "journal": "International Journal of Language & Communication Disorders",
     "year": 2019,
     "pmid": "30924581",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/30924581/",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6618097/",
     "evidenceLevel": "1b",
     "evidenceType": "RCT",
     "areas": [
@@ -210,7 +111,7 @@
     "journal": "BMJ",
     "year": 2005,
     "pmid": "16096286",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/16096286/",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1226241/",
     "evidenceLevel": "1b",
     "evidenceType": "RCT",
     "areas": [
@@ -255,7 +156,7 @@
     "journal": "PLoS ONE",
     "year": 2015,
     "pmid": "26218228",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/26218228/",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4517884/",
     "evidenceLevel": "1b",
     "evidenceType": "RCT",
     "areas": [
@@ -301,7 +202,7 @@
     "journal": "JAMA Otolaryngology\u2013Head & Neck Surgery",
     "year": 2018,
     "pmid": "29270612",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/29270612/",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5839292/",
     "evidenceLevel": "1b",
     "evidenceType": "RCT",
     "areas": [
@@ -341,159 +242,6 @@
     "isTreatmentFocused": true
   },
   {
-    "id": "oneill-2018-aided-aac-input-meta",
-    "title": "Effects of Interventions That Include Aided Augmentative and Alternative Communication Input on the Communication of Individuals With Complex Communication Needs: A Meta-Analysis",
-    "shortTitle": "Aided AAC input (modeling) meta-analysis",
-    "authors": "O'Neill, T., Light, J., & Pope, L.",
-    "authorShort": "O'Neill et al.",
-    "journal": "Journal of Speech, Language, and Hearing Research",
-    "year": 2018,
-    "pmid": "29931287",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/29931287/",
-    "evidenceLevel": "1a",
-    "evidenceType": "Meta-analysis",
-    "areas": [
-      "AAC",
-      "Language"
-    ],
-    "ageRanges": [
-      "preschool",
-      "k-2",
-      "grades-3-5",
-      "middle",
-      "high"
-    ],
-    "tags": [
-      "aided language modeling",
-      "aided language stimulation",
-      "augmented input",
-      "complex communication needs",
-      "expectant delay"
-    ],
-    "summary": "Across 26 single-case and 2 group studies (191 participants), AAC interventions that included partners modeling on the AAC system were highly effective for both comprehension and expression.",
-    "researchFindings": [
-      "Interventions including aided AAC input were highly effective across ages, disabilities and language levels",
-      "Gains were seen in both comprehension and expression, across pragmatics, semantics and morphosyntax",
-      "Aided input was typically combined with expectant delay, prompting (spoken or gestural), contingent responding and open-ended questions",
-      "Evidence base: 26 single-case designs (88 participants) and 2 group designs (103 participants)"
-    ],
-    "clinicalApplication": "Talk with the child's AAC, not just about it: as you speak, point to or select key words on the child's own system during real activities. Pair your models with an expectant pause (wait and look), respond meaningfully to whatever the child communicates, use open-ended questions, and add prompts only as needed. Teach families, teachers and paraprofessionals to model across the day so the child sees the AAC system used by others, not just tested.",
-    "sessionStats": {
-      "bestFit": "Children and youth with complex communication needs who use aided AAC"
-    },
-    "bestFitCriteria": [
-      "Uses or is starting an aided AAC system (board, book or device)",
-      "Complex communication needs",
-      "Partners available to model across settings"
-    ],
-    "population": "pediatric",
-    "isFoundation": false,
-    "isTreatmentFocused": true
-  },
-  {
-    "id": "biggs-2018-aided-aac-modeling-review",
-    "title": "Systematic Review of Interventions Involving Aided AAC Modeling for Children With Complex Communication Needs",
-    "shortTitle": "Aided AAC modeling: three approaches (review)",
-    "authors": "Biggs, E. E., Carter, E. W., et al.",
-    "authorShort": "Biggs et al.",
-    "journal": "American Journal on Intellectual and Developmental Disabilities",
-    "year": 2018,
-    "pmid": "30198767",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/30198767/",
-    "evidenceLevel": "1a",
-    "evidenceType": "Systematic review",
-    "areas": [
-      "AAC"
-    ],
-    "ageRanges": [
-      "birth-2",
-      "preschool",
-      "k-2",
-      "grades-3-5",
-      "middle",
-      "high"
-    ],
-    "tags": [
-      "aided AAC modeling",
-      "augmented input",
-      "prompting",
-      "complex communication needs",
-      "birth to 21"
-    ],
-    "summary": "Review of 48 studies (267 children and youth, birth to 21) showing that aided AAC modeling generally improved expressive communication, across three ways of using models.",
-    "researchFindings": [
-      "48 experimental studies with 267 participants from birth to age 21",
-      "Three approaches identified: augmented input, models used as prompts, and models within instructional demonstrations",
-      "Interventions were generally effective at improving expressive communication",
-      "Procedures varied widely between studies"
-    ],
-    "clinicalApplication": "Choose the type of modeling to fit the moment: augmented input (model naturally while you talk, with no expectation the child copies), models as prompts (model a specific message when the child needs help in the moment), or instructional demonstrations (show how to build a message before the child tries). Start with frequent augmented input during preferred activities, then add brief prompts and demonstrations for specific targets such as combining symbols.",
-    "sessionStats": {
-      "bestFit": "Children and youth (birth\u201321) with complex communication needs"
-    },
-    "bestFitCriteria": [
-      "Uses aided AAC",
-      "Birth to 21",
-      "Goal is expressive communication with AAC"
-    ],
-    "population": "pediatric",
-    "isFoundation": false,
-    "isTreatmentFocused": true
-  },
-  {
-    "id": "chang-2016-jasper-classroom-rct",
-    "title": "Preschool Deployment of Evidence-Based Social Communication Intervention: JASPER in the Classroom",
-    "shortTitle": "JASPER delivered by preschool teachers",
-    "authors": "Chang, Y.-C., Shire, S. Y., Shih, W., Gelfand, C., & Kasari, C.",
-    "authorShort": "Chang et al.",
-    "journal": "Journal of Autism and Developmental Disorders",
-    "year": 2016,
-    "pmid": "26936161",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/26936161/",
-    "evidenceLevel": "1b",
-    "evidenceType": "RCT (classroom-randomized)",
-    "areas": [
-      "Social Communication",
-      "Language"
-    ],
-    "ageRanges": [
-      "preschool"
-    ],
-    "settings": [
-      "Preschool",
-      "School"
-    ],
-    "tags": [
-      "autism",
-      "JASPER",
-      "joint attention",
-      "play",
-      "joint engagement",
-      "teacher-implemented"
-    ],
-    "summary": "66 autistic preschoolers in 12 classrooms were randomized to have their teachers trained in JASPER right away or after a 3-month wait. Children of trained teachers showed more joint engagement, joint attention gestures and language, and play.",
-    "researchFindings": [
-      "Children whose teachers were trained improved in initiating joint engagement, joint attention gestures and language, and play skills versus waitlist",
-      "Standardized cognitive measures also improved for the immediate-training group",
-      "Teachers reached and maintained high fidelity",
-      "Shows JASPER can be delivered by classroom staff in real preschool programs"
-    ],
-    "clinicalApplication": "JASPER is a play-based, naturalistic developmental behavioral approach: the adult follows the child's interests at the child's play level, imitates and expands play, models language just above the child's level, and creates shared moments around toys to build joint attention and engagement. In schools, the SLP can coach teachers and aides to embed short JASPER-style play routines into the classroom day. Keep the focus on shared engagement and communication in the child's own way \u2014 no forced eye contact or compliance targets.",
-    "sessionStats": {
-      "dose": "Teacher training followed by daily classroom implementation (3-month intervention phase)",
-      "bestFit": "Autistic preschoolers in classroom programs"
-    },
-    "bestFitCriteria": [
-      "Autistic children ages 3\u20135",
-      "Preschool or early-childhood classroom",
-      "Teachers or aides available for coaching",
-      "Goals in joint attention, engagement and play"
-    ],
-    "population": "pediatric",
-    "isFoundation": false,
-    "isTreatmentFocused": true
-  },
-  {
     "id": "ching-2017-hearing-loss-age-intervention",
     "title": "Age at Intervention for Permanent Hearing Loss and 5-Year Language Outcomes",
     "shortTitle": "Earlier hearing intervention, better language at 5",
@@ -502,7 +250,7 @@
     "journal": "Pediatrics",
     "year": 2017,
     "pmid": "28864712",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/28864712/",
+    "url": "https://dspace.nal.gov.au/xmlui/handle/123456789/718",
     "evidenceLevel": "2",
     "evidenceType": "Prospective population cohort",
     "areas": [

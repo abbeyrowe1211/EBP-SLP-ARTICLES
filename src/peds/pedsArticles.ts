@@ -6,7 +6,7 @@
 //      reach adult users)
 // Nothing here runs unless PEDS_ENABLED is true.
 
-import { useEffect, useState } from 'react';
+import { useSyncExternalStore } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { PEDS_ENABLED } from './flags';
 import type { PedsArticle } from './types';
@@ -54,8 +54,9 @@ export async function loadPedsArticles(): Promise<void> {
   } catch {}
 }
 
+const EMPTY: PedsArticle[] = [];
 export function getPedsArticles(): PedsArticle[] {
-  return PEDS_ENABLED ? cache : [];
+  return PEDS_ENABLED ? cache : EMPTY;
 }
 
 export function getPedsArticleById(id: string | undefined): PedsArticle | undefined {
@@ -63,15 +64,14 @@ export function getPedsArticleById(id: string | undefined): PedsArticle | undefi
   return cache.find((a) => a.id === id);
 }
 
+function subscribe(l: () => void): () => void {
+  listeners.add(l);
+  loadPedsArticles();
+  return () => { listeners.delete(l); };
+}
+
 export function usePedsArticles(): PedsArticle[] {
-  const [list, setList] = useState(getPedsArticles);
-  useEffect(() => {
-    const l = () => setList(getPedsArticles());
-    listeners.add(l);
-    loadPedsArticles();
-    return () => { listeners.delete(l); };
-  }, []);
-  return list;
+  return useSyncExternalStore(subscribe, getPedsArticles, getPedsArticles);
 }
 
 // Let shared screens (plan, data collection) resolve pediatric article ids.

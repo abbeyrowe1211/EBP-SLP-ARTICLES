@@ -31,6 +31,11 @@ export const PracticeModePicker: React.FC = () => {
           );
         })}
       </View>
+      <Text allowFontScaling={false} style={styles.note}>
+        {mode === 'adult' ? 'Home shows adult areas and research.'
+          : mode === 'pediatric' ? 'Home shows pediatric areas and research.'
+          : 'Home shows pediatric and adult areas — scroll for both.'}
+      </Text>
     </View>
   );
 };
@@ -45,4 +50,5 @@ const styles = StyleSheet.create({
   optLabelOn: { color: colors.primaryDeep },
   optSub: { ...text.caption, color: colors.textMuted },
   optSubOn: { color: colors.primaryDeep },
+  note: { ...text.caption, color: colors.textMuted, marginTop: 8 },
 });

@@ -2,7 +2,7 @@
 // Stored per device. Always reads as 'adult' when PEDS_ENABLED is false, so the
 // App Store build behaves exactly as it does today.
 
-import { useEffect, useState } from 'react';
+import { useSyncExternalStore } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { PEDS_ENABLED } from './flags';
 import type { PracticeMode } from './types';
@@ -35,15 +35,16 @@ export async function setPracticeMode(mode: PracticeMode): Promise<void> {
   try { await AsyncStorage.setItem(KEY, mode); } catch {}
 }
 
+function subscribe(l: () => void): () => void {
+  listeners.add(l);
+  hydrate();
+  return () => { listeners.delete(l); };
+}
+
+// useSyncExternalStore guarantees every screen re-renders on a change, even one
+// that happens between a screen's first render and its subscription.
 export function usePracticeMode(): PracticeMode {
-  const [mode, setMode] = useState(getPracticeMode);
-  useEffect(() => {
-    const l = () => setMode(getPracticeMode());
-    listeners.add(l);
-    hydrate();
-    return () => { listeners.delete(l); };
-  }, []);
-  return mode;
+  return useSyncExternalStore(subscribe, getPracticeMode, getPracticeMode);
 }
 
 export const showsAdult = (m: PracticeMode) => m === 'adult' || m === 'both';

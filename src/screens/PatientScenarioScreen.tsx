@@ -25,11 +25,29 @@ import { text } from '@/theme/typography';
 import { useArticles } from '@/context/ArticlesContext';
 import { EVIDENCE_LABELS, EVIDENCE_COLORS, type Article, type AshaArea } from '@/data/articles';
 import { setBrowseArea } from '@/store/browseStore';
+import { usePracticeMode, showsAdult, showsPeds } from '@/peds/practiceMode';
+import { usePedsArticles, getPedsArticleById } from '@/peds/pedsArticles';
+import { PEDS_AREAS } from '@/peds/options';
 
 // ─── Keyword → area mapping ───────────────────────────────────────────────────
 
 const AREA_KEYWORDS: Record<string, string[]> = {
+  // Pediatric-only areas (only pediatric articles carry these area names, so
+  // they never affect adult results)
+  'Speech Sound Disorders': [
+    'articulation', 'phonolog', 'speech sound', 'apraxia', 'childhood apraxia', 'lisp',
+    'intelligib', 'fronting', 'stopping', 'cluster reduction', 'final consonant',
+    'r sound', 'motor speech', 'unintelligible',
+  ],
+  Hearing: [
+    'hearing', 'deaf', 'cochlear', 'hearing aid', 'auditory', 'listening', 'implant',
+  ],
+  'Feeding & Swallowing': [
+    'feeding', 'picky', 'bottle', 'nipple', 'breastfeed', 'texture', 'g-tube', 'tube fed',
+    'swallow', 'dysphagia', 'drooling', 'chewing', 'aspiration',
+  ],
   Language: [
+    'late talker', 'toddler', 'language delay', 'dld', 'narrative', 'vocabulary', 'story',
     'aphasia', 'language', 'word finding', 'anomia', 'expressive', 'receptive',
     'comprehension', 'naming', 'semantic', 'reading', 'writing', 'word retrieval',
     'agrammatism', 'paraphasia', 'broca', 'wernicke', 'global aphasia',
@@ -148,6 +166,7 @@ const STOP_WORDS = new Set([
   'which', 'these', 'their', 'than', 'more', 'using', 'during', 'after',
   'well', 'based', 'study', 'show', 'shown', 'found', 'patient', 'patients',
   'adult', 'adults', 'clinical', 'treatment', 'therapy', 'evidence',
+  'child', 'children', 'kids', 'year', 'years', 'student',
 ]);
 
 function runSearch(query: string, articles: Article[]): ScoredArticle[] {
@@ -205,6 +224,9 @@ const AREA_ICONS: Record<string, string> = {
   'General Practice': '📋',
   'Cognitive-Communication': '🧠',
   'Social Communication': '🤝',
+  'Speech Sound Disorders': '🗣️',
+  Hearing: '👂',
+  'Feeding & Swallowing': '🥄',
   'Fluency': '🔄',
   'AAC': '📱',
 };
@@ -287,7 +309,16 @@ const ResultCard: React.FC<{
 
 export const PatientScenarioScreen: React.FC = () => {
   const router = useRouter();
-  const { articles } = useArticles();
+  const { articles: adultArticles } = useArticles();
+  const practiceMode = usePracticeMode(); // always 'adult' in the App Store build
+  const pedsArticles = usePedsArticles();
+  const articles = React.useMemo<Article[]>(
+    () => [
+      ...(showsAdult(practiceMode) ? adultArticles : []),
+      ...(showsPeds(practiceMode) ? (pedsArticles as unknown as Article[]) : []),
+    ],
+    [practiceMode, adultArticles, pedsArticles],
+  );
   const [query, setQuery] = useState('');
   const [results, setResults] = useState<ScoredArticle[]>([]);
   const [suggestedAreas, setSuggestedAreas] = useState<string[]>([]);
@@ -318,7 +349,7 @@ export const PatientScenarioScreen: React.FC = () => {
     setTimeout(scrollNow, 400); // fallback if the event never fires
   };
 
-  const EXAMPLES = [
+  const ADULT_EXAMPLES = [
     'severe expressive aphasia post-stroke',
     "patient with Parkinson's and quiet voice",
     'adult TBI with memory and attention deficits',
@@ -326,6 +357,21 @@ export const PatientScenarioScreen: React.FC = () => {
     'stuttering with social anxiety in adults',
     'ALS with declining intelligibility',
   ];
+  const PEDS_EXAMPLES = [
+    'toddler late talker, 2 years old',
+    'preschooler with autism, minimally verbal',
+    'child with childhood apraxia of speech',
+    '4-year-old with phonological disorder',
+    'preschooler who stutters',
+    'baby with feeding difficulties',
+    'middle schooler with language disorder',
+    'child with vocal nodules',
+    'student who uses an AAC device',
+  ];
+  const EXAMPLES =
+    practiceMode === 'pediatric' ? PEDS_EXAMPLES
+    : practiceMode === 'both' ? [...PEDS_EXAMPLES.slice(0, 4), ...ADULT_EXAMPLES.slice(0, 4)]
+    : ADULT_EXAMPLES;
 
   const handleSearch = useCallback((q: string) => {
     if (!q.trim()) return;
@@ -357,13 +403,17 @@ export const PatientScenarioScreen: React.FC = () => {
       }
 
       setResults(topResults);
-      setSuggestedAreas(mergedAreas.slice(0, 4));
+      const pedsOnly = ['Speech Sound Disorders', 'Hearing', 'Feeding & Swallowing'];
+      const adultOnly = ['Swallowing', 'Motor Speech'];
+      const visibleAreas = mergedAreas.filter((a) =>
+        (showsPeds(practiceMode) || !pedsOnly.includes(a)) && (showsAdult(practiceMode) || !adultOnly.includes(a)));
+      setSuggestedAreas(visibleAreas.slice(0, 4));
       setHasSearched(true);
       setIsSearching(false);
       setFeedbackText('');
       setFeedbackSent(false);
     }, 80);
-  }, [articles]);
+  }, [articles, practiceMode]);
 
   const handleSendFeedback = () => {
     const trimmed = feedbackText.trim();
@@ -384,10 +434,21 @@ export const PatientScenarioScreen: React.FC = () => {
   };
 
   const handleArticlePress = (article: Article) => {
+    if (getPedsArticleById(article.id)) {
+      router.push({ pathname: '/peds/article/[id]', params: { id: article.id } });
+      return;
+    }
     router.push({ pathname: '/article/[id]', params: { id: article.id } });
   };
 
   const handleAreaPress = (area: string) => {
+    const pedsOnlyArea = !['Language', 'Swallowing', 'Voice & Resonance', 'Motor Speech', 'Cognitive-Communication', 'AAC', 'Fluency', 'General Practice', 'Social Communication'].includes(area);
+    if (practiceMode === 'pediatric' || pedsOnlyArea) {
+      if (PEDS_AREAS.some((a) => a.area === area)) {
+        router.push({ pathname: '/peds/browse', params: { area } });
+        return;
+      }
+    }
     setBrowseArea(area as AshaArea);
     router.push('/(tabs)/browse');
   };

@@ -25,6 +25,7 @@ export const PEDS_AREAS: PedsAreaMeta[] = [
   { area: 'Feeding & Swallowing',    label: 'Feeding & Swallowing', chip: 'Feeding',       emoji: '🥄', bg: colors.pastelMint,     fg: colors.pastelMintDeep },
   { area: 'Cognitive-Communication', label: 'Cognitive-Comm',       chip: 'Cognitive',     emoji: '🧩', bg: colors.pastelIndigo,   fg: colors.pastelIndigoDeep },
   { area: 'Hearing',                 label: 'Hearing & Listening',  chip: 'Hearing',       emoji: '👂', bg: colors.pastelTeal,     fg: colors.pastelTealDeep },
+  { area: 'General Practice',        label: 'General Practice',     chip: 'General',       emoji: '📋', bg: colors.pastelIndigo,   fg: colors.pastelIndigoDeep },
 ];
 
 export function pedsAreaMeta(area: PedsArea): PedsAreaMeta {
@@ -39,6 +40,7 @@ export const AGE_RANGES: { id: AgeRangeId; label: string; short: string }[] = [
   { id: 'grades-3-5', label: '8–11 yrs · 3rd–5th grade',     short: '3–5th' },
   { id: 'middle',     label: '11–14 yrs · Middle school',    short: 'Middle' },
   { id: 'high',       label: '14–21 yrs · High school / transition', short: 'High' },
+  { id: 'adult',      label: '21+ yrs · Adults',             short: '21+' },
 ];
 
 export function ageLabel(id: AgeRangeId): string {
@@ -126,6 +128,7 @@ export const DEFAULT_CUES_BY_AREA: Record<PedsArea, string[]> = {
   'Feeding & Swallowing': ['Verbal model', 'Visual (pictures, print, video)'],
   'Cognitive-Communication': ['Visual (pictures, print, video)', 'Metalinguistic / self-monitoring', 'Semantic cue'],
   Hearing: ['Wait time / expectant pause', 'Visual (pictures, print, video)', 'Verbal model'],
+  'General Practice': ['Wait time / expectant pause', 'Visual (pictures, print, video)', 'Verbal model'],
 };
 
 export const PEDS_MATERIALS = [
@@ -145,8 +148,8 @@ export const PEDS_MATERIALS = [
 ];
 
 // ─── Goals (filtered by the age range picked in the builder) ─────────────────
-const ALL_AGES: AgeRangeId[] = ['birth-2', 'preschool', 'k-2', 'grades-3-5', 'middle', 'high'];
-const from = (start: AgeRangeId, end: AgeRangeId = 'high'): AgeRangeId[] =>
+const ALL_AGES: AgeRangeId[] = ['birth-2', 'preschool', 'k-2', 'grades-3-5', 'middle', 'high', 'adult'];
+const from = (start: AgeRangeId, end: AgeRangeId = 'adult'): AgeRangeId[] =>
   ALL_AGES.slice(ALL_AGES.indexOf(start), ALL_AGES.indexOf(end) + 1);
 
 export const PEDS_GOALS_BY_AREA: Record<PedsArea, PedsGoal[]> = {
@@ -199,7 +202,7 @@ export const PEDS_GOALS_BY_AREA: Record<PedsArea, PedsGoal[]> = {
     { text: 'Understand others\' perspectives in stories and real situations, and share own', ages: from('k-2') },
     { text: 'Communication partner / peer training (mutual understanding)', ages: from('preschool') },
     { text: 'Participate in group work and classroom discussion', ages: from('grades-3-5') },
-    { text: 'Transition skills: job interviews, workplace and community communication', ages: ['high'] },
+    { text: 'Transition skills: job interviews, workplace and community communication', ages: ['high', 'adult'] },
   ],
   AAC: [
     { text: 'Request preferred items and activities with AAC', ages: from('birth-2', 'k-2') },
@@ -226,6 +229,14 @@ export const PEDS_GOALS_BY_AREA: Record<PedsArea, PedsGoal[]> = {
     { text: 'Executive function: plan and organize multi-step tasks and assignments', ages: from('grades-3-5') },
     { text: 'Self-monitoring and self-regulation strategies', ages: from('grades-3-5') },
     { text: 'Return-to-learn communication supports after concussion / TBI', ages: from('k-2') },
+  ],
+  'General Practice': [
+    { text: 'Coach caregivers to carry strategies into daily routines' },
+    { text: 'Collaborate with teachers on classroom communication supports', ages: from('preschool', 'high') },
+    { text: 'Write measurable, functional IFSP / IEP goals', ages: from('birth-2', 'high') },
+    { text: 'Dynamic assessment to tell a language difference from a disorder (multilingual learners)' },
+    { text: 'Progress monitoring and data collection across settings' },
+    { text: 'Plan transition supports (preschool → school, school → adult services)', ages: ['preschool', 'high', 'adult'] },
   ],
   Hearing: [
     { text: 'Spoken language development through listening (auditory-verbal)', ages: from('birth-2', 'preschool') },

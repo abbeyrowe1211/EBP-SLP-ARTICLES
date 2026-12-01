@@ -14,7 +14,8 @@ export type PedsArea =
   | 'Feeding & Swallowing'
   | 'Cognitive-Communication'
   | 'Social Communication'
-  | 'AAC';
+  | 'AAC'
+  | 'General Practice';
 
 export type AgeRangeId =
   | 'birth-2'
@@ -22,7 +23,8 @@ export type AgeRangeId =
   | 'k-2'
   | 'grades-3-5'
   | 'middle'
-  | 'high';
+  | 'high'
+  | 'adult';
 
 export type PracticeMode = 'adult' | 'pediatric' | 'both';
 
