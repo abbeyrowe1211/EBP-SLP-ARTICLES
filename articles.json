@@ -4807,27 +4807,25 @@
       "evidence-based practice",
       "ANCDS"
     ],
-    "summary": "ANCDS-commissioned systematic review of acquired AOS intervention research from 2004\u20132012. Systematic search of 11 databases identified 215 articles; 26 met inclusion criteria. Reviews articulatory-kinematic, rate/rhythm control, and multimodal approaches, with evidence ratings.",
+    "summary": "ANCDS systematic review of 26 treatment studies of acquired apraxia of speech (2004\u20132012). All used within-participant designs (median sample size 1); most tested articulatory-kinematic approaches. The authors conclude the weight of evidence supports a strong effect for both articulatory-kinematic and rate/rhythm approaches.",
     "isFoundation": true,
-    "isTreatmentFocused": true,
+    "isTreatmentFocused": false,
     "researchFindings": [
-      "Articulatory-kinematic approaches (Sound Production Treatment, Repeated Practice) had the strongest evidence base: 24 of 26 studies applied these methods",
-      "Rate and rhythm control approaches (pacing, metronome, biofeedback) received support across multiple studies with consistent positive outcomes",
-      "Evidence quality was predominantly Level V (single-subject experimental design); no Class I RCTs of AOS were identified in this period",
-      "Treatment gains were primarily demonstrated for trained items with limited generalization data available"
+      "26 of 215 articles met inclusion criteria (searched 11 databases), updating the 2006 ANCDS review.",
+      "All studies used within-participant experimental designs, with sample sizes of 1 to 44 (median 1).",
+      "Confidence in the AOS diagnosis was rated high to reasonable in 18 of 26 studies.",
+      "24 of 26 studies examined articulatory-kinematic approaches; 2 examined rhythm/rate control methods.",
+      "6 studies met Class III criteria; 15 others met all Class III criteria except independent or objective outcome measurement.",
+      "The authors conclude the evidence supports a strong effect for articulatory-kinematic and rate/rhythm approaches, with rigor and reporting improving."
     ],
-    "clinicalApplication": "Use articulatory-kinematic approaches as the primary evidence-based AOS intervention: Sound Production Treatment (SPT) and Motor Learning Guided (MLG) treatment are well-supported. Apply principles of motor learning: variable practice, distributed schedules, fading feedback to promote generalization. Supplement with rate/rhythm control when intelligibility is severely compromised. Document target behaviors precisely and track generalization probes in clinical practice.",
+    "clinicalApplication": "For acquired apraxia of speech, articulatory-kinematic approaches (and rate/rhythm approaches) have the most support. The evidence comes almost entirely from single-case experimental designs, so track each client's response with objective probes, including untreated items to check generalization.",
     "sessionStats": {
-      "population": "Adults with acquired AOS (typically post-stroke or TBI)",
-      "frequency": "3\u20135 sessions/week for intensive AOS treatment",
-      "duration": "8\u201312 weeks for a treatment block",
-      "environment": "Outpatient, inpatient rehabilitation",
-      "goals": "Articulatory accuracy on trained sounds/words, intelligibility, speech rate"
+      "bestFit": "Adults with acquired apraxia of speech"
     },
     "bestFitCriteria": [
-      "Adults with confirmed or suspected acquired AOS",
-      "Clients demonstrating effortful, groping speech with inconsistent errors on repeated attempts",
-      "AOS with or without co-occurring aphasia"
+      "Adults with acquired apraxia of speech after stroke or other brain injury.",
+      "Choosing an articulatory-kinematic or rate/rhythm approach.",
+      "Clinicians using single-case data to monitor treatment."
     ]
   },
   {
@@ -4934,7 +4932,7 @@
     "year": 2015,
     "pmid": "26106114",
     "evidenceLevel": "2",
-    "evidenceType": "Controlled Trial",
+    "evidenceType": "Nonrandomized, parallel-group, dosage-controlled study",
     "areas": [
       "Language"
     ],
@@ -4948,40 +4946,39 @@
       "language impairment",
       "chronic aphasia"
     ],
-    "summary": "Dosage-controlled parallel-group study (n=34) comparing intensive (16 hrs/week x 3 weeks) vs. distributed (6 hrs/week x 8 weeks) aphasia therapy, both providing 48 total hours of multimodal treatment (impairment-based, functional, computer, group). Distributed scheduling produced superior language impairment outcomes.",
+    "summary": "Dosage-controlled study of the Aphasia LIFT program (48 hours of impairment, functional, computer and group therapy) in 34 adults with chronic post-stroke aphasia, delivered intensively (16 hours/week for 3 weeks) or distributed (6 hours/week for 8 weeks). The distributed schedule produced greater naming gains (Boston Naming Test) post-therapy and at 1 month; functional communication, confidence and quality-of-life gains were similar.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Distributed therapy (6 hrs/week x 8 weeks) produced significantly greater gains on language impairment measures than intensive therapy (16 hrs/week x 3 weeks) despite equal total dose",
-      "No significant between-group differences on functional communication or participation measures",
-      "Intensive scheduling may produce fatigue or reduced learning efficiency over concentrated short periods",
-      "Findings suggest that spaced practice and distributed scheduling may optimize language learning for aphasia"
+      "34 adults with chronic post-stroke aphasia received the same total dose (48 hours) of Aphasia Language Impairment and Functioning Therapy (LIFT): impairment, functional, computer and group-based therapy.",
+      "Intensive group (n=16): 16 hours per week for 3 weeks. Distributed group (n=18): 6 hours per week for 8 weeks. Groups were not randomized.",
+      "The distributed schedule produced significantly greater Boston Naming Test improvements immediately after therapy (P = 0.04) and at 1-month follow-up (P = 0.002).",
+      "Gains in communicative effectiveness, communication confidence and communication-related quality of life were comparable for both schedules.",
+      "The authors conclude the program improved functional communication and quality of life regardless of intensity, with better impairment-level results when distributed."
     ],
-    "clinicalApplication": "When total therapy dose is equivalent, distributed scheduling (lower intensity over longer duration) may yield superior language impairment outcomes for chronic aphasia. Consider spaced practice schedules (e.g., 3x/week over 8 weeks) over highly compressed intensive blocks where possible. Distributed scheduling aligns with motor learning principles of spaced practice and may reduce fatigue. Clinical scheduling decisions should also consider client-level factors, access, and goals.",
+    "clinicalApplication": "When total therapy hours are the same, spreading treatment over more weeks (here 6 hours a week for 8 weeks) gave better naming outcomes than compressing it into 3 weeks, while functional and quality-of-life gains were similar. Intensity isn't the only thing that matters: if a client can't manage very intensive scheduling, a distributed schedule with the same total hours is a reasonable choice. Groups weren't randomized.",
     "sessionStats": {
-      "population": "Adults with chronic post-stroke aphasia (>3 months)",
-      "frequency": "Distributed: ~2 hrs/day, 3 days/week; Intensive: ~3 hrs/day, 5 days/week",
-      "duration": "Total 48 hours; distributed = 8 weeks vs. intensive = 3 weeks",
-      "environment": "Outpatient clinic",
-      "goals": "Language impairment, functional communication, participation"
+      "frequency": "6 hours/week (distributed) or 16 hours/week (intensive)",
+      "dose": "48 hours total (8 weeks distributed or 3 weeks intensive)",
+      "bestFit": "Chronic post-stroke aphasia"
     },
     "bestFitCriteria": [
-      "Adults with chronic aphasia who can attend multiple treatment sessions per week over an extended period",
-      "Clinicians planning treatment scheduling decisions where total dose is comparable",
-      "Aphasia rehabilitation programs comparing short intensive blocks vs. extended outpatient programs"
+      "Adults with chronic aphasia after stroke.",
+      "Planning the schedule of a comprehensive aphasia program.",
+      "Clients who can't tolerate very high weekly intensity."
     ]
   },
   {
     "id": "togher-2020-social-comm-tbi",
-    "title": "A Clinical Trial Investigating Telehealth and In-Person Social Communication Skills Training for People With Traumatic Brain Injury: Participant-Reported Communication Outcomes",
+    "title": "Improved Conversation Outcomes After Social Communication Skills Training for People With Traumatic Brain Injury and Their Communication Partners: A Clinical Trial Investigating In-Person and Telehealth Delivery",
     "shortTitle": "Social Communication Skills Training for TBI: In-Person vs. Telehealth Trial (Rietdijk 2020)",
-    "authors": "Rietdijk, R., Power, E., Attard, M. C., Heard, R. N., & Togher, L.",
+    "authors": "Rietdijk, R., Power, E., Attard, M., Heard, R., & Togher, L.",
     "authorShort": "Rietdijk et al.",
-    "journal": "Journal of Head Trauma Rehabilitation",
+    "journal": "Journal of Speech, Language, and Hearing Research",
     "year": 2020,
-    "pmid": "31996605",
-    "evidenceLevel": "1b",
-    "evidenceType": "Randomized Clinical Trial",
+    "pmid": "32078409",
+    "evidenceLevel": "2",
+    "evidenceType": "Clinical trial with historical control group",
     "areas": [
       "Cognitive-Communication"
     ],
@@ -4995,29 +4992,27 @@
       "partner training",
       "cognitive-communication"
     ],
-    "summary": "RCT examining social communication skills training (TBIconneCT program) delivered in-person and via telehealth for individuals with TBI and their communication partners. Demonstrated equivalent outcomes across delivery modes with significant gains in conversation quality and participation.",
+    "summary": "Clinical trial of TBIconneCT social communication skills training for adults with moderate-to-severe TBI and their usual communication partners, delivered in person (n=17) or by telehealth (n=19), vs. a historical control group (n=15). Trained participants improved their participation in casual conversation and partners improved their support, and telehealth produced outcomes similar to in-person delivery.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Both in-person and telehealth delivery of TBIconneCT produced significant improvements in conversation quality as rated by blinded observers",
-      "Communication partner involvement in training led to generalized improvements in real-world conversational interaction",
-      "Telehealth delivery achieved equivalent clinical outcomes to in-person delivery, expanding access to treatment",
-      "Gains in conversation quality were maintained at 3-month follow-up"
+      "Adults at least 6 months after moderate-to-severe TBI with social communication deficits, and their usual communication partners: in-person group (17), telehealth group (19) and historical control group (15).",
+      "Conversations were rated by a blinded assessor using the Adapted Measure of Participation in Conversation and the Adapted Measure of Support in Conversation.",
+      "Trained participants with TBI significantly improved participation in casual conversation compared with controls.",
+      "Trained communication partners significantly improved support in casual conversation compared with controls.",
+      "Treatment effects were not maintained at follow-up for two of eight measures.",
+      "In-person and telehealth outcomes differed by negligible to small effect sizes on six of eight measures."
     ],
-    "clinicalApplication": "Use structured social communication skills training programs (e.g., TBIconneCT) for adults with TBI with social communication deficits. Include communication partners (family, caregivers) in TBI social communication treatment to promote generalization. Offer telehealth as a clinically valid delivery option for TBI social communication training, particularly for rural or mobility-limited clients. Target specific conversation behaviors: topic management, turn-taking, relevance, asking questions.",
+    "clinicalApplication": "Social communication training that includes the person with TBI and their usual communication partner improved casual conversations, and telehealth delivery worked about as well as in-person. Telehealth is a reasonable way to provide partner training when travel is hard. Plan for maintenance, since some gains weren't sustained.",
     "sessionStats": {
-      "population": "Adults with moderate-to-severe TBI and social communication deficits",
-      "frequency": "Weekly group sessions (in-person or telehealth)",
-      "duration": "Typically 8\u201312 weeks for social communication training program",
-      "environment": "Outpatient, telehealth (equivalent outcomes)",
-      "goals": "Conversation quality, turn-taking, topic management, partner-rated communication"
+      "bestFit": "Moderate-to-severe TBI (\u22656 months) with a usual communication partner"
     },
     "bestFitCriteria": [
-      "Adults with TBI presenting with pragmatic/social communication deficits",
-      "Clients with communication partners willing to participate in treatment",
-      "TBI clients for whom telehealth access may improve treatment engagement and attendance"
+      "Adults at least 6 months after moderate-to-severe TBI with social communication difficulties.",
+      "A family member or other usual communication partner who can take part.",
+      "Clients who would benefit from telehealth delivery."
     ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/31996605/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32078409/"
   },
   {
     "id": "halpern-2020-lsvt-pd-intelligibility",
@@ -5077,8 +5072,8 @@
     "journal": "Expert Review of Medical Devices",
     "year": 2017,
     "pmid": "28446056",
-    "evidenceLevel": "1a",
-    "evidenceType": "Systematic Review",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review (narrative)",
     "areas": [
       "AAC",
       "Language"
@@ -5094,27 +5089,24 @@
       "communication app",
       "post-stroke"
     ],
-    "summary": "Systematic review synthesizing evidence for high-technology AAC interventions (tablets, speech-generating devices, communication apps) for adults with post-stroke aphasia. Reviews treatment outcomes for functional communication, language recovery, and quality of life, with recommendations for clinical implementation.",
+    "summary": "Systematic review of intervention studies using high-technology AAC devices to support communication in adults with post-stroke aphasia, focusing on compensatory approaches for functional communication. Results across heterogeneous studies were positive, but the authors note obstacles to mainstream use and the need for better study design and reporting.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "High-technology AAC improved functional communication outcomes in adults with post-stroke aphasia across multiple single-case and small group studies",
-      "Tablet-based AAC applications (e.g., Lingraphica, Snap Core First) demonstrated feasibility and acceptability in aphasia populations",
-      "Speech generating devices (SGDs) supported multimodal communication and reduced communication breakdown",
-      "Evidence supports high-tech AAC as a compensatory communication approach alongside, not instead of, impairment-based language therapy"
+      "Synthesizes communication intervention studies that used high-technology devices to enhance communication skills in adults with post-stroke aphasia.",
+      "Focuses on compensatory approaches emphasizing functional communication.",
+      "Studies were heterogeneous but taken together showed positive results.",
+      "Key issues and obstacles remain before high-tech AAC is used in mainstream clinical practice.",
+      "The authors give recommendations for reporting studies of high-tech devices."
     ],
-    "clinicalApplication": "Assess for high-technology AAC for adults with aphasia who have persistent communication impairment affecting functional participation. Trial tablet-based AAC apps (e.g., aphasia-specific apps with symbol, photo, and text supports) as part of comprehensive aphasia management. Train both the person with aphasia and communication partners in high-tech AAC device use for maximum benefit. Consider high-tech AAC alongside, not as a replacement for, language therapy; devices support participation while therapy targets impairment.",
+    "clinicalApplication": "High-tech AAC can be a useful compensatory strategy to support functional communication in post-stroke aphasia. Because the studies are varied and practical obstacles exist, trial devices with each person, train them and their partners, and evaluate whether the device is actually used for communication in daily life.",
     "sessionStats": {
-      "population": "Adults with post-stroke aphasia (moderate-to-severe)",
-      "frequency": "Variable; AAC trials and training integrated into SLP sessions",
-      "duration": "Feature matching and trial period: 2\u20134 weeks; ongoing training and follow-up",
-      "environment": "Outpatient, home, community-based",
-      "goals": "Functional communication, message transmission, communication confidence, participation"
+      "bestFit": "Adults with post-stroke aphasia considering high-tech AAC"
     },
     "bestFitCriteria": [
-      "Adults with moderate-to-severe post-stroke aphasia significantly limiting verbal communication",
-      "Individuals with aphasia interested in or motivated to use high-technology AAC devices",
-      "Clients for whom functional communication is a priority goal alongside or instead of language recovery"
+      "Adults with persistent post-stroke aphasia.",
+      "Goals focused on functional communication through compensatory tools.",
+      "Clients with access to tablets or speech-generating devices."
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/28446056/"
   },
@@ -5143,27 +5135,25 @@
       "occupational voice",
       "functional voice disorder"
     ],
-    "summary": "Landmark RCT (n=64 teachers) comparing three voice treatments: voice amplification (VA), resonance therapy (RT), and respiratory muscle training (RMT) for teachers with voice disorders. Resonance therapy and voice amplification produced the greatest improvements in patient-reported voice outcomes.",
+    "summary": "RCT of 64 teachers with voice disorders assigned to voice amplification (portable amplifier), resonance therapy or respiratory muscle training for 6 weeks. Only amplification and resonance therapy significantly reduced Voice Handicap Index scores and self-rated severity; the amplification group reported the most overall improvement.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Resonance therapy significantly improved patient-rated voice quality, handicap, and symptom severity compared to no treatment control",
-      "Voice amplification significantly reduced vocal demands and improved perceived vocal effort for teachers during teaching",
-      "Respiratory muscle training (RMT/threshold IMT) did not demonstrate significant advantage over control for voice outcomes in this group",
-      "Resonance therapy effects were durable at 8-week follow-up, while voice amplification benefits were device-dependent"
+      "64 teachers with voice disorders were randomized to voice amplification with the ChatterVox portable amplifier (n=25), resonance therapy (n=19) or respiratory muscle training (n=20) for 6 weeks.",
+      "Outcomes: Voice Handicap Index and a voice severity self-rating before and after treatment.",
+      "Only the amplification and resonance therapy groups significantly reduced VHI scores and voice severity ratings (intention-to-treat and as-treated analyses).",
+      "The amplification group reported significantly more overall voice improvement, greater vocal clarity and greater ease of speaking and singing than the other groups.",
+      "Compliance and dropout rates differed between groups."
     ],
-    "clinicalApplication": "Offer resonance therapy (forward-focused phonation) as a primary evidence-based voice treatment for teachers and other occupational voice users with functional dysphonia. Voice amplification devices can serve as compensatory strategies to reduce phonatory demand for teachers during high-vocal-load periods. Consider respiratory muscle training as adjunct rather than primary treatment for functional voice disorders in vocal professionals. Include vocal hygiene education alongside primary voice treatment for occupational voice users.",
+    "clinicalApplication": "For teachers with voice disorders, a portable voice amplifier or resonance therapy reduced self-perceived voice handicap over 6 weeks, while respiratory muscle training didn't. Amplification is a simple option teachers rated highly. Monitor adherence, since compliance varied by treatment.",
     "sessionStats": {
-      "population": "Adults (teachers) with occupational voice disorders (functional dysphonia)",
-      "frequency": "1\u20132 sessions/week typical for voice therapy",
-      "duration": "8 weeks treatment period",
-      "environment": "Outpatient voice clinic",
-      "goals": "Patient-rated voice quality, vocal handicap, symptom severity, phonatory ease"
+      "dose": "6 weeks",
+      "bestFit": "Teachers with occupational voice disorders"
     },
     "bestFitCriteria": [
-      "Adults with functional voice disorders, particularly occupational voice users (teachers, singers, clergy, call center workers)",
-      "Clients with muscle tension dysphonia or functional dysphonia without structural pathology",
-      "Voice patients seeking evidence-based treatment options including resonance approaches"
+      "Teachers or other heavy occupational voice users with voice disorders.",
+      "Choosing between amplification and resonance therapy.",
+      "Clients who need a quick, practical option during the school year."
     ]
   },
   {
@@ -5175,8 +5165,8 @@
     "journal": "Augmentative and Alternative Communication",
     "year": 2008,
     "pmid": "19023749",
-    "evidenceLevel": "2",
-    "evidenceType": "Case Series",
+    "evidenceLevel": "3",
+    "evidenceType": "Case series (n=3)",
     "areas": [
       "AAC",
       "Language"
@@ -5192,27 +5182,24 @@
       "non-fluent aphasia",
       "stroke"
     ],
-    "summary": "Case series examining three adults with chronic non-fluent aphasia who used a dynamic display AAC device (Dialect with Speaking Dynamically Pro) tailored to each participant's skill level. Pre- and post-treatment measures revealed meaningful improvements in functional communication quality and effectiveness across all three participants.",
+    "summary": "Study of 3 people with chronic nonfluent aphasia using a dynamic-display AAC device (Dialect with Speaking Dynamically Pro), tailored to each person with a protocol adapted from Koul et al. (2005), with spouses as primary caregivers. All three improved in the quality and effectiveness of communication; two also improved in linguistic and cognitive functioning.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "All three adults with chronic non-fluent aphasia demonstrated improvement in quality and effectiveness of communication following AAC device intervention",
-      "Two participants showed concurrent improvements in linguistic and cognitive functioning after device use",
-      "Dynamic display AAC devices can be successfully customized to the skill level of individuals with severe aphasia using evidence-based protocols",
-      "Caregiver (spouse) involvement in AAC training was a key component of successful implementation"
+      "3 individuals with chronic non-fluent aphasia used a dynamic-display AAC device (Dialect with Speaking Dynamically Pro).",
+      "The device was tailored to each participant's skill level using a treatment protocol adapted from Koul, Corwin and Hayes (2005).",
+      "Each participant's primary caregiver was their spouse.",
+      "Pre- and post-treatment measures showed improved quality and effectiveness of communication for all participants.",
+      "Two participants showed improved linguistic and cognitive functioning."
     ],
-    "clinicalApplication": "Trial dynamic display AAC devices for adults with moderate-to-severe chronic aphasia who have limited verbal output. Customize AAC device vocabulary and display complexity to match the individual's linguistic and cognitive skill level. Involve caregivers and communication partners in AAC training from the outset to support carryover to natural settings. Use AAC as a functional communication strategy alongside\u2014not replacing\u2014aphasia treatment targeting language impairment.",
+    "clinicalApplication": "A dynamic-display AAC device tailored to the person's skills, with spouse involvement, improved communication effectiveness for adults with chronic nonfluent aphasia in this small case series. Consider an individualized device trial for people with persistent severe expressive limitations. Results are from three participants.",
     "sessionStats": {
-      "population": "Adults with chronic non-fluent severe aphasia (post-stroke)",
-      "frequency": "Sessions integrated around device training protocol",
-      "duration": "Treatment length variable; pre- and post-treatment assessment conducted",
-      "environment": "Outpatient / home-based",
-      "goals": "Functional communication, message transmission effectiveness, quality of communication exchanges"
+      "bestFit": "Chronic nonfluent aphasia with severe expressive limitations"
     },
     "bestFitCriteria": [
-      "Adults with chronic non-fluent or severe aphasia with very limited verbal communication",
-      "Individuals who have plateaued in language therapy but have functional communication goals",
-      "Clients motivated to use technology to support participation in daily communication"
+      "Adults with chronic nonfluent aphasia.",
+      "A spouse or caregiver who can support device use.",
+      "Goals focused on functional communication."
     ]
   },
   {
@@ -5224,8 +5211,8 @@
     "journal": "Functional Neurology",
     "year": 2019,
     "pmid": "31172938",
-    "evidenceLevel": "2",
-    "evidenceType": "Prospective Clinical Study",
+    "evidenceLevel": "3",
+    "evidenceType": "Single-group pre\u2013post study (n=10)",
     "areas": [
       "AAC"
     ],
@@ -5241,27 +5228,26 @@
       "early intervention",
       "caregiver burden"
     ],
-    "summary": "Prospective study evaluating low-tech AAC aids in 10 adults with ALS in the early stage of the disease when speech difficulties first emerge. A six-month training program (AAC-intervention + AAC-familiarization phases) demonstrated significant improvements in acceptance of AAC, mood, quality of life, and reduced caregiver burden.",
+    "summary": "Study of 10 people in the early stage of ALS, when speech difficulties first appear, who completed about 6 months of low-tech AAC training (3 months of intervention, then 3 months of familiarization). All showed gradual, significant improvement, especially in acceptance of AAC aids, mood and quality of life, and caregiver burden decreased.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "All 10 participants with early-stage ALS showed gradual and significant improvements in mood and quality of life following AAC training",
-      "Acceptance of AAC aids improved progressively over the six-month program, highlighting the importance of early and staged introduction",
-      "Caregiver burden was significantly reduced following the AAC intervention, benefiting both the patient and care system",
-      "AAC introduced proactively in early stages (when some natural speech remains) leads to better long-term uptake than introducing at end-stage"
+      "10 patients with early-stage ALS and emerging speech difficulties (dysarthria) took part.",
+      "AAC training lasted about 6 months: 3 months of AAC intervention followed by 3 months of AAC familiarization, with assessments at the start, after intervention and after familiarization.",
+      "A three-phase AAC intervention model addressed intelligibility, participation patterns, communication needs and adaptation to AAC tools.",
+      "All patients showed gradual, significant improvement, especially in acceptance of AAC aids, mood and quality of life.",
+      "Caregiver burden was reduced.",
+      "The authors suggest early low-tech AAC training can bridge to later high-tech aids such as eye-tracking devices."
     ],
-    "clinicalApplication": "Introduce AAC proactively in early ALS when speech is still functional\u2014do not wait for speech to deteriorate significantly. Stage AAC training in phases: initial AAC familiarization, then systematic AAC integration into daily communication. Involve caregivers in all phases of AAC training to reduce caregiver burden and support device use at home. Use low-tech AAC (alphabet boards, communication books) as entry-level tools before progressing to high-tech speech generating devices.",
+    "clinicalApplication": "Introduce low-tech AAC early in ALS, when speech difficulties first appear, rather than waiting for speech to fail. In this small study, early training improved acceptance of AAC, mood and quality of life and reduced caregiver burden, and may ease the later move to high-tech aids. There was no control group.",
     "sessionStats": {
-      "population": "Adults with early-stage ALS presenting with dysarthria",
-      "frequency": "Structured sessions over 6-month period (two 3-month phases)",
-      "duration": "6 months total: 3-month AAC-intervention + 3-month AAC-familiarization",
-      "environment": "Rehabilitation center / outpatient",
-      "goals": "Quality of life, mood, caregiver burden, AAC acceptance and use"
+      "dose": "~6 months (3 months intervention + 3 months familiarization)",
+      "bestFit": "Early-stage ALS with emerging dysarthria"
     },
     "bestFitCriteria": [
-      "Adults with ALS in early stages when dysarthria first presents and natural speech is still partially functional",
-      "ALS patients or caregivers motivated to proactively prepare for communication changes",
-      "Clients for whom quality of life and caregiver burden are key outcome priorities"
+      "People with early-stage ALS starting to have speech difficulties.",
+      "Families and caregivers involved in communication support.",
+      "Planning a staged path from low-tech to high-tech AAC."
     ]
   },
   {
@@ -5273,8 +5259,8 @@
     "journal": "Journal of Speech, Language, and Hearing Research",
     "year": 2005,
     "pmid": "16197269",
-    "evidenceLevel": "2",
-    "evidenceType": "Pre-Post Cohort Study",
+    "evidenceLevel": "3",
+    "evidenceType": "Single-group pre\u2013post study with 6-month follow-up (n=19)",
     "areas": [
       "Fluency"
     ],
@@ -5289,28 +5275,25 @@
       "multidimensional outcomes",
       "adults who stutter"
     ],
-    "summary": "Multidimensional treatment outcomes study examining 19 adults who stutter enrolled in a 3-week intensive stuttering modification program (Successful Stuttering Management Program, SSMP). Assessed across 14 fluency and affective measures at baseline, post-treatment, and 6-month follow-up. SSMP produced anxiolytic effects but limited durable reductions in core stuttering frequency.",
+    "summary": "19 adults who stutter completed a 3-week intensive stuttering modification program (Successful Stuttering Management Program). Only 4 of 14 measures improved significantly after treatment and 4 at 6 months; the program reduced some anxiety and negative perceptions but didn't produce lasting reductions in stuttering frequency or severity.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Statistically significant improvements were observed on 4 of 14 measures immediately post-treatment and at 6-month follow-up",
-      "SSMP produced meaningful reductions in stuttering-related anxiety and avoidance behaviors",
-      "Core stuttering behaviors (stuttering frequency and severity) showed limited durable improvement at 6-month follow-up",
-      "Affective and attitudinal changes (anxiety, attitude toward stuttering) were more durable than behavioral fluency measures",
-      "Multidimensional outcomes assessment is essential\u2014stuttering treatment gains in one domain may not reflect gains in others"
+      "19 adults who stutter completed the 3-week Successful Stuttering Management Program (SSMP).",
+      "14 fluency and affective measures were taken before, immediately after and 6 months after treatment (including stuttering frequency, SSI-3, Perceptions of Stuttering Inventory and anxiety and depression measures).",
+      "Immediately after treatment, 4 measures improved significantly: SSI-3 and the Struggle, Avoidance and Expectancy subscales of the PSI.",
+      "At 6 months, sustained improvements were only on PSI Avoidance and Expectancy and the Psychic and Somatic Anxiety subscales of the MCAI-IV.",
+      "The authors conclude the SSMP had some anxiety-reducing effects but was ineffective at producing durable reductions in stuttering frequency and severity."
     ],
-    "clinicalApplication": "Set realistic expectations with clients about intensive stuttering modification programs: emotional and attitudinal gains may exceed fluency gains. Measure treatment outcomes across multiple domains\u2014fluency frequency, severity, anxiety, avoidance, quality of life\u2014not just disfluency rate. Stuttering modification approaches (SSMP) are particularly appropriate for clients prioritizing reduced fear and avoidance over fluency targets. Plan for long-term follow-up and booster sessions; gains in core stuttering behavior can diminish at 6 months without maintenance.",
+    "clinicalApplication": "An intensive stuttering modification program reduced avoidance, expectancy and some anxiety, but in this study it didn't produce lasting changes in stuttering frequency or severity. If reducing stuttering frequency is a client's main goal, consider approaches with better fluency evidence; stuttering modification may help more with attitudes and anxiety.",
     "sessionStats": {
-      "population": "Adults who stutter (moderate-to-severe)",
-      "frequency": "Intensive daily sessions over 3 weeks",
-      "duration": "3-week intensive program (SSMP); 6-month follow-up",
-      "environment": "Intensive outpatient / residential program",
-      "goals": "Stuttering frequency, severity, anxiety, avoidance, quality of life across 14 measures"
+      "dose": "3-week intensive program",
+      "bestFit": "Adults who stutter with avoidance and anxiety"
     },
     "bestFitCriteria": [
-      "Adults who stutter prioritizing reduction in fear, avoidance, and emotional burden over fluency",
-      "Clients for whom stuttering-related anxiety and social avoidance are primary barriers",
-      "Adults motivated for intensive treatment with availability for multi-week immersive programs"
+      "Adults who stutter whose main goals are reducing avoidance and anxiety.",
+      "Clients considering an intensive stuttering modification program.",
+      "Setting realistic expectations about fluency outcomes."
     ]
   },
   {
@@ -5322,8 +5305,8 @@
     "journal": "Journal of Fluency Disorders",
     "year": 2012,
     "pmid": "22682318",
-    "evidenceLevel": "2",
-    "evidenceType": "Mixed Methods Study",
+    "evidenceLevel": "3",
+    "evidenceType": "Mixed-methods study (interviews plus clinical data)",
     "areas": [
       "Fluency"
     ],
@@ -5339,28 +5322,24 @@
       "adults who stutter",
       "multifaceted treatment"
     ],
-    "summary": "Mixed methods study examining client perceptions of a multi-faceted intensive stuttering therapy program and its long-term effectiveness. Qualitative and quantitative data from adults who stuttered captured both objective outcomes and lived experience of treatment, with themes around maintenance, relapse, and psychosocial factors influencing long-term success.",
+    "summary": "Mixed-methods study of clients' long-term experiences of a multi-faceted intensive stuttering therapy program. Participants described the program's duration and nature, speech techniques, attitude change and counseling, and desensitization and transfer as helpful; clinical data showed gains in stuttering severity and attitudes that were maintained long after the program.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Multi-faceted intensive stuttering therapy produced meaningful gains in both fluency and psychosocial functioning for most participants",
-      "Long-term maintenance of treatment gains was variable; participants identified the importance of ongoing practice and support",
-      "Client-perceived success was often tied more to quality of life and reduced avoidance than to fluency rates alone",
-      "Relapse was commonly reported and linked to high-stress communication situations and reduced practice adherence",
-      "Clients valued the psychosocial components of intensive programs as much as or more than the fluency-shaping techniques"
+      "Design: phenomenological semi-structured interviews with concurrent clinical data (archival records and current assessments of stuttering severity and communication attitudes).",
+      "Major themes: positive effects of the program's duration and nature, speech techniques learned, attitude change and counseling, and desensitization and transfer activities.",
+      "Participants also credited personal motivation and clinician attitudes.",
+      "Clinical data showed measurable gains on all measures of stuttering severity and attitude after the intensive clinic, maintained long after it ended.",
+      "The authors recommend future studies measure communication attitudes and quality of life as well as speech behavior."
     ],
-    "clinicalApplication": "Address maintenance planning explicitly within intensive stuttering programs\u2014schedule booster sessions and self-monitoring strategies. Use client-perceived outcomes (quality of life, communication confidence) alongside fluency measures to assess long-term treatment success. Prepare clients for expected variability in fluency post-treatment; distinguish lapse from relapse. Incorporate psychosocial support (acceptance, communication confidence) within intensive stuttering treatment to promote durable outcomes.",
+    "clinicalApplication": "A multi-faceted intensive program combining speech techniques, counseling for attitude change, and desensitization and transfer activities was linked to lasting gains in this study, and clients valued each of these elements. Include attitude and quality-of-life measures as well as fluency counts. This was a small, descriptive study without a control group.",
     "sessionStats": {
-      "population": "Adults who stutter following intensive multi-faceted treatment program",
-      "frequency": "Intensive program followed by long-term follow-up (mixed methods data collection)",
-      "duration": "Long-term follow-up of intensive treatment cohort",
-      "environment": "Post-intensive program; community-based follow-up",
-      "goals": "Stuttering severity, quality of life, client-perceived success, maintenance, avoidance"
+      "bestFit": "Adults who stutter considering intensive therapy"
     },
     "bestFitCriteria": [
-      "Adults who stutter post-intensive treatment requiring maintenance planning",
-      "Clients who have completed intensive programs and require ongoing support for relapse prevention",
-      "Adults seeking treatment that addresses the psychosocial impact of stuttering in addition to fluency goals"
+      "Adults who stutter interested in an intensive program.",
+      "Clients with negative communication attitudes as well as disfluency.",
+      "Clinicians planning long-term maintenance and transfer."
     ]
   },
   {
@@ -5466,7 +5445,7 @@
     "year": 2020,
     "pmid": "32421347",
     "evidenceLevel": "2",
-    "evidenceType": "Pre-Post Cohort Study",
+    "evidenceType": "Pre\u2013post treatment study with healthy comparison group",
     "areas": [
       "Motor Speech"
     ],
@@ -5483,28 +5462,27 @@
       "maintenance",
       "telehealth"
     ],
-    "summary": "Pre-post cohort study evaluating 40 individuals with idiopathic Parkinson's disease receiving the SPEAK OUT! program (12 individual sessions, 3x/week, 4 weeks) followed by The LOUD Crowd group maintenance. Significant post-therapy improvements in vocal intensity, frequency variation, cepstral peak prominence, and Voice-Related Quality of Life were maintained at 1-year follow-up for participants engaged in ongoing group sessions.",
+    "summary": "40 people with idiopathic Parkinson's disease received SPEAK OUT! (12 individual 40-minute sessions, 3 times a week for 4 weeks) plus The LOUD Crowd weekly group. After therapy, loudness, pitch variation and voice quality (cepstral peak prominence) improved, as did voice-related quality of life.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "SPEAK OUT! produced significant improvements in vocal intensity, frequency variation, cepstral peak prominence, and Voice-Related QoL relative to baseline",
-      "Treatment gains were maintained at 1-year follow-up, with LOUD Crowd group attendance positively correlated with sustained improvement",
-      "SPEAK OUT! leverages intentional, goal-directed basal ganglia-cortical circuits to compensate for automatic speech deficits in PD",
-      "Telehealth delivery of SPEAK OUT! produced positive outcomes comparable to in-person delivery in this study",
-      "The combination of individual intensive treatment (SPEAK OUT!) and ongoing group maintenance (LOUD Crowd) is critical for long-term outcomes"
+      "40 people with idiopathic PD received SPEAK OUT! in 12 individual 40-minute sessions, 3 times per week for 4 weeks, and also took part in The LOUD Crowd weekly group sessions.",
+      "Assessments were done 3 times at baseline and within 1 and 6 weeks after the individual sessions; 25 adults without communication disorders were assessed on the same schedule.",
+      "After therapy, mean intensity (loudness) was greater and frequency variation was larger in reading and monologue.",
+      "Intensity variation increased in monologue but not in reading.",
+      "Cepstral peak prominence (voice quality) and Voice-Related Quality of Life scores improved significantly."
     ],
-    "clinicalApplication": "Implement SPEAK OUT! as a structured 12-session individual program for adults with hypokinetic dysarthria due to Parkinson's disease. Transition clients to The LOUD Crowd group maintenance immediately following SPEAK OUT! to support long-term outcomes. Use intentional, goal-directed speech approach: teach clients to 'think loud' and 'speak with intent' rather than relying on automatic habitual speech. Telehealth delivery of SPEAK OUT! is a viable option for clients with limited access to in-person care. Monitor vocal intensity and functional communication at regular intervals to assess maintenance and need for booster sessions.",
+    "clinicalApplication": "SPEAK OUT! (12 individual 40-minute sessions over 4 weeks) followed by ongoing weekly LOUD Crowd groups improved loudness, pitch variation, voice quality and voice-related quality of life in people with PD. It's a less intensive option than 16-session programs. There was no untreated PD control group.",
     "sessionStats": {
-      "population": "Adults with idiopathic Parkinson's disease and hypokinetic dysarthria",
-      "frequency": "3 sessions/week (individual) + weekly group (LOUD Crowd)",
-      "duration": "4 weeks individual SPEAK OUT! + ongoing weekly LOUD Crowd maintenance",
-      "environment": "Outpatient / telehealth (individual); community group (LOUD Crowd)",
-      "goals": "Vocal intensity, frequency variation, cepstral peak prominence, Voice-Related Quality of Life"
+      "frequency": "3x/week (individual) + weekly group",
+      "sessionLength": "40 min",
+      "dose": "12 individual sessions over 4 weeks, then ongoing weekly group",
+      "bestFit": "Hypokinetic dysarthria in idiopathic Parkinson's disease"
     },
     "bestFitCriteria": [
-      "Adults with Parkinson's disease presenting with hypokinetic dysarthria (reduced loudness, monotone, rapid rate)",
-      "PD clients motivated for an intensive individual program followed by group maintenance",
-      "Clients with access to SPEAK OUT!-trained clinicians or telehealth-based delivery"
+      "Adults with idiopathic Parkinson's disease and hypokinetic dysarthria.",
+      "Clients who prefer 3 sessions a week rather than 4.",
+      "Programs able to offer an ongoing maintenance group."
     ]
   },
   {
@@ -5533,28 +5511,24 @@
       "group therapy",
       "community reintegration"
     ],
-    "summary": "Systematic review of behavioral interventions for social communication difficulties in adults with TBI, searching databases through October 2013. Found that interventions addressing social communication skills for adults with TBI are beneficial regardless of the treatment approach, with the strongest evidence supporting context-sensitive approaches delivered in group-based service models over at least 10 weeks.",
+    "summary": "Systematic review of 15 studies (7 single-case, 3 RCTs, 1 nonrandomized trial, 4 cohort studies) of behavioral interventions for social communication difficulties after TBI. Interventions were beneficial regardless of approach, with the best-quality evidence supporting context-sensitive approaches.",
     "isFoundation": false,
-    "isTreatmentFocused": true,
+    "isTreatmentFocused": false,
     "researchFindings": [
-      "Behavioral interventions for social communication in adults with TBI are beneficial regardless of treatment approach (impairment-specific or context-sensitive)",
-      "Context-sensitive approaches delivered in group-based models showed the strongest evidence and most durable outcomes",
-      "Improvements in social communication were maintained at 3-month follow-up for programs lasting at least 10 weeks",
-      "Adults in the chronic phase of TBI can still meaningfully benefit from social communication intervention",
-      "Both individual and group formats can be effective; group models offer additional benefits through peer interaction and naturalistic practice"
+      "15 of 2,181 articles met criteria (searched through October 2013): 7 single-case designs, 3 RCTs, 1 nonrandomized controlled trial and 4 cohort studies.",
+      "Interventions fell into two categories: those addressing a specific social communication impairment, and context-sensitive interventions with a holistic focus on social communication skills.",
+      "Context-sensitive approaches were more recent, generally group studies, and of higher methodological quality.",
+      "Overall, social communication interventions for people with TBI were beneficial regardless of approach.",
+      "The evidence base is small and of varying rigor; the role of impairment-specific vs. context-specific approaches still needs research."
     ],
-    "clinicalApplication": "Prioritize context-sensitive social communication interventions for adults with TBI\u2014focus on real-world communication scenarios rather than isolated skill drills. Group-based social communication training is particularly effective for adults with TBI; consider group formats for social pragmatics goals. Plan treatment for at least 10 weeks to achieve durable improvements in social communication. Target chronic-phase TBI patients for social communication treatment\u2014significant gains are achievable even years post-injury. Address partner and environmental factors in social communication treatment, not just the individual with TBI.",
+    "clinicalApplication": "Social communication treatment after TBI is worthwhile, and the strongest evidence supports context-sensitive approaches that practice skills in meaningful, real-life contexts, often in groups. Impairment-specific work can also help, but the comparison between approaches isn't settled.",
     "sessionStats": {
-      "population": "Adults with cognitive-communication disorders secondary to TBI (all severity levels, chronic phase)",
-      "frequency": "Variable; evidence strongest for programs with sufficient dosage over 10+ weeks",
-      "duration": "Minimum 10 weeks for durable outcomes per systematic review findings",
-      "environment": "Clinic, group setting, community-based",
-      "goals": "Social communication, pragmatic skills, conversational partner interaction, community participation"
+      "bestFit": "Adults with social communication difficulties after TBI"
     },
     "bestFitCriteria": [
-      "Adults with TBI presenting with social communication difficulties (pragmatic impairment, discourse deficits, reduced social participation)",
-      "Clients in chronic phase of TBI seeking meaningful gains in community participation",
-      "Adults with TBI who would benefit from group-based social communication intervention"
+      "Adults with TBI and pragmatic or social communication difficulties.",
+      "Programs considering group, context-sensitive treatment.",
+      "Involving significant others in treatment."
     ]
   },
   {
@@ -5583,28 +5557,25 @@
       "aspiration",
       "EMST150"
     ],
-    "summary": "Double-blind, sham-controlled RCT of 50 adults with Parkinson's disease and pharyngeal dysphagia randomized to 4 weeks of active EMST (n=25) or sham EMST (n=25). Active EMST produced significant reduction in pharyngeal residue and overall dysphagia severity, with improvements sustained at 3-month follow-up, providing Level 1b evidence for EMST as a dysphagia intervention in PD.",
+    "summary": "Double-blind RCT of 50 people with Parkinson's disease and pharyngeal dysphagia confirmed on FEES: 4 weeks of active vs. sham expiratory muscle strength training. The active group's FEES-based dysphagia score improved after 4 weeks and remained improved at 3 months, mainly through reduced pharyngeal residue; the sham group didn't change.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "4 weeks of active EMST significantly reduced overall dysphagia severity in adults with Parkinson's disease compared to sham training",
-      "The primary mechanism of benefit was reduction in pharyngeal residue\u2014a significant VFSS measure distinguishing active from sham groups",
-      "Treatment effects were sustained at 3-month follow-up, indicating durable swallowing improvements beyond the active training period",
-      "Sham EMST showed no significant benefit, confirming that device load (resistance) is the active therapeutic component",
-      "Double-blind, sham-controlled design provides the highest level of evidence for EMST in PD-related dysphagia"
+      "50 patients with hypokinetic pharyngeal dysphagia confirmed by FEES were randomized to 4 weeks of EMST with a calibrated (active, n=25) or sham (n=25) device.",
+      "Swallowing was assessed by FEES before and after training and 3 months later.",
+      "The active group improved significantly on the FEES-based dysphagia score after 4 weeks and after 3 months; the sham group showed no significant change.",
+      "Improvement mainly reflected a clear reduction in pharyngeal residue (better swallowing efficiency).",
+      "Magnetoencephalography in 22 participants showed no change in the cortical swallowing network, suggesting peripheral mechanisms."
     ],
-    "clinicalApplication": "Prescribe EMST as an evidence-based swallowing intervention for adults with Parkinson's disease and pharyngeal dysphagia. Use EMST at 75% of maximum expiratory pressure (MEP) with a structured 4-week program of 5 sets of 5 repetitions, 5 days per week. Target pharyngeal residue as a key outcome\u2014EMST's primary benefit in PD is reducing post-swallow pharyngeal pooling. Plan for reassessment at 3 months post-treatment; sustained gains justify EMST as a stand-alone maintenance program. Sham EMST can be useful as a placebo comparator in clinical research; active loading is required for therapeutic benefit.",
+    "clinicalApplication": "For people with Parkinson's disease and pharyngeal dysphagia, 4 weeks of EMST reduced dysphagia severity, especially pharyngeal residue, with effects lasting at least 3 months compared with sham. Confirm the dysphagia pattern instrumentally and re-assess after training. Training details (load, repetitions) are in the full paper.",
     "sessionStats": {
-      "population": "Adults with idiopathic Parkinson's disease and pharyngeal dysphagia",
-      "frequency": "5 sets \u00d7 5 repetitions, 5 days per week (home-based program)",
-      "duration": "4 weeks active EMST training; 3-month follow-up assessment",
-      "environment": "Home-based EMST device use with clinical monitoring",
-      "goals": "Overall dysphagia severity, pharyngeal residue (VFSS), penetration-aspiration scale"
+      "dose": "4 weeks of EMST",
+      "bestFit": "Parkinson's disease with pharyngeal dysphagia (especially residue)"
     },
     "bestFitCriteria": [
-      "Adults with Parkinson's disease and confirmed pharyngeal dysphagia on instrumental assessment",
-      "PD patients with pharyngeal residue as the primary swallowing impairment",
-      "Clients motivated for a structured home exercise program targeting respiratory-swallowing coordination"
+      "Adults with Parkinson's disease and pharyngeal dysphagia on FEES.",
+      "Patients with pharyngeal residue.",
+      "Patients able to complete a home breathing exercise program."
     ]
   },
   {
@@ -5617,7 +5588,7 @@
     "year": 2011,
     "pmid": "22110970",
     "evidenceLevel": "3",
-    "evidenceType": "Clinical Review",
+    "evidenceType": "Narrative review",
     "areas": [
       "Cognitive-Communication"
     ],
@@ -5633,28 +5604,24 @@
       "treatment principles",
       "language right hemisphere"
     ],
-    "summary": "Clinical review synthesizing evidence for prosodic, discursive, and pragmatic intervention for adults with right hemisphere brain damage (RHD). At least 50% of individuals with RHD display impairments in prosody, discourse, pragmatics, or lexical semantics. The review identifies structured intervention principles and a clinical framework for targeting these communication deficits in SLP practice.",
+    "summary": "Review of treatment for prosodic, discourse and pragmatic communication impairments after right hemisphere damage. At least 50% of people with right brain damage have such impairments, but therapists have few tools; the authors identify intervention guidelines that SLPs can use in a structured framework.",
     "isFoundation": false,
-    "isTreatmentFocused": true,
+    "isTreatmentFocused": false,
     "researchFindings": [
-      "At least 50% of adults with right hemisphere damage display impairments in prosody, discourse, pragmatics, or lexical semantics affecting functional communication",
-      "Controlled treatment evidence for RHD communication is most developed for aprosodia; emerging evidence supports structured intervention for discourse and pragmatics",
-      "A structured intervention framework addressing prosodic, discursive, and pragmatic components can be incorporated into SLP clinical practice",
-      "Both impairment-specific and participation-focused approaches can be adapted for adults with RHD communication deficits",
-      "Partner education and environmental modification are important complements to individual treatment for RHD pragmatic impairments"
+      "An estimated at least 50% of people with right brain damage show impairments of prosody, discourse, pragmatics and/or lexical semantics.",
+      "Research since the 1990s focused mostly on describing and assessing these impairments; interest in specific interventions is recent.",
+      "Therapists in rehabilitation settings still have very few available tools.",
+      "The review identifies intervention guidelines for right hemisphere communication impairments, though the theoretical knowledge needs further methodological study.",
+      "The authors propose SLPs incorporate these principles in a structured intervention framework addressing prosodic, discourse and pragmatic communication."
     ],
-    "clinicalApplication": "Screen all adults with right hemisphere stroke for prosodic, discourse, and pragmatic communication deficits\u2014these are frequently missed in standard aphasia testing. Target prosody (emotional prosody comprehension and expression), discourse organization, and pragmatic appropriateness as distinct clinical goals for RHD. Use structured conversational interaction tasks and role-play to address pragmatic deficits in naturalistic communication contexts. Educate communication partners about RHD-related communication changes (tangential speech, poor topic maintenance, reduced humor comprehension). Adapt aphasia and cognitive rehabilitation principles to address the unique communication profile of adults with right hemisphere damage.",
+    "clinicalApplication": "Screen adults with right hemisphere damage for prosodic, discourse and pragmatic communication problems, since at least half are affected. Use the principles in this review to structure treatment across these areas, recognizing the evidence base is still developing.",
     "sessionStats": {
-      "population": "Adults with right hemisphere stroke or brain damage",
-      "frequency": "Variable; no single frequency established; treatment integrated with overall post-stroke rehabilitation",
-      "duration": "Ongoing; RHD communication deficits often persist into chronic phase",
-      "environment": "Outpatient, inpatient rehabilitation, community-based",
-      "goals": "Prosody comprehension/production, discourse coherence, pragmatic communication, partner interaction"
+      "bestFit": "Adults with right hemisphere damage and communication impairments"
     },
     "bestFitCriteria": [
-      "Adults with right hemisphere stroke or acquired brain injury presenting with communication difficulties not captured by standard aphasia testing",
-      "Clients with pragmatic communication deficits (tangential speech, poor topic maintenance, difficulty with indirect speech acts) following RHD",
-      "Adults with RHD for whom social communication and participation are priority goals"
+      "Adults after right hemisphere stroke or damage.",
+      "Prosody, discourse or pragmatic difficulties.",
+      "Clinicians building a right-hemisphere treatment plan."
     ]
   },
   {
