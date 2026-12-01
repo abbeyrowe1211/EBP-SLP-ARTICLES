@@ -1899,49 +1899,6 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/16620945/"
   },
   {
-    "id": "obrian-2003-webcam-stuttering",
-    "title": "Telehealth Delivery of the Camperdown Program for Adults Who Stutter: A Phase I Trial",
-    "shortTitle": "Telehealth Camperdown Program for Adults Who Stutter (Phase I)",
-    "authors": "O'Brian, S., Packman, A., & Onslow, M.",
-    "authorShort": "O'Brian et al.",
-    "journal": "Journal of Speech, Language, and Hearing Research",
-    "year": 2008,
-    "pmid": "18230865",
-    "evidenceLevel": "3",
-    "evidenceType": "Phase I trial (single group, n=10)",
-    "areas": [
-      "Fluency"
-    ],
-    "tags": [
-      "Stuttering",
-      "Telehealth",
-      "Online treatment",
-      "Smooth speech",
-      "Distance therapy",
-      "Fluency treatment",
-      "Technology"
-    ],
-    "summary": "Phase I trial of the Camperdown Program (speech restructuring) delivered entirely remotely, with clinician contact by telephone and email. Ten adults who stutter completed it, with an 82% reduction in stuttering frequency immediately after treatment and 74% at 6 months, though individual responses varied considerably.",
-    "isFoundation": false,
-    "researchFindings": [
-      "All treatment was delivered remotely, with participant\u2013clinician contact by telephone and email.",
-      "10 adults completed the program.",
-      "Stuttering frequency fell by 82% immediately after treatment and by 74% six months after treatment.",
-      "There was significant individual variation in response.",
-      "The authors conclude telehealth Camperdown has potential for clients without access to face-to-face treatment."
-    ],
-    "clinicalApplication": "The Camperdown Program can be delivered remotely by telephone and email, with large average reductions in stuttering in this small early trial. Expect variation between individuals and monitor progress closely. Later randomized trials (e.g., Carey et al. 2010, also in the library) tested telehealth delivery more rigorously.",
-    "sessionStats": {
-      "bestFit": "Adults who stutter without access to face-to-face treatment"
-    },
-    "bestFitCriteria": [
-      "Adults who stutter in rural or underserved areas.",
-      "Clients who can do treatment by phone and email.",
-      "Services offering the Camperdown Program."
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/18230865/"
-  },
-  {
     "id": "iverach-2017-anxiety-stuttering",
     "title": "Anxiety and Stuttering: Continuing to Explore a Complex Relationship",
     "shortTitle": "Anxiety and Stuttering: Clinical Implications",
@@ -5384,51 +5341,6 @@
     "url": "https://doi.org/10.1055/s-0044-1789622"
   },
   {
-    "id": "mendez-2026-ppa",
-    "title": "A Combined Speech-Language and Counseling Intervention for Primary Progressive Aphasia: Acceptability, Feasibility, and Preliminary Outcomes",
-    "shortTitle": "Combined SLP and Counseling for PPA",
-    "authors": "Schaffer Mendez K, Evans WS, Wauters LD, Dutcher CD, Philburn C, Henry ML",
-    "authorShort": "Schaffer Mendez et al.",
-    "journal": "Journal of Speech, Language, and Hearing Research",
-    "evidenceLevel": "3",
-    "evidenceType": "Feasibility study (single-case methods, n = 9)",
-    "year": 2026,
-    "isFoundation": false,
-    "isTreatmentFocused": true,
-    "url": "https://pubs.asha.org/doi/10.1044/2026_JSLHR-25-00390",
-    "areas": [
-      "Language"
-    ],
-    "tags": [
-      "Primary progressive aphasia",
-      "PPA",
-      "Counseling",
-      "Progressive disease",
-      "Psychosocial support",
-      "Language treatment",
-      "Wellbeing",
-      "Life participation"
-    ],
-    "researchFindings": [
-      "9 participants with PPA were included: 3 nonfluent/agrammatic, 3 logopenic and 3 semantic variant.",
-      "The intervention combined tailored speech-language treatment with aphasia-modified CBT, building on a prior single-case pilot.",
-      "Acceptability and feasibility were supported by questionnaires, adherence, practice engagement, retention, reliability and fidelity data.",
-      "All participants improved significantly in speech-language performance after treatment; 5 showed significant improvement up to 1 year post-treatment.",
-      "No sensitive quantitative measure of psychosocial functioning was identified, despite promising qualitative evidence."
-    ],
-    "bestFitCriteria": [
-      "Adults with primary progressive aphasia (nonfluent, logopenic or semantic variant).",
-      "Clients with psychosocial distress related to PPA.",
-      "Clinicians with counseling training or a team that can support it."
-    ],
-    "summary": "Feasibility study of a combined intervention pairing tailored speech-language treatment (including script training) with aphasia-modified cognitive behavioral therapy for 9 people across the three PPA variants. The treatment was acceptable and feasible; all participants improved significantly in speech-language performance, with 5 maintaining significant gains up to 1 year. No quantitative psychosocial measure proved sensitive, though qualitative counseling outcomes were promising.",
-    "clinicalApplication": "Pairing speech-language treatment with counseling (aphasia-modified CBT) is acceptable and feasible across PPA variants. Consider addressing psychosocial needs alongside communication goals, and use qualitative feedback because standard psychosocial scales may not capture change.",
-    "sessionStats": {
-      "bestFit": "Adults with PPA (any variant)"
-    },
-    "pmid": "42012381"
-  },
-  {
     "id": "edmonds-2014-vnest",
     "title": "Effect of Verb Network Strengthening Treatment (VNeST) in Persons With Aphasia: Extension and Replication of Previous Findings",
     "shortTitle": "VNeST: Verb Network Strengthening Treatment",
@@ -5519,6 +5431,52 @@
     },
     "pmid": "25343878",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4342510/"
+  },
+  {
+    "id": "steele-2026-texture-sr-update",
+    "title": "The Influence of Liquid Consistency and Food Texture on Swallowing: A Systematic Review Update",
+    "shortTitle": "Liquid and Food Texture Effects on Swallowing: 2026 Review Update",
+    "authors": "Steele, C. M., Dharmarathna, I., Benfield, J. K., Sollereder, S., Lipkin, E., Pedrolli, C., Nagy, A., Goldenberg, K., Smaoui, S., Yu, D., Guo, A., Najeeb, H., Mappanasingam, A., DiStefano, P., Gandhi, P., Cichero, J. A. Y., Simmons, M. M., Panes, V., de Araujo, I. S., Lirani-Silva, C., et al.",
+    "authorShort": "Steele et al.",
+    "journal": "Dysphagia",
+    "year": 2026,
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review (IDDSI update)",
+    "areas": [
+      "Swallowing"
+    ],
+    "tags": [
+      "Dysphagia",
+      "Thickened liquids",
+      "Texture modification",
+      "IDDSI",
+      "Aspiration",
+      "Pharyngeal residue",
+      "Diet modification"
+    ],
+    "summary": "IDDSI's update of its 2015 systematic review, covering studies from 2012\u20132024. Of 465 eligible studies, 70 (from 2017 on) gave non-overlapping data mapped to IDDSI levels. In all 25 studies reporting safety, thicker liquids improved swallowing safety; smaller bolus volumes helped limit residue with thickened liquids; and food textures seldom caused penetration-aspiration but were linked to more residue in patients.",
+    "isFoundation": false,
+    "isTreatmentFocused": false,
+    "researchFindings": [
+      "PROSPERO-registered, PRISMA-guided review: 63,247 records, 2,310 full texts reviewed, 465 eligible studies.",
+      "70 studies (2017 onward) provided non-overlapping data mapped to the IDDSI Framework: 68 reported drink levels 0\u20134 and 25 reported food levels 5\u20137.",
+      "Videofluoroscopy was the most common instrumental method, followed by endoscopy and high-resolution manometry.",
+      "Across all 25 studies reporting safety outcomes, thicker liquids improved swallowing safety compared with thinner liquids.",
+      "Among studies reporting efficiency, smaller bolus volumes helped limit residue with thickened liquids.",
+      "Food textures seldom elicited penetration-aspiration but were associated with increased residue in patient populations."
+    ],
+    "clinicalApplication": "Thicker liquids consistently improve swallowing safety, but watch for residue \u2014 smaller sips can help. Solid textures rarely cause aspiration but can leave residue. Base texture decisions on individual instrumental assessment rather than defaults.",
+    "sessionStats": {
+      "bestFit": "Adults with oropharyngeal dysphagia on or considered for modified diets"
+    },
+    "bestFitCriteria": [
+      "Adults with oropharyngeal dysphagia.",
+      "Choosing IDDSI drink and food levels.",
+      "Patients with aspiration or residue on instrumental assessment."
+    ],
+    "pmid": "42503522",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13492109/",
+    "addedMonth": "2026-12"
   },
   {
     "id": "desjardins-2017-voice",
@@ -7365,54 +7323,6 @@
     ]
   },
   {
-    "id": "ms-dysphonia-sr-2025",
-    "title": "A Systematic Review of Dysphonia in Multiple Sclerosis",
-    "shortTitle": "Dysphonia in Multiple Sclerosis: Systematic Review",
-    "authors": "Gutierrez D, Rinne N",
-    "authorShort": "Gutierrez & Rinne",
-    "journal": "Journal of Voice",
-    "year": 2025,
-    "url": "https://pubmed.ncbi.nlm.nih.gov/41241603/",
-    "evidenceLevel": "2",
-    "evidenceType": "Systematic review (vote counting and narrative synthesis)",
-    "areas": [
-      "Voice & Resonance"
-    ],
-    "tags": [
-      "multiple sclerosis",
-      "dysphonia",
-      "voice disorders",
-      "acoustic analysis",
-      "breathiness",
-      "jitter",
-      "voice quality",
-      "neurological voice",
-      "CAPE-V",
-      "VHI",
-      "neurogenic voice disorder"
-    ],
-    "summary": "Systematic review of 58 studies on voice in people with multiple sclerosis. Vocal presentations were diverse; compared with controls, the only significant findings were greater dysphonia severity, breathiness, jitter and shimmer, and shorter maximum phonation time.",
-    "isFoundation": false,
-    "isTreatmentFocused": false,
-    "researchFindings": [
-      "58 of 1,140 articles were included (searched to August 2025).",
-      "Domains covered: self-perceived voice and quality of life, auditory-perceptual ratings, acoustic and aerodynamic measures, and laryngeal visualization.",
-      "Significant differences vs controls: increased overall dysphonia and breathiness, increased jitter and shimmer, and decreased maximum phonation time.",
-      "It's unclear whether the diverse findings reflect true variability in MS or heterogeneity in methods and study quality.",
-      "The authors call for standardized measures and better reporting of participant and disease details."
-    ],
-    "clinicalApplication": "Include voice in assessments of people with MS, looking especially at breathiness, overall dysphonia and maximum phonation time. Presentations vary, so assess individually.",
-    "sessionStats": {
-      "bestFit": "Adults with multiple sclerosis"
-    },
-    "bestFitCriteria": [
-      "Adults with multiple sclerosis and voice complaints.",
-      "Planning voice assessment in MS.",
-      "Background on voice changes in MS."
-    ],
-    "pmid": "41241603"
-  },
-  {
     "id": "ms-dysphagia-prevalence-2023",
     "title": "Prevalence of Dysphagia in Patients With Multiple Sclerosis: A Systematic Review and Meta-Analysis",
     "shortTitle": "Dysphagia Prevalence in Multiple Sclerosis: Meta-Analysis",
@@ -7457,53 +7367,6 @@
       "MS clinics deciding on routine swallow screening.",
       "Explaining dysphagia risk to patients and teams."
     ]
-  },
-  {
-    "id": "ms-dysarthria-prevalence-2025",
-    "title": "Prevalence of Dysarthria in the Multiple Sclerosis Population: A Systematic Review and Meta-Analysis",
-    "shortTitle": "Dysarthria Prevalence in Multiple Sclerosis: Meta-Analysis",
-    "authors": "Smyrni V, Giannopapas V, Kitsos DK, Stavrogianni K, Chasiotis AK, Papagiannopoulou G, Triantafyllou AS, Vlotinou P, Tsivgoulis G, Bonakis A, Paraskevas GP, Giannopoulos S",
-    "authorShort": "Smyrni et al.",
-    "journal": "Multiple Sclerosis and Related Disorders",
-    "year": 2025,
-    "url": "https://pubmed.ncbi.nlm.nih.gov/40267694/",
-    "evidenceLevel": "2",
-    "evidenceType": "Systematic review and meta-analysis of prevalence",
-    "areas": [
-      "Motor Speech"
-    ],
-    "tags": [
-      "multiple sclerosis",
-      "dysarthria",
-      "prevalence",
-      "motor speech disorders",
-      "neurogenic dysarthria",
-      "spastic dysarthria",
-      "ataxic dysarthria",
-      "speech intelligibility",
-      "MS communication",
-      "EDSS"
-    ],
-    "summary": "Meta-analysis of 14 studies (1,833 people with MS) estimating dysarthria prevalence at 44.9% (95% CI 31.9\u201358.2%), with high heterogeneity. Speech disorders were about 8 times more likely than in healthy controls, but no significant link was found with age, disability level or disease duration.",
-    "isFoundation": false,
-    "isTreatmentFocused": false,
-    "researchFindings": [
-      "14 studies with 1,833 people with MS were included.",
-      "Pooled dysarthria prevalence was 44.9% (95% CI 31.9\u201358.2%, I\u00b2 = 96.2%).",
-      "Risk ratio for speech disorders vs healthy controls was 8.09 (95% CI 2.40\u201327.26).",
-      "Meta-regression showed no statistically significant association with age, disability level or disease duration.",
-      "The authors call for systematic recording of dysarthria symptoms and causes in MS."
-    ],
-    "clinicalApplication": "Nearly half of people with MS have dysarthria, regardless of disability level, so screen speech routinely rather than only in advanced disease.",
-    "sessionStats": {
-      "bestFit": "Adults with multiple sclerosis"
-    },
-    "bestFitCriteria": [
-      "Adults with multiple sclerosis.",
-      "MS clinics deciding on routine speech screening.",
-      "Explaining dysarthria risk to patients and teams."
-    ],
-    "pmid": "40267694"
   },
   {
     "id": "wilson-2019-autism-adult-expressive-communication",
@@ -8378,52 +8241,6 @@
     "pmid": "31100535"
   },
   {
-    "id": "judge-2026-aac-timing-als",
-    "title": "Timing of Communication and Technology Control Support in ALS: A Systematic Review",
-    "shortTitle": "When to Introduce AAC in ALS: Systematic Review",
-    "authors": "Judge, S., Ballesteros, K., McDermott, C., & Bloch, S.",
-    "authorShort": "Judge et al.",
-    "journal": "Amyotrophic Lateral Sclerosis and Frontotemporal Degeneration",
-    "year": 2026,
-    "url": "https://doi.org/10.1080/21678421.2026.2627899",
-    "evidenceLevel": "2",
-    "evidenceType": "Systematic review (mixed study designs, descriptive/thematic synthesis)",
-    "areas": [
-      "AAC"
-    ],
-    "tags": [
-      "ALS",
-      "Amyotrophic Lateral Sclerosis",
-      "AAC Timing",
-      "Referral Triggers",
-      "Assistive Technology",
-      "Speaking Rate",
-      "Communication Support",
-      "Motor Neurone Disease"
-    ],
-    "summary": "Systematic review of 28 studies on when people with ALS need communication and technology-control support. Need for a communication aid typically arises 1\u20135 years after diagnosis, varying widely by site of onset and between individuals; once speech changes begin, time to loss of functional speech is relatively consistent. The authors say current guidelines don't help clinicians time support.",
-    "isFoundation": false,
-    "isTreatmentFocused": false,
-    "researchFindings": [
-      "28 studies met inclusion criteria; most addressed communication support rather than wider assistive technology.",
-      "Need for a communication aid typically occurs between 1 and 5 years from diagnosis, varying significantly by site of onset.",
-      "Timing varies considerably between individuals within these groups.",
-      "Changes in speaking rate correlate significantly with intelligibility.",
-      "Once speech changes start, time to loss of functional speech appears relatively consistent across ALS types.",
-      "Current best-practice guidelines don't reflect these findings; systematic monitoring of speech may support timely intervention."
-    ],
-    "clinicalApplication": "Monitor speech systematically in ALS (speaking rate is a useful marker) and start AAC planning as soon as speech changes appear, since loss of functional speech tends to follow on a fairly consistent timeline.",
-    "sessionStats": {
-      "bestFit": "People with ALS"
-    },
-    "bestFitCriteria": [
-      "Adults with ALS at any stage.",
-      "Timing AAC referral and assessment.",
-      "Clinics setting up speech monitoring schedules."
-    ],
-    "pmid": "41718496"
-  },
-  {
     "id": "hula-2026-sfa-many-vs-few",
     "title": "A Randomized Comparative Effectiveness Trial of Many-Features and Few-Features Variants of Semantic Feature Analysis Treatment for Naming Impairment in Aphasia",
     "shortTitle": "SFA: 11 vs. 5 Features per Trial (RCT)",
@@ -8746,50 +8563,6 @@
       "Settings with access to lung volume biofeedback."
     ],
     "aowWeek": "2027-01-18",
-    "addedMonth": "2026-12"
-  },
-  {
-    "id": "luo-2026-feeding-temperature-psd",
-    "title": "Effectiveness of Precisely Graded Feeding Temperatures on Swallowing Function and Eating Comfort in Stroke Patients With Dysphagia: A Randomized Controlled Trial",
-    "shortTitle": "Food Temperature & Post-Stroke Dysphagia (RCT)",
-    "authors": "Luo, D., Zhang, X., Cao, M., & Deng, Q.",
-    "authorShort": "Luo et al.",
-    "journal": "Journal of Oral Rehabilitation",
-    "year": 2026,
-    "pmid": "43065124",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43065124/",
-    "evidenceLevel": "1b",
-    "evidenceType": "RCT",
-    "areas": [
-      "Swallowing"
-    ],
-    "tags": [
-      "post-stroke dysphagia",
-      "thermal stimulation",
-      "food temperature",
-      "acute stroke",
-      "sensory input"
-    ],
-    "summary": "RCT of 180 acute stroke patients with moderate dysphagia (water swallow test grades 2\u20134) fed at cold (15\u201325\u00b0C), moderate (35\u201345\u00b0C) or hot (45\u201355\u00b0C) temperatures alongside viscosity-adjusted diets and feeding training. Cold and hot groups improved more than the moderate group in swallowing grade, tube duration and coughing; the hot group had the highest comfort and intake, and the cold group the most gastric retention and diarrhea.",
-    "isFoundation": false,
-    "isTreatmentFocused": true,
-    "researchFindings": [
-      "180 acute stroke patients with moderate dysphagia were assigned to cold, moderate-temperature or hot feeding; all received viscosity-adjusted diets and standardized feeding training.",
-      "WST grade at 3 months: cold 1.15 and hot 1.12 vs moderate 1.83 (p < 0.05).",
-      "Gastric tube duration: cold 9.8 and hot 8.2 days vs moderate 13.1 days (p < 0.05); cold and hot groups also had fewer coughing episodes.",
-      "The hot group had the highest eating comfort score and food intake.",
-      "Gastric retention and diarrhea were highest in the cold group (6.6% and 8.3%); gastric retention was lowest in the hot group (3.3%)."
-    ],
-    "clinicalApplication": "In acute post-stroke dysphagia, serving food clearly cold or hot, rather than near body temperature, may support swallowing recovery; hot food also improved comfort and intake. Watch for GI effects with cold feeding. This is a single trial.",
-    "sessionStats": {
-      "bestFit": "Acute post-stroke moderate dysphagia"
-    },
-    "bestFitCriteria": [
-      "Adults with moderate dysphagia in the acute phase after stroke.",
-      "Patients on oral or mixed oral and tube feeding.",
-      "Inpatient teams adjusting mealtime protocols."
-    ],
-    "aowWeek": "2027-01-25",
     "addedMonth": "2026-12"
   },
   {
