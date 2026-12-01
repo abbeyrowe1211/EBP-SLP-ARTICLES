@@ -758,28 +758,23 @@
       "Hypokinetic dysarthria",
       "Intensive treatment"
     ],
-    "summary": "RCT with 2-year follow-up demonstrating that LSVT LOUD (intensive loudness training, 16 sessions/1 month) produced durable improvements in vocal loudness and intelligibility in Parkinson's disease, with gains maintained at 2 years.",
+    "summary": "24-month follow-up of 33 people with idiopathic Parkinson's disease randomized to Lee Silverman Voice Treatment (LSVT, high phonatory-respiratory effort) or respiratory therapy (high respiratory effort alone). LSVT was significantly more effective at increasing vocal loudness (SPL) and pitch variation (STSD), and the advantage was maintained at 2 years.",
     "isFoundation": false,
     "researchFindings": [
-      "LSVT LOUD group maintained significantly greater vocal sound pressure level (loudness) at 2-year follow-up compared to baseline and compared to a comparison treatment group.",
-      "Improvements in vocal loudness, pitch variability, and voice quality were maintained at 2 years \u2014 unprecedented durability in a PD voice/speech treatment study.",
-      "LSVT targets the internal amplitude calibration deficit in PD: clients with PD perceive their reduced loudness as normal, leading to under-scaling of effort. LSVT trains \"LOUD\" as the therapeutic target.",
-      "Protocol: 16 individual sessions, 4 sessions/week for 4 weeks, each session ~60 min of intensive vocal exercise including sustained phonation, pitch glides, and functional speech practice.",
-      "Carryover to conversational speech loudness was documented \u2014 not just sustained phonation tasks.",
-      "LSVT is now available as LSVT LOUD (voice/speech focus) and LSVT BIG (limb movement focus) \u2014 both delivered under the same intensive protocol principles."
+      "33 patients with idiopathic PD were stratified and randomized to LSVT or respiratory effort therapy (RET).",
+      "LSVT emphasizes high phonatory-respiratory effort; RET emphasizes high respiratory effort alone.",
+      "Outcomes were vocal loudness (sound pressure level, SPL) and pitch inflection (semitone standard deviation, STSD) during sustained vowels, reading and monologue, before, immediately after and 24 months after treatment.",
+      "LSVT was significantly more effective than RET at increasing SPL and STSD immediately after treatment.",
+      "The LSVT advantage was maintained at the 24-month follow-up."
     ],
-    "clinicalApplication": "LSVT LOUD is the most evidence-based behavioral treatment specifically for hypokinetic dysarthria in Parkinson's disease. The 4-week/16-session intensive protocol is essential to the treatment \u2014 do not dilute by spreading sessions over a longer period. The key clinical principle is amplitude recalibration: train the client to produce what feels \"too loud\" in the clinic, then transfer \"loud\" into daily communication. Pair with a structured home practice program (sustained /ah/ and pitch glides daily). LSVT certification is recommended for fidelity. Caregiver education is essential \u2014 caregivers must reinforce \"loud voice\" and avoid communicating for the client, which reduces practice opportunities.",
+    "clinicalApplication": "For people with Parkinson's disease and reduced loudness, voice treatment that targets high phonatory effort (LSVT) produced larger and longer-lasting gains in loudness and pitch variation than respiratory effort alone, with effects still present 2 years later. Outcomes here were acoustic; the study didn't report intelligibility or conversational measures.",
     "sessionStats": {
-      "frequency": "4x/week",
-      "sessionLength": "60 min",
-      "dose": "16 sessions over 4 weeks (protocol-critical)",
-      "bestFit": "Hypokinetic dysarthria in Parkinson's disease"
+      "bestFit": "Parkinson's disease with reduced vocal loudness and monotone"
     },
     "bestFitCriteria": [
-      "Adults with Parkinson's disease presenting with hypokinetic dysarthria: reduced loudness, monopitch, hypernasality, or reduced intelligibility in conversational speech.",
-      "PD clients whose medication is optimized and whose motor status is stable enough for 4x/week treatment.",
-      "Early to mid-stage PD where cognitive demands of the protocol are manageable.",
-      "Outpatient or IPR settings where 4-week intensive scheduling is feasible."
+      "Adults with idiopathic Parkinson's disease and reduced loudness or pitch variation.",
+      "Clinicians considering LSVT vs. respiratory-focused treatment.",
+      "Goals focused on vocal loudness."
     ]
   },
   {
@@ -3493,8 +3488,8 @@
     "journal": "Journal of Speech, Language, and Hearing Research",
     "year": 2024,
     "pmid": "38358941",
-    "evidenceLevel": "2",
-    "evidenceType": "Feasibility trial (no control group)",
+    "evidenceLevel": "3",
+    "evidenceType": "Feasibility trial without a control group (n=29)",
     "areas": [
       "Fluency"
     ],
@@ -3508,25 +3503,26 @@
       "Adults",
       "Adolescents"
     ],
-    "summary": "This feasibility trial (n=29) evaluated the fACTS Program -- an integrated intervention combining traditional fluency management techniques with Acceptance and Commitment Therapy (ACT) for adolescents and adults who stutter. Eight sessions (60-90 min) delivered by certified SLPs produced significant improvements in self-efficacy, psychosocial functioning, psychological flexibility, and observable stuttering behaviors, with all gains maintained at 3 and 6 months post-intervention.",
+    "summary": "Feasibility trial of the fACTS Program, combining stuttering management techniques with Acceptance and Commitment Therapy, in 29 adolescents and adults who stutter (eight 60\u201390-minute sessions, no control group). Self-efficacy, psychosocial functioning and psychological flexibility improved, stuttering frequency decreased, and gains held at 3 and 6 months.",
     "isFoundation": false,
     "researchFindings": [
-      "Significant pre-to-post improvements in self-efficacy (communication self-efficacy beliefs), psychosocial impact of stuttering, and psychological flexibility following 8 sessions of the fACTS integrated intervention.",
-      "Significant reductions in observable stuttering frequency (stuttered speech behaviors) were also observed, demonstrating that the psychosocial gains were accompanied by direct fluency improvements.",
-      "All outcomes -- psychosocial and behavioral -- were maintained at 3-month and 6-month follow-up, suggesting durable effects from a relatively brief 8-session protocol."
+      "29 adolescents and adults who stutter completed the fluency and ACT for Stuttering (fACTS) Program; there was no control group.",
+      "Treatment was delivered by two certified SLPs over eight 60\u201390-minute sessions.",
+      "Self-efficacy, psychosocial functioning and psychological flexibility improved significantly from pre- to post-intervention.",
+      "Observable stuttering (stuttered speech frequency) decreased significantly.",
+      "Gains for all outcomes were maintained at 3 and 6 months post-intervention.",
+      "The authors call for controlled trials."
     ],
-    "clinicalApplication": "The fACTS Program represents an important clinical model for SLPs working with people who stutter: rather than targeting speech fluency in isolation, it integrates ACT principles (psychological flexibility, values clarification, acceptance of stuttering) with traditional fluency techniques. This dual focus is particularly valuable because stuttering causes substantial psychosocial burden (anxiety, avoidance, reduced quality of life) that purely fluency-focused approaches often leave unaddressed. Practical implementation: 8 sessions of 60-90 minutes, delivered by a stuttering-trained SLP with basic ACT familiarity. Key ACT components to integrate include: defusion (unhooking from unhelpful thoughts about stuttering), acceptance (allowing stuttering without fighting), values clarification (identifying what matters beyond fluency), and committed action. Important caveat: this is a feasibility trial without a control group -- evidence level is preliminary (Level 2C). A future RCT is needed. However, the 3- and 6-month maintenance data strengthen confidence in clinical utility. This approach is particularly suited to clients who have learned fluency techniques but remain avoidant, anxious, or distressed about their stutter.",
+    "clinicalApplication": "Combining fluency techniques with Acceptance and Commitment Therapy in a short program (eight 60\u201390-minute sessions) was feasible and associated with improvements in both psychosocial outcomes and stuttering frequency that lasted 6 months. Without a control group, the size of the program's own effect isn't known. Note that participants included adolescents as well as adults.",
     "sessionStats": {
-      "frequency": "Weekly",
-      "sessionLength": "60-90 min",
-      "dose": "8 sessions total",
-      "bestFit": "Adolescents and adults who stutter with significant psychosocial impact"
+      "sessionLength": "60\u201390 min",
+      "dose": "8 sessions",
+      "bestFit": "Adults who stutter with psychosocial impact"
     },
     "bestFitCriteria": [
-      "Adolescents and adults who stutter experiencing significant psychosocial burden (avoidance, anxiety, reduced quality of life related to stuttering).",
-      "Clients who have already tried fluency-focused approaches but continue to experience distress or avoidance behaviors.",
-      "Clients with sufficient self-awareness and verbal/cognitive engagement to participate in ACT-based reflection and values work.",
-      "SLP delivering the intervention should have familiarity with ACT principles and stuttering treatment -- formal ACT training is recommended but not mandatory."
+      "Adults who stutter with significant psychosocial impact (low self-efficacy, avoidance).",
+      "Clinicians wanting to integrate ACT with fluency work.",
+      "Clients able to attend eight longer sessions."
     ]
   },
   {
@@ -3889,10 +3885,10 @@
   },
   {
     "id": "spencer-2025-vpi-dysarthria",
-    "title": "Velopharyngeal Insufficiency in Adults With Dysarthria: A Systematic Review",
+    "title": "Management of Velopharyngeal Impairment in Adults With Dysarthria: A Systematic Review",
     "shortTitle": "VPI in Adult Dysarthria: Systematic Review",
-    "authors": "Spencer, K. A.",
-    "authorShort": "Spencer",
+    "authors": "Spencer, K. A., Eddy, B., Papathanasiou, I., Summers, D., & Britton, D.",
+    "authorShort": "Spencer et al.",
     "journal": "American Journal of Speech-Language Pathology",
     "year": 2025,
     "pmid": "39626093",
@@ -3910,29 +3906,25 @@
       "Assessment",
       "Prosthetic Management"
     ],
-    "summary": "Systematic review examining velopharyngeal insufficiency (VPI) across adult dysarthria populations, synthesizing evidence on prevalence, assessment methods, and management approaches including prosthetic and behavioral intervention.",
+    "summary": "Systematic review of 31 studies on managing velopharyngeal impairment (VPI) in adults with dysarthria, updating ANCDS practice guidelines. No single approach had strong evidence, but there was converging moderate evidence for prosthetic treatment in moderate-severe flaccid/spastic dysarthria and for behavioral treatment across a range of nonprogressive dysarthrias.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "VPI is a clinically significant feature of dysarthria across multiple etiologies including ALS, TBI, MS, and Parkinson's disease, with hypernasality affecting intelligibility and voice quality.",
-      "Palatal lift prostheses have the strongest evidence for management of VPI in dysarthria, particularly for individuals with flaccid dysarthria and adequate velar tissue movement.",
-      "Behavioral voice therapy approaches can complement prosthetic management but alone show limited evidence for correcting VPI at the structural level.",
-      "Nasometry and acoustic measures of nasalance are the most commonly used objective assessment tools, though normative data for adult dysarthric populations vary widely.",
-      "Surgical referral (e.g., posterior pharyngeal wall augmentation) is considered primarily when prosthetic management is not tolerated or insufficient.",
-      "Evidence base is limited by small sample sizes and heterogeneous populations; further RCTs are needed to establish optimal management protocols."
+      "31 of 1,347 articles met inclusion criteria (searched through September 2022).",
+      "Approaches studied: prosthetic treatment (13 studies), prosthetic plus another therapy (7), behavioral exercise (7) and unconventional approaches such as medication (4).",
+      "No single treatment approach had strong evidence.",
+      "Converging moderate evidence suggested positive outcomes for prosthetic approaches in moderate-severe speakers with flaccid/spastic dysarthria.",
+      "Converging moderate evidence suggested positive outcomes for behavioral approaches across a range of nonprogressive dysarthrias.",
+      "The authors call for well-controlled studies with clear baselines, protocols and outcome measures, especially for social validity and participation."
     ],
-    "clinicalApplication": "Screen for VPI in all clients with dysarthria by listening for hypernasality, nasal emission, and reduced intraoral pressure during plosives and fricatives. Use nasometry or aerodynamic measures to quantify VPI severity when available. Refer to prosthodontist for palatal lift evaluation when VPI significantly impacts intelligibility \u2014 particularly in flaccid dysarthria (e.g., ALS, lower motor neuron involvement). Continue behavioral voice and articulation therapy alongside prosthetic management to maximize carryover.",
+    "clinicalApplication": "For adults with dysarthria and hypernasality from velopharyngeal impairment, consider a palatal lift or other prosthetic approach for moderate-severe flaccid or spastic dysarthria, and behavioral treatment for nonprogressive dysarthrias, where evidence is moderate. Evidence for any single approach is not strong, so document baseline speech carefully and measure outcomes that matter to the person.",
     "sessionStats": {
-      "frequency": "Variable by intervention type",
-      "sessionLength": "45\u201360 min",
-      "dose": "Palatal lift: multiple fitting appointments; behavioral tx: individualized",
-      "bestFit": "Adults with flaccid or mixed dysarthria and hypernasality (ALS, TBI, MS)"
+      "bestFit": "Adults with dysarthria and velopharyngeal impairment"
     },
     "bestFitCriteria": [
-      "Adults with dysarthria secondary to ALS, TBI, MS, or other neurological conditions presenting with hypernasality or nasal emission.",
-      "Clients where VPI is reducing speech intelligibility or voice quality despite other treatment approaches.",
-      "Clinicians determining whether to pursue prosthetic management, behavioral treatment, or surgical referral for VPI.",
-      "Adults who have not had formal VPI assessment and have not been evaluated for palatal lift candidacy."
+      "Adults with dysarthria and hypernasality/velopharyngeal impairment.",
+      "Moderate-severe flaccid or spastic dysarthria (prosthetic evidence).",
+      "Nonprogressive dysarthrias (behavioral evidence)."
     ]
   },
   {
@@ -3945,7 +3937,7 @@
     "year": 2023,
     "pmid": "36668725",
     "evidenceLevel": "1a",
-    "evidenceType": "Umbrella systematic review",
+    "evidenceType": "Review of systematic reviews (6 SRs)",
     "areas": [
       "Language"
     ],
@@ -3957,29 +3949,25 @@
       "Neuroplasticity",
       "Post-Stroke"
     ],
-    "summary": "Umbrella systematic review synthesizing evidence from existing systematic reviews and meta-analyses on constraint-induced language therapy (CILT) for post-stroke aphasia. CILT incorporates forced verbal use, massed practice, and shaping to drive neuroplastic language recovery.",
+    "summary": "Appraisal of six systematic reviews of constraint-induced language therapy (CILT) for post-stroke aphasia. Descriptive reviews reported positive effects, but meta-analyses showed CILT often didn't outperform comparison treatments, and effects were similar to intensive multimodality treatment, suggesting intensity may be the key ingredient.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "CILT effectively improves language and functional communication in individuals with post-stroke aphasia, with benefits supported across multiple systematic reviews.",
-      "Some reviews report sustained gains from CILT beyond the treatment period, suggesting durable neuroplastic changes.",
-      "Generalization to untrained stimuli and connected speech is limited \u2014 most gains are seen on trained targets.",
-      "The high-intensity, massed practice component of CILT is thought to be a key active ingredient, consistent with neuroplasticity principles.",
-      "Constraint component (discouraging gesture/writing) may contribute benefit beyond intensity alone, though disentangling elements is difficult.",
-      "CILT may be particularly beneficial for individuals with nonfluent aphasia who retain some residual verbal output to shape."
+      "Six systematic reviews of CILT for post-stroke aphasia were identified (three qualitative, three with meta-analysis) and rated with AMSTAR 2.",
+      "The reviews were generally conducted with satisfactory rigor, but each lacked two or more critical domains.",
+      "Descriptive summaries reported positive effects of CILT on language and communication measures.",
+      "The three meta-analyses showed CILT effects often did not exceed those of comparison treatments for naming, comprehension and repetition.",
+      "Meta-analytic findings were positive in one review that included all designs and looked at trained naming items; generalized effects on standardized language measures were limited in the other two.",
+      "Compared with intensive multimodality treatments, CILT effects were similar, suggesting training intensity may be the potent factor."
     ],
-    "clinicalApplication": "Implement CILT principles by requiring verbal communication attempts during treatment, using shaping techniques to gradually increase response complexity, and discouraging compensatory non-verbal strategies during treatment sessions. Pair with high-intensity scheduling (\u22653 hours/week, \u226510 sessions) to leverage neuroplasticity. Program functional targets (e.g., names, frequently used phrases) to maximize ecological validity. For clients who cannot produce verbal output, consider hybrid approaches that incorporate CILT principles with supported communication.",
+    "clinicalApplication": "CILT can improve language and communication after stroke, but the evidence suggests it isn't better than other equally intensive treatments, including multimodal approaches. Intensity may be what matters most, so if forced verbal use doesn't suit a client, an intensive multimodality approach is a reasonable alternative.",
     "sessionStats": {
-      "frequency": "3\u20135 x/week",
-      "sessionLength": "2\u20133 hours/session (intensive format)",
-      "dose": "Typically 10\u201315 sessions over 2\u20133 weeks",
-      "bestFit": "Adults with post-stroke aphasia retaining some verbal output"
+      "bestFit": "Post-stroke aphasia"
     },
     "bestFitCriteria": [
-      "Adults with chronic or subacute post-stroke aphasia who have some residual verbal output.",
-      "Clients who have plateaued with traditional low-intensity therapy and may benefit from massed practice.",
-      "Individuals where functional verbal communication is the primary treatment goal.",
-      "Settings that can accommodate intensive scheduling (rehabilitation programs, intensive outpatient, ICAPs)."
+      "Adults with post-stroke aphasia.",
+      "Choosing between CILT and intensive multimodal treatment.",
+      "Planning high-intensity aphasia therapy."
     ]
   },
   {
@@ -4189,29 +4177,25 @@
       "Stuttering Modification",
       "Psychosocial"
     ],
-    "summary": "Systematic review examining the evidence for face-to-face interventions, service delivery models, and psychological treatments for adults who stutter. Included 5 RCTs, 4 registered trials, and 3 systematic reviews. Speech restructuring approaches reduced stuttering frequency, and combined approaches incorporating CBT may improve psychosocial outcomes.",
+    "summary": "Systematic review of interventions for adults who stutter (5 RCTs, 4 registered trials and 3 systematic reviews). Speech restructuring had the most evidence and reduced stuttering frequency by 50\u201357% on average, though no study reduced it to the level of fluent speakers. Telehealth speech restructuring was non-inferior to face-to-face, and one study found CBT a useful add-on.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Speech restructuring approaches (e.g., prolonged speech, smooth speech, Camperdown Program) reduced stuttering frequency by 50\u201357% on average across included studies.",
-      "No intervention eliminated stuttering to the level of community controls who do not stutter; expectations should be calibrated accordingly.",
-      "Cognitive behavioral therapy (CBT) combined with speech restructuring may provide additional benefit for psychosocial outcomes (anxiety, avoidance, quality of life).",
-      "The Camperdown Program (an RCT-validated protocol) demonstrated significant stuttering reduction using smooth speech syllable-timed speech and problem-solving.",
-      "Internet-delivered and group-based treatment formats showed preliminary evidence comparable to individual face-to-face delivery.",
-      "Only 5 RCTs met inclusion criteria, highlighting significant gaps in the adult stuttering treatment evidence base."
+      "5 RCTs, 4 registered trials and 3 systematic reviews were included; studies were generally low risk of bias and good quality.",
+      "Speech restructuring (e.g., the Camperdown Program) had the most evidence, supported by the greatest number of RCTs.",
+      "Speech restructuring reduced stuttering frequency by 50\u201357% on average; no study reduced stuttering to the level of community controls who don't stutter.",
+      "One tDCS study reduced stuttering frequency by 22\u201327%.",
+      "Telehealth speech restructuring was non-inferior to face-to-face delivery, and one study found CBT an effective adjunct to speech restructuring.",
+      "Degree and maintenance of fluency varied; evidence for tDCS and psychological interventions is limited."
     ],
-    "clinicalApplication": "Use evidence-based stuttering restructuring approaches (Camperdown Program, prolonged speech, smooth speech) as the foundation for fluency-focused treatment. Integrate CBT-informed approaches (e.g., acceptance and commitment therapy, desensitization, cognitive restructuring) to address communication anxiety, avoidance, and overall quality of life \u2014 particularly for adults where avoidance is a primary presenting concern. Set explicit expectations: the goal is reduced stuttering frequency and improved confidence, not eliminating stuttering entirely. Consider group therapy and self-help support as adjuncts. Telehealth delivery is supported by emerging evidence and may expand access.",
+    "clinicalApplication": "Speech restructuring is the best-supported approach for adults who stutter, with average reductions of about half in stuttering frequency, and it can be delivered by telehealth. Set realistic expectations: fluency gains varied and weren't always maintained, and no program brought stuttering to typical levels. Consider adding CBT for clients with significant anxiety, noting that evidence is limited.",
     "sessionStats": {
-      "frequency": "Weekly (individual or group)",
-      "sessionLength": "60\u201390 min",
-      "dose": "8\u201320 sessions; maintenance follow-up at 3, 6, 12 months",
-      "bestFit": "Adults who stutter with moderate to severe stuttering frequency and/or psychosocial impact"
+      "bestFit": "Adults who stutter"
     },
     "bestFitCriteria": [
-      "Adults who stutter presenting with stuttering frequency that impacts daily communication and occupational or social participation.",
-      "Clients with co-occurring communication anxiety, avoidance, or negative self-perception related to stuttering.",
-      "SLPs selecting an evidence-based treatment approach for adults who stutter.",
-      "Adults who have not received structured stuttering intervention as adults, or who are seeking a refresher with an evidence-based framework."
+      "Adults who stutter considering speech restructuring treatment.",
+      "Clients interested in telehealth delivery.",
+      "Clients with anxiety who may benefit from CBT alongside speech work."
     ]
   },
   {
@@ -4281,27 +4265,27 @@
       "stroke",
       "functional communication"
     ],
-    "summary": "First powered multicenter RCT (n=216) demonstrating that intensive SLT (\u226510 hours/week for 3 weeks) produces significantly greater language gains in persons with chronic post-stroke aphasia compared to matched-intensity low-frequency therapy. Gains were maintained at 6-month follow-up.",
+    "summary": "Multicentre RCT (FCET2EC) in Germany: 158 people aged 70 or younger with chronic (\u22656 months) post-stroke aphasia were randomized to at least 3 weeks of intensive speech and language therapy (\u226510 hours a week) or to a 3-week deferral. Intensive therapy significantly improved everyday verbal communication (ANELT, Cohen's d 0.58); deferral did not.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Intensive SLT (\u226510 hrs/week) produced significantly greater improvement in naming ability than less-intensive SLT (3.4 vs. 1.5 correct responses, p=0.003)",
-      "Treatment gains were maintained at 6-month follow-up, supporting durability of intensive treatment effects",
-      "Effects were independent of time post-stroke onset, severity, lesion site, or age",
-      "No increased adverse events were associated with intensive therapy delivery"
+      "158 patients aged 70 or younger with aphasia at least 6 months after stroke were recruited from 19 rehabilitation centres in Germany and randomized (156 analyzed, 78 per group).",
+      "Intervention: 3 weeks or more of intensive therapy (at least 10 hours per week) under routine clinical conditions; control: 3-week treatment deferral.",
+      "Primary outcome: change in verbal communication effectiveness in everyday scenarios (Amsterdam-Nijmegen Everyday Language Test A-scale).",
+      "Verbal communication improved significantly after intensive therapy (mean +2.61 points) but not after deferral (\u22120.03); between-group effect Cohen's d 0.58, p = 0.0004.",
+      "Adverse events (8 patients) were unrelated to study participation.",
+      "The authors call for studies of the minimum intensity needed and of repeated treatment periods."
     ],
-    "clinicalApplication": "Prioritize intensive scheduling (\u226510 hrs/week) when intensive SLT is clinically appropriate for chronic aphasia. Intensive treatment can yield meaningful gains even in individuals with long-standing aphasia (chronic, >6 months post-stroke). Consider dose when planning aphasia treatment programs: intensity appears more impactful than total duration. Supports advocacy for higher-frequency SLP sessions in chronic aphasia.",
+    "clinicalApplication": "For people 70 or younger with chronic aphasia after stroke, 3 weeks of intensive therapy (at least 10 hours a week) delivered in routine clinical settings improved everyday verbal communication. Use this to support intensive blocks of therapy even months or years after stroke. The trial excluded people over 70 and compared against no therapy during the deferral period.",
     "sessionStats": {
-      "population": "Adults with chronic post-stroke aphasia (>6 months)",
-      "frequency": "\u226510 hours/week (intensive arm)",
-      "duration": "3 weeks (intensive arm)",
-      "environment": "Inpatient/outpatient rehabilitation",
-      "goals": "Naming accuracy, functional communication, language recovery"
+      "frequency": "\u226510 hours/week",
+      "dose": "\u22653 weeks",
+      "bestFit": "Chronic post-stroke aphasia, age \u226470"
     },
     "bestFitCriteria": [
-      "Adults with chronic aphasia (>6 months post-stroke) who have plateaued with conventional therapy",
-      "Clients who can tolerate intensive scheduling (physically and cognitively)",
-      "Situations where concentrated treatment block is possible (e.g., rehabilitation admission, intensive outpatient)"
+      "Adults aged 70 or younger with aphasia at least 6 months after stroke.",
+      "Able to tolerate at least 10 hours of therapy per week.",
+      "Goals focused on everyday verbal communication."
     ]
   },
   {
@@ -4372,27 +4356,24 @@
       "evidence-based practice",
       "systematic review"
     ],
-    "summary": "Comprehensive systematic review updating evidence-based recommendations for cognitive rehabilitation in TBI and stroke (covering 2009\u20132014 literature). Provides practice standards, guidelines, and options across cognitive domains including attention, memory, executive function, social communication, and pragmatics.",
+    "summary": "Systematic review of 121 studies (2009\u20132014) on cognitive rehabilitation after TBI or stroke by the Cognitive Rehabilitation Task Force. Across all its reviews (491 articles), the task force makes 29 recommendations, including Practice Standards for attention, neglect, mild memory deficits, language after left-hemisphere stroke, social communication after TBI, metacognitive strategy training and comprehensive-holistic rehabilitation.",
     "isFoundation": false,
-    "isTreatmentFocused": true,
+    "isTreatmentFocused": false,
     "researchFindings": [
-      "Cognitive rehabilitation for attention deficits post-TBI and stroke is supported at the Practice Standard level, particularly attention process training",
-      "Meta-memory and prospective memory training demonstrate effectiveness for individuals with mild-to-moderate TBI",
-      "Metacognitive strategy instruction for executive function and functional outcomes is supported as a Practice Guideline for TBI",
-      "Social communication skills training post-TBI achieves Practice Guideline level support"
+      "121 studies were fully reviewed: 41 class I, 3 class Ia, 14 class II and 63 class III.",
+      "Interventions were grouped into attention, vision and neglect, language and communication, memory, executive function, and comprehensive-integrated interventions.",
+      "Across all its reviews, the task force has evaluated 491 articles and makes 29 recommendations: 9 Practice Standards, 9 Practice Guidelines and 11 Practice Options.",
+      "Practice Standards include: attention deficits after TBI or stroke; visual scanning for neglect after right-hemisphere stroke; compensatory strategies for mild memory deficits; language deficits after left-hemisphere stroke; and social-communication deficits after TBI.",
+      "Also Practice Standards: metacognitive strategy training for executive function deficits, and comprehensive-holistic neuropsychological rehabilitation after TBI or stroke."
     ],
-    "clinicalApplication": "Use attention process training and direct attention training interventions as first-line approaches for attention deficits after TBI/stroke. Implement metacognitive strategy training (e.g., Goal Management Training) for executive function deficits post-TBI. Target prospective memory using external compensatory strategies (alarms, calendars, checklists) and spaced retrieval. Address social communication deficits post-TBI using structured group treatment and communication partner training.",
+    "clinicalApplication": "Use these recommendations to choose and justify cognitive rehabilitation after TBI or stroke. Practice Standards (the strongest recommendation) cover attention training, visual scanning for neglect, compensatory strategies for mild memory deficits, language treatment after left-hemisphere stroke, social-communication treatment after TBI, metacognitive strategy training for executive function, and comprehensive-holistic programs. Specific protocols are described in the full paper.",
     "sessionStats": {
-      "population": "Adults with acquired TBI or stroke with cognitive-communication deficits",
-      "frequency": "Variable based on domain and severity",
-      "duration": "Varies; typically 6\u201312 weeks for structured cognitive rehab programs",
-      "environment": "Outpatient, inpatient, community-based",
-      "goals": "Attention, memory, executive function, social communication, functional independence"
+      "bestFit": "Adults with cognitive impairment after TBI or stroke"
     },
     "bestFitCriteria": [
-      "Adults with TBI or stroke presenting with cognitive-communication impairments",
-      "Clients with attention, memory, or executive function deficits affecting daily functional communication",
-      "Individuals needing evidence-based justification for cognitive rehabilitation treatment planning"
+      "Adults with cognitive-communication deficits after TBI or stroke.",
+      "Selecting evidence-based cognitive rehabilitation approaches.",
+      "Justifying cognitive rehabilitation services."
     ]
   },
   {
@@ -4418,27 +4399,25 @@
       "treatment",
       "neurogenic dysphagia"
     ],
-    "summary": "Systematic review synthesizing evidence for the effortful swallow maneuver in adults with dysphagia. Examines biomechanical effects (increased hyolaryngeal excursion, tongue base retraction, pharyngeal contraction) and functional outcomes across neurogenic and other etiologies.",
+    "summary": "Systematic review of 23 studies on the physiological and functional effects of the effortful swallow in adults with and without dysphagia. The effortful swallow increased pressures in the tongue-to-palate, pharyngeal, UES and esophageal regions, but effects on hyolaryngeal excursion and swallowing function were inconsistent, and instructions varied widely.",
     "isFoundation": false,
-    "isTreatmentFocused": true,
+    "isTreatmentFocused": false,
     "researchFindings": [
-      "Effortful swallow significantly increases tongue base retraction and posterior pharyngeal wall contraction, improving pharyngeal clearance",
-      "Hyolaryngeal excursion is enhanced with effortful swallow in healthy adults, with variable effects in neurogenic populations",
-      "Evidence supports effortful swallow as a compensatory strategy for reducing pharyngeal residue in neurogenic dysphagia",
-      "Therapeutic benefit for long-term use requires further high-quality RCT evidence; most studies are single-session designs"
+      "23 studies were included; 2 were judged high quality and the rest medium quality.",
+      "The effortful swallow generated greater pressures in the tongue-to-palate, pharyngeal, upper esophageal sphincter and esophageal regions.",
+      "Results for hyolaryngeal excursion were inconsistent.",
+      "Results for swallowing function were inconsistent.",
+      "Instructions for performing the effortful swallow varied greatly across studies.",
+      "The authors call for studies in people with dysphagia, of its role as a rehabilitative exercise, and for standardized instructions."
     ],
-    "clinicalApplication": "Trial effortful swallow maneuver for clients with reduced posterior pharyngeal wall contraction and pharyngeal residue. Teach effortful swallow with clear instruction: 'swallow hard as if squeezing the food down'. Monitor client effort and fatigue; effortful swallow increases muscular demand and may not be appropriate for all populations. Use effortful swallow as compensatory strategy; consider its use during meals in combination with postural strategies as appropriate.",
+    "clinicalApplication": "The effortful swallow reliably increases swallowing pressures from the mouth to the esophagus, which may help when pressure generation is the problem. Its effects on hyolaryngeal movement and overall swallow function are inconsistent, and much of the research is in people without dysphagia, so check its effect on each patient instrumentally. Give clear, consistent instructions, since how it's taught varies.",
     "sessionStats": {
-      "population": "Adults with neurogenic or other dysphagia affecting pharyngeal phase",
-      "frequency": "As part of swallowing treatment sessions; may be trialed per meal",
-      "duration": "Variable; typically integrated into dysphagia treatment program",
-      "environment": "Outpatient, inpatient, long-term care",
-      "goals": "Reduce pharyngeal residue, improve bolus clearance, enhance pharyngeal contraction"
+      "bestFit": "Adults with dysphagia involving reduced pressure generation"
     },
     "bestFitCriteria": [
-      "Adults with pharyngeal residue or reduced posterior pharyngeal wall contraction on MBS/FEES",
-      "Neurogenic dysphagia (stroke, TBI, Parkinson's disease) with adequate volitional control",
-      "Clients who can follow verbal instruction and self-monitor effort during swallowing"
+      "Adults with oropharyngeal dysphagia where increased swallow pressure is a target.",
+      "Patients able to follow instructions for a voluntary maneuver.",
+      "Trialing the maneuver during instrumental assessment."
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/32463714/"
   },
@@ -4466,27 +4445,24 @@
       "speech treatment",
       "CBT"
     ],
-    "summary": "Meta-analysis examining the efficacy of nonpharmacological interventions for stuttering in adults, including speech restructuring, fluency shaping, CBT, stuttering modification, and self-help approaches. Provides pooled effect sizes and evidence grades across outcome categories.",
+    "summary": "Meta-analysis of 9 RCTs (276 adults who stutter) of nonpharmacological stuttering treatments (speech restructuring, speech restructuring plus psychological treatment, stimulation techniques and anxiety-focused treatment). Pooled results showed no significant difference vs. comparison groups for speech fluency, overall experience of stuttering or quality of life.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Fluency-shaping interventions (e.g., prolonged speech, breathstream management) showed statistically significant reductions in stuttering frequency post-treatment",
-      "CBT and acceptance-based approaches significantly improved quality of life, communication attitudes, and avoidance behaviors",
-      "Combined speech restructuring and psychological approaches produced superior outcomes compared to either alone",
-      "Maintenance of fluency gains at follow-up varied; psychological approaches demonstrated more durable attitudinal change"
+      "9 RCTs with 276 adults with developmental stuttering were included (searched to December 2018).",
+      "Interventions were grouped as speech restructuring, speech restructuring plus psychological interventions, stimulating techniques, and anxiety-focused interventions.",
+      "No significant pooled difference vs. comparison groups for speech fluency (SMD \u22120.35, 95% CI \u22121.14 to 0.45).",
+      "No significant pooled difference for overall experience of stuttering (MD \u22120.10) or quality of life (SMD \u22120.32).",
+      "Treatments and outcome measures were very diverse."
     ],
-    "clinicalApplication": "Offer combined approaches integrating fluency modification techniques with CBT or acceptance-based strategies for adults who stutter. Address psychosocial dimensions of stuttering (avoidance, anxiety, quality of life) as core treatment targets alongside speech modifications. Incorporate self-help and support groups as adjuncts to clinical treatment. Match treatment approach to individual goals: fluency goals vs. acceptance goals vs. both.",
+    "clinicalApplication": "When the RCT evidence for adult stuttering treatments is pooled, interventions didn't significantly outperform their comparison groups on fluency, experience of stuttering or quality of life. Many trials compared active treatments with each other, and methods varied a lot. Choose treatment based on the individual's goals, measure both fluency and psychosocial outcomes, and set realistic expectations.",
     "sessionStats": {
-      "population": "Adults with developmental stuttering",
-      "frequency": "Variable; typically 1\u20132 sessions/week in outpatient setting",
-      "duration": "Varies widely by approach: 10\u201320+ sessions typical",
-      "environment": "Outpatient, group, telehealth",
-      "goals": "Stuttering frequency, communication attitudes, quality of life, avoidance reduction"
+      "bestFit": "Adults who stutter"
     },
     "bestFitCriteria": [
-      "Adults with developmental stuttering seeking fluency shaping or modification treatment",
-      "Clients with significant psychosocial impact of stuttering (anxiety, avoidance, reduced QoL)",
-      "Individuals who have not responded to traditional fluency techniques and may benefit from acceptance-based approaches"
+      "Adults with developmental stuttering.",
+      "Discussing the strength of evidence for treatment options.",
+      "Planning outcome measurement across fluency and psychosocial domains."
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/33242235/"
   },
@@ -4514,27 +4490,24 @@
       "articulatory-kinematic",
       "motor learning"
     ],
-    "summary": "Comprehensive updated systematic review of intervention research for acquired apraxia of speech (AOS) in adults, covering literature through 2021. Reviews articulatory-kinematic, rate/rhythm, LSVT-based, and multimodal treatment approaches with quality appraisal and clinical recommendations.",
+    "summary": "Systematic review of 27 studies (2013\u20132020) on treatment for acquired apraxia of speech. Most used articulatory kinematic approaches (22), followed by intersystemic facilitation/reorganization (4). Study quality and clinical phase have improved, but most studies were Class III\u2013IV and Phase I\u2013II.",
     "isFoundation": false,
-    "isTreatmentFocused": true,
+    "isTreatmentFocused": false,
     "researchFindings": [
-      "Articulatory-kinematic approaches (Sound Production Treatment, Repeated Practice) have the strongest evidence base for AOS, with multiple single-subject experimental design studies supporting efficacy",
-      "Rate and rhythm control approaches (metronome, pacing board) demonstrate consistent efficacy for improving intelligibility but may interfere with prosody",
-      "Motor learning principles (variable practice, distributed practice, reduced feedback frequency) are increasingly integrated into AOS treatment with positive outcomes",
-      "Limited high-quality RCT evidence available; most support comes from single-subject experimental designs"
+      "27 studies (from 3,070 records) published 2013\u20132020 were included.",
+      "22 used articulatory kinematic approaches, 4 used intersystemic facilitation/reorganization, and 1 used another approach.",
+      "Evidence classes: 1 Class II, 10 Class III, 10 Class III-b and 5 Class IV. Clinical phases: 1 Phase III, 10 Phase II and 15 Phase I.",
+      "New developments include self-administered therapies, technology-delivered therapy, and treatments targeting apraxia of speech and aphasia together.",
+      "The authors call for large-scale RCTs of articulatory kinematic approaches and more research on other approaches."
     ],
-    "clinicalApplication": "Apply articulatory-kinematic approaches (Sound Production Treatment, Motor Learning Guided treatment) as primary interventions for AOS. Integrate motor learning principles: practice variability, clinician feedback fading, distributed practice schedules. Use rate control strategies (pacing board, metronomic pacing) for clients with severely reduced intelligibility. Consider biofeedback (ultrasound, EPG) as adjunct when available to support articulatory precision.",
+    "clinicalApplication": "Articulatory kinematic treatments are the most-studied approach for acquired apraxia of speech, but most evidence comes from early-phase, lower-class studies. Use them as a starting point, consider self-administered or technology-delivered practice to increase dose, and monitor generalization and maintenance for each client.",
     "sessionStats": {
-      "population": "Adults with acquired apraxia of speech (post-stroke, TBI, or neurodegenerative onset)",
-      "frequency": "3\u20135 sessions/week for intensive protocols; 1\u20133/week for maintenance",
-      "duration": "Typically 8\u201312 weeks for intensive phase; ongoing for progressive conditions",
-      "environment": "Outpatient, inpatient, home-based practice required",
-      "goals": "Articulatory accuracy, speech rate, intelligibility, generalization to conversation"
+      "bestFit": "Adults with acquired apraxia of speech"
     },
     "bestFitCriteria": [
-      "Adults with diagnosed or suspected acquired apraxia of speech",
-      "Clients with inconsistent sound production errors, effortful groping, and trial-and-error behavior",
-      "AOS with or without co-occurring aphasia or dysarthria"
+      "Adults with acquired apraxia of speech, with or without aphasia.",
+      "Choosing between articulatory kinematic and other treatment approaches.",
+      "Clients who could do self-administered or technology-based practice."
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/36917788/"
   },
@@ -4585,7 +4558,7 @@
   },
   {
     "id": "liu-2024-pces-dysphagia",
-    "title": "Pharyngeal Cavity Electrical Stimulation for Post-Stroke Dysphagia: A Systematic Review and Meta-Analysis",
+    "title": "Pharyngeal Cavity Electrical Stimulation-Assisted Swallowing for Post-stroke Dysphagia: A Systematic Review and Meta-analysis of Randomized Controlled Studies",
     "shortTitle": "Pharyngeal Electrical Stimulation for Post-Stroke Dysphagia (Liu 2024)",
     "authors": "Liu Z, Wang W, Zhong F, Chen W, Wang J",
     "authorShort": "Liu et al.",
@@ -4607,27 +4580,25 @@
       "neuromodulation",
       "stroke"
     ],
-    "summary": "Systematic review and meta-analysis evaluating the efficacy of pharyngeal cavity electrical stimulation (PCES) \u2014 delivered via a catheter positioned in the pharynx \u2014 for treating post-stroke dysphagia. Pooled analysis of RCTs examining swallowing function outcomes.",
+    "summary": "Meta-analysis of 6 RCTs (341 people) on pharyngeal cavity electrical stimulation (PCES)-assisted swallowing for post-stroke dysphagia. PCES improved overall swallowing function (SMD \u22120.20) and increased nasogastric tube removal (RR 2.88), but didn't significantly shorten hospital stay.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "PCES significantly improved swallowing function in post-stroke dysphagia compared to sham stimulation across pooled RCT data",
-      "Significant reduction in aspiration/penetration on videofluoroscopy or FEES following PCES treatment",
-      "Greatest effect sizes observed in subacute stroke patients with moderate-to-severe oropharyngeal dysphagia",
-      "Treatment protocols typically involve 3 sessions of 10-minute stimulation delivered on consecutive days"
+      "6 RCTs from 2010\u20132018 with 341 participants were included (searched to June 2022, including Chinese databases).",
+      "Overall swallowing function was better with PCES than control (SMD \u22120.20, 95% CI \u22120.38 to \u22120.03, p = 0.02).",
+      "Dysphagia Severity Rating Scale differed between groups (SMD \u22120.24, p = 0.05).",
+      "Nasogastric tube removal was more frequent with PCES (RR 2.88, 95% CI 1.15\u20137.26).",
+      "Length of hospital stay did not differ significantly (SMD \u22120.19, p = 0.15).",
+      "The authors note evidence is lacking for effects on oral feeding, aspiration and length of stay."
     ],
-    "clinicalApplication": "Consider PCES as an adjunct treatment option for post-stroke dysphagia in settings where this technology is available. PCES may be particularly beneficial for subacute stroke patients with moderate-to-severe oropharyngeal dysphagia. Advocate for access to PCES (marketed as Phagenyx device in some markets) when other dysphagia interventions have limited response. Combine PCES with behavioral swallowing treatment for comprehensive dysphagia rehabilitation.",
+    "clinicalApplication": "Pharyngeal electrical stimulation added to swallowing care after stroke was associated with modestly better swallowing function and more patients coming off nasogastric tubes. Effects were small, evidence on aspiration and length of stay is lacking, and the analysis rests on six trials.",
     "sessionStats": {
-      "population": "Adults with post-stroke oropharyngeal dysphagia",
-      "frequency": "3 sessions on consecutive days (typical PCES protocol)",
-      "duration": "10 minutes per session; effects evaluated over weeks post-treatment",
-      "environment": "Hospital, medical setting with appropriate equipment",
-      "goals": "Reduce aspiration/penetration, improve swallowing function, advance diet"
+      "bestFit": "Post-stroke dysphagia, especially tube-fed patients"
     },
     "bestFitCriteria": [
-      "Adults with subacute or chronic post-stroke oropharyngeal dysphagia",
-      "Clients with persistent dysphagia not adequately managed with behavioral techniques alone",
-      "Settings with access to pharyngeal electrical stimulation technology"
+      "Adults with dysphagia after stroke.",
+      "Patients fed by nasogastric tube.",
+      "Settings offering pharyngeal electrical stimulation."
     ]
   },
   {
@@ -4744,27 +4715,27 @@
       "aspiration",
       "systematic review"
     ],
-    "summary": "Systematic review examining the effects of expiratory muscle strength training (EMST) on videofluoroscopic (MBS) swallowing measures across multiple neurological populations. Evaluates penetration-aspiration, hyolaryngeal excursion, and pharyngeal swallowing physiology outcomes.",
+    "summary": "Systematic review of 11 studies on expiratory muscle strength training (EMST) and videofluoroscopic swallowing outcomes. The typical protocol was 5 sets of 5 breaths a day, 5 days a week for 4 weeks at 50\u201375% load, but the review found no clear evidence about EMST's effects on videofluoroscopic measures of swallowing.",
     "isFoundation": false,
-    "isTreatmentFocused": true,
+    "isTreatmentFocused": false,
     "researchFindings": [
-      "EMST protocols (5x5 breaths/day at 50\u201375% MEP, 4 weeks) were used across reviewed studies with varied populations including PD, MS, stroke, and aging",
-      "Heterogeneous VFS outcomes across studies precluded meta-analysis; several studies showed improvements in Penetration-Aspiration Scale (PAS) scores post-EMST",
-      "Improvements in hyolaryngeal excursion and tongue base retraction were reported in some studies, suggesting biomechanical benefits relevant to airway protection",
-      "Evidence suggests EMST may improve cough effectiveness and airway clearance complementary to direct swallowing improvement"
+      "11 of 292 articles were reviewed, across various patient populations, using the EMST150 or Philips Threshold PEP device.",
+      "Typical protocol: 5 sets of 5 breaths (25 breaths a day), 5 days a week for 4 weeks.",
+      "Exercise loads were set between 50% and 75%, depending on the population, and treatment was typically supervised weekly by a clinician.",
+      "The Penetration-Aspiration Scale was the most commonly reported outcome.",
+      "Studies disagreed on whether swallowing improved; differences in methods prevented meta-analysis.",
+      "The authors conclude there is no clear evidence regarding EMST's effects on videofluoroscopic measures of swallowing."
     ],
-    "clinicalApplication": "Implement EMST as adjunct treatment to target expiratory muscle weakness contributing to impaired airway protection and swallowing in neurogenic populations. Standard EMST protocol: 5 sets of 5 exhalations against calibrated EMST-150 device at 75% maximal expiratory pressure (MEP), 5 days/week for 4 weeks. Monitor MEP at baseline and weekly; adjust load to 75% MEP weekly to ensure progressive training. Evaluate swallowing outcomes via instrumental assessment (MBS/FEES) to document change in penetration-aspiration and pharyngeal clearance.",
+    "clinicalApplication": "If you use EMST for dysphagia, the protocol most studies used was 5 sets of 5 breaths a day, 5 days a week for 4 weeks, at 50\u201375% of maximum expiratory pressure, with weekly clinician check-ins. Be aware that, across populations, this review didn't find clear evidence that EMST improves swallowing on videofluoroscopy, so measure each patient's response.",
     "sessionStats": {
-      "population": "Adults with neurogenic dysphagia (PD, MS, stroke, ALS, aging)",
-      "frequency": "5 days/week (home-based); weekly clinician monitoring",
-      "duration": "4 weeks minimum; may extend for progressive conditions",
-      "environment": "Home-based training with weekly outpatient check-ins",
-      "goals": "Expiratory muscle strength, Penetration-Aspiration Scale score, hyolaryngeal excursion, cough effectiveness"
+      "frequency": "5 days/week",
+      "dose": "5 sets \u00d7 5 breaths/day at 50\u201375% load, 4 weeks",
+      "bestFit": "Adults with dysphagia where EMST is being considered"
     },
     "bestFitCriteria": [
-      "Adults with neurogenic dysphagia and suspected expiratory muscle weakness affecting airway protection",
-      "Clients with Parkinson's disease, MS, or stroke with aspiration risk related to inadequate cough and airway clearance",
-      "Individuals able to use handheld EMST device independently or with caregiver support"
+      "Adults with dysphagia associated with medical diagnoses such as Parkinson's disease.",
+      "Patients able to complete a daily home breathing exercise.",
+      "Clinicians planning to measure swallowing outcomes instrumentally."
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/31999193/"
   },
@@ -4792,27 +4763,24 @@
       "participation",
       "systematic review"
     ],
-    "summary": "Landmark systematic review of 31 studies examining communication partner training (CPT) for aphasia. Reviews effects on partners' communication skills, psychosocial adjustment, and quality of life, as well as secondary effects on persons with aphasia. Established evidence base for CPT as a distinct evidence-based approach in aphasia rehabilitation.",
+    "summary": "Systematic review of 31 studies on communication partner training in aphasia. Partner training is effective in improving the trained partner's communication activities/participation, and probably effective for people with chronic aphasia when talking with trained partners. Evidence was insufficient for acute aphasia, language impairment, psychosocial adjustment or quality of life.",
     "isFoundation": true,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Communication partner training produced positive psychosocial outcomes for partners in 21 of 22 studies, including reduced burden and improved confidence",
-      "Trained partners demonstrated improved ability to support communication in persons with aphasia in 20+ studies",
-      "Persons with aphasia showed secondary benefits from partner training including improved participation and communication effectiveness",
-      "Evidence supports CPT as a clinically beneficial, low-cost component of aphasia rehabilitation"
+      "31 studies met inclusion criteria after searching 12 databases and the journal Aphasiology; studies were classified with the American Academy of Neurology evidence system.",
+      "Communication partner training is effective in improving communication activities and/or participation of the communication partner.",
+      "It is probably effective in improving communication activities and/or participation of people with chronic aphasia when interacting with trained partners.",
+      "There was insufficient evidence on partner training for people with acute aphasia.",
+      "There was insufficient evidence on effects on language impairment, psychosocial adjustment or quality of life for either person."
     ],
-    "clinicalApplication": "Include communication partner training (family, caregivers, healthcare workers) as a standard component of aphasia rehabilitation. Train partners to use supported conversation techniques: reduce complexity, use multimodal supports, allow time, verify understanding. Extend partner training beyond spouses to include paid caregivers, volunteers, and community communication partners. Monitor partner confidence and communication quality as outcome measures alongside person-with-aphasia outcomes.",
+    "clinicalApplication": "Train the regular communication partners of people with chronic aphasia: it improves the partner's skills and probably improves the person with aphasia's communication when they talk together. Don't expect partner training alone to change language impairment, and evidence for acute aphasia is limited.",
     "sessionStats": {
-      "population": "Adults with aphasia and their communication partners",
-      "frequency": "Variable; typically 1\u20135 training sessions for partners",
-      "duration": "Partner training may be completed in 4\u201310 hours; ongoing coaching beneficial",
-      "environment": "Outpatient, home, community, hospital",
-      "goals": "Partner communication skills, person with aphasia participation, caregiver QoL"
+      "bestFit": "Chronic aphasia with available communication partners"
     },
     "bestFitCriteria": [
-      "Adults with aphasia of any severity who have willing communication partners",
-      "Aphasia rehabilitation contexts where family and caregiver involvement is feasible",
-      "Individuals transitioning from acute/inpatient rehabilitation to community living"
+      "People with chronic aphasia and family, friends or carers who communicate with them regularly.",
+      "Goals focused on conversation and participation.",
+      "Services planning partner training programs."
     ]
   },
   {
