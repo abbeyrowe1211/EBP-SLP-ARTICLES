@@ -127,3 +127,40 @@ export function getGoalsForAreas(areas: AshaArea[]): string[] {
   const primaryArea = areas[0];
   return GOALS_BY_AREA[primaryArea] ?? GOALS_BY_AREA['Language'];
 }
+
+// ─── Cue types (adult) ────────────────────────────────────────────────────────
+// Clinician picks which cues the plan may use; the plan orders them into a
+// hierarchy for the patient's severity.
+export const CUE_TYPES: { label: string; hint: string }[] = [
+  { label: 'Wait time / pause', hint: 'Give processing time before helping' },
+  { label: 'Written / orthographic cue', hint: 'Printed word, first letter, written choices' },
+  { label: 'Visual / picture cue', hint: 'Pictures, visual aids, demonstration' },
+  { label: 'Gestural cue', hint: 'Pointing, iconic gesture, tapping' },
+  { label: 'Phonemic cue', hint: 'First sound or syllable of the target' },
+  { label: 'Semantic cue', hint: 'Category, function or description' },
+  { label: 'Sentence completion (cloze)', hint: '"You brush your ___"' },
+  { label: 'Choice of two', hint: '"Is it a ___ or a ___?"' },
+  { label: 'Verbal model / repetition', hint: 'Patient repeats your model' },
+  { label: 'Integral stimulation', hint: '"Watch me, listen to me, say it with me"' },
+  { label: 'Tactile / proprioceptive', hint: 'Touch cues for placement, posture or swallow' },
+  { label: 'Rate / pacing cue', hint: 'Pacing board, finger tapping, metronome' },
+  { label: 'Compensatory strategy reminder', hint: 'e.g. chin tuck, small sips, slow rate' },
+  { label: 'Self-cueing strategy', hint: 'Patient uses own strategy (e.g. circumlocution)' },
+  { label: 'Metacognitive / self-monitoring', hint: 'Patient judges and corrects own performance' },
+  { label: 'Aided modeling (AAC)', hint: 'Model on the AAC system while you talk' },
+];
+
+const DEFAULT_CUES_BY_AREA: Partial<Record<AshaArea, string[]>> = {
+  'Motor Speech': ['Integral stimulation', 'Rate / pacing cue', 'Tactile / proprioceptive'],
+  'Voice & Resonance': ['Verbal model / repetition', 'Tactile / proprioceptive', 'Metacognitive / self-monitoring'],
+  Language: ['Semantic cue', 'Phonemic cue', 'Written / orthographic cue'],
+  Swallowing: ['Compensatory strategy reminder', 'Visual / picture cue', 'Verbal model / repetition'],
+  'Cognitive-Communication': ['Written / orthographic cue', 'Self-cueing strategy', 'Metacognitive / self-monitoring'],
+  AAC: ['Wait time / pause', 'Aided modeling (AAC)', 'Gestural cue'],
+  Fluency: ['Verbal model / repetition', 'Rate / pacing cue', 'Metacognitive / self-monitoring'],
+  'General Practice': ['Wait time / pause', 'Visual / picture cue', 'Verbal model / repetition'],
+};
+
+export function getDefaultCuesForAreas(areas: AshaArea[]): string[] {
+  return DEFAULT_CUES_BY_AREA[areas[0]] ?? DEFAULT_CUES_BY_AREA['General Practice']!;
+}
