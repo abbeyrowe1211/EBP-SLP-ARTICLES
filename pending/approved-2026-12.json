@@ -1,48 +1,5 @@
 [
   {
-    "id": "alayaseh-2026-combined-psd-meta",
-    "title": "Effectiveness of Combined Rehabilitation Approaches in Post-Stroke Dysphagia: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
-    "shortTitle": "Combined Rehab for Post-Stroke Dysphagia: Meta-Analysis",
-    "authors": "Alayaseh, I. M., Subramaniam, P., Razak, T., Natour, Y. S., Barrera, M. A., & Sharma, S.",
-    "authorShort": "Alayaseh et al.",
-    "journal": "Dysphagia",
-    "year": 2026,
-    "pmid": "41661307",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/41661307/",
-    "evidenceLevel": "1a",
-    "evidenceType": "Systematic review & meta-analysis",
-    "areas": [
-      "Swallowing"
-    ],
-    "tags": [
-      "post-stroke dysphagia",
-      "combined therapy",
-      "NMES",
-      "Penetration-Aspiration Scale",
-      "meta-analysis"
-    ],
-    "summary": "Pooling 18 RCTs, rehabilitation that combined approaches (for example, exercise plus NMES) clearly reduced penetration-aspiration after stroke. NMES-based combinations looked most promising, while results for kinesiology taping and chin tuck against resistance were less consistent.",
-    "isFoundation": false,
-    "isTreatmentFocused": true,
-    "researchFindings": [
-      "18 RCTs were included from 372 records screened.",
-      "Combined rehabilitation significantly reduced Penetration-Aspiration Scale scores (random-effects pooled effect \u22121.49, 95% CI \u22121.92 to \u22121.06).",
-      "Heterogeneity was substantial (I\u00b2 \u2248 67%), reflecting different protocols and outcome timing across studies.",
-      "Combinations that included NMES appeared most promising; kinesiology taping and chin tuck against resistance produced less consistent results."
-    ],
-    "clinicalApplication": "For post-stroke dysphagia, a multi-component plan usually beats a single technique. Pair targeted behavioral exercise (for example, effortful swallow or tongue strengthening chosen from instrumental findings) with an adjunct such as NMES where you are trained and it is available, and re-measure with VFSS/FEES (PAS) to confirm change. Because the pooled studies varied a lot, choose the specific combination from your patient's physiology rather than copying a single protocol.",
-    "sessionStats": {
-      "bestFit": "Post-stroke oropharyngeal dysphagia with penetration/aspiration"
-    },
-    "bestFitCriteria": [
-      "Post-stroke oropharyngeal dysphagia",
-      "Penetration or aspiration documented on instrumental assessment",
-      "Able to take part in active exercise; NMES access is a plus"
-    ],
-    "aowWeek": "2026-12-07",
-    "addedMonth": "2026-12"
-  },
-  {
     "id": "hula-2026-sfa-many-vs-few",
     "title": "A Randomized Comparative Effectiveness Trial of Many-Features and Few-Features Variants of Semantic Feature Analysis Treatment for Naming Impairment in Aphasia",
     "shortTitle": "SFA: 11 vs. 5 Features per Trial (RCT)",
@@ -86,7 +43,7 @@
       "Word-finding difficulty as a primary treatment target",
       "Clinicians who want to fit more naming trials into limited session time"
     ],
-    "aowWeek": "2026-12-14",
+    "aowWeek": "2026-12-07",
     "addedMonth": "2026-12"
   },
   {
@@ -135,7 +92,7 @@
       "Voice disorders that are primary (functional) or secondary to benign, non-surgical vocal fold pathology.",
       "Not a substitute for medical/laryngoscopic evaluation to rule out structural or neurological pathology requiring other management."
     ],
-    "aowWeek": "2026-12-21",
+    "aowWeek": "2026-12-14",
     "addedMonth": "2026-12"
   },
   {
@@ -181,7 +138,7 @@
       "Clients with access to computer or VR platforms who can tolerate and engage with a digital interface.",
       "Not a substitute for functional/compensatory strategy training when memory support or ADL independence is the primary treatment goal."
     ],
-    "aowWeek": "2026-12-28",
+    "aowWeek": "2026-12-21",
     "addedMonth": "2026-12"
   },
   {
@@ -227,7 +184,7 @@
       "Post-surgical dysphagia or feeding-tube dependence",
       "Medically cleared to begin swallowing rehabilitation"
     ],
-    "aowWeek": "2027-01-04",
+    "aowWeek": "2026-12-28",
     "addedMonth": "2026-12"
   },
   {
@@ -276,54 +233,7 @@
       "A specific, functional conversational situation to target",
       "Able to do computer-based or structured home practice"
     ],
-    "aowWeek": "2027-01-11",
-    "addedMonth": "2026-12"
-  },
-  {
-    "id": "min-2026-accent-method-pd",
-    "title": "Music-Supported Vocal Rehabilitation in Parkinson's Disease: Effects on Voice Intensity and Speech Performance",
-    "shortTitle": "Music-Supported Accent Method for Parkinson's (RCT)",
-    "authors": "Min, Y., & Chang, W.",
-    "authorShort": "Min & Chang",
-    "journal": "Journal of Voice",
-    "year": 2026,
-    "pmid": "42760219",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42760219/",
-    "evidenceLevel": "1b",
-    "evidenceType": "RCT",
-    "areas": [
-      "Motor Speech",
-      "Voice & Resonance"
-    ],
-    "tags": [
-      "Parkinson's disease",
-      "hypokinetic dysarthria",
-      "Accent Method",
-      "rhythm",
-      "voice",
-      "intelligibility",
-      "VHI"
-    ],
-    "summary": "In a 92-person RCT, a music-supported Accent Method program for adults with Parkinson's disease clearly beat an active control (vocal hygiene and general breathing) over 20 weeks, improving voice handicap scores and speech intelligibility.",
-    "isFoundation": false,
-    "isTreatmentFocused": true,
-    "researchFindings": [
-      "92 adults with idiopathic Parkinson's disease (Hoehn & Yahr stages 2\u20133) were randomized to music-supported Accent Method rehabilitation (n = 46) or an active control of vocal hygiene and general breathing exercises (n = 46) for 20 weeks.",
-      "All between-group comparisons at 20 weeks favored the Accent Method group (all P < 0.001 after Bonferroni correction).",
-      "Speech intelligibility rose from 67.4% to 84.6% in the Accent Method group vs. 68.1% to 73.4% in controls.",
-      "VHI-30 improved by about 37 points in the Accent Method group."
-    ],
-    "clinicalApplication": "For people with Parkinson's disease who aren't a fit for LSVT LOUD (or who want a different approach or a maintenance option), a rhythm-based Accent Method program is a well-supported alternative. Use a steady external beat (a metronome or drum track) to drive the respiratory\u2013phonatory\u2013prosodic patterns, progress from breathing and vowels to phrases and conversation, and track loudness, intelligibility and VHI. This was a single-site trial with a long (20-week) program, so plan for sustained practice.",
-    "sessionStats": {
-      "dose": "20-week program",
-      "bestFit": "Parkinson's disease, Hoehn & Yahr 2\u20133, with hypophonia or dysarthria"
-    },
-    "bestFitCriteria": [
-      "Idiopathic Parkinson's disease, Hoehn & Yahr 2\u20133",
-      "Reduced loudness, voice quality or intelligibility",
-      "Able to commit to a multi-month program"
-    ],
-    "aowWeek": "2027-01-18",
+    "aowWeek": "2027-01-04",
     "addedMonth": "2026-12"
   },
   {
@@ -372,52 +282,7 @@
       "Settings where SLPs can provide bedside consultation and staff/family training on AAC use.",
       "Not a substitute for assessment of candidacy for higher-technology AAC in patients with longer-term or permanent voicelessness."
     ],
-    "aowWeek": "2027-01-25",
-    "addedMonth": "2026-12"
-  },
-  {
-    "id": "tong-2026",
-    "title": "Treatment of Dysphagia in Patients with Dementia: a Systematic Review and Meta-Analysis",
-    "shortTitle": "Dysphagia Treatment in Dementia (Meta-Analysis)",
-    "authors": "Tong, L., Chen, L., Xiao, P., Zhang, Y., Cao, Q., & Zhu, W.",
-    "authorShort": "Tong et al.",
-    "journal": "Dysphagia",
-    "year": 2026,
-    "pmid": "40622605",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/40622605/",
-    "evidenceLevel": "1a",
-    "evidenceType": "Systematic review / Meta-analysis (17 studies, n=1,593)",
-    "areas": [
-      "Swallowing"
-    ],
-    "tags": [
-      "Dysphagia",
-      "Dementia",
-      "Swallowing Training",
-      "Meta-Analysis"
-    ],
-    "summary": "This meta-analysis pooled 17 studies (1,593 participants) comparing behavioral (swallowing training), physical (e.g., e-stim, cervical exercise), nutritional, and comprehensive interventions against standard care for dysphagia in patients with dementia. All treatment categories outperformed standard care overall, but swallowing training specifically produced the largest effect, especially in patients with mild dysphagia and when delivered over 4-6 weeks.",
-    "isFoundation": false,
-    "isTreatmentFocused": true,
-    "researchFindings": [
-      "Across 17 RCTs/quasi-experimental studies (n=1,593), active treatment outperformed standard care overall (SMD = -0.89, 95% CI -1.12 to -0.66, p<0.0001).",
-      "Swallowing training (behavioral exercise-based therapy) showed the largest effect of any treatment category (SMD = -1.56, 95% CI -2.17 to -0.95, p<0.0001) \u2014 larger than electrical stimulation, cervical exercise, or nutritional intervention alone.",
-      "Effects were strongest in patients with mild (vs. more severe) dysphagia (SMD = -1.06) and when treatment ran 4-6 weeks (SMD = -0.99) rather than shorter or longer durations.",
-      "Study quality was moderate overall, with specific weaknesses in randomization, allocation concealment, and blinding \u2014 treat effect sizes as promising but not definitive."
-    ],
-    "clinicalApplication": "For patients with dementia-related dysphagia, prioritize active swallowing training (exercise-based behavioral therapy) over passive/compensatory strategies alone when the patient can participate \u2014 it outperformed electrical stimulation, cervical exercise, and diet modification alone in this pooled analysis. Target early intervention: patients with mild dysphagia showed the biggest gains, reinforcing the case for swallow screening and referral at the first sign of change rather than waiting for aspiration events. Structure a defined 4-6 week course of swallowing exercises as the evidence-supported dose rather than open-ended maintenance-only therapy, and reassess at that interval before deciding to extend, taper, or shift to compensatory management for patients with more advanced dementia or dysphagia severity who may not tolerate active exercise.",
-    "sessionStats": {
-      "frequency": "Varies by study; commonly several sessions/week",
-      "sessionLength": "Not pooled in the analysis",
-      "dose": "4-6 weeks (associated with the largest effect size)",
-      "bestFit": "Mild dysphagia in dementia, exercise-participation candidate"
-    },
-    "bestFitCriteria": [
-      "Patients with dementia and mild-to-moderate dysphagia who can follow simple motor commands and participate in exercise-based therapy.",
-      "Best candidates are earlier in the dysphagia trajectory \u2014 effect sizes shrank as severity increased.",
-      "Caution: methodological quality of underlying trials was moderate (weak randomization/blinding in several); patients with advanced dementia who cannot participate in active exercise need compensatory strategies instead."
-    ],
-    "aowWeek": "2027-02-01",
+    "aowWeek": "2027-01-11",
     "addedMonth": "2026-12"
   },
   {
@@ -465,53 +330,7 @@
       "Settings with access to respiratory biofeedback equipment (respiratory inductive plethysmography or similar) needed to deliver the RLVT protocol as studied.",
       "Best used as an adjunct to, not a replacement for, resonant voice or SOVT therapy targeting laryngeal-level hyperfunction directly."
     ],
-    "aowWeek": "2027-02-08",
-    "addedMonth": "2026-12"
-  },
-  {
-    "id": "esfandeh-2026",
-    "title": "Enhancing speech fluency in adults who stutter: A randomised controlled trial of anodal tDCS combined with fluency-shaping intervention",
-    "shortTitle": "tDCS + Fluency Shaping RCT",
-    "authors": "Esfandeh, K., Nitsche, M., Karimi, H., Ebadi, A., & Khatoonabadi, A. R.",
-    "authorShort": "Esfandeh et al.",
-    "journal": "Journal of Fluency Disorders",
-    "year": 2026,
-    "pmid": "42092230",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42092230/",
-    "evidenceLevel": "1b",
-    "evidenceType": "Randomized Controlled Trial",
-    "areas": [
-      "Fluency"
-    ],
-    "tags": [
-      "Stuttering",
-      "tDCS",
-      "Fluency Shaping",
-      "Neuromodulation",
-      "Adults"
-    ],
-    "summary": "In a double-blind, sham-controlled RCT, 30 adults with moderate-to-severe stuttering received either active anodal tDCS over the left inferior frontal gyrus or sham stimulation, both paired with concurrent fluency-shaping therapy over 10 sessions across 5 days. The active tDCS group showed significantly greater reductions in stuttered syllables and other fluency measures than the sham group, with effects persisting at 3-month follow-up; psychosocial impact (OASES) did not differ significantly between groups.",
-    "isFoundation": false,
-    "isTreatmentFocused": false,
-    "researchFindings": [
-      "30 adults (24 male, 6 female; mean age 30.6) with moderate-to-severe persistent stuttering were randomized to active anodal tDCS (2 mA, left inferior frontal gyrus) or sham stimulation, both delivered alongside fluency-shaping therapy.",
-      "10 sessions (20 minutes of stimulation each) were delivered over 5 consecutive days.",
-      "The active tDCS group showed significantly greater reductions in percentage of stuttered syllables (%SS) and other fluency measures than sham across all post-intervention timepoints (p < .05), with benefits maintained at 3 months.",
-      "No significant between-group difference was found on the OASES psychosocial impact measure \u2014 the fluency gains did not translate into a measurably larger reduction in self-reported stuttering-related life impact versus fluency-shaping therapy alone."
-    ],
-    "clinicalApplication": "For adults with moderate-to-severe persistent stuttering who have access to tDCS equipment (typically in a research or specialized clinical setting) and are already engaged in fluency-shaping therapy, this supports considering concurrent anodal tDCS over the left inferior frontal gyrus as an adjunct to boost fluency outcomes beyond behavioral therapy alone, with benefits that held up at 3 months. Set expectations carefully, though: the added neuromodulation improved fluency metrics but did not significantly outperform therapy-alone on the client's self-reported psychosocial impact (OASES) \u2014 so tDCS should be framed as a fluency-outcome booster, not an assumed improvement in quality-of-life or stuttering-related distress, and shouldn't replace psychosocially-oriented components of treatment.",
-    "sessionStats": {
-      "frequency": "Daily (5 consecutive days)",
-      "sessionLength": "20 min stimulation, concurrent with fluency-shaping therapy session",
-      "dose": "10 sessions over 5 days; effects tracked to 3-month follow-up",
-      "bestFit": "Adults with moderate-severe persistent stuttering, already in fluency-shaping therapy, with access to tDCS equipment"
-    },
-    "bestFitCriteria": [
-      "Adults (not children/adolescents \u2014 this trial did not include pediatric participants) with moderate-to-severe persistent stuttering.",
-      "Setting must have tDCS equipment and appropriately trained/credentialed staff to deliver stimulation safely.",
-      "Best used as an adjunct to, not a replacement for, behavioral fluency-shaping therapy and psychosocial/OASES-informed counseling."
-    ],
-    "aowWeek": "2027-02-15",
+    "aowWeek": "2027-01-18",
     "addedMonth": "2026-12"
   },
   {
@@ -554,7 +373,7 @@
       "Eating orally (alone or with partial tube feeding)",
       "Able to tolerate temperature variation safely"
     ],
-    "aowWeek": "2027-02-22",
+    "aowWeek": "2027-01-25",
     "addedMonth": "2026-12"
   },
   {
@@ -602,7 +421,7 @@
       "CIAT: clients with some verbal output who can tolerate constraint and high intensity; M-MAT: clients who benefit from multimodal cueing.",
       "Caution: sparse network and published/preprint discrepancies; rankings should not override individual candidacy and goals."
     ],
-    "aowWeek": "2027-03-01",
+    "aowWeek": "2027-02-01",
     "addedMonth": "2026-12"
   },
   {
@@ -650,53 +469,7 @@
       "Clients or referring physicians weighing voice therapy vs. a procedural/injection approach as first-line treatment.",
       "Not yet validated for long-standing fibrotic nodules or male populations \u2014 the study sample was female patients with early lesions."
     ],
-    "aowWeek": "2027-03-08",
-    "addedMonth": "2026-12"
-  },
-  {
-    "id": "selvaraj-2026",
-    "title": "Adherence to Prophylactic Swallowing Exercises in Patients with Head and Neck Cancer Receiving (Chemo) Radiotherapy Across Two Service Delivery Modes in South India",
-    "shortTitle": "Supervised vs Home PSE Adherence in Head & Neck Cancer",
-    "authors": "Selvaraj, J. L., Venkatesh, L., Wishart, L. R., & Kondaveeti, S. S.",
-    "authorShort": "Selvaraj et al.",
-    "journal": "Dysphagia",
-    "year": 2026,
-    "pmid": "42036465",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42036465/",
-    "evidenceLevel": "1b",
-    "evidenceType": "Randomized controlled trial (service-delivery comparison)",
-    "areas": [
-      "Swallowing"
-    ],
-    "tags": [
-      "Head and neck cancer",
-      "Prophylactic swallowing exercises",
-      "Radiotherapy",
-      "Adherence",
-      "Service delivery"
-    ],
-    "summary": "104 patients with head and neck cancer undergoing (chemo)radiotherapy were randomized to a 6-week prophylactic swallowing exercise program delivered either with weekly in-person SLP supervision or as a self-directed home program with weekly phone counselling. Adherence was substantially higher with clinician-directed delivery (87.7% vs 61.6%), fell over time in both groups, and was lower for swallowing exercises than for mobility exercises.",
-    "isFoundation": false,
-    "isTreatmentFocused": true,
-    "researchFindings": [
-      "Overall adherence was 87.7% in the clinician-directed group vs 61.6% in the self-directed group (p = .004); adherence category (high/moderate/low) was significantly associated with delivery mode (p = .006).",
-      "Adherence declined across the 6 weeks in both groups, most steeply in the self-directed program.",
-      "Patients adhered more to range-of-motion (mobility) exercises than to swallowing exercises every week, with large effect sizes in weeks 4\u20136 (r \u2248 0.44\u20130.46), when acute radiation toxicity peaks.",
-      "Age, gender, lifestyle, tumour site, and treatment type did not predict adherence, so no patient subgroup can safely be left to self-manage."
-    ],
-    "clinicalApplication": "When you set up PSE for patients starting (chemo)radiotherapy, build in at least weekly face-to-face SLP contact rather than handing out a home program with phone follow-up. Supervision was associated with about 26 percentage points higher adherence, and adherence is what drives the benefit of PSE. Schedule the heaviest support for weeks 4\u20136 of radiotherapy, when mucositis and pain peak and adherence to the swallowing-specific exercises (e.g., effortful swallow, Mendelsohn, Masako) drops most. At those visits, re-check technique, troubleshoot pain, and consider simplifying to a core set rather than letting patients drop the swallowing items entirely. Use weekly logs (repetitions completed) as a routine measure so you can catch declining adherence early. Demographic and tumour factors did not predict who would adhere, so don't triage supervision on those grounds. If in-person weekly contact isn't feasible, plan extra motivational and self-monitoring supports for self-directed patients.",
-    "sessionStats": {
-      "frequency": "Exercises 3x/day, 6 days/week; SLP supervision weekly",
-      "sessionLength": "10 exercises per set (mobility + swallowing)",
-      "dose": "6 weeks (duration of radiotherapy)",
-      "bestFit": "Adults with HNC undergoing (chemo)radiotherapy"
-    },
-    "bestFitCriteria": [
-      "Adults with head and neck cancer starting curative (chemo)radiotherapy who are candidates for prophylactic swallowing exercises.",
-      "Services deciding between supervised and home-based PSE models, especially resource-limited settings.",
-      "Caution: the outcome was adherence, not swallow function or feeding-tube dependence. Single-centre study in South India."
-    ],
-    "aowWeek": "2027-03-15",
+    "aowWeek": "2027-02-08",
     "addedMonth": "2026-12"
   },
   {
@@ -742,7 +515,7 @@
       "Access to a smartphone or tablet (patient or caregiver)",
       "Prescribed a home exercise program"
     ],
-    "aowWeek": "2027-03-22",
+    "aowWeek": "2027-02-15",
     "addedMonth": "2026-12"
   }
 ]
