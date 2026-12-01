@@ -378,28 +378,27 @@
       "Rehabilitation",
       "Aspiration"
     ],
-    "summary": "First network meta-analysis comparing swallowing rehabilitative therapies. Combined approaches \u2014 especially CTAR + traditional dysphagia therapy \u2014 showed very large to huge effect sizes and topped rankings for function and aspiration reduction.",
+    "summary": "Network meta-analysis of 25 RCTs (1,020 adults with dysphagia) comparing swallowing rehabilitation therapies. Chin tuck against resistance (CTAR) plus traditional dysphagia therapy ranked highest for swallowing function, and CTAR plus traditional therapy and Shaker plus traditional therapy ranked highest for reducing aspiration.",
     "isFoundation": false,
     "researchFindings": [
-      "First network meta-analysis to compare multiple swallowing rehabilitative therapies head-to-head using RCT data (25 RCTs, n=1,020 adults).",
-      "Combined therapy approaches produced the largest effect sizes: CTAR + traditional dysphagia therapy (TDT), EMST + TDT, and Shaker + TDT all showed very large to huge effects.",
-      "CTAR (Chin Tuck Against Resistance) + TDT was the top-ranked intervention for swallowing function and aspiration reduction.",
-      "Standalone EMST (Expiratory Muscle Strength Training) and Shaker exercise also outperformed sham or no treatment, but combinations were consistently superior.",
-      "Effect sizes: CTAR + TDT showed the largest pooled effect for penetration-aspiration scale improvement.",
-      "Network meta-analysis methodology allowed indirect comparisons across trials that never directly compared the same interventions \u2014 increasing the clinical applicability of findings."
+      "25 RCTs (2012\u20132023; 1,020 adults) were included. Causes of dysphagia: stroke (14 studies), head and neck cancer (6), Parkinson's disease (2), and post-intubation dysphagia, oral frailty and multiple sclerosis (1 each).",
+      "Swallowing function vs. standard care: CTAR + traditional dysphagia therapy (TDT) SMD 3.44 (95% CI 2.42\u20134.47), EMST + TDT 2.92, Shaker + TDT 2.83, jaw exercise + TDT 2.52, tongue exercise + TDT 2.19, respiratory muscle training + TDT 2.14, TDT alone 1.92. CTAR + TDT ranked highest.",
+      "Aspiration vs. standard care: significant reductions with CTAR + TDT (SMD \u22121.82), Shaker + TDT (\u22121.32), EMST alone (\u22121.23) and EMST + TDT (\u22121.10). CTAR + TDT and Shaker + TDT ranked highest.",
+      "No significant aspiration difference from standard care for electrical stimulation + TDT, jaw exercise + TDT, respiratory muscle training + TDT, tongue exercise + TDT, or TDT alone.",
+      "Across trials, therapy ran 2\u201310 times per week, 20\u201360 minutes per day, for 12\u201380 sessions over 2\u201312 weeks.",
+      "Seven studies were rated low risk of bias and the rest had some concerns. The authors note few studies in post-extubation dysphagia, oral frailty and MS, and limited follow-up data on carry-over effects."
     ],
-    "clinicalApplication": "Prioritize combination swallowing therapy over single-modality approaches when treating adults with oropharyngeal dysphagia. CTAR (chin tuck against resistance using a ball or resistance device) is easy to implement and well-supported as an add-on to traditional dysphagia therapy (thermal-tactile application, effortful swallow, Mendelsohn, etc.). When EMST equipment is available, consider EMST as a complementary approach especially for clients with respiratory muscle weakness, neurological dysphagia, or chronic aspiration. Use the Shaker (head lift) exercise selectively for clients with upper esophageal sphincter dysfunction and adequate cervical spine tolerance. Document combination rationale in treatment plans \u2014 this NMA provides direct 1a-level justification for multi-modal dysphagia treatment design.",
+    "clinicalApplication": "When planning rehabilitative swallowing therapy for adults, consider adding CTAR (or Shaker) to traditional dysphagia therapy, since those combinations ranked highest for function and aspiration in this analysis. EMST, alone or with traditional therapy, also reduced aspiration. Most of the evidence comes from stroke and head and neck cancer, so be more cautious applying it to other populations, and note that long-term carry-over wasn't well studied. Doses across the trials varied widely (2\u201310 sessions per week, 20\u201360 minutes, 2\u201312 weeks); the paper doesn't recommend one specific protocol.",
     "sessionStats": {
-      "frequency": "3\u20135x/week",
-      "sessionLength": "30\u201345 min",
-      "dose": "CTAR: 3 sets \u00d7 10 reps; EMST: 5 sets \u00d7 5 reps at threshold; Shaker: per protocol",
-      "bestFit": "Oropharyngeal dysphagia, neurological"
+      "frequency": "2\u201310x/week across included trials",
+      "sessionLength": "20\u201360 min/day across included trials",
+      "dose": "12\u201380 sessions over 2\u201312 weeks across included trials",
+      "bestFit": "Adults with oropharyngeal dysphagia, mostly post-stroke or head and neck cancer"
     },
     "bestFitCriteria": [
-      "Adults with oropharyngeal dysphagia of neurological etiology (stroke, TBI, PD, ALS, MS) where swallowing rehabilitation is appropriate.",
-      "Clients with confirmed penetration or aspiration on instrumental assessment (MBSS or FEES) who are candidates for rehabilitation rather than compensation only.",
-      "Patients where cervical spine status allows head-lift or chin-tuck maneuvers (screen appropriately for Shaker and CTAR candidacy).",
-      "Treatment planning for any dysphagia rehab program where evidence-based exercise selection and combination therapy rationale is required."
+      "Adults with oropharyngeal dysphagia, especially after stroke or head and neck cancer (the most-studied populations).",
+      "Patients who are candidates for rehabilitative exercise rather than compensation alone.",
+      "Choosing which exercise to add to traditional dysphagia therapy."
     ]
   },
   {
@@ -641,7 +640,7 @@
     "year": 2010,
     "pmid": "21098406",
     "evidenceLevel": "1b",
-    "evidenceType": "RCT",
+    "evidenceType": "Randomized, blinded, sham-controlled trial",
     "areas": [
       "Swallowing"
     ],
@@ -653,28 +652,27 @@
       "Expiratory muscle strength",
       "Neurological"
     ],
-    "summary": "RCT demonstrating that Expiratory Muscle Strength Training (EMST) significantly improved swallowing safety and reduced aspiration in individuals with Parkinson's disease \u2014 with the mechanism tied to improved hyolaryngeal excursion.",
+    "summary": "Blinded, sham-controlled RCT in 60 people with Parkinson's disease: 4 weeks of home expiratory muscle strength training (EMST) at 75% of maximum expiratory pressure improved swallow safety (Penetration-Aspiration Scale) and hyolaryngeal movement compared with sham.",
     "isFoundation": false,
     "researchFindings": [
-      "EMST group (4 weeks, 5 days/week, threshold device at 75% maximum expiratory pressure) showed significantly reduced penetration-aspiration scale scores vs. sham group on VFSS.",
-      "EMST produced significant improvements in hyolaryngeal excursion during swallowing \u2014 the biomechanical mechanism linking expiratory muscle strength to swallowing safety.",
-      "Suprahyoid muscle activation (essential for laryngeal elevation and UES opening) improved with EMST, explaining the swallowing benefit from a respiratory exercise.",
-      "Participants in the EMST group also showed improved cough effectiveness \u2014 an important secondary benefit for airway protection.",
-      "Sham group (device with no resistance) showed no significant changes, confirming resistance-based training was essential.",
-      "Protocol: 5 sets \u00d7 5 reps at 75% maximum expiratory pressure (MEP), 5 days/week for 4 weeks."
+      "60 participants with idiopathic PD (30 EMST, 30 sham completed), aged 55\u201385, Hoehn & Yahr II\u2013IV, with self-reported swallowing difficulty.",
+      "EMST: 5 sets of 5 repetitions, 5 days per week for 4 weeks (about 20 minutes per day), with the device set weekly to 75% of average maximum expiratory pressure. Sham device had the spring removed.",
+      "Penetration-Aspiration Scale scores improved in the EMST group but not the sham group (significant time \u00d7 group interaction, p = 0.001; Cohen's d = 0.55).",
+      "PA scores improved in 33% of EMST vs. 14% of sham participants, and worsened in 9% of EMST vs. 46% of sham participants.",
+      "Hyoid displacement increased in the EMST group during several swallow events and decreased in the sham group.",
+      "Swallowing quality of life (SWAL-QOL) improved over time in both groups. The authors note participants had only mild-to-moderate dysphagia and that effects on aspiration pneumonia remain untested."
     ],
-    "clinicalApplication": "EMST is particularly well-supported for Parkinson's disease dysphagia, where both swallowing and cough effectiveness are impaired. The threshold device (available commercially \u2014 Threshold PEP/IMT device or Power Breathe) provides resistance-based training that the client can perform at home with minimal supervision. Calibrate to 75% MEP \u2014 you'll need to measure MEP with a handheld manometer at baseline and adjust the device accordingly. The dual benefit for cough and swallow is clinically important in PD: improved cough helps clear material that does penetrate, even if some aspiration still occurs. Coordinate with the neurology team and document the intensity rationale.",
+    "clinicalApplication": "For people with PD and mild-to-moderate dysphagia, EMST is a home-based restorative option: measure maximum expiratory pressure, set the device to 75% of it, and have the patient complete 5 sets of 5 breaths, 5 days a week for 4 weeks, re-setting the load weekly. Check technique at the first session and monitor weekly, as the trial did. Re-assess swallow safety instrumentally afterward. The trial didn't test long-term maintenance or pneumonia outcomes, and it included only mild-to-moderate dysphagia.",
     "sessionStats": {
-      "frequency": "5 days/week (home program)",
-      "sessionLength": "~10 min/day (5 sets \u00d7 5 reps)",
-      "dose": "4-week program; recalibrate device as strength improves",
-      "bestFit": "Parkinson's disease dysphagia with aspiration"
+      "frequency": "5 days/week (home)",
+      "sessionLength": "~20 min/day",
+      "dose": "5 sets \u00d7 5 reps at 75% MEP, 4 weeks; load reset weekly",
+      "bestFit": "Parkinson's disease with mild-to-moderate dysphagia"
     },
     "bestFitCriteria": [
-      "Adults with Parkinson's disease and confirmed aspiration or penetration on instrumental swallowing assessment.",
-      "PD patients with reduced voluntary cough effectiveness in addition to dysphagia.",
-      "Clients in outpatient or home health settings where a structured daily home exercise program is feasible.",
-      "Dysphagia of neurological etiology where respiratory muscle weakness is a contributing factor (ALS, MS, post-stroke also possible)."
+      "Adults with idiopathic Parkinson's disease (Hoehn & Yahr II\u2013IV) and swallowing difficulty.",
+      "Mild-to-moderate dysphagia with penetration or aspiration on videofluoroscopy.",
+      "Able to carry out a daily home exercise program (MMSE \u226524 in the trial)."
     ]
   },
   {
@@ -1247,7 +1245,7 @@
     "year": 2008,
     "pmid": "18230864",
     "evidenceLevel": "1b",
-    "evidenceType": "Multi-site RCT",
+    "evidenceType": "Randomized clinical trial (within-subject, single videofluoroscopic session)",
     "areas": [
       "Swallowing"
     ],
@@ -1261,26 +1259,24 @@
       "Parkinson's disease",
       "Compensatory strategies"
     ],
-    "summary": "Large multi-site RCT (n=711) comparing chin-down posture, nectar-thick liquids, and honey-thick liquids for thin liquid aspiration in dementia and Parkinson's disease. Chin tuck had the fewest side effects; no significant difference in pneumonia rates at 3 months.",
+    "summary": "Randomized trial of 711 patients aged 50\u201395 with dementia and/or Parkinson's disease who aspirated thin liquids. Each patient tried chin-down posture, nectar-thick and honey-thick liquids in random order during one videofluoroscopic study. Honey-thick liquid most often eliminated aspiration in the moment, but chin-down and nectar were preferred by patients.",
     "isFoundation": false,
     "researchFindings": [
-      "Three-arm RCT (n=711) comparing chin-down posture, nectar-thick liquids, and honey-thick liquids for thin liquid aspiration in dementia (n=351) and Parkinson's disease (n=360).",
-      "No significant difference in 3-month pneumonia incidence between the three interventions \u2014 all three produced comparable pneumonia rates.",
-      "Honey-thick liquids produced the best immediate in-study aspiration reduction during fluoroscopy; however, this did not translate to fewer pneumonia events at follow-up.",
-      "Participants assigned to honey-thick liquids were significantly more likely to be dehydrated at 3 months \u2014 an important safety and quality-of-life consideration.",
-      "Chin-down posture had the best side-effect profile and was preferred by participants and caregivers.",
-      "The study challenges the assumption that reducing aspiration frequency necessarily reduces pneumonia risk \u2014 other factors (oral hygiene, immune status, aspiration volume) are critical."
+      "711 patients aged 50\u201395 with dementia, Parkinson's disease (PD) or both, all aspirating thin liquids on videofluoroscopy, received all 3 interventions in random order during a single study.",
+      "Aspiration still occurred in 68% with chin-down posture, 63% with nectar-thick liquid and 53% with honey-thick liquid; all pairwise differences were significant.",
+      "49% aspirated on all three interventions and 25% aspirated on none.",
+      "Patients with dementia had higher odds of aspirating on all three interventions than patients with PD alone; the most severe dementia was associated with the least benefit.",
+      "Among patients with PD without dementia (n=188), honey-thick liquid was rated easy/pleasant less often (29%) than chin-down or nectar (37% each).",
+      "The study measured only immediate effects during the swallow study; the authors state that long-term effects, and whether patients stay hydrated on thickened liquids, need further study."
     ],
-    "clinicalApplication": "This landmark RCT should inform how you counsel patients and families about aspiration management options. The lack of a clear pneumonia-reducing winner between the three interventions means clinical decision-making must weigh individual factors: cognitive ability to use chin-down posture, palatability and compliance with thickened liquids, hydration status, and quality of life. For dementia patients: chin-down posture may be difficult to maintain independently; honey-thick liquids risk dehydration. Oral hygiene is likely a more powerful pneumonia-prevention lever than liquid modification alone \u2014 include oral care in every dysphagia management plan. Document your reasoning for texture/liquid recommendations in terms of the full risk-benefit picture, not just aspiration reduction in isolation.",
+    "clinicalApplication": "Don't assume chin-down posture or a set liquid consistency will stop thin-liquid aspiration for a patient with dementia or PD. In this trial, about half still aspirated on all three options. Test each strategy during the instrumental exam and let the patient show which one works on their own swallow, as the authors recommend. Factor in patient preference, which favored chin-down and nectar over honey-thick liquid. These results are immediate effects only: they don't tell you about pneumonia or hydration over time, so monitor both after you make a recommendation.",
     "sessionStats": {
-      "frequency": "Compensatory strategy \u2014 implemented daily",
-      "bestFit": "Dementia or PD with thin liquid aspiration confirmed on instrumental assessment"
+      "bestFit": "Dementia and/or PD with thin-liquid aspiration confirmed on videofluoroscopy"
     },
     "bestFitCriteria": [
-      "Adults with dementia or Parkinson's disease and confirmed thin liquid aspiration on MBSS or FEES.",
-      "Decision-making about compensatory liquid modification strategies vs. postural compensation.",
-      "Clinical counseling conversations with families and caregivers about aspiration risk, pneumonia, and hydration tradeoffs.",
-      "Ethics and goals-of-care discussions where quality of life and aspiration risk must be balanced."
+      "Adults aged 50\u201395 with dementia and/or Parkinson's disease who aspirate thin liquids on videofluoroscopy.",
+      "Choosing between chin-down posture and thickened liquids during an instrumental swallow study.",
+      "Counseling patients and families about how often compensatory strategies fail to stop aspiration."
     ],
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2894528/"
   },
@@ -1339,7 +1335,7 @@
     "year": 2008,
     "pmid": "18855050",
     "evidenceLevel": "2",
-    "evidenceType": "Instrument development / validation study",
+    "evidenceType": "Instrument development and validation study (n=300)",
     "areas": [
       "Swallowing"
     ],
@@ -1352,25 +1348,25 @@
       "Dysphagia",
       "Swallowing physiology"
     ],
-    "summary": "Introduces and validates the Modified Barium Swallow Impairment Profile (MBSImP) \u2014 a standardized, 17-component physiologic analysis tool for MBSS that enables consistent reporting, inter-rater reliability, and treatment planning across swallowing physiologic components.",
+    "summary": "Development and validation of the MBSImp, a standardized tool for scoring 17 components of swallowing physiology on a modified barium swallow study. In 300 patients with mixed diagnoses, trained clinicians reached at least 80% inter- and intrarater agreement, and scores correlated with aspiration, intake, nutrition, health status and quality of life.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "The MBSImP provides a standardized framework for scoring 17 physiologic swallowing components on MBSS: oral and pharyngeal phases scored 0\u20134 or 0\u20133 on ordinal scales.",
-      "Inter-rater reliability is acceptable to strong across trained MBSImP raters for most components \u2014 improving on informal, non-standardized MBSS reporting.",
-      "The 17 components allow clinicians to identify the specific physiologic source of impairment (e.g., reduced laryngeal elevation, impaired epiglottic inversion, reduced pharyngeal constriction) rather than simply noting aspiration.",
-      "Linking specific physiologic impairments to treatment targets is the primary clinical value of MBSImP \u2014 it translates assessment findings directly into treatment planning.",
-      "MBSImP training and certification (Northern Speech Services) is widely available and recommended for clinicians performing MBSS.",
-      "The tool is applicable across dysphagia etiologies and has been validated in stroke, head/neck cancer, and neurological populations."
+      "300 inpatients and outpatients with heterogeneous medical and surgical diagnoses, sequentially referred for MBS studies at a university medical center and a community hospital.",
+      "The tool scores 17 operationally defined swallowing components.",
+      "Inter- and intrarater agreement was 80% or greater for blinded scoring, after standardized training (raters had at least 3 years of post-certification experience).",
+      "Factor analysis found 13 significant components forming two groupings: oral impairment and pharyngeal impairment.",
+      "Oral and Pharyngeal Impairment scores correlated significantly with Penetration-Aspiration Scale scores and with indexes of intake status, nutrition, health status and quality of life.",
+      "8 of 9 swallow types (bolus consistencies/modes) contributed to the overall impression scores, supporting the use of a standardized bolus protocol."
     ],
-    "clinicalApplication": "Use MBSImP to move MBSS reporting from subjective, variable narrative descriptions to standardized physiologic component scoring. This improves your own treatment planning (which specific components to target), communication with the medical team (specific physiologic deficits rather than just \"aspiration\"), and tracking change over serial MBSS assessments. When writing MBSS reports, document MBSImP component scores alongside the Penetration-Aspiration Scale (PAS) to create a complete physiologic picture. MBSImP certification is a worthwhile professional development investment for any SLP regularly performing instrumental assessment.",
+    "clinicalApplication": "Use a standardized physiologic scoring system like the MBSImp, rather than a narrative description alone, so MBS findings are consistent across clinicians and comparable across repeat studies. Reliability in this study depended on standardized training to at least 80% agreement, so formal training is needed before using the scores clinically. Reporting oral and pharyngeal impairment scores alongside the Penetration-Aspiration Scale gives a fuller picture of the swallow and helps target treatment at the specific physiologic problem.",
     "sessionStats": {
-      "bestFit": "Adults undergoing MBSS in any medical or outpatient setting"
+      "bestFit": "Adults undergoing a modified barium swallow study"
     },
     "bestFitCriteria": [
-      "Any adult undergoing videofluoroscopic swallowing study (MBSS) where standardized physiologic reporting is the goal.",
-      "SLPs performing MBSS who want to improve consistency of reporting and treatment planning from instrumental assessment data.",
-      "Interdisciplinary settings where detailed physiologic swallowing information needs to be communicated to gastroenterology, pulmonology, or neurology."
+      "Adults undergoing a modified barium swallow study in inpatient or outpatient settings.",
+      "Clinicians who want standardized, reliable physiologic scoring of MBS studies.",
+      "Tracking change in swallowing physiology across repeat studies."
     ],
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4217120/"
   },
@@ -2795,7 +2791,7 @@
     "year": 2024,
     "pmid": "38101322",
     "evidenceLevel": "2",
-    "evidenceType": "Framework / application paper",
+    "evidenceType": "Validation study of a treatment specification framework (59 therapy sessions)",
     "areas": [
       "Voice & Resonance"
     ],
@@ -2807,28 +2803,24 @@
       "Treatment specification",
       "Precision"
     ],
-    "summary": "Applies the Rehabilitation Treatment Specification System (RTSS) to voice therapy to improve treatment precision, reproducibility, and research translation. A practical framework for structured clinical decision-making across voice disorders.",
+    "summary": "Five SLPs at different voice centers videotaped one therapy session each for 59 patients with voice or upper airway disorders. Every session could be fully described with the RTSS-Voice terms, which showed which targets and ingredients clinicians share and where everyday voice therapy varies.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "The Rehabilitation Treatment Specification System (RTSS) provides a structured framework to explicitly define what a treatment is doing, to what target, and through what mechanism.",
-      "Applying RTSS to voice therapy reveals that many treatments share active ingredients (e.g., increasing respiratory support, altering vocal tract shape) even when they carry different procedure names.",
-      "RTSS separates treatment ingredients from the procedures used to deliver them \u2014 allowing clinicians to identify which component of a treatment is doing the therapeutic work.",
-      "The framework improves reproducibility of clinical decisions and documentation, and supports translation of research findings to practice.",
-      "Case examples across common voice disorders (hyperfunctional voice, phonotrauma, neurogenic voice disorders) demonstrate RTSS application in everyday clinical care.",
-      "RTSS-structured reporting in voice therapy research would allow better synthesis across studies and more precise clinical recommendations."
+      "59 videotaped therapy sessions from 5 SLPs at different institutions, for patients with voice or upper airway disorders, were specified using the RTSS-Voice.",
+      "All 59 sessions were specified without needing to add any new targets or ingredients, supporting the framework's content validity.",
+      "The most frequent targets were increased volition and decreased strained voice quality.",
+      "The most frequent ingredients were information about the patient's capability and motivation to perform the therapeutic behavior, knowledge-of-results feedback, and practice voicing with improved resonance and mean airflow.",
+      "For vocal hyperfunction, clinicians varied widely in how many and which treatment components they introduced, the feedback they gave, and their use of spontaneous speech practice and negative practice."
     ],
-    "clinicalApplication": "Use the RTSS framework to make your voice therapy more intentional and documentable. When selecting a voice technique (e.g., resonant voice, SOVT exercises, flow phonation, vocal function exercises), explicitly identify: (1) the therapeutic target (e.g., reducing laryngeal tension, increasing subglottal pressure), (2) the active ingredient (e.g., altered vocal tract impedance), and (3) the mechanism of change (e.g., reduced collision forces on vocal folds). This precision is especially useful when explaining treatment rationale to the interdisciplinary team, documenting skilled care for payers, or adapting techniques when a client is not responding as expected. The RTSS lens also helps you recognize when two different-sounding techniques are actually targeting the same mechanism \u2014 and when to switch to something genuinely different.",
+    "clinicalApplication": "When you plan and document a voice session, name the target you're trying to change and the ingredients you're using to change it. The RTSS-Voice gives standard terms for both. This study shows that everyday voice therapy for hyperfunction varies a lot between clinicians, so being explicit about targets, feedback type and practice tasks makes your treatment easier to reproduce, explain and adjust. The authors suggest bringing these terms into clinical documentation.",
     "sessionStats": {
-      "sessionLength": "45\u201360 min",
-      "dose": "Framework applies across treatment durations",
-      "bestFit": "Any voice disorder population"
+      "bestFit": "Adults receiving voice therapy, particularly for vocal hyperfunction"
     },
     "bestFitCriteria": [
-      "Any adult voice disorder client where treatment selection rationale needs to be explicitly documented (payer justification, IPR team communication, supervision).",
-      "Clinicians building or refining voice therapy programs who want to audit which active ingredients their treatment is delivering.",
-      "Voice therapy cases with plateau or poor response where re-analysis of treatment targets is needed.",
-      "SLPs completing CEU learning or clinical fellowship supervision in voice disorders who want a structured framework for treatment reasoning."
+      "Adults with voice or upper airway disorders receiving behavioral voice therapy.",
+      "Clinicians who want a standard way to describe and document what their voice therapy targets and how.",
+      "Reviewing or refining voice therapy for vocal hyperfunction."
     ]
   },
   {
@@ -2889,7 +2881,7 @@
     "year": 2024,
     "pmid": "39028554",
     "evidenceLevel": "2",
-    "evidenceType": "Case-control pilot",
+    "evidenceType": "Pilot study with within-participant control (studied vs. unstudied items)",
     "areas": [
       "Cognitive-Communication"
     ],
@@ -2900,27 +2892,27 @@
       "MCI",
       "cognitive intervention"
     ],
-    "summary": "A machine-learning algorithm that adapts spacing intervals based on individual memory performance significantly enhanced long-term retention compared to fixed-interval spaced retrieval in adults with AD.",
+    "summary": "Pilot study of a spaced-retrieval mobile app whose algorithm schedules practice around each user's rate of forgetting. After 4 weeks of brief daily use, all 20 people with MCI due to Alzheimer's disease remembered studied facts better than at baseline, and 80% kept to the app's practice schedule on their own.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Algorithmic spaced retrieval produced significantly greater long-term retention than fixed-interval practice in participants with mild AD.",
-      "The adaptive algorithm adjusted recall intervals based on each individual's real-time performance, reducing failed retrieval attempts.",
-      "Gains in target information retention were maintained at 4-week follow-up in the algorithmic group but not in the control group.",
-      "Participants and caregivers reported high acceptability and low burden for the app-delivered training format."
+      "61 participants (21 young adults, 20 healthy older adults, 20 people with MCI due to Alzheimer's disease) used the app once a day for 4 weeks to learn new facts and relearn name\u2013face associations. Each participant studied half the items and the other half served as the control.",
+      "Every participant with MCI due to AD improved memory for studied facts compared with baseline (P<.001); 19 of 20 (95%) improved by more than 10 percentage points, comparable to the other groups.",
+      "Name\u2013face associations also improved in all groups, but to a lesser degree.",
+      "No memory decay was found in any group after a break of about 1 week from the app.",
+      "16 of 20 participants with MCI due to AD (80%) followed the app's automated practice schedule on their own, and 10 (50%) wanted to keep using it.",
+      "The study did not compare the algorithm against fixed-interval spacing, and follow-up after stopping was only about 1 week."
     ],
-    "clinicalApplication": "Spaced retrieval training (SRT) is already an established SLP technique for memory compensation in MCI and dementia \u2014 this study supports using adaptive, performance-based spacing rather than fixed intervals. In practice, this means starting with shorter recall intervals (e.g., 30 seconds) and systematically increasing them only when the patient demonstrates successful retrieval. Apps that automate this spacing can supplement clinical sessions. Target personally relevant information: caregiver names, medication schedules, daily routines, or safety procedures. Pair with errorless learning principles to minimize frustration during failed retrievals.",
+    "clinicalApplication": "For clients with MCI due to Alzheimer's disease, an app that delivers short, daily spaced-retrieval practice is a feasible way to extend memory practice beyond sessions. Most participants here kept to the schedule independently, and retention held for at least a week after stopping. Choose personally relevant targets and check that the client can manage notifications and daily app use. This was a small pilot without a comparison to standard spaced retrieval, so set expectations accordingly.",
     "sessionStats": {
-      "frequency": "3\u20135x/week",
-      "sessionLength": "20\u201330 min",
-      "dose": "5\u201310 target items per session",
-      "bestFit": "Mild\u2013moderate AD or MCI"
+      "frequency": "Once daily (app)",
+      "dose": "About 15 questions per day for 4 weeks",
+      "bestFit": "Mild cognitive impairment due to Alzheimer's disease"
     },
     "bestFitCriteria": [
-      "Adults with mild cognitive impairment or early-to-mid stage Alzheimer's disease.",
-      "Patients with functional memory goals (remembering names, schedules, routines, safety information).",
-      "Patients with adequate attention to engage in structured recall practice.",
-      "Caregivers available to assist with home practice between sessions."
+      "Adults with mild cognitive impairment due to Alzheimer's disease.",
+      "Clients able to respond to daily phone notifications and use a simple app.",
+      "Memory goals involving new facts or names and faces."
     ],
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11297374/"
   },
@@ -2934,7 +2926,7 @@
     "year": 2021,
     "pmid": "35647292",
     "evidenceLevel": "3",
-    "evidenceType": "Expert review",
+    "evidenceType": "Tutorial (expert recommendations)",
     "areas": [
       "Cognitive-Communication"
     ],
@@ -2946,24 +2938,25 @@
       "caregiver",
       "SLP role"
     ],
-    "summary": "Defines the expanded scope of the SLP working with MCI and early dementia \u2014 beyond direct impairment treatment to include caregiver coaching, life participation support, and psychosocial counseling.",
+    "summary": "Tutorial by an SLP, a neuropsychologist and a geriatric psychiatrist on the \"counseling+\" roles of SLPs (counseling, collaboration, prevention and wellness) for older adults with MCI and dementia due to Alzheimer's disease, from cognitive screening through end-of-life care.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "SLPs are uniquely positioned to address both the communication and cognitive-linguistic needs of individuals with MCI and dementia.",
-      "The \"Counseling+\" framework includes informational counseling, supportive counseling, caregiver training, and advocacy beyond direct skill training.",
-      "Early SLP involvement in MCI may slow functional decline by establishing compensatory strategies before impairment is severe.",
-      "Caregiver communication training is among the most evidence-supported SLP interventions for maintaining quality of life in dementia."
+      "Describes counseling+ activities across the continuum of care, from educating and screening adults with age-related cognitive decline to supporting end-of-life wishes.",
+      "Cognitive screening identifies who needs further evaluation; SLPs may screen, but diagnosing MCI or dementia due to AD is outside their scope. The authors advise explaining that a screen is not a diagnosis.",
+      "Newly diagnosed patients and families often don't fully understand the diagnosis, so SLPs should check what they know and avoid euphemisms.",
+      "For people living in the community, clinicians should help the patient and family plan for and cope with possible future decline, including advance directives.",
+      "Examples of SLP roles include giving appropriate feedback after a cognitive screen and helping caregivers identify the communicative intent of a responsive behavior.",
+      "The authors note a lack of evidence for these activities and call for more systematic research."
     ],
-    "clinicalApplication": "This article establishes the clinical rationale for SLPs to take an active role early in the MCI/dementia trajectory \u2014 not just when communication is severely impaired. In practice, SLPs working with this population should incorporate: (1) early counseling about anticipated communication changes, (2) memory aid training before severe impairment sets in, (3) structured caregiver communication coaching, and (4) life participation goal-setting that addresses what matters most to the patient. Use validated tools like the Functional Linguistic Communication Inventory (FLCI) and Dementia Rating Scale to track progress.",
+    "clinicalApplication": "Treat counseling, education and caregiver support as part of your role with people with MCI and dementia, not an add-on. When screening, explain up front that it isn't a diagnosis and help the person understand next steps. With newly diagnosed patients, find out what they've been told and use clear language. Support families in planning for future changes, and help caregivers interpret responsive behaviors as communication. This is expert guidance rather than outcome data.",
     "sessionStats": {
-      "bestFit": "MCI or early-stage dementia"
+      "bestFit": "Older adults with MCI or dementia due to Alzheimer's disease, and their families"
     },
     "bestFitCriteria": [
-      "Adults newly diagnosed with mild cognitive impairment or early Alzheimer's disease.",
-      "Patients and families seeking guidance on what to expect and how to prepare.",
-      "Caregivers struggling with communication breakdown or behavioral changes.",
-      "Patients motivated to establish compensatory strategies while insight is intact."
+      "Older adults undergoing cognitive screening or newly diagnosed with MCI or dementia.",
+      "Community-dwelling people with MCI or dementia and their families planning for future changes.",
+      "Caregivers who need help understanding responsive behaviors as communication."
     ],
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9141146/"
   },
@@ -2976,8 +2969,8 @@
     "journal": "Archives of Rehabilitation Research and Clinical Translation",
     "year": 2025,
     "pmid": "40463771",
-    "evidenceLevel": "2",
-    "evidenceType": "Longitudinal outcomes study",
+    "evidenceLevel": "3",
+    "evidenceType": "Quality improvement project (pre\u2013post, n=10)",
     "areas": [
       "Language"
     ],
@@ -2989,26 +2982,28 @@
       "chronic aphasia",
       "community"
     ],
-    "summary": "A 5-year follow-up of an aphasia center program using Life Participation Approach values shows sustained improvements in quality of life and communication participation, supporting LPAA as a long-term clinical framework.",
+    "summary": "Quality improvement project at an aphasia center using the Life Participation Approach to Aphasia (LPAA). Ten clients with chronic aphasia who attended group programming consistently for 5 years reported better quality of life (SAQOL-39) after 1 year, and the gains were maintained at 5 years.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Participants in an LPAA-based aphasia center program maintained or improved quality-of-life scores over 5 years on the SAQOL-39.",
-      "Sustained engagement in meaningful communication activities was associated with better long-term outcomes than impairment-focused treatment alone.",
-      "Caregiver well-being also showed improvement, suggesting benefits extend beyond the person with aphasia.",
-      "Program adaptations over 5 years based on participant feedback improved adherence and perceived benefit."
+      "10 clients with aphasia (8 men, 2 women; mean age 66.5) who participated consistently in LPAA-based group programming at an ambulatory aphasia center for 5 years.",
+      "In-person groups met once a week for 3 hours, in 8-week sessions offered 4\u20136 times a year; virtual groups offered 1\u20133 hours a week.",
+      "SAQOL-39 quality-of-life scores improved significantly from baseline to 1 year and from baseline to 5 years.",
+      "There were no differences between 1 year and 5 years for the mean score, physical domain or communication domain, meaning the gains were maintained.",
+      "9 of 10 participants completed a program evaluation survey; the center adjusted activities, session length and order over time based on client feedback.",
+      "The authors note a limitation: there are no data on clients who didn't participate consistently over the 5 years."
     ],
-    "clinicalApplication": "The Life Participation Approach to Aphasia (LPAA) shifts focus from reducing impairment to re-engaging patients in the communicative activities that matter most to them. In practice, this means starting each episode of care by identifying the patient's participation priorities \u2014 returning to a hobby, communicating with grandchildren, resuming volunteer work \u2014 and building treatment goals around re-enabling those activities. Supported conversation techniques, multimodal communication, and caregiver coaching are core LPAA tools. This study supports continuing LPAA-based programming even into the chronic phase of aphasia, where impairment-based gains may plateau but participation can still improve.",
+    "clinicalApplication": "For people with chronic aphasia, ongoing group programming built on LPAA values can support quality of life over the long term. Clients in this program improved within the first year and kept those gains through year 5. Collect client feedback regularly and adapt the program, as this center did. The evidence is limited: it's a small, uncontrolled project that only included clients who stayed in the program.",
     "sessionStats": {
-      "frequency": "1\u20132x/week",
-      "sessionLength": "60 min",
-      "bestFit": "Chronic aphasia (6+ months post-onset)"
+      "frequency": "1x/week (group)",
+      "sessionLength": "3 hours in person; 1\u20133 hours virtual",
+      "dose": "8-week sessions offered 4\u20136 times per year",
+      "bestFit": "Chronic aphasia, community-dwelling adults"
     },
     "bestFitCriteria": [
-      "Adults with chronic aphasia (any severity) who have plateaued in impairment-based treatment.",
-      "Patients expressing frustration with social isolation or loss of meaningful activities.",
-      "Patients with communicative partners (family, caregivers) willing to participate in treatment.",
-      "Any post-stroke aphasia patient where quality of life and life participation are the primary goals."
+      "Adults with chronic aphasia living in the community.",
+      "Clients interested in ongoing group programming focused on life participation.",
+      "Programs or clinics planning long-term aphasia group services."
     ],
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12128592/"
   },
@@ -3022,7 +3017,7 @@
     "year": 2025,
     "pmid": "40209342",
     "evidenceLevel": "1a",
-    "evidenceType": "Systematic review",
+    "evidenceType": "Systematic review (6 studies)",
     "areas": [
       "Swallowing"
     ],
@@ -3034,24 +3029,24 @@
       "dysphagia assessment",
       "aspiration"
     ],
-    "summary": "A 2025 systematic review finds FEES has slightly superior sensitivity for detecting pharyngeal residue and aspiration compared to VFSS, but both tools provide comparable diagnostic accuracy overall \u2014 supporting clinical selection based on patient factors and setting availability.",
+    "summary": "Systematic review of 6 studies (1991\u20132020) comparing FEES and VFSS in adults with dysphagia. FEES detected pharyngeal residue, penetration and aspiration more often and premature spillage slightly better, but overall diagnostic performance didn't differ significantly. The authors say the choice should depend on availability, team experience and patient preference.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "FEES demonstrated higher sensitivity for detecting pharyngeal residue, penetration, and aspiration compared to VFSS across included studies.",
-      "FEES showed slightly better detection of premature spillage into the pharynx before the swallow trigger.",
-      "No significant differences were found between FEES and VFSS for overall diagnostic accuracy of dysphagia.",
-      "Clinical selection of the appropriate instrumental assessment should be based on patient tolerance, setting resources, and the specific swallowing behaviors in question."
+      "Six studies published between January 1991 and March 2020 met inclusion criteria (searched MEDLINE, EMBASE, Cochrane, SciELO and LILACS).",
+      "FEES showed a higher ability than VFSS to diagnose pharyngeal residue, penetration and aspiration.",
+      "FEES performed slightly better at detecting premature spillage.",
+      "There were no significant differences in the overall diagnostic performance of the two tests.",
+      "The authors rate their review as Level III evidence and conclude the choice of test should depend on availability, team experience and the patient's preference."
     ],
-    "clinicalApplication": "This review supports using clinical judgment and patient/setting factors when choosing between FEES and VFSS rather than defaulting to one tool universally. FEES may be preferable when pharyngeal residue or silent aspiration is the primary concern, when the patient cannot tolerate fluoroscopy positioning, or when bedside access is needed (e.g., ICU). VFSS remains valuable for visualizing the oral preparatory phase, esophageal function, and swallowing biomechanics across all phases. Use this evidence to justify your instrumental assessment choice in documentation and to guide interprofessional conversations about referral pathways.",
+    "clinicalApplication": "Both FEES and VFSS are reasonable instrumental options for adults with dysphagia; this review found no significant difference in overall diagnostic performance, though FEES picked up residue, penetration and aspiration more often. Choose based on what's available, your team's experience with each test and what the patient prefers, as the authors recommend. The review is based on only six studies.",
     "sessionStats": {
-      "bestFit": "Neurogenic or structural dysphagia requiring instrumental assessment"
+      "bestFit": "Adults with dysphagia needing an instrumental swallow assessment"
     },
     "bestFitCriteria": [
-      "Adults with suspected neurogenic dysphagia (stroke, ALS, PD, TBI) requiring instrumental swallowing evaluation.",
-      "Patients with clinical signs of silent aspiration where bedside evaluation is insufficient.",
-      "Settings where both FEES and VFSS are available and the clinician is determining which is most appropriate.",
-      "Documentation or team communication situations requiring justification of instrumental assessment choice."
+      "Adults with dysphagia who need an instrumental swallowing assessment.",
+      "Settings choosing between FEES and VFSS.",
+      "Explaining the choice of instrumental test to patients and the team."
     ],
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12013387/"
   },
@@ -3077,26 +3072,24 @@
       "texture modification",
       "feeding"
     ],
-    "summary": "This systematic review synthesizes the evidence for dysphagia interventions in people living with dementia \u2014 a high-need, underresearched population \u2014 and identifies which approaches have the strongest support.",
+    "summary": "Systematic review of 10 studies (1,360 participants) on dysphagia treatments for people living with dementia, covering compensatory, rehabilitative, stimulation and pharmacological approaches. The authors conclude the evidence is limited and no definitive conclusions can be drawn about which treatments work best.",
     "isFoundation": false,
-    "isTreatmentFocused": true,
+    "isTreatmentFocused": false,
     "researchFindings": [
-      "Compensatory strategies (texture modification, postural adjustments, pacing) have the most consistent evidence for reducing aspiration risk in persons with dementia.",
-      "Direct rehabilitative swallowing exercises have limited evidence in dementia due to motor learning challenges, though modified approaches show promise.",
-      "Environmental modifications \u2014 reduced distractions, optimized positioning, smaller bites \u2014 significantly improved meal safety and intake.",
-      "Caregiver and nursing staff training in dysphagia management was among the most impactful interventions given reliance on care partners at mealtimes."
+      "10 studies (5 RCTs, 5 observational) with 1,360 participants were included; five databases were searched to January 2024.",
+      "Treatments studied included diet modification (thickened liquids, softened food), posture (chin-down, upright or semi-reclined positioning), environmental and feeding modifications, rehabilitative exercises, stimulation and pharmacological treatments.",
+      "In one large RCT, thickened liquids reduced aspiration more than chin-tuck posture, and honey-thick more than nectar-thick; another found no difference in 3-month pneumonia incidence between chin-down and thickened liquids. The authors conclude neither approach can be called superior.",
+      "Adherence to chin-down posture was lower in people with dementia than in people with Parkinson's disease, and participants reported disliking thickened liquids.",
+      "The authors found limited evidence overall and call for larger RCTs with long-term outcomes."
     ],
-    "clinicalApplication": "When treating dysphagia in a patient with dementia, prioritize compensatory strategies and environmental modifications over exercise-based rehabilitation, as the capacity for new motor learning is reduced. Key clinical strategies include: texture-modified diets using IDDSI standards, upright positioning during all oral intake, limiting distractions at mealtimes, cueing sequences for swallowing initiation, and training all care partners (family and nursing staff) on safe feeding techniques. Document caregiver training thoroughly as it is often the intervention with the highest impact. Reserve direct swallowing exercises for patients in earlier stages with sufficient cognitive engagement.",
+    "clinicalApplication": "There isn't strong evidence that any one dysphagia treatment works best for people living with dementia, so individualize: test strategies instrumentally where possible, and weigh how well the person can follow them. In the included trials, people with dementia had more trouble sticking with chin-down posture, and thickened liquids were often disliked. Revisit choices as the dementia progresses, and be cautious about assuming that thicker is always safer.",
     "sessionStats": {
-      "frequency": "1\u20132x/week + caregiver training",
-      "sessionLength": "30\u201345 min",
-      "bestFit": "Mild\u2013severe dementia with dysphagia"
+      "bestFit": "People living with dementia who have dysphagia"
     },
     "bestFitCriteria": [
-      "Adults with any stage of dementia presenting with dysphagia or reduced oral intake.",
-      "Patients with recurrent aspiration pneumonia or unexplained weight loss.",
-      "Patients requiring mealtime support from caregivers or nursing staff.",
-      "Settings where caregiver or staff training is feasible and appropriate."
+      "People living with dementia who have oropharyngeal dysphagia.",
+      "Deciding between compensatory strategies such as posture and diet modification.",
+      "Counseling families and care teams about the limits of the current evidence."
     ],
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11632040/"
   },
@@ -3251,7 +3244,7 @@
     "year": 2025,
     "pmid": "40893850",
     "evidenceLevel": "3",
-    "evidenceType": "Expert review",
+    "evidenceType": "Critical (narrative) review",
     "areas": [
       "Language"
     ],
@@ -3262,24 +3255,25 @@
       "cultural competence",
       "equity"
     ],
-    "summary": "This review addresses the critical gap in aphasia treatment evidence for multilingual and culturally diverse adults, offering guidance for clinical practice when research representation is limited.",
+    "summary": "Critical review of current and emerging aphasia treatments for linguistically diverse populations. The authors advocate personalizing restorative therapy to the person's preferred languages, using therapies built on nonverbal systems and neuromodulation, and developing multilingual AI-based therapy delivered by smartphone.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "The majority of aphasia treatment research has been conducted with monolingual English-speaking White adults, limiting generalizability.",
-      "Established aphasia treatments (e.g., SFA, VNeST, CILT) have limited evidence in non-English or multilingual speakers.",
-      "Language selection for treatment in bilingual/multilingual aphasia requires individualized assessment of language use history, dominance, and patient goals.",
-      "Culturally responsive practice \u2014 including involving interpreters, bilingual SLPs, and community liaisons \u2014 improves engagement and outcomes in diverse populations."
+      "The authors argue that aphasia is harder to manage in linguistically diverse populations because of language-specific features, few behavioral therapies that can be adapted across languages, and limited cross-linguistic competence among clinicians.",
+      "They review the progression from traditional behavioral therapies to newer approaches, including AI-driven and culturally sensitive interventions.",
+      "Recommendation 1: personalize restorative aphasia therapy to the user's preferred language(s).",
+      "Recommendation 2: use restorative therapies that rely on universal nonverbal systems and neurobiological modulation as primary treatment approaches.",
+      "Recommendation 3: develop digital tools such as multilingual AI systems for restorative therapy, particularly on smartphones.",
+      "Ethical issues discussed include cultural responsiveness, clinician preparedness and patient data protection."
     ],
-    "clinicalApplication": "When serving multilingual patients with aphasia, avoid defaulting to the dominant or \"first\" language without assessing the patient's actual communication needs and goals. Conduct or obtain a language history to understand premorbid language use across contexts. When possible, assess in all relevant languages using multilingual-adapted tools or with interpreter support. For treatment, prioritize the language(s) most important for the patient's daily functioning and relationships. Document your language selection rationale explicitly. Use this article as a reference when advocating for interpreter access or culturally adapted materials in your setting.",
+    "clinicalApplication": "For a multilingual client with aphasia, find out which language(s) they prefer and need, and deliver treatment in those languages where you can. This review also points to nonverbal and multimodal approaches, and to emerging multilingual digital tools, as ways around a shortage of language-specific materials and clinicians. If you use digital or AI tools, consider cultural fit and data privacy. This is a narrative review of directions for the field, not outcome evidence for a specific protocol.",
     "sessionStats": {
-      "bestFit": "Multilingual or culturally diverse adults with aphasia"
+      "bestFit": "Adults with aphasia from linguistically diverse backgrounds"
     },
     "bestFitCriteria": [
-      "Adults with aphasia who are bilingual, multilingual, or speak a language other than English as a primary language.",
-      "Patients from culturally diverse backgrounds where standard assessment norms may not apply.",
-      "SLPs working in diverse urban or community health settings.",
-      "Clinical situations requiring interpreter involvement or culturally adapted treatment materials."
+      "Adults with aphasia who are bilingual, multilingual or speak a language other than the clinician's.",
+      "Choosing the treatment language for a multilingual client.",
+      "Settings exploring digital or AI-assisted aphasia therapy."
     ],
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12391096/"
   },
@@ -3304,26 +3298,27 @@
       "Oropharyngeal",
       "Stroke"
     ],
-    "summary": "This meta-analysis of 16 RCTs (620 participants) found that oropharyngeal sensory stimulation significantly improved swallowing function in neurogenic dysphagia (SMD = 0.80). Pharyngeal electrical stimulation (PES) showed clear, consistent benefits; gustatory stimulation (capsaicin) showed a trend but inconclusive results. Adverse effects were minimal across all included studies.",
+    "summary": "Meta-analysis of 16 RCTs (620 participants) on oropharyngeal sensory stimulation for neurogenic dysphagia, mostly after stroke. Stimulation improved swallowing overall (SMD 0.80), and electrical stimulation was significant on its own. Gustatory stimulation was inconclusive, and adverse effects were minimal.",
     "isFoundation": false,
     "researchFindings": [
-      "Oropharyngeal sensory stimulation significantly improved neurogenic dysphagia overall (SMD [95% CI] = 0.80 [0.41, 1.20], p < 0.001) across 16 RCTs with 620 participants.",
-      "Electrical stimulation subgroup showed robust, significant effects (SMD = 0.79 [0.36, 1.23], p < 0.01); gustatory stimulation (capsaicin) showed a non-significant trend (SMD = 0.76, p = 0.31) with very high heterogeneity.",
-      "Sensory stimulation significantly improved readiness for decannulation in tracheostomised patients (OR = 6.47 [1.10, 38.04]), suggesting utility in the most severe neurogenic dysphagia cases."
+      "16 RCTs (620 participants) were meta-analyzed. Of 18 studies reviewed, 12 were in post-stroke patients, 3 in tracheostomized patients with severe post-stroke dysphagia, and 1 each in Parkinson's disease (3 patients), ALS (20) and MS (20).",
+      "Overall, sensory stimulation significantly improved neurogenic dysphagia: SMD 0.80 (95% CI 0.41\u20131.20), p < 0.001.",
+      "Electrical stimulation was significant on its own (SMD 0.79, 95% CI 0.36\u20131.23); gustatory stimulation was not (SMD 0.76, 95% CI \u22121.68 to 3.20, p = 0.31; I\u00b2 = 90%).",
+      "Sensory stimulation was associated with faster decannulation in tracheostomized patients (OR 6.47, 95% CI 1.10\u201338.04; 3 studies).",
+      "Most pharyngeal electrical stimulation (PES) studies gave 10 minutes daily for 3 consecutive days.",
+      "Adverse effects were minimal. The authors call for further studies to optimize protocols."
     ],
-    "clinicalApplication": "SLPs working with patients with post-stroke, Parkinson's, MS, or ALS-related dysphagia should consider referral to or collaboration with teams providing pharyngeal electrical stimulation (PES), which has the clearest evidence base among sensory modulation approaches. Most PES protocols in the included trials used 10 minutes of stimulation per session over 3 consecutive days. Capsaicin-based gustatory stimulation remains experimental -- there is biological plausibility (TRPV1 receptor activation) but RCT evidence is currently insufficient to guide routine practice. Key contraindications include cardiac pacemakers. For tracheostomised patients with severe neurogenic dysphagia, PES may be especially worth pursuing given the significant improvement in decannulation outcomes.",
+    "clinicalApplication": "For adults with neurogenic dysphagia, especially after stroke, oropharyngeal electrical stimulation has supporting RCT evidence, and the most common pharyngeal electrical stimulation protocol in these trials was 10 minutes a day for 3 consecutive days. Gustatory (taste-based) stimulation isn't yet supported. Because most trials were in stroke, and only a handful of patients with PD, ALS or MS were studied, be cautious applying the results to other diagnoses. In tracheostomized stroke patients, stimulation was associated with faster decannulation, though that's based on only 3 studies.",
     "sessionStats": {
-      "frequency": "Daily (during acute phase)",
-      "sessionLength": "10 min (PES protocols)",
-      "dose": "3 consecutive days (most common protocol)",
-      "bestFit": "Neurogenic dysphagia (stroke, Parkinson's, MS, ALS)"
+      "frequency": "Daily",
+      "sessionLength": "10 min (most PES studies)",
+      "dose": "3 consecutive days (most PES studies)",
+      "bestFit": "Neurogenic dysphagia, mainly post-stroke"
     },
     "bestFitCriteria": [
-      "Adults with neurogenic oropharyngeal dysphagia confirmed on FEES or VFSS.",
-      "Post-stroke patients represent the most studied population -- strongest evidence applies here.",
-      "Tracheostomised patients with severe dysphagia may benefit particularly (decannulation outcomes).",
-      "Gustatory stimulation (capsaicin) not recommended for routine use pending larger RCT evidence.",
-      "Caution with electrical stimulation in patients with cardiac devices or oral/pharyngeal surgical history."
+      "Adults with neurogenic oropharyngeal dysphagia, especially after stroke (the most-studied group).",
+      "Tracheostomized patients with severe post-stroke dysphagia working toward decannulation.",
+      "Settings that offer pharyngeal or other oropharyngeal electrical stimulation."
     ]
   },
   {
@@ -3348,25 +3343,25 @@
       "IDDSI",
       "Residue"
     ],
-    "summary": "This meta-analysis of 16 studies found that thickened liquids reduce aspiration events and improve penetration-aspiration scale (PAS) scores in adults with neurogenic dysphagia, but at the cost of significantly increased pharyngeal and oral residue. The authors caution that the evidence base is predominantly non-RCT, and clinicians must weigh aspiration risk reduction against residue-related consequences when prescribing thickeners.",
+    "summary": "Systematic review and meta-analysis of 16 studies on thickened liquids for adults with neurogenic dysphagia. Thickened liquids reduced aspiration and unsafe swallows and improved PAS scores, but didn't significantly reduce penetration and increased pharyngeal and oral residue. The evidence is mainly from non-randomized studies.",
     "isFoundation": false,
     "researchFindings": [
-      "Thickened liquids significantly reduced aspiration events in RCTs (OR = 0.49 [0.28, 0.88], p = 0.02) and non-RCTs (OR = 0.31 [0.13, 0.71]), and improved PAS scores (mean difference = -1.99, p < 0.00001).",
-      "Thickened liquids did NOT significantly reduce penetration events (OR = 0.40, p = 0.11, I2 = 88%), indicating incomplete airway protection benefit.",
-      "Thickened liquids significantly increased both pharyngeal residue (OR = 1.57, p = 0.001) and oral residue (OR = 2.87, p < 0.0001) -- a clinically meaningful trade-off that increases post-swallow aspiration risk and reduces hydration efficiency."
+      "16 studies met inclusion criteria (risk of bias moderate to low); 11 contributed data to the meta-analysis comparing thin vs. thickened liquids.",
+      "Thickened liquids reduced aspiration events in RCTs (OR 0.49, 95% CI 0.28\u20130.88) and non-RCTs (OR 0.31, 95% CI 0.13\u20130.71), and reduced unsafe swallows (OR 0.27).",
+      "PAS scores improved with thickened liquids (mean difference \u22121.99, 95% CI \u22122.59 to \u22121.38).",
+      "Penetration events were not significantly reduced (OR 0.40, 95% CI 0.13\u20131.22, p = 0.11).",
+      "Residue increased with thickened liquids, both in the pharynx (OR 1.57) and the oral cavity (OR 2.87).",
+      "The authors note the evidence is based mainly on non-randomized studies, and that adherence, dehydration risk and quality of life are known challenges with thickened liquids."
     ],
-    "clinicalApplication": "The key clinical takeaway is not that thickeners are ineffective, but that they involve a genuine trade-off: reduced aspiration risk versus increased residue (which can itself cause post-swallow aspiration, reduced oral intake, and dehydration). SLPs should: (1) document the clinical rationale for thickener recommendations; (2) counsel patients and families on the residue trade-off and the importance of clearing residue with dry swallows; (3) revisit thickener prescriptions regularly and consider trials of compensatory strategies where aspiration has resolved; and (4) use instrumental assessment (FEES or VFSS) rather than clinical swallow exam alone to guide consistency decisions given the non-significant effect on penetration.",
+    "clinicalApplication": "Thickened liquids can make swallowing safer for adults with neurogenic dysphagia by reducing aspiration, but they come with a trade-off: more oral and pharyngeal residue, and no significant effect on penetration. Base the decision on instrumental findings for the individual, watch for residue, and keep adherence, hydration and quality of life in mind. Most of this evidence comes from non-randomized studies.",
     "sessionStats": {
-      "frequency": "Ongoing (compensatory strategy)",
-      "sessionLength": "N/A -- dietary modification, not discrete therapy sessions",
-      "dose": "Continuous as prescribed; reassess every 3-6 months",
-      "bestFit": "Neurogenic dysphagia with confirmed aspiration on thin liquids"
+      "frequency": "Ongoing (compensatory diet modification)",
+      "bestFit": "Neurogenic dysphagia with aspiration on thin liquids"
     },
     "bestFitCriteria": [
-      "Adults with neurogenic dysphagia and confirmed aspiration of thin liquids on FEES or VFSS.",
-      "Patients where aspiration pneumonia risk outweighs the trade-off of increased residue and reduced oral intake.",
-      "Not appropriate as a standalone solution for patients with severe pharyngeal residue -- the residue increase will compound dysphagia severity.",
-      "Reassess regularly: thickener need may diminish with spontaneous recovery or therapy-driven improvement."
+      "Adults with neurogenic dysphagia who aspirate thin liquids on instrumental assessment.",
+      "Weighing the benefit of reduced aspiration against increased residue.",
+      "Counseling patients and families about the trade-offs of thickened liquids."
     ]
   },
   {
@@ -3391,25 +3386,27 @@
       "Communication",
       "Social Participation"
     ],
-    "summary": "This multisite RCT randomized 104 people with chronic aphasia to large-group conversation treatment, dyad conversation treatment, or delayed control (1 hour, twice weekly, 10 weeks). Large-group conversation treatment produced meaningful benefits on language and communication measures compared to the delayed control, while the dyad condition showed weaker effects. Group therapy at scale may be a cost-effective option for chronic aphasia.",
+    "summary": "Multisite RCT: 104 people with chronic aphasia were randomized to conversation group treatment in dyads, in large groups, or to a delayed control (1 hour, twice weekly, 10 weeks). The planned primary analysis on the Aphasia Communication Outcome Measure (ACOM) wasn't significant, but post hoc analyses suggested the large group improved on it. Both treatment groups improved on naming.",
     "isFoundation": false,
     "researchFindings": [
-      "Large-group conversation treatment (3+ participants) produced significant gains on language and communication measures compared to the delayed control; the dyad condition did not reach significance in the same comparisons.",
-      "Treatment was delivered 1 hour twice weekly over 10 weeks across multiple clinical sites, supporting real-world feasibility and generalizability.",
-      "The omnibus intent-to-treat analysis did not show overall significant effects across all conditions, highlighting that group format (large vs. dyad) moderates outcomes."
+      "104 people with aphasia (at least 5 months post-onset, native English speakers) were randomly assigned to dyad treatment (two people with aphasia), large-group treatment, or a delayed control.",
+      "Treatment: 1 hour, twice weekly for 10 weeks of thematically organized conversation, with individual communication goals addressed within it. Outcomes were measured pre-, post- and 6 weeks post-treatment.",
+      "The primary outcome (ACOM) showed no significant change in the planned omnibus analyses.",
+      "Post hoc analyses suggested a treatment effect on the ACOM from pre- to post-treatment for the large group, but not the dyads.",
+      "Both treatment conditions improved on a naming measure, and the dyads also improved on repetition and other discrete language tasks.",
+      "The authors conclude that large-group conversation treatment is effective for chronic aphasia and that group size may change what improves."
     ],
-    "clinicalApplication": "SLPs designing group therapy programs for chronic aphasia should prioritize large-group formats (3+ participants) over dyads based on this evidence. The 10-week, 2x/week protocol is directly replicable in outpatient and community settings and suits people with chronic aphasia who have plateaued in individual impairment-based therapy. Conversation group treatment targets social communication and participation -- outcomes often not addressed in individual treatment -- and can be delivered cost-effectively at scale. SLPs should document baseline communication participation and use functional communication measures (e.g., ASHA-FACS, CETI) as primary outcomes for this intervention rather than standardized language tests.",
+    "clinicalApplication": "Conversation group treatment (1 hour, twice a week for 10 weeks) is a reasonable, cost-effective option for people with chronic aphasia. Group size seems to matter: in this trial, large groups showed post hoc gains on a self-reported communication measure, while dyads showed more gains on specific language tasks such as repetition and naming. Build individual goals into the group conversation, as this protocol did. Keep in mind that the trial's main planned analysis was not significant.",
     "sessionStats": {
       "frequency": "2x/week",
       "sessionLength": "60 min",
       "dose": "10 weeks",
-      "bestFit": "Chronic Aphasia (6+ months post-stroke or acquired brain injury)"
+      "bestFit": "Chronic aphasia (at least 5 months post-onset)"
     },
     "bestFitCriteria": [
-      "Adults with chronic aphasia (at least 6 months post-onset) who have reached a plateau in impairment-based individual therapy.",
-      "Sufficient communicative ability to participate meaningfully in group conversation (all aphasia severity levels were included).",
-      "Large-group format (3+ participants) preferred over dyad based on this trial's findings.",
-      "Best positioned as a complement or follow-on to individual therapy rather than a replacement."
+      "Adults with aphasia at least 5 months post-onset.",
+      "Clients who could benefit from conversation practice and peer support in a group.",
+      "Clinics deciding between dyads and larger groups."
     ]
   },
   {
@@ -3435,25 +3432,26 @@
       "Broca's Aphasia",
       "Singing"
     ],
-    "summary": "This systematic review of 10 RCTs examined music-based interventions -- including Melodic Intonation Therapy (MIT), Modified MIT, and singing-based approaches -- for nonfluent aphasia recovery. MBIs showed particular promise for enhancing repetition and naming, even compared to standard speech therapy. However, most studies exhibited moderate to high risk of bias, and functional communication outcomes were examined in only 2 of 10 RCTs.",
+    "summary": "Systematic review of 10 RCTs on music-based interventions for nonfluent aphasia, including Melodic Intonation Therapy (MIT), modified MIT and singing-based approaches. Results suggested potential benefits, particularly for repetition and naming, even compared with speech therapy, but most studies had moderate-to-high risk of bias and only 2 measured functional communication.",
     "isFoundation": false,
     "researchFindings": [
-      "Across 10 RCTs, music-based interventions showed consistent benefit for repetition and naming abilities in nonfluent aphasia -- improvements were notable even when compared directly to speech-language therapy rather than a no-treatment control.",
-      "MIT and Modified MIT were the most studied approaches; singing-based methods showed promise for specific speech fluency outcomes with a smaller evidence base.",
-      "The evidence carries significant limitations: moderate-to-high risk of bias across studies, highly heterogeneous outcome measures, and functional communication outcomes measured in only 2 of 10 RCTs."
+      "10 RCTs from the 20 years before July 2024 were included, covering MIT, modified MIT and singing-based approaches.",
+      "Results highlighted the potential of music-based interventions, particularly for repetition and naming, even when compared with speech therapy.",
+      "Studies had moderate-to-high risk of bias, outcome measures varied widely, and differing control conditions and statistics made comparisons difficult.",
+      "Functional communication was examined in only 2 of the 10 RCTs.",
+      "Doses varied widely: two trials gave 5 hours per week for 6 weeks; in six others, sessions lasted 10\u201350 minutes, from twice weekly to daily, totaling 2\u201364 sessions over 2 days to 16 weeks."
     ],
-    "clinicalApplication": "MIT remains the most evidence-supported music-based intervention for Broca's and other nonfluent aphasias. The typical MIT approach uses intoned speech with hand-tapping rhythm to leverage right-hemisphere musical processing and support verbal output -- SLPs can implement this directly without specialized music therapy credentials. This review confirms that MIT can be at least as effective as standard speech therapy for repetition and naming in nonfluent aphasia, which is clinically meaningful for patients who have not responded to conventional approaches. The weak functional communication evidence means MIT should be tracked with real-world measures (e.g., conversation sampling, CETI, goal attainment scaling) rather than naming probes alone. Consider MIT when: (1) patient has nonfluent aphasia with relatively preserved melodic/prosodic processing, (2) standard word retrieval approaches have plateaued, or (3) patient shows positive response to rhythmic or musical input during initial assessment.",
+    "clinicalApplication": "Music-based approaches such as MIT may help repetition and naming in nonfluent aphasia, but the evidence is weak (moderate-to-high risk of bias) and there's no agreed dose. If you use MIT or a singing-based approach, track functional communication as well as naming and repetition, since few trials measured it. The review doesn't support specific claims about which patients respond best.",
     "sessionStats": {
-      "frequency": "Daily (most effective MIT protocols are intensive)",
-      "sessionLength": "30-45 min",
-      "dose": "3-4 weeks intensive, then maintenance",
-      "bestFit": "Nonfluent aphasia (Broca's, global, or transcortical motor aphasia)"
+      "frequency": "Twice weekly to daily across trials",
+      "sessionLength": "10\u201350 min in most trials",
+      "dose": "2\u201364 sessions over 2 days to 16 weeks; two trials used 5 h/week for 6 weeks",
+      "bestFit": "Nonfluent aphasia"
     },
     "bestFitCriteria": [
-      "Adults with nonfluent aphasia (Broca's, global, or transcortical motor) post-stroke or acquired brain injury.",
-      "Patients who have not achieved adequate verbal output gains through conventional impairment-based treatments.",
-      "Relatively preserved auditory processing and rhythm perception (assessed during initial trial sessions).",
-      "Consider Modified MIT for patients with severe motor speech involvement who may struggle with standard MIT prosody demands."
+      "Adults with nonfluent aphasia.",
+      "Treatment goals involving repetition or naming.",
+      "Clinicians considering MIT or singing-based therapy who need to know the strength of the evidence."
     ]
   },
   {
