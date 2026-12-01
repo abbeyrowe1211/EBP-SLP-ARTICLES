@@ -3477,26 +3477,23 @@
       "Shaker Exercise",
       "Postural Techniques"
     ],
-    "summary": "This systematic review and meta-analysis of 17 studies evaluated the most commonly used standalone behavioral interventions for oropharyngeal dysphagia: chin tuck, effortful swallow, Mendelsohn maneuver, modified jaw opening exercise, volitional laryngeal vestibule closure, and the Shaker exercise. Most studies reported positive outcomes. Meta-analysis was only feasible for chin tuck (moderate positive effect). Overall, the evidence is preliminary and should be interpreted cautiously due to small samples and high heterogeneity.",
+    "summary": "Systematic review of 17 studies on standalone behavioral interventions for adult oropharyngeal dysphagia: chin tuck, effortful swallow, Mendelsohn maneuver, modified jaw opening exercise, volitional laryngeal vestibule closure and the Shaker exercise. Most studies reported positive outcomes; a meta-analysis was possible only for chin tuck, which showed a moderate positive effect. The authors call the evidence preliminary.",
     "isFoundation": false,
     "researchFindings": [
-      "Seventeen studies evaluated six behavioral interventions -- all showed positive outcomes in at least one study, but evidence for each is limited by small sample sizes and significant heterogeneity across populations and outcome measures.",
-      "Meta-analysis was only feasible for chin tuck due to insufficient study homogeneity across other interventions; chin tuck showed a moderate positive effect size across 5 studies.",
-      "Evidence is preliminary across all interventions: predominantly mixed-diagnosis populations (mostly post-stroke) and varied outcome measures limit definitive conclusions about which intervention is best for which patient."
+      "17 studies with comparison groups (RCTs, comparative and within-subject/crossover designs) were included; all participants had oropharyngeal dysphagia confirmed by FEES and/or VFSS.",
+      "Interventions: chin tuck, effortful swallow, Mendelsohn maneuver, modified jaw opening exercise, volitional laryngeal vestibule closure and Shaker exercise.",
+      "Most studies reported positive outcomes for both compensatory and rehabilitative interventions, mainly in mixed groups and people after stroke.",
+      "Because studies were few and heterogeneous, meta-analysis was performed only for chin tuck, which showed a moderate positive effect.",
+      "The authors describe the evidence as preliminary and call for larger, higher-quality studies."
     ],
-    "clinicalApplication": "This review provides a useful current synthesis of standalone behavioral dysphagia intervention evidence. Key takeaways: (1) Chin tuck has the strongest quantitative evidence among standalone maneuvers -- moderate positive effect confirmed via meta-analysis, though primarily from biomechanical studies rather than patient-centered outcomes. (2) Effortful swallow and Mendelsohn maneuver have positive supporting studies but insufficient pooled data -- use clinical judgment and instrumental assessment to guide selection. (3) The Shaker exercise has mechanistic and early clinical support but remains under-studied as a standalone intervention. Use these techniques as components of a comprehensive dysphagia program supported by FEES or VFSS findings -- not as generic standalone prescriptions. Track both instrumental measures (airway protection, residue) and functional outcomes (diet texture level, patient-reported swallowing quality of life).",
+    "clinicalApplication": "Standalone swallowing maneuvers, exercises and postures have preliminary support for adults with oropharyngeal dysphagia, with chin tuck the only one with pooled evidence (a moderate positive effect). Choose a technique based on instrumental findings and check that it helps the individual during the exam. The evidence comes mostly from small studies of mixed and post-stroke groups, and protocols varied, so the review doesn't support a specific dose.",
     "sessionStats": {
-      "frequency": "3-5x/week",
-      "sessionLength": "20-30 min (exercise-based protocols)",
-      "dose": "4-8 weeks (varies by intervention)",
-      "bestFit": "Oropharyngeal dysphagia in adults (post-stroke most studied)"
+      "bestFit": "Adults with oropharyngeal dysphagia confirmed on FEES or VFSS"
     },
     "bestFitCriteria": [
-      "Adults with oropharyngeal dysphagia confirmed by FEES or VFSS, with specific biomechanical deficits identified.",
-      "Chin tuck: best supported for patients with reduced tongue base retraction or premature spillage.",
-      "Mendelsohn maneuver: appropriate when reduced laryngeal excursion and incomplete UES opening are identified.",
-      "Shaker exercise: appropriate for patients with reduced anterior laryngeal excursion and hyoid movement.",
-      "All maneuvers require sufficient cognition and motor learning ability for consistent performance."
+      "Adults with oropharyngeal dysphagia confirmed by FEES or VFSS.",
+      "Post-stroke and mixed-diagnosis populations (most studied).",
+      "Choosing a swallowing maneuver, exercise or posture to trial."
     ],
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12564565/"
   },
@@ -3524,25 +3521,24 @@
       "Vocal Loudness",
       "Speech Intelligibility"
     ],
-    "summary": "This systematic review and meta-analysis of 10 RCTs synthesized evidence for LSVT LOUD versus alternative speech interventions and no treatment in Parkinson's disease. Meta-analysis demonstrated significant improvements in vocal intensity for sustained phonation, connected speech, and picture description. Gains were maintained at 24-month follow-up. LSVT LOUD showed superiority over both no-treatment controls and respiratory therapy comparators.",
+    "summary": "Meta-analysis of 10 RCTs comparing LSVT with respiratory therapy, other speech interventions or no training in people with Parkinson's disease. LSVT significantly increased vocal loudness (SPL) on vowels and reading and pitch variation (STSD), and improved UPDRS-III speech scores and speech intelligibility. Most participants had mild-to-moderate PD.",
     "isFoundation": false,
     "researchFindings": [
-      "LSVT LOUD produced significant increases in vocal sound pressure level (dB) for sustained phonation, Rainbow Passage reading, monologue, and picture description across 10 RCTs -- effects were robust compared to no treatment and respiratory therapy controls.",
-      "Gains in vocal loudness were maintained at 24-month follow-up in studies reporting long-term outcomes, providing strong evidence for durability of LSVT LOUD effects.",
-      "Compared to respiratory therapy, LSVT LOUD showed statistically superior improvements in vocal intensity immediately post-treatment, confirming that the loudness-focused behavioral approach adds specific value beyond respiratory support alone."
+      "10 RCTs were included (databases searched to December 2021).",
+      "Compared with respiratory therapy or no training, LSVT significantly improved sound pressure level immediately after treatment during sustained vowels and the Rainbow Passage, and increased semitone standard deviation (pitch variation).",
+      "LSVT significantly improved UPDRS-III scores and speech intelligibility.",
+      "Follow-up SPL results indicated long-term effects of LSVT.",
+      "Treatment schedules varied across trials.",
+      "Most studies included people with mild-to-moderate PD; the authors call for larger RCTs that include more advanced PD."
     ],
-    "clinicalApplication": "LSVT LOUD is the most evidence-supported behavioral speech-language therapy for hypokinetic dysarthria in Parkinson's disease and should be considered first-line for speech and voice in this population. The LSVT LOUD protocol requires certified training (LSVT Global certification) and follows a strict intensive format: 4 sessions per week for 4 consecutive weeks with daily home practice. The 'Think Loud' carryover principle -- training patients to monitor and self-cue adequate loudness in daily conversation -- is critical for maintenance beyond the treatment period. Consider LSVT LOUD for PD patients at any stage who present with reduced vocal loudness, monotone voice, or impaired speech intelligibility. Evidence is strongest for mild-moderate PD; extrapolation to severe PD requires clinical judgment.",
+    "clinicalApplication": "For people with Parkinson's disease and reduced loudness, LSVT has meta-analytic support for increasing vocal loudness and pitch variation and improving intelligibility compared with respiratory therapy or no treatment. The evidence is strongest for mild-to-moderate PD; use more caution with severe PD, where it hasn't been well studied. Treatment schedules differed across the included trials, so follow the LSVT protocol you're trained in.",
     "sessionStats": {
-      "frequency": "4x/week",
-      "sessionLength": "60 min",
-      "dose": "4 consecutive weeks with daily home practice",
-      "bestFit": "Parkinson's disease with hypokinetic dysarthria and reduced vocal loudness"
+      "bestFit": "Parkinson's disease (mainly mild\u2013moderate) with reduced vocal loudness"
     },
     "bestFitCriteria": [
-      "Adults with Parkinson's disease and hypokinetic dysarthria presenting with reduced vocal loudness, monotone voice, or reduced speech intelligibility.",
-      "Mild to moderate PD (Hoehn and Yahr stages 1-3) represents the most studied population.",
-      "Patients must have sufficient cognition to engage in the intensive protocol and apply 'Think Loud' carryover strategies in daily communication.",
-      "May also apply to other hypokinetic dysarthria populations (e.g., MSA, PSP) though evidence is primarily for idiopathic PD."
+      "Adults with Parkinson's disease and hypokinetic dysarthria with reduced loudness or intelligibility.",
+      "Mild-to-moderate PD (the most studied group).",
+      "Patients able to take part in an intensive, effortful voice program."
     ],
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8782619/"
   },
@@ -3570,26 +3566,23 @@
       "Dysphagia",
       "Remote Therapy"
     ],
-    "summary": "This systematic review and meta-analysis of 9 RCTs compared telehealth (video and phone) to face-to-face SLP service delivery across stuttering, Parkinson's disease, aphasia, voice disorders, speech sound disorders, and post-stroke dysphagia. No significant differences were found between telehealth and face-to-face delivery at any measured time-point up to 18 months, supporting telehealth as a viable equivalent alternative to in-person care.",
+    "summary": "Systematic review and meta-analysis of 9 RCTs comparing live telehealth (8 video, 1 phone) with face-to-face SLP services. There were no significant differences for stuttering (% syllables stuttered, up to 18 months) or for loudness in Parkinson's disease, and four trials in other areas also found no differences. The authors conclude telehealth may be a viable alternative, with the evidence limited by the small number of trials.",
     "isFoundation": false,
     "researchFindings": [
-      "No significant difference between telehealth and face-to-face delivery for stuttering outcomes (%SS: mean difference 0.1, 95% CI -0.4 to 0.6, p = 0.70), maintained across follow-up periods up to 18 months.",
-      "For Parkinson's disease, telehealth produced equivalent improvements in vocal sound pressure levels (SPL) compared to face-to-face LSVT LOUD delivery (MD 0.6, 95% CI -1.2 to 2.5, p = 0.49) -- suggesting LSVT LOUD can be delivered remotely without loss of efficacy.",
-      "Four additional trials in speech sound disorder, voice disorder, post-stroke dysphagia, and aphasia also found no significant differences between telehealth and face-to-face service delivery, providing convergent support across SLP practice areas."
+      "9 RCTs compared similar care delivered live by telehealth (8 video, 1 phone) vs. face-to-face. Risk of bias was generally low or unclear, apart from blinding.",
+      "Stuttering: no significant difference in % syllables stuttered at any time point up to 18 months (MD 0.1, 95% CI \u22120.4 to 0.6, p = 0.70).",
+      "Parkinson's disease: no difference in change in monologue sound pressure level (MD 0.6 dB, 95% CI \u22121.2 to 2.5, p = 0.49).",
+      "Four trials in speech sound disorder, voice disorder, post-stroke dysphagia and aphasia found no differences between telehealth and face-to-face delivery.",
+      "The authors note that evidence on quality of life, well-being, satisfaction and cost is lacking."
     ],
-    "clinicalApplication": "This meta-analysis provides the strongest available evidence that telehealth SLP services are clinically equivalent to face-to-face delivery across multiple practice areas. For SLPs, the key clinical and practical takeaways are: (1) Telehealth is not a compromise -- it is an evidence-equivalent alternative, which justifies its use for patients with geographic, transportation, or mobility barriers. (2) LSVT LOUD for PD can be delivered via telehealth without measurable loss of outcome -- this is clinically significant given the intensive 4x/week protocol and the mobility challenges of many PD patients. (3) Fluency (Camperdown Program) telehealth delivery is well-supported with outcomes maintained at 18 months. (4) The biggest gap in this evidence base is quality-of-life, patient satisfaction, and economic outcomes -- these dimensions should be documented when delivering telehealth to strengthen the justification. Note: the small number of RCTs (9 total) limits precision; additional high-quality trials are needed to refine subgroup guidance.",
+    "clinicalApplication": "Live video telehealth is a reasonable alternative to in-person therapy, particularly for adults who stutter and people with Parkinson's disease, where pooled results showed no difference in outcomes. Evidence for other areas (voice, aphasia, post-stroke dysphagia) rests on single trials. The number of RCTs is small, and there's little data on satisfaction, quality of life or cost, so monitor progress and the client's experience when delivering care remotely.",
     "sessionStats": {
-      "frequency": "Matches in-person protocol for each condition",
-      "sessionLength": "Matches in-person protocol for each condition",
-      "dose": "Matches in-person protocol for each condition",
-      "bestFit": "Any SLP client with geographic, mobility, or access barriers to in-person care"
+      "bestFit": "Clients for whom telehealth improves access, especially adults who stutter and people with PD"
     },
     "bestFitCriteria": [
-      "Patients with geographic or transportation barriers to in-person SLP care.",
-      "People who stutter: equivalent outcomes via telehealth including long-term follow-up.",
-      "Parkinson's disease: LSVT LOUD telehealth delivery shows equivalent gains to in-person.",
-      "Patients must have access to a device with video capability and a stable internet connection.",
-      "Aphasia, voice, dysphagia, and speech sound disorder: evidence supports equivalence but based on fewer trials -- monitor outcomes carefully."
+      "Adults who stutter or people with Parkinson's disease (the areas with pooled evidence).",
+      "Clients with geographic, transportation or mobility barriers to in-person care.",
+      "Clients with access to video calling."
     ]
   },
   {
@@ -3647,7 +3640,7 @@
     "year": 2024,
     "pmid": "38195333",
     "evidenceLevel": "1a",
-    "evidenceType": "Systematic review",
+    "evidenceType": "Systematic review and meta-analysis (23 studies)",
     "areas": [
       "Voice & Resonance"
     ],
@@ -3660,25 +3653,24 @@
       "VFE",
       "LSVT"
     ],
-    "summary": "This systematic review applied the Rehabilitation Treatment Specification System (RTSS) to characterize and evaluate evidence for SLP voice therapy interventions targeting presbyphonia -- the age-related voice changes caused by vocal fold atrophy and reduced vibratory function, most common in adults over 65. Voice therapy was identified as the preferred first-line treatment, with evidence supporting approaches targeting vocal fold adduction, respiratory support, and resonance. Risk of bias varied across included studies.",
+    "summary": "Systematic review and meta-analysis of 23 studies (1,050 people, mean age 72.5) of voice therapy for presbyphonia, with interventions classified using the Rehabilitation Treatment Specification System (RTSS). Voice therapy improved patient-reported outcomes, maximum phonation time and acoustic measures; Vocal Function Exercises were the most-reported intervention, and treatments focused on organ function produced larger phonation-time gains.",
     "isFoundation": false,
     "researchFindings": [
-      "Voice therapy with a speech-language pathologist is the preferred first-line treatment for presbyphonia; surgical options (e.g., vocal fold augmentation) are reserved for cases where voice therapy has failed.",
-      "RTSS analysis revealed that most SLP interventions for presbyphonia target vocal fold adduction and increased vocal effort/loudness as primary treatment mechanisms -- approaches such as Vocal Function Exercises (VFE) and LSVT LOUD are most commonly applied.",
-      "Prevalence of voice disorders in adults >65 years is approximately four times higher than in the general population, making presbyphonia one of the most clinically common voice presentations for SLPs in geriatric and hospital settings."
+      "23 studies (comparative and non-comparative) with 1,050 participants over 50 with presbyphonia (mean age 72.5; 51% female).",
+      "Vocal Function Exercises were the most reported intervention. By RTSS category, 14 interventions took a mainly Organ Functions approach and 14 a Skills & Habits approach.",
+      "Patient-reported outcomes improved after therapy (SMD 0.93, 95% CI 0.70\u20131.17). Larger improvements came from studies with mostly male participants and longer treatment; RCTs showed more modest gains.",
+      "Maximum phonation time increased by a mean of 5.37 seconds; Organ Functions treatments gained more than Skills & Habits treatments (7.52 s vs. 2.90 s).",
+      "Jitter and shimmer decreased, and narrative synthesis found improved auditory-perceptual voice quality in all active treatment groups.",
+      "The authors note uncertainty because of the wide range of study designs, and that voice disorders are 4 times more prevalent in people over 65 than in the general population."
     ],
-    "clinicalApplication": "Presbyphonia is the most common voice disorder in adults over 65 and is frequently underdiagnosed and undertreated -- older patients often attribute their voice changes to normal aging and do not seek referral. SLPs should actively screen for presbyphonia in older adult caseloads and advocate for early referral. Voice therapy for presbyphonia typically targets: (1) increased vocal effort and subglottal pressure to compensate for reduced adductory force; (2) respiratory support exercises to improve phonatory efficiency; (3) resonance training to optimize vocal quality with less laryngeal strain. Evidence-supported approaches include Vocal Function Exercises (VFE), LSVT LOUD, and resonant voice therapy. Laryngoscopy prior to treatment is recommended to confirm vocal fold atrophy as the primary etiology and rule out structural pathology (polyps, nodules, malignancy). Voice therapy is particularly effective in mild-moderate presbyphonia; severe atrophy with significant glottal gap may benefit from a combined approach with laryngology (vocal fold augmentation).",
+    "clinicalApplication": "Voice therapy is the preferred first-line treatment for presbyphonia, and this review supports it for improving patient-reported, aerodynamic, acoustic and perceptual outcomes. Exercise-based approaches that target vocal fold function (such as Vocal Function Exercises) produced larger phonation-time gains, and longer treatment periods were associated with bigger patient-reported improvements. Expect more modest effects than the overall pooled numbers suggest, as randomized trials showed smaller gains.",
     "sessionStats": {
-      "frequency": "2x/week",
-      "sessionLength": "45-60 min",
-      "dose": "4-8 weeks (varies by intervention)",
-      "bestFit": "Adults >65 with presbyphonia (vocal fold atrophy, breathy/weak voice)"
+      "bestFit": "Adults over 50 with presbyphonia"
     },
     "bestFitCriteria": [
-      "Adults >65 presenting with breathy, weak, or strained voice, reduced loudness, and voice fatigue consistent with presbyphonia.",
-      "Laryngoscopy-confirmed vocal fold atrophy or bowing, with or without incomplete glottal closure.",
-      "Mild to moderate severity -- severe glottal gap may require combined SLP and laryngology management.",
-      "Exclude concurrent pathology (structural lesions, neurological voice disorders) before attributing to presbyphonia."
+      "Older adults (over 50 in the included studies) with presbyphonia.",
+      "Breathy or weak voice, reduced phonation time or voice-related quality-of-life complaints.",
+      "Choosing between exercise-based (organ function) and skills-based voice therapy."
     ]
   },
   {
@@ -3691,7 +3683,7 @@
     "year": 2022,
     "pmid": "34847708",
     "evidenceLevel": "1a",
-    "evidenceType": "Systematic review / Individual participant data network meta-analysis",
+    "evidenceType": "Individual participant data network meta-analysis (25 trials, 959 participants)",
     "areas": [
       "Language"
     ],
@@ -3705,26 +3697,26 @@
       "Service Delivery",
       "Language Therapy"
     ],
-    "summary": "This landmark individual participant data (IPD) network meta-analysis pooled data from 174 studies (3,002 participants) to examine how dosage, intensity, and frequency of SLP language therapy affects outcomes in post-stroke aphasia. Optimal therapy parameters differed significantly by patient age: working-age adults benefited most from moderate-to-high intensity (3-9+ hours/week), while older adults showed greatest gains at lower intensity (up to 2 hours/week). Time post-onset also moderated optimal therapy parameters.",
+    "summary": "RELEASE individual participant data network meta-analysis (959 people with aphasia after stroke, 25 trials) on how therapy dose, intensity and frequency relate to language gains. The greatest gains were associated with more than 20\u201350 total hours, 2\u20134 or 9+ hours a week, and 3\u20135+ days a week of therapy that was functionally tailored, mixed receptive-expressive and included prescribed home practice.",
     "isFoundation": true,
     "researchFindings": [
-      "For working-age participants, greatest language gains were associated with moderate-to-high intensity SLP therapy: functional communication improved most at 3-4 hours/week; overall language and auditory comprehension improved most at >9 hours/week.",
-      "For older participants (>retirement age), the greatest language gains occurred alongside low-intensity therapy (up to 2 hours/week) except for auditory comprehension, which favored higher dosage -- a clinically critical finding suggesting more is not always better for older adults.",
-      "Participants treated within 3 months of stroke onset showed greatest overall language gains at low intensity/moderate total dosage (up to 2 hours/week; 20-50 total hours), with dosage recommendations shifting as time post-onset increases."
+      "Individual data from 959 participants in 25 trials of speech and language therapy for post-stroke aphasia were analyzed, adjusting for age, sex, time post-stroke and baseline severity.",
+      "The greatest gains in overall language and comprehension were associated with more than 20 to 50 hours of total therapy (e.g., +18.37 points on the WAB Aphasia Quotient).",
+      "The greatest overall language, functional communication and comprehension gains were associated with 2\u20134 and 9+ hours per week.",
+      "Frequent therapy was associated with the greatest gains: 3\u20135+ days per week for overall language and functional communication, and 4\u20135 days per week for comprehension.",
+      "No comprehension gains were evident with 20 hours or less in total, under 3 hours a week, or 3 days a week or fewer.",
+      "Therapy combining receptive and expressive work, functionally tailored, with prescribed home practice was associated with the greatest overall gains. The authors describe the findings as exploratory."
     ],
-    "clinicalApplication": "The RELEASE IPD meta-analysis is the most definitive dataset available to guide aphasia therapy dosage decisions. Key clinical takeaways: (1) Therapy intensity should be individualized by patient age -- working-age adults generally benefit from more intensive therapy, while older adults may do better with lower-intensity, more distributed practice; 'one size fits all' dosage recommendations are not supported. (2) Early post-stroke intervention (within 3 months) is associated with meaningful gains at moderate total dosage (20-50 hours) -- support for intensive early intervention. (3) The field is shifting toward higher-intensity models for working-age adults (3+ hours/week) -- SLPs should advocate for appropriate therapy frequency and duration in treatment plans. (4) Total dosage matters as much as frequency -- accumulating sufficient hours of therapy is important for outcome. This study should be cited when advocating for adequate therapy provision and when tailoring dose to individual patient characteristics.",
+    "clinicalApplication": "When planning aphasia therapy after stroke, aim for frequent sessions (several days a week), enough weekly hours, and a meaningful total dose. In this analysis, comprehension gains weren't seen at 20 hours or less in total, under 3 hours a week, or 3 days a week or fewer. Make therapy functionally tailored, combine receptive and expressive work, and prescribe home practice. The authors note these intensities exceed typical service levels internationally, and the findings are exploratory associations rather than tested prescriptions.",
     "sessionStats": {
-      "frequency": "Individualized: working-age adults benefit from 3+ hours/week; older adults from up to 2 hours/week",
-      "sessionLength": "Varies by protocol",
-      "dose": "Acute: 20-50 total hours. Chronic: higher total dosage may be needed",
-      "bestFit": "Post-stroke aphasia across all age groups"
+      "frequency": "3\u20135+ days/week",
+      "dose": ">20\u201350 total hours; 2\u20134 or 9+ hours/week",
+      "bestFit": "Post-stroke aphasia"
     },
     "bestFitCriteria": [
-      "Adults with post-stroke aphasia at any severity level and any time post-onset.",
-      "Working-age adults (< retirement age): optimal dosage at 3-9+ hours/week depending on language domain.",
-      "Older adults (> retirement age): moderate gains at lower intensity (up to 2 hours/week); monitor for fatigue and cognitive capacity.",
-      "Acute phase (< 3 months post-stroke): prioritize moderate total dosage (20-50 hours) at manageable intensity.",
-      "Use this evidence to advocate for adequate therapy provision and to individualize scheduling decisions."
+      "Adults with aphasia after stroke.",
+      "Planning therapy frequency, weekly hours and total dose.",
+      "Advocating for adequate therapy intensity in service planning."
     ]
   },
   {
@@ -3736,8 +3728,8 @@
     "journal": "European Archives of Oto-Rhino-Laryngology",
     "year": 2024,
     "pmid": "38095707",
-    "evidenceLevel": "1a",
-    "evidenceType": "Systematic review / Meta-analysis",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review and meta-analysis of non-randomized studies (9 studies, n=854)",
     "areas": [
       "Voice & Resonance"
     ],
@@ -3750,25 +3742,23 @@
       "Laryngeal Dystonia",
       "Voice Disorder"
     ],
-    "summary": "This systematic review and meta-analysis of 9 studies (854 patients) compared the efficacy and adverse effects of unilateral versus bilateral botulinum toxin (BoNT) injections for adductor spasmodic dysphonia (ADSD). Both approaches demonstrated significant voice improvement, but bilateral injection was associated with a longer duration of vocal improvement. Unilateral injection produced a more favorable adverse effect profile, with less hypophonia. Findings have direct implications for SLP-ENT collaborative management.",
+    "summary": "Meta-analysis of 9 non-randomized studies (854 patients) comparing unilateral and bilateral botulinum toxin injections for adductor spasmodic dysphonia. Bilateral injections gave a longer period of voice improvement, but also longer breathy voice and more swallowing difficulty than unilateral injections.",
     "isFoundation": false,
     "researchFindings": [
-      "Both unilateral and bilateral BoNT injections significantly improved voice quality in adductor spasmodic dysphonia, consistent with long-established evidence for BoNT as the primary medical management of ADSD.",
-      "Bilateral BoNT injection was associated with longer duration of vocal improvement between injection cycles compared to unilateral injection -- a clinically meaningful advantage in reducing re-injection frequency.",
-      "Unilateral injection produced a more favorable adverse effect profile with reduced incidence and duration of hypophonia (breathy weak voice) post-injection, representing a trade-off between duration of benefit and side effect burden."
+      "2 non-randomized controlled trials and 7 cohort studies (854 patients) were included; databases were searched to July 2023.",
+      "Bilateral injections were associated with a longer duration of vocal improvement (MD \u22122.89, 95% CI \u22123.13 to \u22122.65).",
+      "Bilateral injections were associated with a longer duration of breathy voice quality (SMD \u22120.51, 95% CI \u22120.79 to \u22120.22).",
+      "Bilateral injections were associated with more swallowing difficulty (higher occurrence and longer duration of dysphagia).",
+      "No randomized controlled trials were available for this comparison."
     ],
-    "clinicalApplication": "Botulinum toxin injection is the primary evidence-based medical management for adductor spasmodic dysphonia, and SLPs play a critical role in this condition across multiple touchpoints: (1) Differential diagnosis -- ADSD must be distinguished from muscle tension dysphonia (MTD) and other voice disorders; SLP acoustic/perceptual assessment and voice evaluation are central to this. (2) Pre- and post-injection SLP therapy -- voice therapy is recommended as an adjunct to BoNT to maximize and extend the period of vocal improvement, though optimal protocols remain under-studied. (3) Setting treatment expectations -- patients should understand that BoNT effects are temporary (typically 3-6 months) and hypophonia in the first 1-2 weeks post-injection is expected. (4) The bilateral vs. unilateral decision rests with the laryngologist but SLPs should understand this trade-off: longer benefit (bilateral) vs. less hypophonia (unilateral). ADSD is a neurological voice disorder requiring lifelong management and SLP should remain part of the ongoing care team.",
+    "clinicalApplication": "When counseling a patient with adductor spasmodic dysphonia about botulinum toxin, explain the trade-off reported here: bilateral injections tend to give longer voice improvement but more and longer breathiness and swallowing difficulty than unilateral injections. The injection approach is a medical decision, but SLPs can help patients anticipate and monitor post-injection breathiness and swallowing changes. The evidence comes from non-randomized studies only.",
     "sessionStats": {
-      "frequency": "BoNT injections typically every 3-6 months; SLP voice therapy as adjunct between injections",
-      "sessionLength": "45-60 min (voice therapy sessions)",
-      "dose": "4-8 voice therapy sessions per injection cycle",
-      "bestFit": "Adults with confirmed adductor spasmodic dysphonia (laryngeal dystonia)"
+      "bestFit": "Adults with adductor spasmodic dysphonia receiving botulinum toxin"
     },
     "bestFitCriteria": [
-      "Adults with a confirmed diagnosis of adductor spasmodic dysphonia (ADSD) established by laryngology evaluation and acoustic/perceptual assessment.",
-      "Differential diagnosis of ADSD vs. MTD must be established before BoNT referral -- SLP evaluation is critical in this determination.",
-      "Voice therapy as an adjunct to BoNT is appropriate for all ADSD patients to maximize benefit between injection cycles.",
-      "Patients who respond poorly to BoNT or who decline injection may be candidates for SLP voice therapy alone, though evidence for voice therapy as a standalone ADSD treatment is limited."
+      "Adults with adductor spasmodic dysphonia who receive or are considering botulinum toxin injections.",
+      "Counseling patients on expected breathiness and swallowing side effects after injection.",
+      "Coordinating care with laryngology."
     ],
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10858140/"
   },
@@ -3795,25 +3785,24 @@
       "Rehabilitation",
       "Neurogenic Dysphagia"
     ],
-    "summary": "This systematic review and meta-analysis of 9 RCTs (286 participants) evaluated the efficacy of dysphagia treatments in Parkinson's disease. The pooled effect size across all interventions was significant and medium (SMD = 0.58), supporting the overall effectiveness of dysphagia rehabilitation in PD. Interventions included EMST, LSVT LOUD, Lee Silverman treatment, behavioral swallowing therapies, and sensory stimulation approaches.",
+    "summary": "Meta-analysis of 9 RCTs (286 people with Parkinson's disease) on dysphagia treatments, using instrumental swallowing outcomes. Treatments overall had a medium effect (SMD 0.58), driven by stimulation treatments; behavioral treatments as a group, and EMST specifically, were not significant. The authors call the evidence weak and uncertain.",
     "isFoundation": false,
     "researchFindings": [
-      "Pooled effect size across 9 RCTs (286 participants) demonstrated a significant, medium effect of dysphagia treatments in Parkinson's disease compared to control conditions (SMD = 0.58, significant), supporting the clinical utility of SLP-led dysphagia rehabilitation in PD.",
-      "EMST (Expiratory Muscle Strength Training) was among the most studied individual interventions and showed positive effects on swallowing physiology and aspiration safety in PD.",
-      "Treatment effects were observed across a range of dysphagia outcomes including aspiration measures, swallowing physiology, and patient-reported swallowing difficulty, indicating broad-based benefits rather than narrow effects on single measures."
+      "9 RCTs with 286 participants with PD were included (searched to April 2022); outcomes were changes on instrumental swallowing assessments.",
+      "All dysphagia treatments combined vs. control: significant, medium effect (SMD 0.58, 95% CI 0.22\u20130.94).",
+      "Stimulation treatments (brain stimulation, peripheral neurostimulation, acupuncture) had a significant medium pooled effect (SMD 0.54); single RCTs of neuromuscular stimulation (SMD 1.58) and acupuncture (SMD 0.82) showed large effects.",
+      "Behavioral treatments as a group were not significant (SMD 0.69, 95% CI \u22120.14 to 1.52; I\u00b2 = 83%).",
+      "EMST was not significant when pooled (SMD 0.48, 95% CI \u22120.66 to 1.63); a single RCT of video-assisted swallowing therapy (VAST) showed a large effect (SMD 1.13).",
+      "The authors conclude the evidence is weak and uncertain because there are few, small RCTs of each treatment."
     ],
-    "clinicalApplication": "Dysphagia in Parkinson's disease is common (affecting up to 80% of patients at some point in the disease course), underrecognized, and undertreated. This meta-analysis provides important justification for proactive SLP dysphagia assessment and intervention in PD populations. Key clinical guidance: (1) Proactive screening is important -- PD patients often adapt to dysphagia without reporting it, so routine screening (e.g., at motor staging changes) is warranted. (2) EMST has the most individual RCT evidence in PD dysphagia and is directly within SLP scope: the standard protocol is 5 sets x 5 breaths at 75% MEP threshold, 5 days/week for 4-8 weeks. (3) LSVT LOUD also positively impacts swallowing in PD as a secondary benefit of improved respiratory support and laryngeal function. (4) Behavioral strategies (modified postures, diet modification, swallow maneuvers) are appropriate adjuncts at any stage. Given PD is progressive, dysphagia management should be revisited at each significant motor stage change and as part of advance care planning.",
+    "clinicalApplication": "For dysphagia in Parkinson's disease, there's limited RCT evidence for any single treatment. In this meta-analysis, stimulation treatments showed the most consistent benefit, while pooled evidence for EMST and for behavioral treatments as a group wasn't significant. Base treatment on instrumental findings, monitor response closely, and explain the uncertainty to patients.",
     "sessionStats": {
-      "frequency": "5x/week for EMST protocols; 2-3x/week for behavioral swallowing therapy",
-      "sessionLength": "20-30 min (EMST); 45-60 min (comprehensive dysphagia sessions)",
-      "dose": "4-8 weeks per treatment cycle",
-      "bestFit": "Adults with Parkinson's disease presenting with oropharyngeal dysphagia"
+      "bestFit": "Parkinson's disease with oropharyngeal dysphagia"
     },
     "bestFitCriteria": [
-      "Adults with Parkinson's disease at any stage who screen positive for dysphagia on clinical assessment or report swallowing difficulty.",
-      "EMST is particularly appropriate for PD patients with reduced respiratory support and cough strength contributing to aspiration risk.",
-      "Instrumental assessment (FEES or VFSS) recommended to characterize dysphagia physiology and guide specific intervention targets.",
-      "Dysphagia management should be part of the broader PD interdisciplinary care team and revisited at each motor staging change."
+      "Adults with Parkinson's disease and oropharyngeal dysphagia on instrumental assessment.",
+      "Weighing behavioral, exercise and stimulation-based treatment options.",
+      "Counseling patients about the strength of the evidence."
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/36546568/"
   },
@@ -3841,25 +3830,26 @@
       "Preventive",
       "Radiation"
     ],
-    "summary": "This systematic review examined the impact of exercise-based dysphagia prehabilitation (swallowing therapy initiated before chemoradiation for head and neck cancer) on post-treatment swallowing outcomes. Prehabilitation programs included swallowing and jaw exercises, tongue strengthening, and range-of-motion exercises. Results generally supported prehabilitation's ability to reduce post-treatment dysphagia severity and improve swallowing function, though study heterogeneity limited definitive conclusions.",
+    "summary": "Systematic review of 8 studies (3 RCTs; 295 adults) on exercise-based dysphagia prehabilitation started before (chemo)radiation for head and neck cancer. Prehabilitation was done independently at home, usually starting 2 weeks before treatment. The authors found limited evidence that it improves swallowing outcomes, and long-term benefits are unclear.",
     "isFoundation": false,
     "researchFindings": [
-      "Exercise-based prehabilitation programs initiated before chemoradiation for HNC generally showed favorable effects on post-treatment swallowing outcomes, including reduced diet restriction, improved swallowing function, and reduced penetration-aspiration severity compared to reactive (post-treatment) intervention only.",
-      "Prehabilitation targets structurally at-risk swallowing muscles before they sustain radiation-related fibrosis and neuromuscular damage, with the hypothesis that maintaining pre-treatment strength and mobility reduces the severity of treatment-induced dysphagia.",
-      "Study heterogeneity in exercise protocols, patient populations (HNC site, stage), and outcome measures limited meta-analytic pooling, but the directional consistency of findings across studies supports clinical implementation of prehabilitation."
+      "8 studies (3 RCTs) with 295 adults with head and neck cancer were included; 63% had stage III/IV head and neck squamous cell carcinoma.",
+      "In all studies, prehabilitation was completed independently at home; it typically began 2 weeks before (chemo)radiation (75% of studies).",
+      "Prehabilitation significantly changed functional outcomes in 66% of studies that measured them, quality of life in 50% and physiological outcomes in 25%.",
+      "Half the studies reported long-term (more than 1 year) outcomes.",
+      "Study quality ranged from poor (25%) to good (38%); 75% described the exercise program in enough detail.",
+      "The authors conclude that evidence is limited and call for higher-quality research using core outcome sets."
     ],
-    "clinicalApplication": "HNC-related dysphagia (particularly post-chemoradiation dysphagia) is one of the most debilitating and persistent complications of head and neck cancer treatment. SLPs should be involved in care from diagnosis, not just at post-treatment referral. Key clinical guidance: (1) Initiate swallowing exercises before chemoradiation begins -- standard prehabilitation protocols include jaw range-of-motion exercises, tongue base retraction exercises, effortful swallow, and Mendelsohn maneuver practice. (2) The Schwartz protocol and similar pre-treatment swallowing exercise programs are directly SLP-deliverable. (3) Continue exercises through treatment even when it is painful or difficult -- maintaining movement during radiation is critical for preventing fibrosis-related stricture. (4) Document baseline function with FEES or VFSS before treatment to enable meaningful post-treatment comparison. (5) Support completion of oral intake during treatment where medically possible to prevent disuse atrophy of the swallowing mechanism. Tube feeding should be a last resort, not a convenience measure, in this population.",
+    "clinicalApplication": "Exercise-based swallowing prehabilitation before (chemo)radiation for head and neck cancer is commonly a home program starting about 2 weeks before treatment, and some studies show benefits for function and quality of life. The evidence is limited and long-term benefit is unclear, so present it to patients as promising rather than proven, and measure swallowing outcomes over time.",
     "sessionStats": {
-      "frequency": "Daily exercise practice; 1-2x/week SLP sessions",
-      "sessionLength": "30-45 min",
-      "dose": "Begin pre-treatment; continue through treatment and into post-treatment recovery",
-      "bestFit": "Adults with head and neck cancer scheduled for chemoradiation or radiation therapy"
+      "frequency": "Independent home program",
+      "dose": "Typically starting 2 weeks before (chemo)radiation",
+      "bestFit": "Adults with head and neck cancer about to start (chemo)radiation"
     },
     "bestFitCriteria": [
-      "Adults with HNC (oropharyngeal, oral cavity, laryngeal, hypopharyngeal) scheduled for radiation or chemoradiation therapy.",
-      "Prehabilitation is particularly high-priority for patients with large tumor volumes, bilateral neck irradiation, or concurrent chemotherapy -- all associated with highest dysphagia risk.",
-      "Baseline FEES or VFSS before treatment strongly recommended to document pre-treatment function.",
-      "Patient must be motivated and physically able to complete daily exercise regimen -- caregiver coaching and home program are essential."
+      "Adults with head and neck cancer scheduled for radiation or chemoradiation.",
+      "Patients able to carry out an independent home exercise program.",
+      "Services planning pre-treatment swallowing care."
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/34964185/"
   },
@@ -3886,25 +3876,24 @@
       "Conversation",
       "Pragmatics"
     ],
-    "summary": "This systematic review examined discourse and social communication interventions in TBI, searching five electronic databases for interventions published 2012-2021. Discourse approaches were generally more effective for mild-to-moderate TBI, while social communication approaches showed stronger effects for moderate-to-severe TBI. Five treatment components were identified as essential across effective interventions: explicit instruction, feedback, modeling, practice, and real-world generalization support.",
+    "summary": "Systematic review of 21 studies (2012\u20132021) on discourse and social communication interventions for traumatic brain injury. All approaches produced post-treatment improvement, but durability and strength of evidence varied. Discourse approaches were generally more effective in mild-to-moderate TBI and social communication approaches in moderate-to-severe TBI.",
     "isFoundation": false,
     "researchFindings": [
-      "Discourse treatment approaches (targeting narrative, procedural, and conversational discourse) were most effective for individuals with mild-to-moderate TBI, with consistent evidence for improvements in discourse informativeness and coherence.",
-      "Social communication interventions (targeting pragmatics, partner interaction, and conversational exchange) showed stronger and more consistent effects for individuals with moderate-to-severe TBI.",
-      "Five essential treatment components were identified across the most effective interventions: (1) explicit instruction in target skills, (2) feedback on performance, (3) modeling of target behaviors, (4) practice with varied stimuli, and (5) generalization support activities targeting real-world communication."
+      "21 studies of discourse or social communication interventions in TBI, published 2012\u20132021, were synthesized qualitatively (767 records screened).",
+      "All approaches resulted in improvement after treatment, but durability and strength of evidence varied.",
+      "Discourse approaches were generally more effective in mild-to-moderate TBI; social communication approaches were more effective in moderate-to-severe TBI.",
+      "Five treatment components were identified as essential for fostering change.",
+      "Approaches reviewed included cognitive pragmatic treatment, narrative discourse treatment, CommCope-I, metacognitive strategy intervention, group interactive structured treatment (GIST), discourse processing treatment and group social skills programs.",
+      "Communication outcome measures were generally more sensitive to change than measures of other areas of functioning."
     ],
-    "clinicalApplication": "Cognitive-communication deficits -- particularly in discourse and social communication -- are among the most persistent and functionally disabling consequences of TBI, yet they are often underaddressed in rehabilitation programs that prioritize acute cognitive recovery. This review guides SLP intervention selection: (1) For mild-to-moderate TBI: prioritize discourse-level treatments targeting narrative organization, coherence, and informativeness -- Discourse Processing Treatment (DPT) has direct support. (2) For moderate-to-severe TBI: prioritize social communication approaches targeting conversational turn-taking, topic management, and pragmatic appropriateness -- Togher's Communication Partner Training is an evidence-supported model. (3) Across severity levels, ensure all five essential components are present in treatment design: explicit instruction, feedback, modeling, varied practice, and real-world generalization activities. (4) Involve communication partners (family, caregivers, coworkers) in treatment to support generalization -- partner-mediated approaches have consistently strong evidence in TBI. Document functional communication outcomes (discourse sampling, observer-rated conversation) rather than relying solely on standardized cognitive tests.",
+    "clinicalApplication": "For adults with TBI and discourse or social communication difficulties, choose the approach by severity: discourse-level treatment for mild-to-moderate injury and social communication treatment for moderate-to-severe injury, then tailor it to the individual. The authors recommend using at least two proximal outcome measures that capture both the target behavior and how far it generalizes to everyday communication. The evidence is promising but needs more rigorous studies.",
     "sessionStats": {
-      "frequency": "2-3x/week",
-      "sessionLength": "45-60 min",
-      "dose": "8-16 sessions; generalization activities ongoing",
-      "bestFit": "Adults with TBI presenting with discourse and/or social communication deficits"
+      "bestFit": "Adults with TBI and discourse or social communication impairments"
     },
     "bestFitCriteria": [
-      "Adults with mild-to-severe TBI who present with discourse deficits (reduced informativeness, coherence, or organization) or social communication impairments (pragmatic errors, conversational breakdown).",
-      "Discourse treatment: prioritize for mild-to-moderate TBI with intact or mildly impaired cognitive processing.",
-      "Social communication treatment: prioritize for moderate-to-severe TBI; involves partner training as a core component.",
-      "Involvement of communication partners (family, caregivers, work colleagues) strongly recommended for generalization."
+      "Adults with TBI who have discourse difficulties (e.g., reduced coherence or informativeness).",
+      "Adults with moderate-to-severe TBI and social communication difficulties.",
+      "Choosing outcome measures that capture functional generalization."
     ],
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11307254/"
   },
@@ -3931,25 +3920,26 @@
       "Cognitive Function",
       "Quality of Life"
     ],
-    "summary": "This Cochrane systematic review (updated 2023) synthesized evidence for cognitive stimulation therapy (CST) for people with mild-to-moderate dementia. Based on 25 included studies, CST produced significant improvements in cognitive functioning, communication, and social interaction, and was recommended in NICE guidelines for dementia care. CST is a structured, person-centred program of themed group activities designed to stimulate thinking and communication.",
+    "summary": "Cochrane review (2023 update) of 37 RCTs (2,766 participants) of cognitive stimulation for people with dementia. Cognitive stimulation gave a small short-term cognitive benefit (SMD 0.40; about 2 MMSE points) and clinically relevant improvements in staff-rated communication and social interaction (SMD 0.53), with slight benefits for quality of life, mood and behaviour.",
     "isFoundation": true,
     "researchFindings": [
-      "CST produced significant improvements in cognitive functioning (standardized mean difference ~0.97) and quality of life outcomes in people with mild-to-moderate dementia across 25 studies, representing the largest evidence base for any psychosocial intervention in dementia.",
-      "CST significantly improved communication and social interaction outcomes, with participants showing increased engagement, verbal output, and conversational participation during and after the program -- directly relevant to SLP practice.",
-      "CST is recommended by NICE (UK National Institute for Health and Care Excellence) and Alzheimer's Disease International as part of standard dementia care, reflecting its position as the highest-evidenced non-pharmacological intervention for cognition in this population."
+      "37 RCTs (2,766 participants; median age 79.7) were included; 36 contributed to meta-analyses. Most evaluated group cognitive stimulation; 8 evaluated individual delivery. Treatment periods had a median of 10 weeks (range 4\u201352).",
+      "Moderate-quality evidence of a small benefit in cognition (SMD 0.40, 95% CI 0.25\u20130.55), including a 1.99-point MMSE difference vs. controls (25 studies).",
+      "High-quality evidence of clinically relevant improvement in staff/interviewer ratings of communication and social interaction (5 studies, 702 participants; SMD 0.53).",
+      "Slight improvements in self-reported quality of life (SMD 0.25) and slight benefits for instrumental ADLs, mood, anxiety and behaviour; little or no difference for caregivers' mood or anxiety.",
+      "Cognitive gains were larger with more frequent group sessions (twice weekly or more vs. once weekly) and in mild rather than moderate dementia; group vs. individual delivery made no difference. No negative effects were reported.",
+      "Only 8 studies assessed whether effects were maintained after treatment."
     ],
-    "clinicalApplication": "Cognitive Stimulation Therapy is the most evidence-supported non-pharmacological intervention for dementia and falls squarely within SLP scope of practice. SLPs are well-positioned to lead or co-facilitate CST, given its strong communication and social engagement components. Standard CST consists of 14 structured group sessions (45-60 min) twice weekly over 7 weeks, using themed activities (current affairs, word games, reminiscence, creative activities) to stimulate cognition and communication. Key clinical guidance: (1) CST is appropriate for mild-to-moderate dementia -- screening with MMSE or MoCA to confirm eligibility. (2) Maintenance CST (ongoing weekly sessions following the initial 14-session program) has additional evidence for sustained benefits. (3) Communication facilitation is central to CST -- SLPs can contribute expertise in adapting communication demands, supporting word retrieval, and modifying interaction for participants with aphasia-type presentations in dementia. (4) Individual CST is also available for patients unable to engage in group settings. CST should be part of every dementia-capable SLP's toolkit.",
+    "clinicalApplication": "Cognitive stimulation is a well-supported option for people with mild-to-moderate dementia, with small short-term cognitive benefits and clinically relevant gains in communication and social interaction, which are directly relevant to SLP goals. In this review, more frequent group sessions (twice a week or more) and starting at a milder stage were associated with larger cognitive gains, and individual delivery worked as well as groups. Little is known about how long benefits last, so plan for ongoing or maintenance sessions and re-measure.",
     "sessionStats": {
-      "frequency": "2x/week (initial program); 1x/week (maintenance)",
-      "sessionLength": "45-60 min",
-      "dose": "14 sessions over 7 weeks (initial); ongoing maintenance",
-      "bestFit": "Adults with mild-to-moderate dementia (Alzheimer's disease, vascular dementia, mixed dementia)"
+      "frequency": "Twice weekly or more associated with larger cognitive gains",
+      "dose": "Median 10-week programs (range 4\u201352 weeks)",
+      "bestFit": "Mild-to-moderate dementia"
     },
     "bestFitCriteria": [
-      "Adults with mild-to-moderate dementia (MMSE 10-24 approximately) including Alzheimer's disease, vascular dementia, Lewy body dementia, and mixed types.",
-      "Sufficient engagement ability to participate in group activities (can be adapted for very mild verbal communication).",
-      "Group format (6-8 participants) is standard; individual CST available for those unable to tolerate group settings.",
-      "SLP involvement is most valuable for participants with co-occurring language or communication impairments."
+      "People with mild-to-moderate dementia, in the community or in care homes.",
+      "Goals for communication and social interaction as well as cognition.",
+      "Group or individual delivery."
     ],
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9891430/"
   },
@@ -3976,25 +3966,25 @@
       "Word Retrieval",
       "Multilingual"
     ],
-    "summary": "This meta-analysis investigated anomia treatment efficacy in bilingual and multilingual people with aphasia, examining within-language treatment gains and cross-language generalization (improvement in the untreated language). Results showed significant treatment effects in the treated language, with cross-language generalization evident in some contexts. Treatment duration, phonological treatment components, and baseline comprehension ability predicted outcomes. Findings inform SLP decision-making about language of treatment and generalization expectations in bilingual clients.",
+    "summary": "Meta-analysis of 17 studies (39 bilingual or multilingual people with chronic post-stroke aphasia) on anomia treatment. Treatment produced a medium effect on trained words but only marginally small generalization to untrained words in the same language and to translations, and no significant generalization to untrained words in the other language.",
     "isFoundation": false,
     "researchFindings": [
-      "Anomia treatment in bilingual aphasia produced significant within-language gains in the treated language, with effect sizes in the moderate-to-large range, confirming that standard anomia approaches (semantic feature analysis, phonological cueing, errorless learning) are effective in bilingual clients.",
-      "Cross-language generalization -- improvement in the untreated language following treatment in one language -- was observed across studies, though effect sizes were smaller than within-language gains and more variable.",
-      "Treatment duration and provision of phonological treatment components were significant predictors of outcome; stronger single-word comprehension at baseline also predicted better treatment response, informing client selection and treatment planning."
+      "17 published studies with 39 bilingual/multilingual people with post-stroke aphasia (at least 6 months post-onset) were included; study quality ranged from fair (4) to good (13).",
+      "Medium effect for improvement on trained words (mean d = 8.36); marginally small effects for within-language generalization to related (1.63) and unrelated (0.68) untrained words, and for cross-language generalization to translations of trained words (1.56).",
+      "Cross-language generalization to semantically related or unrelated untrained words was not significant.",
+      "Gains on trained and related untrained words were larger for people with milder comprehension or naming impairments and for longer treatments.",
+      "Within-language generalization to unrelated words was larger after phonological treatment than after semantic or mixed treatment.",
+      "The authors conclude treatment may be needed in each language and that other approaches to promote cross-language generalization should be investigated."
     ],
-    "clinicalApplication": "SLPs increasingly work with bilingual and multilingual clients with aphasia, yet treatment planning in these cases remains complex due to limited guidance on which language to treat and what to expect for the untreated language. This meta-analysis provides three key clinical takeaways: (1) Anomia treatment works in bilingual aphasia -- SLPs should not withhold or delay treatment due to the client's bilingual status. Use standard evidence-based naming approaches (SFA, phonological cueing, errorless learning) in the client's stronger or most functionally important language first. (2) Cross-language generalization is possible but not guaranteed -- plan treatment goals in both languages from the outset, and document baseline naming in both. (3) Phonological cueing components improve outcomes -- ensure treatment includes phonological support (initial sound cues, rhyming) alongside semantic approaches. Client's pre-treatment single-word comprehension is the strongest predictor of response -- lower comprehension warrants targeting receptive language in parallel. Advocate for bilingual SLP support where available, especially for speakers of languages the primary SLP does not speak.",
+    "clinicalApplication": "Anomia treatment works for trained words in bilingual aphasia, but don't count on much spread to untrained words or to the other language. If the person needs words in both languages, plan to treat in each language, as the authors suggest. Longer treatment and milder naming or comprehension impairment were associated with bigger gains, and phonological treatment was linked to more generalization to unrelated words within the treated language.",
     "sessionStats": {
-      "frequency": "3-5x/week (most included studies)",
-      "sessionLength": "45-60 min",
-      "dose": "Varies; longer treatment duration associated with better outcomes",
-      "bestFit": "Bilingual or multilingual adults with post-stroke aphasia and anomia"
+      "dose": "Longer treatment duration associated with larger gains",
+      "bestFit": "Bilingual/multilingual adults with chronic post-stroke anomia"
     },
     "bestFitCriteria": [
-      "Bilingual or multilingual adults with post-stroke or acquired aphasia presenting with anomia in one or more languages.",
-      "Treatment language selection should prioritize the client's preferred language, most functionally important language, and available SLP language competency.",
-      "Better single-word comprehension at baseline predicts stronger treatment response -- consider targeting comprehension in parallel for clients with lower receptive ability.",
-      "Ensure phonological cueing is incorporated into treatment protocol -- phonological components predicted better outcomes in this meta-analysis."
+      "Bilingual or multilingual adults with chronic post-stroke aphasia and word-finding difficulty.",
+      "Deciding which language(s) to treat.",
+      "Setting realistic expectations about cross-language generalization."
     ],
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11087086/"
   },
@@ -4115,29 +4105,26 @@
       "Voice Treatment",
       "Functional Voice"
     ],
-    "summary": "Systematic review and meta-analysis examining the efficacy of manual circumlaryngeal therapy (MCT) for muscle tension dysphonia (MTD). MCT involves hands-on manual manipulation of the laryngeal and supralaryngeal musculature to reduce excess muscular tension and improve vocal quality.",
+    "summary": "Systematic review and meta-analysis of 6 studies on manual circumlaryngeal therapy (MCT) for muscle tension dysphonia. MCT produced large improvements in jitter, shimmer and harmonics-to-noise ratio; shimmer and HNR stayed significant after accounting for measurement variability. Effects on fundamental frequency couldn't be verified.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "MCT significantly improved shimmer and harmonics-to-noise ratio (HNR) in individuals with MTD, with these effects maintained after accounting for measurement variability.",
-      "Jitter was also significantly reduced following MCT, indicating improvement in cycle-to-cycle frequency stability of the voice.",
-      "Effects on fundamental frequency were not consistently verified across studies, suggesting MCT does not reliably alter habitual pitch.",
-      "MCT can produce immediate and clinically significant voice improvements, sometimes within a single session.",
-      "MCT is a safe, non-invasive technique with no reported adverse effects across included studies.",
-      "Variability in MCT technique (Aronson approach, Lieberman approach, etc.) across studies limits direct comparison but all approaches showed benefit."
+      "6 eligible studies were included (databases searched to December 2022).",
+      "MCT was highly effective on acoustic measures, with large effect sizes (Cohen's d > 0.8).",
+      "Jitter improved (mean difference \u22120.58%), shimmer improved (\u22125.66%) and harmonics-to-noise ratio increased (+4.65 dB).",
+      "Shimmer and HNR remained significantly improved when measurement variability was considered.",
+      "Effects on fundamental frequency could not be verified.",
+      "Treatment varied from a single 50\u2013180-minute session to up to 15 sessions over 5 weeks (up to about 450 minutes in total). The authors call for high-quality RCTs."
     ],
-    "clinicalApplication": "MCT is a first-line technique for functional MTD with high laryngeal position and supralaryngeal tension. Techniques include gentle circular massage of the thyrohyoid space, inferior displacement of the larynx, and reduction of overall laryngeal tension. Prompt the client to phonate (sustain /i/ or /a/) during manipulation to immediately assess change in voice quality. Combine with voice therapy targeting easy onset, resonant voice, and elimination of abusive behaviors. Consider MCT before traditional voice therapy for clients presenting with primary musculoskeletal tension. Can achieve significant vocal improvement in 1\u20133 sessions when implemented by a trained clinician.",
+    "clinicalApplication": "Manual circumlaryngeal therapy can be part of behavioral voice therapy for muscle tension dysphonia; in this review it improved acoustic measures of voice quality with large effects. Dose varied widely, from a single long session to 15 sessions, so there's no standard schedule. Effects on pitch weren't confirmed, and the evidence base is small, so combine MCT with your broader voice therapy plan and track outcomes.",
     "sessionStats": {
-      "frequency": "1\u20132 x/week",
-      "sessionLength": "45\u201360 min",
-      "dose": "1\u20136 sessions (often sufficient with early responders)",
-      "bestFit": "Adults with primary or secondary muscle tension dysphonia"
+      "dose": "From 1 session (50\u2013180 min) to 15 sessions over 5 weeks (up to ~450 min total)",
+      "bestFit": "Adults with muscle tension dysphonia"
     },
     "bestFitCriteria": [
-      "Adults with muscle tension dysphonia (primary or secondary) with elevated laryngeal position, restricted thyrohyoid space, and visible/palpable laryngeal tension.",
-      "Clients who have not responded adequately to traditional voice therapy approaches alone.",
-      "Voice patients with neck, jaw, or shoulder tension that appears to contribute to dysphonia.",
-      "SLPs who have received training in laryngeal manual therapy techniques."
+      "Adults with muscle tension dysphonia.",
+      "Clinicians trained in laryngeal manual therapy.",
+      "Goals focused on voice quality (acoustic measures)."
     ]
   },
   {
@@ -4163,30 +4150,28 @@
       "Swallowing Rehabilitation",
       "Neurological"
     ],
-    "summary": "Systematic review and meta-analysis of 46 RCTs (N=3,346) evaluating transcutaneous neuromuscular electrical stimulation (NMES) for post-stroke dysphagia. Findings support NMES combined with standard swallowing therapy as superior to swallowing therapy alone.",
+    "summary": "Meta-analysis of 46 RCTs (3,346 patients) on transcutaneous neuromuscular electrical stimulation (NMES) for post-stroke dysphagia. NMES combined with routine swallowing therapy improved swallowing function on six measures, hyoid movement and quality of life, and reduced complications. The authors say its safety needs further confirmation.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "NMES combined with routine swallowing therapy (NMES+ST) significantly outperformed swallowing therapy alone across six dysphagia outcome measures: PAS, FOIS, FDS, SSA, VFSS, and WST.",
-      "NMES alone was NOT superior to conventional swallowing therapy alone \u2014 the adjunctive combination is key to improved outcomes.",
-      "Optimal stimulation parameters identified: 25 Hz frequency, 7 mA or 0\u201315 mA intensity, courses of \u22644 weeks produced the strongest effects.",
-      "NMES+ST significantly improved quality of life measures and increased upward movement distance of the hyoid bone during swallowing.",
-      "46 RCTs with 3,346 patients were included, representing the largest and most comprehensive meta-analysis on NMES for dysphagia to date.",
-      "Subgroup analyses confirmed effectiveness across multiple outcome measures and treatment parameters, supporting clinical generalizability."
+      "46 RCTs with 3,346 patients with post-stroke dysphagia were included (databases searched to June 2022, including Chinese databases).",
+      "NMES plus routine swallowing therapy improved Penetration-Aspiration Scale (MD \u22120.63), Functional Oral Intake Scale (MD 1.32), Functional Dysphagia Scale, Standardized Swallowing Assessment, VFSS scores and water swallow test results.",
+      "It also improved quality of life (MD 11.90), increased upward (MD 2.84) and forward (MD 4.28) hyoid movement, and reduced complications (OR 0.37).",
+      "Subgroup analyses: NMES plus swallowing therapy was more effective at 25 Hz, 7 mA or 0\u201315 mA, and with courses of 4 weeks or less.",
+      "Patients less than 20 days post-onset and those over 60 appeared to benefit more.",
+      "The authors note that the safety of NMES needs further confirmation."
     ],
-    "clinicalApplication": "Use NMES (e.g., VitalStim) as an adjunctive component paired with active swallowing exercises \u2014 not as a standalone intervention. Apply transcutaneous electrodes per manufacturer and clinical training protocols. Target treatment courses of \u22644 weeks with NMES+ST combined. Continue traditional swallowing therapy (e.g., effortful swallow, Mendelsohn, postural strategies) alongside every NMES session. Ensure NMES contraindications are screened (pacemaker, metal implants in treatment area, active seizures, altered skin integrity at electrode sites). NMES should be billed and documented as a component of dysphagia treatment, not a passive modality used in isolation.",
+    "clinicalApplication": "For post-stroke dysphagia, this meta-analysis supports NMES as an add-on to routine swallowing therapy, with benefits across clinical and instrumental swallowing measures. Subgroup results favored 25 Hz, 7 mA or 0\u201315 mA, and courses of 4 weeks or less, and larger effects in patients treated early (under 20 days post-onset) and over 60. Many included trials come from Chinese databases, and the authors flag that safety still needs confirming, so screen carefully and follow device training and protocols.",
     "sessionStats": {
-      "frequency": "Daily or 5 x/week",
-      "sessionLength": "30\u201345 min",
-      "dose": "\u22644 weeks continuous course; typically 20\u201330 sessions",
-      "bestFit": "Adults with post-stroke oropharyngeal dysphagia, pharyngeal phase impairment"
+      "dose": "Courses of \u22644 weeks; 25 Hz; 7 mA or 0\u201315 mA (subgroup findings)",
+      "bestFit": "Post-stroke dysphagia, especially early after onset"
     },
     "bestFitCriteria": [
-      "Adults with oropharyngeal dysphagia secondary to stroke with pharyngeal phase weakness.",
-      "Clients who have plateaued on standard swallowing therapy and may benefit from adjunctive neurostimulation.",
-      "Settings where NMES-certified SLPs and appropriate equipment are available.",
-      "Clients without NMES contraindications (no cardiac pacemakers, no metal implants in the cervical region, no seizure disorder, intact skin integrity at electrode sites)."
-    ]
+      "Adults with post-stroke dysphagia.",
+      "Settings that offer NMES alongside routine swallowing therapy.",
+      "Patients early after stroke (under 20 days in the subgroup analysis)."
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10203701/"
   },
   {
     "id": "sackley-2024-lsvt-pd",
@@ -4212,29 +4197,28 @@
       "RCT",
       "Neurological"
     ],
-    "summary": "Large multicenter UK RCT (PD COMM) comparing LSVT LOUD, standard NHS speech and language therapy, and no treatment in adults with Parkinson's disease and dysarthria. LSVT LOUD significantly outperformed both standard care and no treatment; standard care showed no benefit over no treatment.",
+    "summary": "PD COMM: UK multicentre RCT of 388 people with Parkinson's disease and dysarthria. LSVT LOUD reduced self-reported voice handicap (Voice Handicap Index) at 3 months compared with no therapy (\u22128.0 points) and with NHS speech and language therapy (\u22129.6 points). NHS therapy showed no benefit over no therapy.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "LSVT LOUD significantly reduced the participant-reported impact of voice/speech problems compared to no speech and language therapy.",
-      "LSVT LOUD significantly outperformed standard NHS speech and language therapy on the primary voice-related quality of life outcome.",
-      "Standard NHS speech and language therapy showed NO statistically significant benefit compared to no speech and language therapy \u2014 a major and practice-changing finding.",
-      "Benefits of LSVT LOUD were maintained at follow-up, supporting the durability of intensive treatment.",
-      "The trial included adults with idiopathic Parkinson's disease across multiple NHS speech and language therapy services throughout the UK.",
-      "Results reinforce that the intensity and structured protocol of LSVT LOUD are critical active ingredients, not general SLT contact alone."
+      "388 people with PD and dysarthria were randomized to LSVT LOUD (130), NHS speech and language therapy (129) or no therapy (129); pragmatic, unblinded trial in outpatient or home settings.",
+      "LSVT LOUD: four 50-minute sessions a week for 4 weeks, face-to-face or remote, plus home practice of 5\u201310 minutes daily on treatment days and 15 minutes twice daily on other days.",
+      "NHS therapy dose was set by the local therapist (estimated average one session a week for 6\u20138 weeks).",
+      "At 3 months, Voice Handicap Index was lower with LSVT LOUD than with no therapy (\u22128.0 points, 99% CI \u221213.3 to \u22122.6) and than with NHS therapy (\u22129.6 points).",
+      "NHS therapy showed no evidence of benefit over no therapy (1.7 points, P = 0.43).",
+      "93 adverse events (mostly vocal strain) occurred with LSVT LOUD and 46 with NHS therapy; there were no serious adverse events."
     ],
-    "clinicalApplication": "Prioritize LSVT LOUD for individuals with Parkinson's disease-related dysarthria. The 16-session intensive protocol (4 sessions/week for 4 weeks, each 60 min) is key \u2014 do not dilute it with a lower-intensity schedule. Emphasize 'THINK LOUD' carry-over for functional communication. The PD COMM trial findings mean that conventional, lower-intensity Parkinson's speech therapy cannot be assumed to be sufficient. If LSVT LOUD is not available, consider at minimum replicating its core elements: loudness focus, high intensity, daily practice homework. Maintenance sessions every 3\u20136 months support long-term loudness carryover.",
+    "clinicalApplication": "For people with Parkinson's disease and dysarthria, LSVT LOUD (four 50-minute sessions a week for 4 weeks, in person or remote, with daily home practice) reduced the self-reported impact of voice problems, while lower-intensity usual NHS therapy showed no benefit over no therapy. Monitor for vocal strain, the most common adverse event. Outcomes were self-reported at 3 months.",
     "sessionStats": {
-      "frequency": "4 x/week",
-      "sessionLength": "60 min",
-      "dose": "16 sessions over 4 consecutive weeks",
-      "bestFit": "Adults with Parkinson's disease and hypokinetic dysarthria"
+      "frequency": "4x/week",
+      "sessionLength": "50 min",
+      "dose": "4 weeks, plus daily home practice (5\u201310 min on treatment days; 15 min twice daily on other days)",
+      "bestFit": "Parkinson's disease with dysarthria"
     },
     "bestFitCriteria": [
-      "Adults with Parkinson's disease presenting with hypokinetic dysarthria, reduced loudness, or reduced speech intelligibility.",
-      "Individuals who have not yet received intensive voice treatment for Parkinson's disease.",
-      "Clients in earlier stages of PD who can tolerate the intensive 4-week schedule and complete daily home practice.",
-      "Clinicians selecting between LSVT LOUD and standard speech therapy for a Parkinson's patient \u2014 the PD COMM trial provides strong evidence for LSVT LOUD."
+      "Adults with Parkinson's disease and dysarthria.",
+      "Able to commit to 4 sessions a week for 4 weeks plus daily home practice.",
+      "In-person or remote delivery."
     ]
   },
   {
@@ -4261,29 +4245,25 @@
       "Naming",
       "Language Treatment"
     ],
-    "summary": "Systematic review of 15 studies (including 10 RCTs) examining the effect of mobile application-based technology (tablets, iPads, phones) on post-stroke aphasia outcomes. Findings support app-based therapy as a valuable adjunct for aphasia rehabilitation, particularly for improving language function, naming, and quality of life.",
+    "summary": "Systematic review of 15 studies (10 RCTs) on mobile app\u2013based therapy (computers, iPads and similar) for post-stroke aphasia. Eight studies showed improved overall language, four improved naming, three improved communication skills, three improved spontaneous speech and two improved quality of life. The authors call for more high-quality research.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "8 out of 15 studies demonstrated efficacy of mobile application-based therapy in enhancing overall language function for post-stroke aphasia patients.",
-      "4 studies indicated positive effects on naming abilities, suggesting app-based approaches can drive lexical-semantic recovery.",
-      "3 studies highlighted improvement in communication skills, and 3 in spontaneous speech expression.",
-      "2 studies documented improved quality of life for individuals with aphasia using app-based interventions.",
-      "App-based therapy enables higher doses of independent practice, addressing a known limitation of clinic-only aphasia treatment.",
-      "Apps do not replace face-to-face SLT but serve as effective supplements, allowing individuals to accumulate high-intensity practice outside of sessions."
+      "15 studies were included: 10 RCTs, 4 self-controlled studies and 1 crossover study.",
+      "8 studies showed app-based therapy improved overall language function.",
+      "4 studies showed improved naming; 3 showed improved communication skills; 3 showed improved spontaneous speech.",
+      "2 studies showed improved quality of life for people with aphasia.",
+      "6 studies noted that speech improvements were maintained during follow-up.",
+      "The authors conclude app-based interventions show potential but more high-quality research is needed."
     ],
-    "clinicalApplication": "Prescribe app-based aphasia programs (e.g., Constant Therapy, Lingraphica, AphasiaScripts) as between-session home practice to increase treatment intensity. Target naming and word-finding specifically using app-based naming exercises aligned with clinic targets. Set up the app with the client and caregiver in session to ensure independence at home. Monitor progress via built-in app data where available and adjust app targets weekly. Apps are particularly useful for clients with chronic aphasia seeking to maintain or expand gains without daily clinical contact. Ensure the client and communication partner understand the app is supplementing \u2014 not replacing \u2014 SLP-directed treatment.",
+    "clinicalApplication": "App-based therapy can add practice for people with post-stroke aphasia, and several studies in this review showed gains in language, naming and communication. The evidence is mixed in quality and doesn't identify which apps or approaches work best, so pick tasks that match your goals, set the client up to use the app independently, and monitor progress.",
     "sessionStats": {
-      "frequency": "Daily independent practice (supplementing weekly SLT sessions)",
-      "sessionLength": "20\u201340 min home practice sessions",
-      "dose": "Ongoing as adjunct to formal treatment; 4\u201312 weeks in most studies",
-      "bestFit": "Adults with chronic or subacute post-stroke aphasia with sufficient motor ability to use a touchscreen device"
+      "bestFit": "Post-stroke aphasia"
     },
     "bestFitCriteria": [
-      "Adults with post-stroke aphasia who are motivated for home practice and have access to a tablet or smartphone.",
-      "Clients with intact enough motor control to operate a touchscreen device independently or with caregiver assistance.",
-      "Individuals in chronic aphasia seeking to increase treatment intensity beyond weekly clinic sessions.",
-      "SLPs looking to augment face-to-face treatment with systematic, data-tracked home practice tools."
+      "Adults with post-stroke aphasia who can use a tablet, phone or computer (with or without help).",
+      "Clients who want additional practice between sessions.",
+      "Goals involving naming, language function or communication."
     ]
   },
   {
@@ -4338,14 +4318,14 @@
   {
     "id": "shrubsole-2023-partner-training",
     "title": "Communication Partner Training With Familiar Partners of People With Aphasia: A Systematic Review and Synthesis of Barriers and Facilitators to Implementation",
-    "shortTitle": "Communication Partner Training in Aphasia: Systematic Review",
+    "shortTitle": "Barriers & Facilitators to Partner Training in Aphasia",
     "authors": "Shrubsole, K., Power, E., & Hall, A.",
     "authorShort": "Shrubsole et al.",
     "journal": "International Journal of Language & Communication Disorders",
     "year": 2023,
     "pmid": "36417196",
     "evidenceLevel": "1a",
-    "evidenceType": "Systematic review",
+    "evidenceType": "Systematic review of implementation barriers and facilitators (17 studies)",
     "areas": [
       "Language"
     ],
@@ -4358,29 +4338,25 @@
       "Social Communication",
       "Community Integration"
     ],
-    "summary": "Systematic review examining communication partner training (CPT) for familiar partners (family members, caregivers) of people with aphasia, with synthesis of barriers and facilitators to real-world implementation. Evidence supports CPT as effective for improving communication activities and participation for both the person with aphasia and their trained partner.",
+    "summary": "Systematic review of 17 studies on what helps or hinders speech-language therapists in delivering communication partner training (CPT) to familiar partners of people with aphasia, mapped to the Theoretical Domains Framework. It identifies key barriers and proposes implementation strategies. It is not a review of whether CPT works.",
     "isFoundation": false,
-    "isTreatmentFocused": true,
+    "isTreatmentFocused": false,
     "researchFindings": [
-      "Communication partner training is effective in improving communication activities and participation for trained familiar partners of people with aphasia.",
-      "CPT is probably effective in improving communication activities and participation for people with aphasia when interacting with trained communication partners.",
-      "Training familiar partners establishes an enriched communication environment, which may enhance neuroplasticity and support community participation long term.",
-      "Training that enables family caregivers to maintain their carer role and communication support has been associated with reduced caregiver burden.",
-      "Barriers to CPT implementation include partner availability, SLP time constraints, limited resources, and difficulty generalizing strategies beyond training contexts.",
-      "Facilitators include structured training programs, video modeling, role-play practice, and booster sessions to support skill retention."
+      "17 studies (from 2,115 screened) reporting barriers or facilitators to SLTs implementing CPT with familiar partners of adults with aphasia were included; overall methodological quality was good.",
+      "Implementation factors mapped to 13 of 14 Theoretical Domains Framework domains, plus two new domains: carer perspectives on CPT and patient/carer characteristics.",
+      "Eight key domains emerged: environmental context and resources; social influences; beliefs about consequences; skills; memory, attention and decision-making; knowledge; beliefs about capabilities; and reinforcement.",
+      "The most common factor was variable access to or attendance of family members, which could be either a barrier or a facilitator.",
+      "Other factors included lack of time to provide CPT (including time to analyze conversations) and the presence or lack of CPT resources.",
+      "The authors propose theory-informed implementation strategies that still need validating in future research."
     ],
-    "clinicalApplication": "Incorporate communication partner training as a routine component of aphasia intervention \u2014 not an optional add-on. Teach partners specific Supported Conversation for Adults with Aphasia (SCA) techniques: acknowledging competence, revealing competence through multimodal scaffolding (pictures, writing, gesture), and confirming understanding. Use video modeling and role-play to build partner skills. Provide written resources and practice materials for home use. Conduct at least one session with the partner present in each episode of care. Address caregiver emotional needs and build confidence in communication alongside skill training.",
+    "clinicalApplication": "If you find partner training hard to fit in, you're not alone: this review found common barriers such as family members' limited availability, lack of clinician time and lack of resources. Plan for these up front, for example by scheduling partner sessions when family can attend, using freely available CPT materials, and building time for partner training into the care plan. The review describes implementation factors; it doesn't measure CPT outcomes.",
     "sessionStats": {
-      "frequency": "1\u20132 family/partner training sessions per episode of care + ongoing reinforcement",
-      "sessionLength": "45\u201360 min (partner training sessions)",
-      "dose": "4\u20138 structured training sessions; booster sessions at 3\u20136 months",
-      "bestFit": "Adults with aphasia of any severity who have an available and motivated communication partner"
+      "bestFit": "Clinicians and services delivering partner training in aphasia care"
     },
     "bestFitCriteria": [
-      "Adults with aphasia at any stage of recovery who have an available familiar communication partner (family member, caregiver, friend).",
-      "Communication partners motivated to learn supported communication strategies and take an active role in aphasia rehabilitation.",
-      "Clinicians working with community-dwelling adults with aphasia for whom participation and quality of life are key goals.",
-      "Settings providing aphasia group treatment where partner training is feasible as a complementary home-based component."
+      "SLPs working with people with aphasia and their family or familiar partners.",
+      "Services trying to make communication partner training routine.",
+      "Identifying local barriers to partner training."
     ]
   },
   {
@@ -4438,8 +4414,8 @@
     "journal": "Augmentative and Alternative Communication",
     "year": 2019,
     "pmid": "30663899",
-    "evidenceLevel": "2",
-    "evidenceType": "State-of-the-Science Review",
+    "evidenceLevel": "3",
+    "evidenceType": "State-of-the-science review",
     "areas": [
       "AAC"
     ],
@@ -4453,27 +4429,24 @@
       "ALS",
       "locked-in syndrome"
     ],
-    "summary": "Comprehensive review of emerging and evidence-based AAC access technologies for adults with severe motor impairments, including individuals with ALS, brainstem stroke, and spinal cord injury. Covers eye gaze, brain-computer interfaces (BCIs), switch access, and neural interfaces, with evidence-based recommendations for clinical decision-making.",
+    "summary": "State-of-the-science paper describing person-centred research and development on new and emerging access technologies for AAC, computers and mobile devices, focused on adults with acquired neurological conditions and severe motor impairments.",
     "isFoundation": false,
-    "isTreatmentFocused": true,
+    "isTreatmentFocused": false,
     "researchFindings": [
-      "Eye gaze technology demonstrates reliable access for individuals with ALS and locked-in syndrome, even in late-stage disease",
-      "Brain-computer interfaces (BCIs) show emerging promise for individuals who cannot use any voluntary movement, though reliability varies across studies",
-      "Switch scanning remains the most widely validated access method across a range of motor abilities",
-      "Partner-assisted scanning and infrared sensor-based access provide viable alternatives when direct selection is not possible"
+      "People with complex communication needs often use alternative access technologies to control AAC devices, computers and mobile technology.",
+      "Many challenges remain, especially for people with severe motor-control limitations: access options may not be readily available, or may be inaccurate and frustrating.",
+      "For some people, access works only under optimal conditions and with support.",
+      "The authors describe an urgent need to develop new options and to use existing technology to improve the efficiency, accuracy and fatigue of access.",
+      "The paper describes person-centred research and development activities on emerging access technologies for adults with acquired neurological conditions."
     ],
-    "clinicalApplication": "Conduct comprehensive access assessments for adults with severe motor impairments to identify optimal AAC access method. Consider eye gaze technology as a primary access option for clients with reliable eye movements (e.g., ALS, brainstem stroke). Monitor motor changes over time for progressive conditions; re-evaluate access method as motor function changes. Educate clients and families about AAC access options and support training with chosen technology.",
+    "clinicalApplication": "For adults with severe motor impairments, expect that finding reliable AAC access may take trial and adjustment, and that access may only work well under good conditions and with support. Assess access with efficiency, accuracy and fatigue in mind, and stay aware of emerging access technologies as they develop. This paper describes research and development directions rather than outcome data for specific access methods.",
     "sessionStats": {
-      "population": "Adults with severe motor impairments (ALS, brainstem stroke, high cervical SCI, locked-in syndrome)",
-      "frequency": "Variable; ongoing assessment and support",
-      "duration": "Ongoing; access needs change with disease progression",
-      "environment": "Home, outpatient, inpatient as appropriate",
-      "goals": "Reliable AAC access for functional communication"
+      "bestFit": "Adults with acquired neurological conditions and severe motor impairments who use AAC"
     },
     "bestFitCriteria": [
-      "Adults with severe motor impairments limiting speech and physical access",
-      "Individuals with ALS or other progressive neurological conditions approaching or at late-stage disease",
-      "Clients with brainstem stroke or high cervical spinal cord injury requiring alternative AAC access"
+      "Adults with acquired neurological conditions (e.g., ALS, brainstem stroke) and severe motor impairments.",
+      "AAC users having trouble with accuracy, speed or fatigue when accessing their device.",
+      "Teams following developments in AAC access technology."
     ]
   },
   {
@@ -4690,27 +4663,24 @@
       "meta-analysis",
       "voice outcomes"
     ],
-    "summary": "Systematic review and meta-analysis comparing outcomes of surgical and conservative (voice therapy) treatment for vocal fold polyps. Evaluates acoustic, aerodynamic, and patient-reported outcomes, and assesses predictors of treatment success.",
+    "summary": "Systematic review and meta-analysis of 31 studies on treatments for vocal fold polyps: behavioral voice therapy, phonosurgery, or a combination. All three were highly effective (large effect sizes); phonosurgery and combined treatment gave the greatest improvement.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Surgical intervention (microlaryngoscopy) consistently produced significant improvements in Voice Handicap Index (VHI), jitter, shimmer, and HNR across studies",
-      "Voice therapy alone demonstrated significant improvement for smaller polyps, particularly sessile polyps; effect sizes were moderate to large",
-      "Combined voice therapy plus surgery produced the most comprehensive outcomes, especially for larger or persistent polyps",
-      "Vocal hygiene education and voice rest prior to surgery contributed to better post-surgical outcomes"
+      "31 eligible clinical studies were included (databases searched to October 2022); voice therapy groups ranged from 47 to 194 participants, phonosurgery 404 to 1,039, and combined treatment 237 to 350.",
+      "All three approaches were highly effective, with large effect sizes (d > 0.8) and significant improvements in almost all voice parameters.",
+      "Phonosurgery reduced roughness, noise-to-harmonics ratio and the emotional and functional VHI-30 subscales more than voice therapy or combined treatment.",
+      "Combined treatment improved hoarseness, jitter, shimmer, maximum phonation time and the physical VHI-30 subscale more than either approach alone.",
+      "The authors conclude all three approaches were effective, with phonosurgery and combined treatment giving the greatest improvement."
     ],
-    "clinicalApplication": "Provide voice therapy (vocal hygiene, voice rest, vocal function exercises) as first-line or pre-surgical adjunct for clients with vocal fold polyps. Collaborate with otolaryngology for surgical referral when voice therapy alone is insufficient, particularly for larger or hemorrhagic polyps. Post-surgical voice therapy is recommended to prevent recurrence and optimize voice outcomes. Counsel clients on vocal hygiene, voice rest, and hydration as essential components of polyp management.",
+    "clinicalApplication": "For vocal fold polyps, behavioral voice therapy, phonosurgery and the two combined all produced large improvements in this review. Phonosurgery and combined treatment gave the biggest gains on several measures, so discuss options with the laryngologist and the patient. Voice therapy alone is still an effective option for some patients. The review doesn't give a recommended voice therapy schedule.",
     "sessionStats": {
-      "population": "Adults with diagnosed vocal fold polyp(s)",
-      "frequency": "1\u20132 sessions/week for voice therapy phase",
-      "duration": "Typically 4\u20138 weeks pre-surgery or as primary treatment",
-      "environment": "Outpatient voice clinic, collaborative ENT setting",
-      "goals": "Voice quality (VHI, jitter, shimmer), voice hygiene adherence, polyp resolution"
+      "bestFit": "Adults with vocal fold polyps"
     },
     "bestFitCriteria": [
-      "Adults with unilateral or bilateral vocal fold polyps confirmed by laryngoscopy",
-      "Clients with dysphonia secondary to vocal fold polyp with or without surgical plan",
-      "Cases where voice therapy may prevent or delay surgical intervention"
+      "Adults with vocal fold polyps.",
+      "Deciding between voice therapy, surgery or both together with laryngology.",
+      "Pre- or post-surgical voice therapy planning."
     ],
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10219546/"
   },
@@ -4785,27 +4755,24 @@
       "memory",
       "executive function"
     ],
-    "summary": "Systematic review and meta-analysis of computerized cognitive training (CCT) programs for older adults with MCI or dementia. Evaluates effects on global cognition, memory, attention, executive function, and language, with subgroup analyses by training characteristics.",
+    "summary": "Meta-analysis of 35 RCTs on computerized cognitive training (CCT) for memory in MCI or dementia. In 1,489 people with MCI, CCT improved verbal, visual and working memory; supervised training had larger effects, and unsupervised training improved verbal memory only. In 371 people with dementia, CCT improved verbal memory only.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "CCT produced significant improvements in global cognition, memory, and processing speed in individuals with MCI (pooled effect sizes medium)",
-      "Training frequency and duration significantly moderated outcomes: higher-intensity protocols (\u22653 sessions/week, \u22658 weeks) showed greatest benefit",
-      "Adaptive difficulty CCT programs outperformed fixed-difficulty programs for cognitive gains",
-      "Benefits were observed for language and verbal learning measures, relevant to cognitive-communication intervention"
+      "35 RCTs were included (searched September 2022 to May 2023).",
+      "MCI (1,489 participants): CCT improved verbal memory (SMD 0.55), visual memory (0.36) and working memory (0.37).",
+      "Supervised CCT improved verbal (0.72), visual (0.51) and working memory (0.33); unsupervised CCT improved verbal memory only (0.21).",
+      "Dementia (371 participants): CCT improved verbal memory only (SMD 0.64).",
+      "Heterogeneity lowered confidence in the evidence to moderate for MCI and low for dementia."
     ],
-    "clinicalApplication": "Incorporate structured computerized cognitive training programs into treatment plans for adults with MCI affecting cognitive-communication. Recommend CCT platforms with adaptive difficulty adjustment for optimal cognitive engagement. Target higher frequency use (\u22653 times/week) and longer program duration (\u22658 weeks) for meaningful cognitive-communication benefits. Use CCT as adjunct to direct therapy and functional communication strategies; not a standalone replacement for SLP intervention.",
+    "clinicalApplication": "Computerized cognitive training has moderate-quality evidence for improving memory in people with MCI, with larger effects when it's supervised. Unsupervised home use still helped verbal memory and needs fewer clinical resources. For people with dementia, expect benefit in verbal memory only, and the evidence is weaker. The review doesn't support specific frequency or duration targets.",
     "sessionStats": {
-      "population": "Older adults with MCI or early-to-moderate dementia",
-      "frequency": "3+ sessions/week (home or clinic-based)",
-      "duration": "8+ weeks; ongoing use beneficial for maintenance",
-      "environment": "Home (tablet/computer), outpatient, memory care",
-      "goals": "Global cognition, memory, processing speed, language, functional communication"
+      "bestFit": "Mild cognitive impairment (strongest evidence); dementia (verbal memory only)"
     },
     "bestFitCriteria": [
-      "Older adults with diagnosed MCI or early dementia affecting cognitive-communication",
-      "Clients with access to tablet or computer devices for home-based training",
-      "Individuals motivated to engage with technology-based cognitive training"
+      "Adults with mild cognitive impairment and memory goals.",
+      "Adults with dementia where verbal memory is a target.",
+      "Choosing between supervised and home-based (unsupervised) training."
     ],
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10764827/"
   },
