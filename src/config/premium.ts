@@ -64,6 +64,9 @@ export function getCustomerInfoCached(): CustomerInfo | null {
 }
 
 export function isPremium(): boolean {
+  // Internal pediatric test build only (separate bundle ID, so no App Store
+  // subscription exists for it): unlock Pro so the builder can be tested.
+  if (process.env.EXPO_PUBLIC_ENABLE_PEDS === '1' && process.env.EXPO_PUBLIC_PEDS_TEST_PRO === '1') return true;
   if (_customerInfo === null) return _lastKnownPremium ?? false;
   return !!_customerInfo.entitlements.active[ENTITLEMENT_ID];
 }
