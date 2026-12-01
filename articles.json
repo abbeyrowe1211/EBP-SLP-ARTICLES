@@ -1069,28 +1069,24 @@
       "Wernicke's",
       "Anomic aphasia"
     ],
-    "summary": "Demonstrates that Semantic Feature Analysis (SFA) \u2014 a structured naming treatment using semantic feature maps \u2014 improves trained and untrained naming in fluent aphasia syndromes, with generalization to connected speech.",
+    "summary": "Single-subject study of semantic feature analysis (SFA) in 2 people with fluent aphasia (one anomic, one Wernicke's). Naming of treated nouns improved and generalized to untreated nouns for both, with improvement in some aspects of discourse, but most signs of word-finding difficulty in discourse didn't change.",
     "isFoundation": false,
     "researchFindings": [
-      "SFA produced significant improvements in naming accuracy for trained items in both participants with fluent aphasia syndromes (anomic and Wernicke's aphasia).",
-      "Generalization to untrained semantically related items was observed \u2014 evidence that SFA activates semantic networks beyond treated items.",
-      "Improvements extended to connected speech measures (information units in picture description), not just confrontation naming.",
-      "SFA procedure: for each target, the client generates or is cued to identify semantic features (group, action, properties, location, association) using a structured feature map.",
-      "The self-cueing process embedded in SFA \u2014 working through feature categories to access a word \u2014 is thought to strengthen semantic-lexical connections.",
-      "SFA is widely adopted in clinical practice for anomia across aphasia types; the evidence base across multiple studies (Boyle & Coelho, Wambaugh, others) is strong."
+      "2 participants: one with anomic aphasia and one with Wernicke's aphasia, who appeared to have different lexical access impairments.",
+      "Confrontation naming of treated nouns improved for both participants.",
+      "Naming improvement generalized to untreated nouns for both participants.",
+      "Both showed improvement in some aspects of discourse production associated with SFA treatment.",
+      "There was no change in most manifestations of lexical retrieval difficulty during discourse for either participant.",
+      "The author calls for examining how improved confrontation naming affects more natural speaking situations."
     ],
-    "clinicalApplication": "SFA is one of the most clinically accessible and widely-used naming treatments in aphasia practice. Use a feature map template with semantic categories (What group? What does it do? What does it look like? Where do you find it? What do you associate with it?) as a structured self-cueing framework. Begin with personally relevant, high-frequency vocabulary \u2014 items the client wants to use in daily communication, not random picture sets. As accuracy improves for trained items, monitor for generalization to semantically related untrained items and to connected speech. SFA can be easily adapted to app-based or paper-based home practice, and works well as a structured partner-assisted exercise for family members to facilitate at home.",
+    "clinicalApplication": "SFA can improve naming of treated words and generalize to untreated words in fluent aphasia, including anomic and Wernicke's aphasia. Don't assume naming gains will carry over to conversation: in this study, most word-finding difficulties in discourse didn't change, so measure discourse directly and target it if needed. Evidence here comes from two participants.",
     "sessionStats": {
-      "frequency": "2\u20133x/week",
-      "sessionLength": "45\u201360 min",
-      "dose": "Typically 8\u201320 sessions for measurable naming gains",
-      "bestFit": "Anomic, Wernicke's, Broca's aphasia with word retrieval deficit"
+      "bestFit": "Fluent aphasia (anomic, Wernicke's) with word-finding difficulty"
     },
     "bestFitCriteria": [
-      "Adults with aphasia whose primary functional deficit is word retrieval (anomia) in conversation, picture description, or functional communication tasks.",
-      "Any aphasia type \u2014 SFA evidence spans fluent and non-fluent syndromes.",
-      "Clients in the subacute or chronic phase where naming treatment is a sustained treatment focus.",
-      "Home program integration: SFA feature maps can be facilitated by trained family members or aides between sessions."
+      "Adults with fluent aphasia and noun retrieval difficulty.",
+      "Treatment goals for confrontation naming.",
+      "Clinicians planning to measure generalization to discourse."
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/15339233/"
   },
@@ -1103,8 +1099,8 @@
     "journal": "Topics in Stroke Rehabilitation",
     "year": 2010,
     "pmid": "21239366",
-    "evidenceLevel": "2",
-    "evidenceType": "Pilot study / clinical series",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized comparison (computer vs. SLP delivery) after a no-treatment phase",
     "areas": [
       "Language"
     ],
@@ -1118,28 +1114,25 @@
       "Non-fluent",
       "Repetitive reading"
     ],
-    "summary": "Describes and evaluates ORLA (Oral Reading for Language in Aphasia), a treatment in which clients repeatedly read aloud sentences and paragraphs aloud with the clinician and then independently \u2014 producing improvements in reading, expressive language, and sentence production.",
+    "summary": "25 people with chronic nonfluent aphasia were randomized to 24 sessions of Oral Reading for Language in Aphasia (ORLA), 1\u20133 times a week, delivered by computer or by an SLP, after a no-treatment period. Computer ORLA produced larger WAB-AQ gains than the no-treatment phase, with medium-to-large effect sizes, and outcomes didn't differ from SLP-delivered ORLA.",
     "isFoundation": false,
     "researchFindings": [
-      "Participants with chronic non-fluent aphasia showed improvements in oral reading accuracy and expressive language measures following ORLA treatment.",
-      "ORLA is based on principles of intensive massed practice: repeated oral reading of sentences and functional paragraphs aligned with the patient's daily life.",
-      "Computer-delivered ORLA (using the ORLA software) was as effective as clinician-delivered ORLA in producing reading and language gains, with implications for dose extension.",
-      "Treatment effects extended beyond reading to measures of expressive language and connected speech in some participants.",
-      "The neurological rationale for ORLA involves repeated auditory-articulatory coupling during oral reading, hypothesized to strengthen connections between auditory input and speech motor output.",
-      "ORLA is compatible with high-dose, intensive delivery and with home practice when the client has adequate reading ability as a starting point."
+      "In ORLA, the person with aphasia systematically and repeatedly reads sentences aloud, first in unison and then independently.",
+      "After a no-treatment period, 25 people with chronic nonfluent aphasia were randomized to 24 sessions of ORLA, 1\u20133 times per week, by computer or by an SLP.",
+      "For computer ORLA, WAB Aphasia Quotient change during treatment was larger than during the no-treatment phase.",
+      "Effect sizes for treatment vs. no-treatment change were medium or large for the WAB-AQ and discourse measures.",
+      "There was no significant difference in outcomes between computer ORLA and SLP-delivered ORLA."
     ],
-    "clinicalApplication": "ORLA is particularly well-suited for non-fluent aphasia clients who have some preserved reading ability and want to improve spoken language fluency. Develop scripts from personally relevant, high-frequency content \u2014 appointment conversations, phone calls, family interactions. Sessions involve: (1) chorally reading with the clinician; (2) reading slightly after the clinician; (3) reading simultaneously; (4) reading independently. Systematic fading of the clinician's voice mirrors motor learning feedback-fading principles. The computer-based version (ORLA software, Rehabilitation Institute of Chicago) enables home practice and self-administered sessions, which is an important dose extender. Track progress with oral reading accuracy, reading rate, and connected speech samples.",
+    "clinicalApplication": "For chronic nonfluent aphasia, ORLA (repeated oral reading of sentences, first in unison and then independently) delivered at low intensity by computer was effective and comparable to SLP delivery in this study. Computer delivery can extend practice when clinician time is limited. The study used 24 sessions at 1\u20133 per week.",
     "sessionStats": {
-      "frequency": "3\u20135x/week (intensive preferred)",
-      "sessionLength": "30\u201360 min",
-      "dose": "Minimum 10\u201320 sessions; home practice critical for dose",
-      "bestFit": "Non-fluent aphasia with functional reading as a foundation"
+      "frequency": "1\u20133x/week",
+      "dose": "24 sessions",
+      "bestFit": "Chronic nonfluent aphasia"
     },
     "bestFitCriteria": [
-      "Adults with chronic non-fluent aphasia (Broca's, transcortical motor) who have at least single-word reading ability as a foundation.",
-      "Clients where improving oral language production fluency (not just word retrieval) is a treatment priority.",
-      "Settings where home practice or computer-based self-administration can extend treatment dose.",
-      "Clients whose daily communication involves predictable, recurring conversational scripts that can be targeted directly."
+      "Adults with chronic nonfluent aphasia.",
+      "Clients who can use a computer-delivered program.",
+      "Goals for spoken language and discourse."
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/21239366/"
   },
@@ -1256,26 +1249,23 @@
       "Tube feeding",
       "Prevention"
     ],
-    "summary": "Landmark prospective study identifying the most powerful predictors of aspiration pneumonia. Oral hygiene and dependency for feeding were stronger independent predictors than dysphagia alone, reframing how pneumonia risk should be managed.",
+    "summary": "Prospective study of 189 elderly veterans followed up to 4 years for aspiration pneumonia. Dysphagia was an important risk factor but generally not sufficient to cause pneumonia without other risks. The dominant predictor was dependency on others for feeding (odds ratio 19.98 in a model excluding tube-fed patients).",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "Dysphagia was a significant but not the dominant predictor of aspiration pneumonia \u2014 oral hygiene status was an equally powerful independent predictor.",
-      "Poor oral hygiene (dental plaque, periodontal disease, high oral bacterial counts) was the single most powerful modifiable risk factor for aspiration pneumonia.",
-      "Dependency for oral care (inability to clean one's own teeth/mouth) was a strong independent risk factor \u2014 largely a proxy for severity of physical and cognitive impairment.",
-      "Tube feeding did not protect against aspiration pneumonia; PEG-tube patients still developed pneumonia at comparable rates \u2014 microaspiration of oropharyngeal secretions persists regardless of oral intake status.",
-      "Multiple risk factors interact: dysphagia + poor oral hygiene + dependency + respiratory compromise = highest pneumonia risk.",
-      "The study reframes aspiration pneumonia from a \"swallowing problem\" to a multi-factorial medical risk requiring a team-based prevention approach."
+      "189 elderly participants from outpatient clinics, acute care wards and a nursing home at a VA medical center were assessed for swallowing, feeding, functional, medical and oral/dental status and followed for up to 4 years.",
+      "The best predictors of aspiration pneumonia (in one or more subgroups) were dependence for feeding, dependence for oral care, number of decayed teeth, tube feeding, more than one medical diagnosis, number of medications and smoking.",
+      "Dependency on others for feeding was the dominant risk factor (OR 19.98 in a model that excluded tube-fed patients).",
+      "Dysphagia was an important risk for aspiration pneumonia but generally not sufficient to cause it unless other risk factors were present."
     ],
-    "clinicalApplication": "Oral hygiene is as important as dietary modification in aspiration pneumonia prevention \u2014 and often more actionable. Include specific oral hygiene recommendations in every dysphagia treatment plan: tooth brushing 2x/day (even for patients on tube feeding), removal of dentures at night, professional dental care, and nursing/caregiver training in oral hygiene protocols. Communicate directly with nursing staff in inpatient settings about oral care as a medical necessity. For tube-fed patients, do not let aspiration pneumonia prevention end at \"NPO\" \u2014 oral secretions continue to pool and be aspirated regardless of feeding route. Use this evidence when advocating to teams who believe tube feeding eliminates aspiration risk.",
+    "clinicalApplication": "When judging aspiration pneumonia risk, look beyond the swallow: dependence for feeding and oral care, dental decay, tube feeding, multiple diagnoses, many medications and smoking all predicted pneumonia in this study. Feeding dependency was the strongest predictor. Include oral care and feeding support in pneumonia prevention planning alongside dysphagia management.",
     "sessionStats": {
-      "bestFit": "All dysphagia patients, especially those with multiple pneumonia risk factors"
+      "bestFit": "Older adults with dysphagia, especially those dependent for feeding or oral care"
     },
     "bestFitCriteria": [
-      "Any adult with dysphagia where aspiration pneumonia risk is being assessed or managed.",
-      "Patients on tube feeding where teams or families believe pneumonia risk has been eliminated.",
-      "Interdisciplinary care planning meetings where oral hygiene as a pneumonia-prevention strategy needs to be elevated.",
-      "Patients with poor dentition, dentures, or dependency for oral care in addition to dysphagia."
+      "Older adults in hospital, nursing home or outpatient settings with dysphagia.",
+      "Patients dependent on others for feeding or oral care.",
+      "Team discussions of aspiration pneumonia risk."
     ]
   },
   {
@@ -1346,26 +1336,24 @@
       "Diet advancement",
       "Assessment"
     ],
-    "summary": "Introduces and validates the Functional Oral Intake Scale (FOIS) \u2014 a 7-level ordinal scale measuring oral feeding status from tube feeding only (Level 1) to total oral diet with no restrictions (Level 7) \u2014 widely used as a primary outcome measure in dysphagia research and practice.",
+    "summary": "Development and psychometric evaluation of the Functional Oral Intake Scale (FOIS), a 7-point ordinal scale for documenting oral intake of food and liquid, in 302 acute stroke patients. It showed high interrater reliability (kappa .86\u2013.91), good validity and sensitivity to change over 6 months.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "The FOIS provides a reliable, valid 7-level ordinal scale for documenting functional oral intake status in adults with dysphagia.",
-      "Levels 1\u20133 reflect non-oral or combined tube/oral feeding; Levels 4\u20136 reflect increasingly unrestricted oral diet with or without texture/liquid modifications; Level 7 reflects total normal diet.",
-      "Inter-rater reliability (kappa) was strong across trained raters in acute stroke patients.",
-      "FOIS scores correlated with standardized dysphagia assessments and with clinical outcomes, supporting construct validity.",
-      "The scale is sensitive to functional change over the course of dysphagia recovery \u2014 useful for tracking diet advancement and treatment response.",
-      "FOIS is widely adopted as a primary outcome measure in dysphagia treatment efficacy studies, making it a common metric for tracking clinical change in practice."
+      "302 acute stroke patients at an academic medical center stroke unit; FOIS ratings were applied to dietary information from medical charts, with follow-up for 6 months.",
+      "Interrater reliability was high: perfect agreement on 85% of ratings, kappa .86\u2013.91.",
+      "Consensual validity was high (.90), and criterion validity was high at onset and 1 month post-stroke, with significant associations with stroke handicap scales (Modified Rankin, Modified Barthel) and the Mann Assessment of Swallowing Ability.",
+      "FOIS was significantly associated with two physiologic measures of swallowing.",
+      "FOIS scores shifted toward increased oral intake over 6 months, showing sensitivity to change."
     ],
-    "clinicalApplication": "Use the FOIS at the start and end of every dysphagia episode of care as a minimum tracking tool for functional oral intake status. It takes less than one minute to administer and provides a standardized, documentable summary of dietary status that is meaningful to medical teams and payers. Track FOIS scores over time to demonstrate functional change \u2014 movement from FOIS 2 to FOIS 5 is a concrete, clinically meaningful outcome. The FOIS is complementary to instrumental assessment data and diet/liquid texture levels (IDDSI) \u2014 use all three in combination for a complete picture. When writing discharge summaries or progress notes, including FOIS scores at admission and discharge quantifies treatment benefit clearly.",
+    "clinicalApplication": "Use the FOIS to document and track functional oral intake (from nothing by mouth to a full oral diet without restrictions) in stroke patients with dysphagia. It was reliable when applied to chart dietary information and sensitive to change over time, so it works well as a simple outcome measure for diet advancement.",
     "sessionStats": {
-      "bestFit": "All adult dysphagia patients in any setting"
+      "bestFit": "Stroke patients with dysphagia"
     },
     "bestFitCriteria": [
-      "Any adult with dysphagia where functional oral intake status needs to be tracked over time.",
-      "Acute care, IPR, SNF, home health, or outpatient dysphagia caseloads.",
-      "Documentation of treatment outcomes for payer justification or program evaluation.",
-      "Research or quality improvement contexts where standardized dysphagia outcome measurement is needed."
+      "Adults with dysphagia after stroke.",
+      "Tracking diet level and oral intake over time.",
+      "Documenting functional swallowing outcomes."
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/16084801/"
   },
@@ -1378,8 +1366,8 @@
     "journal": "Dysphagia",
     "year": 1988,
     "pmid": "3251697",
-    "evidenceLevel": "2",
-    "evidenceType": "Instrument development / procedure description",
+    "evidenceLevel": "3",
+    "evidenceType": "Procedure description",
     "areas": [
       "Swallowing"
     ],
@@ -1392,26 +1380,20 @@
       "Penetration",
       "Laryngoscopy"
     ],
-    "summary": "Foundational paper introducing FEES (Fiberoptic Endoscopic Examination of Swallowing) as a clinical procedure for evaluating swallowing safety at bedside or in outpatient settings \u2014 providing direct visualization of pharyngeal and laryngeal swallowing physiology.",
+    "summary": "The 1988 paper that introduced fiberoptic endoscopic examination of swallowing safety (FEES) as a new procedure. No abstract is available and the full text isn't free, so details of the paper's content can't be summarized here.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "FEES uses a flexible transnasal endoscope positioned in the hypopharynx to provide direct visualization of pharyngeal and laryngeal structures during swallowing with food and liquid boluses.",
-      "FEES allows visualization of pooling, penetration, aspiration, residue, laryngeal closure, and pharyngeal clearance \u2014 complementary information to videofluoroscopy (MBSS).",
-      "FEES can be performed at bedside, eliminating the need for transport to radiology \u2014 a major advantage in acute care, ICU, and home health settings.",
-      "Unlike MBSS, FEES does not expose the patient to radiation, allowing extended observation periods and repeated assessments.",
-      "FEES does not visualize oral phase or the pharyngeal phase during the swallow itself (the \"white out\" period) \u2014 complementary to MBSS, not a complete replacement.",
-      "Reliability for detecting penetration and aspiration is comparable to MBSS when performed by trained examiners."
+      "Introduced fiberoptic endoscopic examination of swallowing safety as a new procedure (Langmore, Schatz & Olsen, Dysphagia, 1988).",
+      "No abstract is available and the full text is not freely accessible, so specific findings are not listed."
     ],
-    "clinicalApplication": "FEES is the preferred instrumental assessment when transport to radiology is not feasible, when radiation exposure is a concern (e.g., pregnant patients, high frequency of assessment needed), or when laryngeal structure and sensation need to be assessed in addition to swallowing function. In ICU and acute care, FEES enables assessment of patients who are too medically unstable for radiology transport. FEES training (protocol, interpretation, reporting) should follow a structured competency curriculum \u2014 informal self-teaching without supervised training increases error risk. Know the limitations of FEES: pharyngeal phase during the swallow itself is not visible; oral phase is not assessed. For a complete physiologic picture in complex cases, both FEES and MBSS may be needed at different time points.",
+    "clinicalApplication": "This is the original description of FEES and is useful as a historical reference. For current evidence on FEES accuracy and use, see more recent articles in the library, such as the 2025 systematic review comparing FEES and VFSS.",
     "sessionStats": {
-      "bestFit": "Adults requiring instrumental dysphagia assessment in acute care, ICU, SNF, or outpatient settings"
+      "bestFit": "Background reference for instrumental swallowing assessment"
     },
     "bestFitCriteria": [
-      "Adults with dysphagia where instrumental assessment is indicated but transport to radiology is not feasible.",
-      "Medically complex patients (ICU, acute care, tracheostomy) where bedside instrumental assessment is preferred.",
-      "Patients who have had multiple recent MBSS studies and radiation exposure minimization is a goal.",
-      "Assessment of laryngeal sensation, vocal fold mobility, and secretion management in addition to swallowing."
+      "Clinicians learning the history of instrumental swallowing assessment.",
+      "Citing the original description of FEES."
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/3251697/"
   },
@@ -1424,8 +1406,8 @@
     "journal": "Journal of the American Geriatrics Society",
     "year": 2005,
     "pmid": "16137276",
-    "evidenceLevel": "1b",
-    "evidenceType": "RCT",
+    "evidenceLevel": "3",
+    "evidenceType": "Prospective cohort intervention study (n=10)",
     "areas": [
       "Swallowing"
     ],
@@ -1438,28 +1420,25 @@
       "Stroke",
       "Swallowing rehabilitation"
     ],
-    "summary": "RCT demonstrating that lingual strengthening exercise (using the Iowa Oral Performance Instrument, IOPI) in older adults produced significant increases in tongue pressure and isthmus of fauces pressure, with changes in swallowing physiology and airway protection.",
+    "summary": "Ten healthy adults aged 70\u201389 completed an 8-week progressive lingual resistance exercise program (compressing an air-filled bulb between tongue and hard palate). All significantly increased isometric and swallowing tongue pressures, and the 4 who had MRI showed an average 5.1% increase in tongue volume.",
     "isFoundation": false,
     "researchFindings": [
-      "Eight weeks of progressive lingual resistance exercise using the IOPI produced significant increases in anterior and posterior tongue strength in older adults.",
-      "Improved tongue pressure was associated with improved maximum isthmus of fauces pressure \u2014 a clinically important measure of swallowing physiology.",
-      "Lingual exercise produced measurable changes in swallowing on videofluoroscopy: improved bolus propulsion and reduced residue.",
-      "Progressive resistance loading (increasing resistance as strength improves) was the key training principle \u2014 consistent with motor exercise science.",
-      "Lingual strengthening is most relevant for patients with reduced tongue strength contributing to oral phase dysphagia, posterior tongue base dysfunction, and reduced pharyngeal pressure generation.",
-      "The IOPI (or its clinical equivalent) provides an objective measure of tongue strength that can be used to track exercise progress."
+      "10 healthy community-dwelling men and women aged 70\u201389 took part; no control group.",
+      "Exercise: 8 weeks of progressive lingual resistance, compressing an air-filled bulb between the tongue and hard palate.",
+      "All participants significantly increased isometric and swallowing pressures (measured at baseline and weeks 2, 4 and 6).",
+      "The 4 participants who had MRI showed an average 5.1% increase in lingual volume.",
+      "Videofluoroscopic swallowing evaluations were done at baseline and week 8.",
+      "The authors suggest lingual resistance exercise is promising for preventing age-related dysphagia and treating lingual weakness."
     ],
-    "clinicalApplication": "Incorporate lingual resistance exercise when tongue weakness (reduced anterior or posterior tongue pressure) is identified as a contributing mechanism to dysphagia on clinical or instrumental assessment. Tongue strength can be measured with IOPI, portable manometers, or pressure-sensitive bulbs. Progressive resistance is essential \u2014 start at ~60\u201380% of maximum effort and increase as strength improves, similar to any muscle strengthening program. Target both anterior tongue (for bolus manipulation) and posterior tongue base (for bolus propulsion and pharyngeal pressure generation). For older adults or post-stroke patients with significant tongue weakness, lingual exercise is a well-supported rehabilitation approach. Pair with functional swallowing tasks \u2014 exercise in isolation does not automatically transfer to improved swallowing without integrated practice.",
+    "clinicalApplication": "Progressive tongue resistance exercise over 8 weeks increased tongue strength in healthy older adults, supporting its use for older patients with tongue weakness. This was a small study of healthy volunteers without a control group, so the benefits for people with dysphagia weren't tested here.",
     "sessionStats": {
-      "frequency": "Daily (home exercise program)",
-      "sessionLength": "10\u201315 min/day",
-      "dose": "8-week program; 3 sets per session at ~60\u201380% max",
-      "bestFit": "Reduced tongue strength on objective measurement"
+      "dose": "8-week progressive lingual resistance program",
+      "bestFit": "Older adults with reduced tongue strength"
     },
     "bestFitCriteria": [
-      "Adults with dysphagia and objectively reduced tongue strength (anterior or posterior) on IOPI or similar measurement.",
-      "Post-stroke, head/neck cancer, or aging-related tongue weakness contributing to oral phase or pharyngeal dysphagia.",
-      "Clients who can perform home exercise independently or with caregiver assistance.",
-      "Dysphagia rehabilitation programs where progressive exercise principles are applied to oral motor strength."
+      "Older adults with reduced tongue strength.",
+      "Prevention-focused programs for older adults at risk of dysphagia.",
+      "Clinicians with a way to measure tongue pressure."
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/16137276/"
   },
@@ -1529,25 +1508,23 @@
       "Voice disorders",
       "Short form"
     ],
-    "summary": "Development and validation of the V-RQOL \u2014 a 10-item patient-reported outcome measure of voice-related quality of life, offering a brief, validated alternative to the VHI for tracking voice treatment outcomes.",
+    "summary": "Development and validation of the Voice-Related Quality of Life (V-RQOL) measure in 109 voice patients and 22 non-voice patients. The 10-item measure performed well on reliability, validity and responsiveness and carries a low burden.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "The V-RQOL is a 10-item self-report measure scored on a 5-point scale, producing a total score transformed to 0\u2013100 (higher = better voice-related QoL).",
-      "Two subscales: Social-emotional (4 items) and Physical functioning (6 items).",
-      "Strong internal consistency, test-retest reliability, and discriminant validity between voice-disordered and normal controls.",
-      "Responsive to change following voice surgery and behavioral voice therapy \u2014 sensitive to clinically meaningful improvement.",
-      "The V-RQOL is briefer than the VHI (10 vs. 30 items) while maintaining strong psychometric properties, making it more feasible for routine clinical use.",
-      "Higher V-RQOL scores indicate better quality of life; this scoring direction (higher = better) differs from the VHI (higher = worse) \u2014 important to clarify when using both."
+      "The V-RQOL was developed and validated in 109 patients with voice disorders and 22 non-voice patients.",
+      "The final measure has 10 items.",
+      "It performed well in tests of reliability, validity and responsiveness, with low respondent burden.",
+      "The authors argue that measuring voice-related quality of life is a valuable addition to evaluating dysphonic patients and their treatment outcomes."
     ],
-    "clinicalApplication": "Use the V-RQOL as a brief, clinically feasible patient-reported outcome measure for voice disorders. Its 10-item length makes it practical for repeated administration (e.g., every 4\u20136 sessions) to track trajectory during treatment. The scoring direction (higher = better) aligns naturally with patient experience and is intuitive for discussing progress with clients. The V-RQOL and VHI capture somewhat different dimensions \u2014 consider using the VHI for comprehensive initial assessment and V-RQOL for ongoing monitoring due to its brevity. In voice clinics with high patient volume, the V-RQOL's shorter administration time is a practical advantage.",
+    "clinicalApplication": "Use the 10-item V-RQOL to capture how a voice disorder affects a patient's quality of life and to measure treatment outcomes from the patient's perspective. It's quick to complete and was reliable, valid and responsive to change in the original study.",
     "sessionStats": {
-      "bestFit": "All voice disorder populations"
+      "bestFit": "Adults with voice disorders"
     },
     "bestFitCriteria": [
-      "Any adult with a voice disorder where quality of life tracking is a treatment goal.",
-      "Clinical settings where brief, repeated patient-reported outcome administration is needed.",
-      "Voice treatment programs tracking functional outcomes alongside acoustic, aerodynamic, and perceptual voice measures."
+      "Adults with any voice disorder.",
+      "Measuring patient-perceived impact and treatment outcome.",
+      "Clinics wanting a brief patient-reported voice measure."
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/10622521/"
   },
@@ -1606,8 +1583,8 @@
     "journal": "Journal of Voice",
     "year": 1997,
     "pmid": "9075180",
-    "evidenceLevel": "2",
-    "evidenceType": "Cross-sectional survey",
+    "evidenceLevel": "3",
+    "evidenceType": "Comparative survey (teachers vs. other occupations)",
     "areas": [
       "Voice & Resonance"
     ],
@@ -1620,26 +1597,24 @@
       "Occupational voice",
       "Voice disorders"
     ],
-    "summary": "Large survey study establishing that teachers have a 2\u20133x higher prevalence of voice problems than non-teaching professionals, with significant impact on work effectiveness, sick days, and quality of life \u2014 establishing the case for occupational voice care for teachers.",
+    "summary": "Survey comparing voice symptoms in teachers and people in other occupations. Teachers were more likely to report a voice problem (15% vs. 6%), had more voice and discomfort symptoms, and over 20% had missed work because of their voice, compared with none of the non-teachers.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "Teachers reported a significantly higher rate of current voice problems (11%) compared to non-teaching professionals (6.2%) \u2014 nearly twice the prevalence.",
-      "Lifetime voice problem prevalence was substantially higher for teachers than controls: ~58% vs ~28%.",
-      "Teachers with voice problems took significantly more sick days and reported reduced teaching effectiveness compared to teachers without voice problems.",
-      "Voice problems were associated with classroom noise levels, time talking per day, and lack of amplification \u2014 modifiable environmental risk factors.",
-      "Female teachers reported higher rates than male teachers, consistent with the broader voice disorder epidemiology literature.",
-      "Many teachers reported no knowledge of vocal hygiene or voice care strategies \u2014 highlighting a prevention and education gap."
+      "Teachers were more likely to report having a voice problem (15% vs. 6%).",
+      "Teachers were more likely to report 10 specific voice symptoms and 5 symptoms of physical discomfort, averaging almost 2 symptoms compared with none for non-teachers.",
+      "Teachers were more likely to believe a voice problem would limit future career options, had done so in the past, and was limiting their current job performance.",
+      "Over 20% of teachers, but none of the non-teachers, had missed work because of a voice problem.",
+      "The authors conclude teaching is a high-risk occupation for voice disorders with significant work-related and economic effects."
     ],
-    "clinicalApplication": "Use this evidence to support preventive voice programs for teachers and to justify occupational voice services in school and healthcare settings. Teachers are a high-risk professional voice user population who benefit from both preventive education (vocal hygiene, amplification, classroom acoustics) and access to voice treatment when problems develop. When treating teachers, assess and address occupational voice demands explicitly: classroom noise level, daily talking hours, extracurricular voice use. Advocate for voice amplification in the classroom \u2014 the evidence supports it as a workload-reduction tool. Voice wellness programs in school systems are a potential SLP service line with prevention-level evidence.",
+    "clinicalApplication": "Treat teaching as a high-risk occupation for voice problems: ask teachers about voice symptoms, physical discomfort and missed work, and consider prevention and early referral. This survey describes how common and costly voice problems are; it doesn't test a treatment.",
     "sessionStats": {
-      "bestFit": "Professional voice users in high vocal demand occupations"
+      "bestFit": "Teachers and other occupational voice users"
     },
     "bestFitCriteria": [
-      "Teachers and other professional voice users (trainers, coaches, clergy, salespeople) presenting with voice disorders.",
-      "Occupational voice wellness and prevention programs in school or corporate settings.",
-      "Advocacy for voice amplification or acoustic modifications in high-demand vocal environments.",
-      "Any voice client where occupational vocal demand is a significant contributing factor to voice pathology."
+      "Teachers with voice complaints.",
+      "Occupational voice users at risk of voice problems.",
+      "Planning voice screening or prevention for teachers."
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/9075180/"
   },
@@ -1652,8 +1627,8 @@
     "journal": "Journal of Speech and Hearing Research",
     "year": 1969,
     "pmid": "5808852",
-    "evidenceLevel": "2",
-    "evidenceType": "Descriptive / classification study",
+    "evidenceLevel": "3",
+    "evidenceType": "Descriptive study (classic)",
     "areas": [
       "Motor Speech"
     ],
@@ -1668,25 +1643,20 @@
       "Hyperkinetic",
       "Differential diagnosis"
     ],
-    "summary": "The foundational study establishing the perceptual classification of dysarthria types \u2014 flaccid, spastic, ataxic, hypokinetic, hyperkinetic, and mixed \u2014 through systematic analysis of deviant speech dimensions across neurological conditions. The basis of all modern dysarthria classification.",
+    "summary": "The classic 1969 paper by Darley, Aronson and Brown on differential diagnostic patterns of dysarthria. No abstract is available and the full text isn't free, so details of its content can't be summarized here.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "Six dysarthria types were classified based on perceptual analysis of 38 speech dimensions across patients with different neurological conditions: flaccid (lower motor neuron), spastic (bilateral upper motor neuron), ataxic (cerebellar), hypokinetic (basal ganglia/PD), hyperkinetic (basal ganglia movement disorder), and mixed.",
-      "Each dysarthria type has a distinctive cluster of perceptual features \u2014 e.g., flaccid: breathiness, hypernasality, audible inspiration; spastic: strain-strangled quality, pitch breaks; ataxic: irregular articulatory breakdown, excess and equal stress.",
-      "Hypokinetic dysarthria (Parkinson's disease): reduced loudness, monopitch, monoloudness, imprecise consonants, variable speaking rate.",
-      "Perceptual analysis of deviant speech dimensions allows the clinician to infer the neuroanatomical site of lesion and etiology.",
-      "The Mayo Clinic Dysarthria Studies (three papers, 1969\u20131975) remain the foundational reference for dysarthria classification and are taught in every SLP graduate program.",
-      "Duffy's textbook (Motor Speech Disorders, 2005/2013) expanded and updated these findings into the contemporary classification framework used in practice today."
+      "Darley, Aronson & Brown (1969), Journal of Speech and Hearing Research, 12(2):246\u2013269.",
+      "No abstract is available and the full text is not freely accessible, so specific findings are not listed."
     ],
-    "clinicalApplication": "Dysarthria differential diagnosis begins with systematic perceptual analysis of the key speech dimensions Darley et al. identified. When assessing a patient with dysarthria, characterize their speech along the major dimensions: resonance, phonation quality, prosody, articulation, rate, and respiratory support. The combination of deviant features points toward a dysarthria type, which in turn suggests the neurological substrate \u2014 informing both the medical team (neurological localization) and treatment planning (which mechanisms to target). For example: strain-strangled phonation + spastic articulation \u2192 spastic dysarthria \u2192 bilateral UMN lesion \u2192 target rate reduction, easy phonation onset, prosodic variation. This classification-to-treatment logic is the foundation of the Duffy framework used in contemporary motor speech practice.",
+    "clinicalApplication": "This is a historical foundation paper for classifying dysarthria. For practice decisions, use more recent, freely available research in the library.",
     "sessionStats": {
-      "bestFit": "Any adult with acquired dysarthria of neurological etiology"
+      "bestFit": "Background reference for dysarthria classification"
     },
     "bestFitCriteria": [
-      "Adults with acquired dysarthria where differential diagnosis by type is needed to guide treatment and communicate findings to the neurological team.",
-      "Clinicians assessing patients with new neurological diagnoses where speech motor system localization has clinical value.",
-      "Motor speech evaluation of any etiology: stroke, TBI, degenerative disease, tumor, surgical damage."
+      "Clinicians learning the history of dysarthria classification.",
+      "Citing the original Mayo Clinic dysarthria study."
     ]
   },
   {
@@ -2146,8 +2116,8 @@
     "journal": "Journal of Rehabilitation Medicine",
     "year": 2013,
     "pmid": "23803687",
-    "evidenceLevel": "1b",
-    "evidenceType": "RCT",
+    "evidenceLevel": "2",
+    "evidenceType": "Three-arm non-randomized controlled trial with 6-month follow-up",
     "areas": [
       "Cognitive-Communication"
     ],
@@ -2159,28 +2129,25 @@
       "Severe TBI",
       "Participation"
     ],
-    "summary": "RCT demonstrating that structured communication partner training for people with severe TBI significantly improved both partner communication behavior and the communication of the person with TBI \u2014 achieving better outcomes than supported conversation alone.",
+    "summary": "Non-randomized controlled trial of 44 outpatients with severe chronic TBI: a 10-week conversational skills program that trained communication partners together with the person with TBI (JOINT), vs. training the person with TBI alone (TBI SOLO), vs. waitlist. JOINT training improved the person with TBI's participation in conversation more than the other conditions, and gains were maintained at 6 months.",
     "isFoundation": false,
     "researchFindings": [
-      "Structured communication partner training (CPTN) produced significantly better conversational outcomes for people with severe TBI compared to a control condition.",
-      "Both the communication partner's skills (reduced domination, improved scaffolding) and the TBI participant's communication performance improved following CPTN.",
-      "Training targeted specific partner behaviors: asking open-ended questions, allowing sufficient processing time, checking understanding, and avoiding leading or yes/no questions.",
-      "Improvements in communication were measured with ecologically valid conversational tasks, not just standardized cognitive-linguistic tests.",
-      "The approach is grounded in supported conversation and social communication literature, adapted for the specific challenges of TBI (impulsivity, topic maintenance, tangentiality, word-finding).",
-      "Gains in partner skills were maintained at follow-up, and partners reported increased confidence and reduced communication frustration."
+      "44 outpatients with severe chronic TBI took part in a three-arm non-randomized controlled trial with 6-month follow-up.",
+      "Both treatment groups received a 10-week conversational skills program with weekly group and individual sessions; JOINT included the communication partner, TBI SOLO focused on the person with TBI only.",
+      "Primary outcomes were blind ratings of the person with TBI's participation in conversation on the Adapted Kagan scales.",
+      "Communication partner training (JOINT) improved conversational performance compared with TBI SOLO and waitlist.",
+      "Results were maintained 6 months after training."
     ],
-    "clinicalApplication": "For adults with severe TBI with social communication impairment, partner training is an essential component of rehabilitation \u2014 not an optional add-on. Train communication partners (family members, care workers, employers) in specific strategies: allow 5\u201310 second wait time before prompting (TBI processing time is longer); use open-ended rather than yes/no questions; scaffold the topic explicitly; avoid simultaneous competing stimuli; summarize and check understanding regularly. Track partner skill use as a treatment outcome, not just the client's communication performance. In community re-entry settings, extending communication partner training to vocational, social, and educational environments significantly increases real-world generalization.",
+    "clinicalApplication": "For people with chronic severe TBI, include their everyday communication partners in conversational skills training rather than treating the person alone. In this trial, joint training over 10 weeks (weekly group and individual sessions) improved conversation more than individual training, with gains lasting 6 months. The Adapted Kagan scales were a sensitive outcome measure.",
     "sessionStats": {
-      "frequency": "1\u20132x/week partner training sessions",
-      "sessionLength": "45\u201360 min",
-      "dose": "Typically 6\u201310 structured partner training sessions",
-      "bestFit": "Moderate-severe TBI with social communication and conversation impairment"
+      "frequency": "Weekly group and individual sessions",
+      "dose": "10 weeks",
+      "bestFit": "Chronic severe TBI with an available communication partner"
     },
     "bestFitCriteria": [
-      "Adults with moderate-to-severe TBI and social communication deficits (topic maintenance, impulsivity, reduced social appropriateness, word-finding in conversation).",
-      "TBI clients with consistent communication partners (family, care staff) who are willing to participate in structured training.",
-      "Community re-entry or outpatient TBI rehabilitation where participation in real-world communication contexts is the primary goal.",
-      "Cases where standardized cognitive-linguistic test scores underestimate real-world communication breakdown."
+      "Adults with chronic severe TBI and social communication difficulties.",
+      "A family member or other regular communication partner who can attend.",
+      "Goals focused on everyday conversation."
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/23803687/"
   },
@@ -2329,8 +2296,8 @@
     "journal": "Journal of Speech, Language, and Hearing Research",
     "year": 2003,
     "pmid": "12959471",
-    "evidenceLevel": "2",
-    "evidenceType": "Phase II clinical trial",
+    "evidenceLevel": "3",
+    "evidenceType": "Stage 2 clinical trial (single group)",
     "areas": [
       "Fluency"
     ],
@@ -2343,28 +2310,24 @@
       "Phase II trial",
       "Smooth speech"
     ],
-    "summary": "Phase II trial establishing the Camperdown Program as an effective prolonged-speech stuttering treatment. Sixteen of 19 participants achieved minimal or no stuttering in everyday speaking at normal-range speech rates in approximately 20 clinic hours \u2014 fewer than traditional programs.",
+    "summary": "Stage 2 clinical trial of the Camperdown Program, a prolonged-speech treatment for adults who stutter that needs fewer clinician hours and has no formal transfer phase. Of 30 enrolled, 16 completed all requirements; they showed minimal or no stuttering in everyday speaking for up to 12 months with normal speech rates, after a mean of 20 clinic hours.",
     "isFoundation": false,
     "researchFindings": [
-      "The Camperdown Program is a reconceptualized prolonged-speech treatment that teaches a 'smooth speech' pattern using a simplified intonation model \u2014 eliminating the formal transfer phase required by earlier prolonged-speech programs.",
-      "Sixteen of 19 participants demonstrated minimal or no stuttering (\u22642% syllables stuttered) in everyday speaking situations for up to 12 months in the maintenance phase.",
-      "Speech rates for successful completers were within the normal conversational range \u2014 a meaningful clinical improvement over earlier prolonged-speech approaches that often produced unnatural-sounding speech.",
-      "Mean clinic attendance was approximately 20 hours \u2014 significantly fewer therapist-contact hours than traditional smooth-speech programs.",
-      "Participants self-evaluated their speech quality using a simplified 9-point rating scale, enabling independent self-management without formal transfer activities.",
-      "No formal transfer phase is required: generalization is built into the program through real-world self-evaluation and practice in progressively challenging situations."
+      "The Camperdown Program teaches prolonged speech without incorporating target behaviors in clinician instruction, without programmed instruction, and without clinician identification of stuttering moments; it has no formal transfer phase.",
+      "30 participants enrolled; final outcome data were reported for the 16 who completed all requirements, including 12-month post-treatment data.",
+      "These 16 showed minimal or no stuttering in everyday speaking situations for up to 12 months after entering maintenance, with speech rates in the normal range.",
+      "Speech naturalness and social validation data were favorable; self-report data were generally supportive but less positive.",
+      "Outcomes were achieved in a mean of 20 hours of clinic attendance per participant, far fewer than intensive 2\u20133-week programs."
     ],
-    "clinicalApplication": "The Camperdown Program is a clinically efficient, evidence-supported fluency-shaping approach for adults with persistent developmental stuttering. Clinical components: (1) brief training in a 'smooth speech' prolonged-speech pattern; (2) self-evaluation using a 9-point speech naturalness scale to calibrate between sounding natural and being fluent; (3) systematic practice in progressively challenging real-world situations without a formal transfer phase. The reduced therapist-hour requirement makes it practical in outpatient and telehealth settings. This program is most appropriate for adults who are motivated to adopt a fluency technique and can tolerate the briefly unnatural quality of early prolonged speech as a transitional step. Pair with OASES (Yaruss & Quesal) to track quality of life outcomes alongside stuttering frequency.",
+    "clinicalApplication": "The Camperdown Program is an efficient prolonged-speech option for adults who stutter, averaging about 20 clinic hours. For those who completed the program, stuttering stayed minimal in everyday speech for up to a year. Nearly half of enrolled participants didn't complete it, so plan for engagement and follow-up. This was a single-group trial; randomized trials followed.",
     "sessionStats": {
-      "frequency": "Intensive initial phase; then weekly maintenance fading",
-      "sessionLength": "60 min",
-      "dose": "~20 total clinic hours; intensive or distributed schedule",
-      "bestFit": "Adults with persistent developmental stuttering seeking fluency-focused treatment"
+      "dose": "Mean 20 hours of clinic attendance",
+      "bestFit": "Adults who stutter"
     },
     "bestFitCriteria": [
-      "Adults with persistent developmental stuttering who are motivated to adopt a prolonged-speech technique in daily conversation.",
-      "Clients for whom fluency (reducing disfluency frequency) rather than stuttering modification is the primary treatment goal.",
-      "Outpatient or telehealth settings where treatment efficiency (fewer required clinic hours) is a logistic or clinical priority.",
-      "Clients who have trialed other fluency approaches and need a structured, evidence-based protocol with a defined endpoint."
+      "Adults who stutter seeking a speech-restructuring program.",
+      "Services with limited clinician hours.",
+      "Clients able to commit to a maintenance phase."
     ]
   },
   {
@@ -2390,28 +2353,23 @@
       "Online therapy",
       "Fluency shaping"
     ],
-    "summary": "First Level 1b RCT of the Camperdown Program. Telehealth delivery was non-inferior to face-to-face: both groups achieved 50\u201357% reduction in stuttering at 9 months, establishing telehealth as a clinically equivalent delivery option.",
+    "summary": "Non-inferiority RCT of 40 adults who stutter comparing the Camperdown Program delivered by telehealth vs. face to face. Stuttering frequency at 9 months didn't differ (telehealth 0.8% lower %SS after adjustment), with no differences up to 12 months post-treatment, and telehealth used on average 221 fewer minutes of clinician contact.",
     "isFoundation": false,
     "researchFindings": [
-      "Parallel-group non-inferiority RCT: 20 adults received Camperdown Program via telehealth (videoconference), 20 received face-to-face \u2014 groups were randomized and outcomes assessed by blinded raters.",
-      "Face-to-face group achieved a mean 57% reduction in percentage of syllables stuttered (%SS) at 9 months; telehealth group achieved 50% reduction \u2014 within the pre-specified non-inferiority margin.",
-      "No significant between-group differences were found on primary or secondary outcomes at any assessment point.",
-      "Client satisfaction and program adherence were similar across delivery formats.",
-      "Blinded remote assessment of real-world speech samples (not in-clinic readings) was used as the primary outcome \u2014 a methodologically strong feature.",
-      "This is Level 1b evidence specifically for telehealth delivery of a stuttering treatment \u2014 one of the few stuttering treatment RCTs with a telehealth-specific design."
+      "40 adults who stutter (at least 2% syllables stuttered, no speech-restructuring treatment in the past 12 months) were randomized: 20 to telehealth and 20 to face-to-face Camperdown Program.",
+      "Primary outcomes: %SS before treatment and at 9 months post-randomization, and clinician contact hours.",
+      "There was no statistically or clinically significant difference in %SS at 9 months; adjusted for baseline, telehealth had 0.8% lower %SS.",
+      "No differences in %SS were found immediately post-treatment or at 6 and 12 months post-treatment.",
+      "The telehealth group used significantly less clinician contact time (on average 221 minutes less)."
     ],
-    "clinicalApplication": "This RCT directly authorizes telehealth delivery of the Camperdown Program as evidence-based practice \u2014 not a fallback option. For SLPs in telehealth settings, this is the highest-level evidence supporting remote delivery of a fluency treatment. The protocol is identical whether delivered in person or via video: smooth-speech training, 9-point self-evaluation, progressive real-world practice. Telehealth delivery offers an ecological advantage for stuttering: clients practice in their actual speaking environments (phone calls, work meetings, social situations) rather than the clinic \u2014 reducing the transfer challenge that is a known limitation of fluency-shaping approaches. Use this RCT evidence when justifying stuttering telehealth services to insurers or documenting evidence-based telehealth practice.",
+    "clinicalApplication": "The Camperdown Program can be delivered by telehealth for adults who stutter with outcomes no worse than face-to-face treatment, and it used less clinician time in this trial. Offer telehealth delivery to clients who have trouble accessing in-person services.",
     "sessionStats": {
-      "frequency": "1\u20132x/week via video",
-      "sessionLength": "45\u201360 min",
-      "dose": "~20 total clinic hours via telehealth",
-      "bestFit": "Adults with persistent stuttering; particularly suited for telehealth delivery"
+      "bestFit": "Adults who stutter, especially those with limited access to in-person services"
     },
     "bestFitCriteria": [
-      "Adults with persistent developmental stuttering who receive or prefer telehealth treatment delivery.",
-      "Clinicians needing Level 1b RCT evidence to justify telehealth stuttering treatment to insurers or program reviewers.",
-      "Outpatient or private practice settings where telehealth is a standard or preferred delivery format.",
-      "Rural or geographically isolated adults with stuttering for whom clinic attendance is a barrier."
+      "Adults who stutter (at least 2% syllables stuttered).",
+      "Clients facing distance or access barriers.",
+      "Services offering the Camperdown Program."
     ]
   },
   {
@@ -2437,40 +2395,37 @@
       "Emotional impact",
       "Participation"
     ],
-    "summary": "Development and validation of the OASES \u2014 a comprehensive patient-reported outcome measure for stuttering spanning four sections: general information about stuttering, reactions to stuttering, communication in daily situations, and quality of life impact.",
+    "summary": "Paper describing the Overall Assessment of the Speaker's Experience of Stuttering (OASES), an ICF-based instrument capturing the experience of stuttering from the speaker's perspective, including its development, reliability and validity assessment, and scoring.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "The OASES assesses the full impact of stuttering using four sections: (I) general information and attitudes about stuttering; (II) affective, behavioral, and cognitive reactions to stuttering; (III) functional communication across daily life situations; (IV) quality of life impact.",
-      "Unlike percent stuttered syllables or speaking rate measures, the OASES captures the full spectrum of stuttering impact as experienced by the speaker \u2014 aligning with WHO-ICF activity and participation domains.",
-      "Internal consistency and test-retest reliability are strong; the OASES discriminates between people who stutter and non-stuttering controls.",
-      "OASES scores are sensitive to change following stuttering treatment \u2014 both fluency-shaping and stuttering modification treatment programs produce measurable OASES improvement.",
-      "The OASES is available for adolescents and adults; an elementary-age version also exists.",
-      "Clinically, the OASES Section IV (quality of life) and Section III (communication situations) are particularly useful for identifying life participation goals and prioritizing treatment targets."
+      "The OASES is based on the WHO International Classification of Functioning, Disability and Health.",
+      "It collects information on (a) general perspectives about stuttering, (b) affective, behavioral and cognitive reactions to stuttering, (c) functional communication difficulties, and (d) impact on quality of life.",
+      "The paper summarizes scale development, reliability and validity assessment, and scoring procedures.",
+      "It is intended to help document the outcomes of different treatment approaches for adults who stutter."
     ],
-    "clinicalApplication": "Administer the OASES at the start of every stuttering treatment episode and at regular intervals to capture the client's experience of stuttering beyond fluency counts. Many adults who stutter show significant OASES improvement even when disfluency rates do not change markedly \u2014 reflecting improved attitudes, reduced avoidance, and better participation. Use OASES Section III to identify which communication situations are most avoided or feared, and prioritize these as treatment contexts for generalization practice. Section II emotional reactions can guide referral for cognitive-behavioral therapy (CBT) or acceptance and commitment therapy (ACT) when emotional impact is primary. The OASES reinforces the message to clients that successful stuttering therapy is not just about fluency.",
+    "clinicalApplication": "Use the OASES alongside fluency counts to capture how stuttering affects a person's reactions, daily communication and quality of life, and to measure treatment outcomes from their perspective. Its four sections can help identify treatment priorities.",
     "sessionStats": {
-      "bestFit": "All adults who stutter, across treatment approaches"
+      "bestFit": "Adults who stutter"
     },
     "bestFitCriteria": [
-      "Any adult who stutters where quality of life, emotional impact, and participation are relevant treatment outcomes alongside fluency measures.",
-      "Pre- and post-treatment documentation of comprehensive stuttering impact.",
-      "Stuttering treatment programs using acceptance-based, participation-focused, or combined treatment approaches.",
-      "Cases where the client's distress about stuttering is disproportionate to the observable severity \u2014 OASES quantifies this gap."
+      "Adults who stutter, at assessment and as an outcome measure.",
+      "Clients whose stuttering affects participation and quality of life.",
+      "Any stuttering treatment approach."
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/16620945/"
   },
   {
     "id": "obrian-2003-webcam-stuttering",
-    "title": "Telehealth Treatment of Adults who Stutter: Comparing Telephone and Internet Delivery of a Stuttering Treatment Program",
-    "shortTitle": "Telehealth Delivery for Stuttering Treatment",
+    "title": "Telehealth Delivery of the Camperdown Program for Adults Who Stutter: A Phase I Trial",
+    "shortTitle": "Telehealth Camperdown Program for Adults Who Stutter (Phase I)",
     "authors": "O'Brian, S., Packman, A., & Onslow, M.",
     "authorShort": "O'Brian et al.",
     "journal": "Journal of Speech, Language, and Hearing Research",
     "year": 2008,
-    "pmid": "18756210",
-    "evidenceLevel": "1b",
-    "evidenceType": "Controlled trial",
+    "pmid": "18230865",
+    "evidenceLevel": "3",
+    "evidenceType": "Phase I trial (single group, n=10)",
     "areas": [
       "Fluency"
     ],
@@ -2483,27 +2438,25 @@
       "Fluency treatment",
       "Technology"
     ],
-    "summary": "Controlled comparison demonstrating that internet-delivered stuttering treatment (smooth speech program) produced equivalent outcomes to telephone delivery, with both telehealth formats achieving similar fluency gains to clinic-based treatment \u2014 supporting telehealth as a viable delivery mode for stuttering.",
+    "summary": "Phase I trial of the Camperdown Program (speech restructuring) delivered entirely remotely, with clinician contact by telephone and email. Ten adults who stutter completed it, with an 82% reduction in stuttering frequency immediately after treatment and 74% at 6 months, though individual responses varied considerably.",
     "isFoundation": false,
     "researchFindings": [
-      "Internet-delivered and telephone-delivered smooth speech stuttering treatment produced equivalent outcomes on percent syllables stuttered (%SS) and speaking rate at post-treatment and follow-up.",
-      "Both telehealth formats produced outcomes comparable to published results from face-to-face delivery of the same smooth speech program.",
-      "Telehealth delivery significantly reduces barriers to stuttering treatment for adults in rural or underserved areas, or those with work/family scheduling constraints.",
-      "Generalization tasks completed in the client's real-world environment (rather than the clinic) are a natural advantage of telehealth \u2014 clients practice in the actual speaking contexts they want to improve.",
-      "Client satisfaction with telehealth delivery was high; technical issues (connectivity) were the primary reported limitation at the time of the study.",
-      "Outcome generalization from the treatment room to daily life is a consistent challenge in stuttering treatment \u2014 telehealth delivery may offer an inherent ecological advantage."
+      "All treatment was delivered remotely, with participant\u2013clinician contact by telephone and email.",
+      "10 adults completed the program.",
+      "Stuttering frequency fell by 82% immediately after treatment and by 74% six months after treatment.",
+      "There was significant individual variation in response.",
+      "The authors conclude telehealth Camperdown has potential for clients without access to face-to-face treatment."
     ],
-    "clinicalApplication": "Telehealth is a well-supported delivery mode for stuttering treatment \u2014 not a second-tier option. For adults with persistent developmental stuttering, offer telehealth as a primary delivery option when clinic access is limited, when work or family obligations limit attendance, or when the client is geographically distant. The smooth speech / fluency-shaping format used in the O'Brian studies is highly compatible with video-based telehealth: clinicians can monitor rate, airflow, and onset via video as effectively as in person. Assign real-world practice tasks during telehealth sessions that leverage the client's home and community environments \u2014 the in-home setting eliminates the \"transfer out of clinic\" problem that often limits stuttering treatment generalization.",
+    "clinicalApplication": "The Camperdown Program can be delivered remotely by telephone and email, with large average reductions in stuttering in this small early trial. Expect variation between individuals and monitor progress closely. Later randomized trials (e.g., Carey et al. 2010, also in the library) tested telehealth delivery more rigorously.",
     "sessionStats": {
-      "frequency": "1\u20132x/week",
-      "sessionLength": "45\u201360 min via video",
-      "bestFit": "Adults with persistent stuttering in any geographic setting; rural and underserved populations"
+      "bestFit": "Adults who stutter without access to face-to-face treatment"
     },
     "bestFitCriteria": [
-      "Adults with persistent developmental stuttering who have scheduling, geographic, or access barriers to in-person clinic attendance.",
-      "Any stuttering treatment program offering telehealth as a delivery mode.",
-      "Fluency-shaping treatment programs (smooth speech, prolonged speech) where online delivery is planned."
-    ]
+      "Adults who stutter in rural or underserved areas.",
+      "Clients who can do treatment by phone and email.",
+      "Services offering the Camperdown Program."
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18230865/"
   },
   {
     "id": "iverach-2017-anxiety-stuttering",
@@ -2529,26 +2482,23 @@
       "Avoidance",
       "Quality of life"
     ],
-    "summary": "Review establishing that social anxiety disorder co-occurs in approximately 40% of adults who stutter \u2014 significantly higher than population norms \u2014 with clinical implications for integrated treatment of stuttering and anxiety.",
+    "summary": "Review assessing whether research on anxiety and stuttering improved on five methodological problems identified in a 1999 review. Studies since then provided much stronger evidence of a relationship between stuttering and anxiety, with more focus on social anxiety, expectations of social harm and fear of negative evaluation.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "Adults who stutter have significantly elevated rates of social anxiety disorder (SAD) compared to the general population \u2014 approximately 40% meet diagnostic criteria for SAD.",
-      "Social anxiety in people who stutter is often specifically triggered by speaking situations \u2014 not a general anxiety disorder \u2014 making it directly relevant to stuttering treatment.",
-      "Avoidance behaviors (avoiding calls, presentations, job interviews, social situations) driven by anxiety about stuttering significantly compound the disability beyond the disfluency itself.",
-      "Stuttering-specific anxiety is often under-treated in speech therapy because SLPs may not screen for it, and mental health providers may not address the speech-specific dimension.",
-      "Cognitive-behavioral therapy (CBT) for social anxiety, combined with speech treatment, produces better outcomes than speech treatment alone for adults with co-occurring stuttering and anxiety.",
-      "Acceptance and Commitment Therapy (ACT) applied to stuttering addresses experiential avoidance and psychological flexibility \u2014 with promising emerging evidence for reducing stuttering-related suffering."
+      "Evaluated literature published since the Menzies et al. (1999) review against five methodological issues: the construct of anxiety, trait anxiety measures, participant numbers, treatment status of participants and speaking tasks.",
+      "Despite some remaining ambiguous findings, research since 1999 provided far stronger evidence of a relationship between stuttering and anxiety.",
+      "Research has focused more on social anxiety, expectancies of social harm and fear of negative evaluation.",
+      "The authors call for better research design, more statistical power, multidimensional anxiety measures and further development of anxiety treatments for people who stutter."
     ],
-    "clinicalApplication": "Screen every adult who stutters for social anxiety and avoidance using tools like the Overall Assessment of the Speaker's Experience of Stuttering (OASES) and a simple anxiety screener (GAD-7 or PHQ-9). When elevated anxiety or avoidance is identified, the treatment plan should explicitly address both the fluency and the anxiety dimensions. Options: integrate CBT techniques (cognitive restructuring, graduated exposure to feared speaking situations) directly into fluency treatment; refer to a psychologist for concurrent CBT/ACT; or use ACT-based fluency treatment (Acceptance and Commitment Therapy approaches adapted for stuttering). Do not assume that achieving better fluency will automatically reduce anxiety \u2014 for some clients, the opposite is needed first.",
+    "clinicalApplication": "Anxiety, particularly social anxiety and fear of negative evaluation, is related to stuttering, so screen adults who stutter for anxiety and consider whether anxiety treatment is needed alongside speech treatment. This review is about the strength of the research on the relationship; it doesn't give prevalence figures or test treatments.",
     "sessionStats": {
-      "frequency": "1\u20132x/week",
-      "bestFit": "Adults who stutter with elevated social anxiety, avoidance, or psychological distress"
+      "bestFit": "Adults who stutter with social anxiety or fear of negative evaluation"
     },
     "bestFitCriteria": [
-      "Adults who stutter presenting with avoidance of speaking situations, social anxiety, or significant emotional distress related to stuttering.",
-      "Stuttering treatment programs where the gap between in-clinic fluency and real-world communication participation is large \u2014 anxiety and avoidance may be the limiting factor.",
-      "Cases where referral for concurrent psychological treatment (CBT, ACT) is clinically appropriate."
+      "Adults who stutter who report anxiety or avoidance.",
+      "Deciding whether to screen for or refer for anxiety.",
+      "Planning psychosocial goals alongside fluency treatment."
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/21478283/"
   },
@@ -2650,8 +2600,8 @@
     "journal": "Augmentative and Alternative Communication",
     "year": 2013,
     "pmid": "23705813",
-    "evidenceLevel": "2",
-    "evidenceType": "Perspective / clinical framework",
+    "evidenceLevel": "3",
+    "evidenceType": "Expert commentary / position paper",
     "areas": [
       "AAC"
     ],
@@ -2665,26 +2615,22 @@
       "Accessibility",
       "Communication apps"
     ],
-    "summary": "Examines the benefits and clinical challenges of iPad and mobile technology as AAC tools, establishing frameworks for evidence-based integration of apps into AAC practice \u2014 addressing both the promise of accessible, low-cost AAC and the risks of unsupported device adoption.",
+    "summary": "Paper on the benefits and challenges of the iPad and other mobile technologies for people who require AAC, including those with acquired neurogenic and degenerative neurological conditions.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "Mobile devices (iPad, Android tablets, smartphones) have dramatically increased access to AAC technology by lowering cost barriers \u2014 high-quality AAC apps are available at a fraction of the cost of dedicated SGDs.",
-      "The social acceptability of mobile devices is significantly higher than dedicated AAC devices \u2014 reducing stigma concerns for adults and adolescents.",
-      "The proliferation of apps requires clinicians to apply rigorous evaluation frameworks \u2014 not all apps with \"AAC\" labeling are clinically appropriate, and app quality varies enormously.",
-      "Customization, vocabulary organization, symbol systems, and motor access must be evaluated for each client \u2014 a specific app may be ideal for one client and inappropriate for another.",
-      "Frame shifts: mobile technology has shifted AAC from specialist-only equipment to a mainstream technology accessible to clients, families, and SLPs without high-tech equipment procurement barriers.",
-      "Ongoing training, follow-up, and system updating remain critical \u2014 clients who receive a device or app without comprehensive implementation support have poor outcomes."
+      "Potential benefits: increased awareness and social acceptance of AAC, greater consumer empowerment in accessing AAC, increased adoption of AAC technologies, greater functionality and interconnectivity, and wider diffusion of AAC research and development.",
+      "Challenges: keeping the focus on communication rather than technology, developing new AAC service delivery models to ensure good outcomes, ensuring ease of access for everyone who needs AAC, and supporting a wide range of communication functions.",
+      "The authors call for collaboration among stakeholders to support research, development and implementation."
     ],
-    "clinicalApplication": "When considering AAC apps for adults with acquired communication needs, apply a systematic evaluation framework: does the app support the client's vocabulary needs? Is the access method appropriate (touch, switch, eye gaze)? Is the symbol system or text-based layout suitable for the client's language and literacy profile? Test multiple apps in trial periods before final recommendation. For insurance purposes, determine whether an app on a consumer device constitutes a covered SGD \u2014 this varies by payer. Document app features, vocabulary organization rationale, and access method in the AAC evaluation. Critically, prescribe training alongside the app \u2014 the evidence consistently shows that unsupported app adoption leads to abandonment.",
+    "clinicalApplication": "Mobile devices and apps can make AAC more accessible and acceptable, but keep the focus on communication rather than the device: assess access needs, make sure the system supports the communication functions the person needs, and provide the service support needed for successful use.",
     "sessionStats": {
-      "sessionLength": "App evaluation: 1\u20133 sessions; training: 6\u201320 sessions",
-      "bestFit": "Any adult requiring AAC where mobile technology is an appropriate access modality"
+      "bestFit": "Adults who use or are considering mobile-technology-based AAC"
     },
     "bestFitCriteria": [
-      "Adults with acquired communication needs where iPad or mobile device-based AAC is being considered.",
-      "AAC evaluations where low-cost, socially acceptable AAC technology is a priority.",
-      "Clinicians evaluating communication apps for clinical recommendation \u2014 applying evidence-based selection criteria."
+      "Adults with acquired neurogenic or degenerative conditions considering tablet-based AAC.",
+      "Families asking about iPad apps for communication.",
+      "Teams planning AAC service delivery."
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/23705813/"
   },
