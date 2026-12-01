@@ -7,7 +7,7 @@
     "authorShort": "Maas et al.",
     "journal": "American Journal of Speech-Language Pathology",
     "year": 2008,
-    "pmid": "18663107",
+    "pmid": "18663111",
     "evidenceLevel": "2",
     "evidenceType": "Tutorial review",
     "areas": [
@@ -43,7 +43,8 @@
       "Dysarthria of any etiology where behavioral intervention is appropriate.",
       "Any motor speech client where home practice or carryover is a treatment goal.",
       "Clinicians designing or evaluating motor speech treatment protocols."
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18663111/"
   },
   {
     "id": "kleim-jones-2008",
@@ -99,13 +100,13 @@
   },
   {
     "id": "dollaghan-2004",
-    "title": "Evidence-Based Practice in Communication Disorders: What Do We Know, and When Do We Know It?",
+    "title": "Evidence-based practice in communication disorders: what do we know, and when do we know it?",
     "shortTitle": "Evidence-Based Practice in Communication Disorders",
     "authors": "Dollaghan, C. A.",
     "authorShort": "Dollaghan",
     "journal": "Journal of Communication Disorders",
     "year": 2004,
-    "pmid": "15450780",
+    "pmid": "15231419",
     "evidenceLevel": "3",
     "evidenceType": "Expert review",
     "areas": [
@@ -134,7 +135,8 @@
       "Clinicians explaining their rationale for treatment choices to patients, families, or payers.",
       "SLPs mentoring students or CFs in evidence-based clinical reasoning.",
       "Settings where treatment approaches are being standardized or reviewed."
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15231419/"
   },
   {
     "id": "dollaghan-2007",
@@ -176,13 +178,13 @@
   },
   {
     "id": "threats-2006",
-    "title": "Towards an International Framework for Communication Disorders: Use of the ICF",
+    "title": "Towards an international framework for communication disorders: Use of the ICF",
     "shortTitle": "ICF Framework for Communication Disorders",
     "authors": "Threats, T. T.",
     "authorShort": "Threats",
     "journal": "Journal of Communication Disorders",
     "year": 2006,
-    "pmid": "16480729",
+    "pmid": "16597447",
     "evidenceLevel": "3",
     "evidenceType": "Expert review",
     "areas": [
@@ -212,7 +214,8 @@
       "SLPs writing goals that need to address real-world participation beyond the clinical setting.",
       "Settings where treatment justification requires demonstrating functional impact.",
       "Clinicians advocating for continued care when standardized test scores have plateaued."
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16597447/"
   },
   {
     "id": "bhogal-2003",
@@ -263,8 +266,8 @@
     "id": "ecologic-2026",
     "title": "Improving Language in Individual Conversation-Level Therapy: Group and Individual Results of ECoLoGiC Treatment for People With Moderate and Severe Aphasia",
     "shortTitle": "ECoLoGiC Conversation-Level Aphasia Treatment",
-    "authors": "Elman, R. J., & Bernstein-Ellis, E.",
-    "authorShort": "Elman & Bernstein-Ellis",
+    "authors": "Leaman, M. C., Edmonds, L. A., Oleson, J., & Williams, K. N.",
+    "authorShort": "Leaman et al.",
     "journal": "American Journal of Speech-Language Pathology",
     "year": 2026,
     "pmid": "41557843",
@@ -302,7 +305,8 @@
       "Clients who have plateaued with impairment-based therapy and need a functional, conversation-focused approach.",
       "Situations where caregiver-reported communication breakdown in daily conversation is documented.",
       "IPR, outpatient, or community re-entry settings where participation-level outcomes are prioritized."
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41557843/"
   },
   {
     "id": "constant-therapy-2025",
@@ -400,13 +404,13 @@
   },
   {
     "id": "behrman-2008",
-    "title": "Voice Therapy, Vocal Hygiene Education, and Self-Study in Women with Phonotraumatic Vocal Fold Lesions",
+    "title": "Vocal Hygiene Education, Voice Production Therapy, and the Role of Patient Adherence: A Treatment Effectiveness Study in Women With Phonotrauma",
     "shortTitle": "VP Therapy vs. Vocal Hygiene in Phonotrauma",
     "authors": "Behrman, A., Rutledge, J., Hembree, A., & Sheridan, S.",
     "authorShort": "Behrman et al.",
-    "journal": "American Journal of Speech-Language Pathology",
+    "journal": "Journal of Speech, Language, and Hearing Research",
     "year": 2008,
-    "pmid": "18840690",
+    "pmid": "18367682",
     "evidenceLevel": "1b",
     "evidenceType": "RCT",
     "areas": [
@@ -442,7 +446,8 @@
       "Voice clients with measurable VHI elevation at baseline.",
       "Any voice client where adherence to home practice is a clinical concern.",
       "When choosing between vocal hygiene counseling and direct voice production therapy as a primary approach."
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18367682/"
   },
   {
     "id": "pulvermuller-2001",
@@ -674,13 +679,13 @@
   },
   {
     "id": "carnaby-2006",
-    "title": "Pragmatic randomised controlled trial of swallowing therapy in acute stroke patients",
+    "title": "Behavioural intervention for dysphagia in acute stroke: a randomised controlled trial",
     "shortTitle": "Intensive Dysphagia Therapy in Acute Stroke",
     "authors": "Carnaby, G., Hankey, G. J., & Pizzi, J.",
     "authorShort": "Carnaby et al.",
-    "journal": "BMJ",
+    "journal": "The Lancet Neurology",
     "year": 2006,
-    "pmid": "16478830",
+    "pmid": "16361020",
     "evidenceLevel": "1b",
     "evidenceType": "RCT",
     "areas": [
@@ -714,17 +719,18 @@
       "Adults with acute post-stroke oropharyngeal dysphagia in inpatient acute care or IPR settings.",
       "Cases where treatment frequency for dysphagia is under discussion with the team or rehabilitation manager.",
       "Clients at high risk for aspiration pneumonia where evidence-supported treatment intensity can be justified."
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16361020/"
   },
   {
     "id": "stemple-1994-vfe",
-    "title": "Efficacy of Vocal Function Exercises as a method of improving voice production",
+    "title": "Efficacy of vocal function exercises as a method of improving voice production",
     "shortTitle": "Vocal Function Exercises (VFE) Efficacy",
     "authors": "Stemple, J. C., Lee, L., D'Amico, B., & Pickup, B.",
     "authorShort": "Stemple et al.",
     "journal": "Journal of Voice",
     "year": 1994,
-    "pmid": "7995746",
+    "pmid": "7987430",
     "evidenceLevel": "2",
     "evidenceType": "Controlled trial",
     "areas": [
@@ -761,7 +767,8 @@
       "Older adults with presbyphonia where progressive exercise is a priority.",
       "Post-surgical voice clients (thyroplasty, vocal fold augmentation) during maintenance phase.",
       "Professional voice users needing a structured conditioning regimen between performance periods."
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7987430/"
   },
   {
     "id": "ramig-2001-lsvt",
@@ -904,52 +911,6 @@
     ]
   },
   {
-    "id": "kennedy-2008-tbi",
-    "title": "Evidence-Based Systematic Review: Effects of External Aids on Individuals With Moderate-Severe Traumatic Brain Injury",
-    "shortTitle": "External Aids for TBI: Systematic Review",
-    "authors": "Kennedy, M. R. T., Coelho, C., Turkstra, L., Ylvisaker, M., Moore Sohlberg, M., Yorkston, K., Chiou, H. H., & Kan, P. F.",
-    "authorShort": "Kennedy et al.",
-    "journal": "Journal of Speech, Language, and Hearing Research",
-    "year": 2008,
-    "pmid": "18658047",
-    "evidenceLevel": "1a",
-    "evidenceType": "Systematic review",
-    "areas": [
-      "Cognitive-Communication"
-    ],
-    "tags": [
-      "TBI",
-      "External aids",
-      "Memory",
-      "Cognitive-communication",
-      "Compensatory strategies",
-      "Technology"
-    ],
-    "summary": "Systematic review establishing strong evidence that external memory and cognitive aids (notebooks, electronic devices, structured cueing systems) improve functional outcomes for adults with moderate-to-severe TBI.",
-    "isFoundation": false,
-    "researchFindings": [
-      "External cognitive aids (memory notebooks, paging systems, smartphones, structured cueing hierarchies) have strong evidence for improving everyday functional task completion in moderate-to-severe TBI.",
-      "Errorless learning is the most consistently supported training approach for helping individuals with TBI learn to use external aids effectively.",
-      "Electronic devices (pagers, smartphones, reminder apps) had growing evidence at time of publication \u2014 the evidence base has continued to grow since 2008.",
-      "External aids are more effective than attempting to remediate memory impairment directly in moderate-to-severe TBI \u2014 the impairment may not be reversible, but the function can be compensated.",
-      "Systematic instruction (structured, repetitive training with the aid) is necessary \u2014 simply providing a device or notebook is insufficient.",
-      "Caregiver training in aid use and prompting strategies significantly improves generalization and maintenance."
-    ],
-    "clinicalApplication": "For moderate-to-severe TBI clients: prioritize external aid training over attempts to improve memory directly \u2014 the evidence does not support that the underlying impairment is substantially modifiable, but compensatory function is achievable. Select aids appropriate to the client's technology literacy, severity of impairment, and daily routine (e.g., smartphone reminders for tech-savvy clients, structured memory notebook for those who are not). Use errorless learning for aid training: model correct use \u2192 guided practice \u2192 fading support \u2192 independent performance. Train caregivers to prompt aid use without doing the task for the client. Document specific aid targets, training steps, and generalization data.",
-    "sessionStats": {
-      "frequency": "3\u20135x/week initially; faded as independence increases",
-      "sessionLength": "45\u201360 min",
-      "dose": "Systematic training typically 15\u201325 sessions before independent use",
-      "bestFit": "Moderate-severe TBI with memory/executive function impairment"
-    },
-    "bestFitCriteria": [
-      "Adults with moderate-to-severe TBI presenting with memory impairment that limits independent daily functioning.",
-      "Clients who have not made functional gains with direct memory remediation \u2014 shifting to compensatory aid-based approaches.",
-      "TBI rehabilitation at IPR, outpatient, or community re-entry level where functional independence is the primary goal.",
-      "Families and caregivers who are actively involved in supporting aid use at home."
-    ]
-  },
-  {
     "id": "bothe-2006-stuttering",
     "title": "Stuttering Treatment Research 1970\u20132005: Systematic Review Incorporating Trial Quality Assessment of Behavioral, Cognitive, and Related Approaches",
     "shortTitle": "Stuttering Treatment Systematic Review 1970\u20132005",
@@ -1003,7 +964,7 @@
     "authorShort": "Light & McNaughton",
     "journal": "Augmentative and Alternative Communication",
     "year": 2014,
-    "pmid": "25140898",
+    "pmid": "30952185",
     "evidenceLevel": "2",
     "evidenceType": "Framework / theoretical paper",
     "areas": [
@@ -1038,7 +999,8 @@
       "Clinicians conducting comprehensive AAC assessment or updating a client's intervention plan.",
       "Goal-setting for AAC users where participation-level outcomes need to be clearly defined and documented.",
       "Adults who have recently acquired the need for AAC (post-stroke, ALS, TBI) and are adjusting to AAC as a communication system."
-    ]
+    ],
+    "url": "https://doi.org/10.3109/07434618.2014.885080"
   },
   {
     "id": "thompson-2007-tuf",
@@ -1088,13 +1050,13 @@
   },
   {
     "id": "kagan-2001-sca",
-    "title": "Training Volunteers as Conversation Partners using \"Supported Conversation for Adults with Aphasia\" (SCA): A Controlled Trial",
+    "title": "Training Volunteers as Conversation Partners Using \"Supported Conversation for Adults With Aphasia\" (SCA): A Controlled Trial",
     "shortTitle": "Supported Conversation for Adults with Aphasia (SCA)",
-    "authors": "Kagan, A., Black, S. E., Duchan, J. F., Simmons-Mackie, N., & Square, P.",
+    "authors": "Kagan, A., Black, S. E., Duchan, J. F., Simmons-Mackie, N. N., & Square, P. A.",
     "authorShort": "Kagan et al.",
     "journal": "Journal of Speech, Language, and Hearing Research",
     "year": 2001,
-    "pmid": "11221113",
+    "pmid": "11407567",
     "evidenceLevel": "1b",
     "evidenceType": "Controlled trial",
     "areas": [
@@ -1130,7 +1092,8 @@
       "Clients in settings with consistent communication partners (family, care staff) who are willing to receive training.",
       "Aphasia treatment programs with a Life Participation Approach orientation.",
       "SNF, long-term care, or home health settings where maximizing communication participation is the primary goal."
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11407567/"
   },
   {
     "id": "boyle-2004-sfa",
@@ -1140,7 +1103,7 @@
     "authorShort": "Boyle",
     "journal": "American Journal of Speech-Language Pathology",
     "year": 2004,
-    "pmid": "15327035",
+    "pmid": "15339233",
     "evidenceLevel": "2",
     "evidenceType": "Single-subject experimental design",
     "areas": [
@@ -1177,7 +1140,8 @@
       "Any aphasia type \u2014 SFA evidence spans fluent and non-fluent syndromes.",
       "Clients in the subacute or chronic phase where naming treatment is a sustained treatment focus.",
       "Home program integration: SFA feature maps can be facilitated by trained family members or aides between sessions."
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15339233/"
   },
   {
     "id": "cherney-2010-orla",
@@ -1187,7 +1151,7 @@
     "authorShort": "Cherney",
     "journal": "Topics in Stroke Rehabilitation",
     "year": 2010,
-    "pmid": "20797961",
+    "pmid": "21239366",
     "evidenceLevel": "2",
     "evidenceType": "Pilot study / clinical series",
     "areas": [
@@ -1225,7 +1189,8 @@
       "Clients where improving oral language production fluency (not just word retrieval) is a treatment priority.",
       "Settings where home practice or computer-based self-administration can extend treatment dose.",
       "Clients whose daily communication involves predictable, recurring conversational scripts that can be targeted directly."
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21239366/"
   },
   {
     "id": "nickels-2002-naming",
@@ -1274,13 +1239,13 @@
   },
   {
     "id": "logemann-2008-thin-liquids",
-    "title": "A Randomized Study of Three Interventions for Aspiration of Thin Liquids in Patients with Dementia or Parkinson's Disease",
+    "title": "A Randomized Study of Three Interventions for Aspiration of Thin Liquids in Patients With Dementia or Parkinson's Disease",
     "shortTitle": "Three Interventions for Thin Liquid Aspiration: RCT",
-    "authors": "Logemann, J. A., Gensler, G., Robbins, J., Lindblad, A. S., Brandt, D., Hind, J. A., Kosek, S., Lundy, D., McGarvey-Toler, S., Rademaker, A. W., Sharma, G., Sessler, C., Miller, R., & Panther, K.",
+    "authors": "Logemann, J. A., Gensler, G., Robbins, J., Lindblad, A. S., Brandt, D., Hind, J. A., Kosek, S., Dikeman, K., Kazandjian, M., Gramigna, G. D., Lundy, D., McGarvey-Toler, S., & Miller Gardner, P. J.",
     "authorShort": "Logemann et al.",
-    "journal": "Annals of Internal Medicine",
+    "journal": "Journal of Speech, Language, and Hearing Research",
     "year": 2008,
-    "pmid": "18195336",
+    "pmid": "18230864",
     "evidenceLevel": "1b",
     "evidenceType": "Multi-site RCT",
     "areas": [
@@ -1316,7 +1281,8 @@
       "Decision-making about compensatory liquid modification strategies vs. postural compensation.",
       "Clinical counseling conversations with families and caregivers about aspiration risk, pneumonia, and hydration tradeoffs.",
       "Ethics and goals-of-care discussions where quality of life and aspiration risk must be balanced."
-    ]
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2894528/"
   },
   {
     "id": "langmore-1998-pneumonia",
@@ -1365,13 +1331,13 @@
   },
   {
     "id": "martin-harris-2008-mbsimp",
-    "title": "Modifying Barium Viscosity Using a Commercially Available Thickening Agent for Videofluoroscopic Dysphagia Studies: Preliminary Findings",
+    "title": "MBS Measurement Tool for Swallow Impairment\u2014MBSImp: Establishing a Standard",
     "shortTitle": "Modified Barium Swallow Impairment Profile (MBSImP)",
     "authors": "Martin-Harris, B., Brodsky, M. B., Michel, Y., Castell, D. O., Schleicher, M., Sandidge, J., Maxwell, R., & Blair, J.",
     "authorShort": "Martin-Harris et al.",
     "journal": "Dysphagia",
     "year": 2008,
-    "pmid": "17763998",
+    "pmid": "18855050",
     "evidenceLevel": "2",
     "evidenceType": "Instrument development / validation study",
     "areas": [
@@ -1405,17 +1371,18 @@
       "Any adult undergoing videofluoroscopic swallowing study (MBSS) where standardized physiologic reporting is the goal.",
       "SLPs performing MBSS who want to improve consistency of reporting and treatment planning from instrumental assessment data.",
       "Interdisciplinary settings where detailed physiologic swallowing information needs to be communicated to gastroenterology, pulmonology, or neurology."
-    ]
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4217120/"
   },
   {
     "id": "crary-2004-mdtp",
     "title": "Initial Psychometric Assessment of a Functional Oral Intake Scale for Dysphagia in Stroke Patients",
     "shortTitle": "McNeill Dysphagia Therapy Program (MDTP)",
-    "authors": "Crary, M. A., Mann, G. D., & Groher, M. E.",
+    "authors": "Crary, M. A., Mann, G. D. C., & Groher, M. E.",
     "authorShort": "Crary et al.",
     "journal": "Archives of Physical Medicine and Rehabilitation",
     "year": 2005,
-    "pmid": "15993670",
+    "pmid": "16084801",
     "evidenceLevel": "2",
     "evidenceType": "Instrument development / validation",
     "areas": [
@@ -1450,17 +1417,18 @@
       "Acute care, IPR, SNF, home health, or outpatient dysphagia caseloads.",
       "Documentation of treatment outcomes for payer justification or program evaluation.",
       "Research or quality improvement contexts where standardized dysphagia outcome measurement is needed."
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16084801/"
   },
   {
     "id": "langmore-1988-fees",
-    "title": "Fiberoptic Endoscopic Examination of Swallowing Safety: A New Procedure",
+    "title": "Fiberoptic endoscopic examination of swallowing safety: A new procedure",
     "shortTitle": "FEES: Original Development Paper",
     "authors": "Langmore, S. E., Schatz, K., & Olsen, N.",
     "authorShort": "Langmore et al.",
     "journal": "Dysphagia",
     "year": 1988,
-    "pmid": "3251699",
+    "pmid": "3251697",
     "evidenceLevel": "2",
     "evidenceType": "Instrument development / procedure description",
     "areas": [
@@ -1495,7 +1463,8 @@
       "Medically complex patients (ICU, acute care, tracheostomy) where bedside instrumental assessment is preferred.",
       "Patients who have had multiple recent MBSS studies and radiation exposure minimization is a goal.",
       "Assessment of laryngeal sensation, vocal fold mobility, and secretion management in addition to swallowing."
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3251697/"
   },
   {
     "id": "robbins-2007-tongue",
@@ -1505,7 +1474,7 @@
     "authorShort": "Robbins et al.",
     "journal": "Journal of the American Geriatrics Society",
     "year": 2005,
-    "pmid": "15817004",
+    "pmid": "16137276",
     "evidenceLevel": "1b",
     "evidenceType": "RCT",
     "areas": [
@@ -1542,7 +1511,8 @@
       "Post-stroke, head/neck cancer, or aging-related tongue weakness contributing to oral phase or pharyngeal dysphagia.",
       "Clients who can perform home exercise independently or with caregiver assistance.",
       "Dysphagia rehabilitation programs where progressive exercise principles are applied to oral motor strength."
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16137276/"
   },
   {
     "id": "jacobson-1997-vhi",
@@ -1552,7 +1522,6 @@
     "authorShort": "Jacobson et al.",
     "journal": "American Journal of Speech-Language Pathology",
     "year": 1997,
-    "pmid": "17273148",
     "evidenceLevel": "2",
     "evidenceType": "Instrument development / validation",
     "areas": [
@@ -1586,17 +1555,18 @@
       "Pre- and post-treatment assessment to document VHI change as a primary outcome measure.",
       "Voice clients where emotional or psychological impact of the voice disorder warrants clinical attention.",
       "Documentation of functional outcomes for payer authorization or program evaluation."
-    ]
+    ],
+    "url": "https://doi.org/10.1044/1058-0360.0603.66"
   },
   {
     "id": "hogikyan-1999-vrqol",
-    "title": "Validation of an Instrument to Measure Voice-Related Quality of Life (V-RQOL)",
+    "title": "Validation of an instrument to measure voice-related quality of life (V-RQOL)",
     "shortTitle": "Voice-Related Quality of Life (V-RQOL)",
     "authors": "Hogikyan, N. D., & Sethuraman, G.",
     "authorShort": "Hogikyan & Sethuraman",
     "journal": "Journal of Voice",
     "year": 1999,
-    "pmid": "10597753",
+    "pmid": "10622521",
     "evidenceLevel": "2",
     "evidenceType": "Instrument development / validation",
     "areas": [
@@ -1629,7 +1599,8 @@
       "Any adult with a voice disorder where quality of life tracking is a treatment goal.",
       "Clinical settings where brief, repeated patient-reported outcome administration is needed.",
       "Voice treatment programs tracking functional outcomes alongside acoustic, aerodynamic, and perceptual voice measures."
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10622521/"
   },
   {
     "id": "verdolini-2012-lmrvt",
@@ -1679,13 +1650,13 @@
   },
   {
     "id": "smith-1998-voice-teachers",
-    "title": "Frequency and Effects of Teachers' Voice Problems",
+    "title": "Frequency and effects of teachers' voice problems",
     "shortTitle": "Voice Problems in Teachers: Prevalence and Impact",
-    "authors": "Smith, E., Lemke, J., Taylor, M., Kirchner, H. L., & Hoffman, H.",
+    "authors": "Smith, E., Gray, S. D., Dove, H., Kirchner, L., & Heras, H.",
     "authorShort": "Smith et al.",
     "journal": "Journal of Voice",
-    "year": 1998,
-    "pmid": "9988038",
+    "year": 1997,
+    "pmid": "9075180",
     "evidenceLevel": "2",
     "evidenceType": "Cross-sectional survey",
     "areas": [
@@ -1720,7 +1691,8 @@
       "Occupational voice wellness and prevention programs in school or corporate settings.",
       "Advocacy for voice amplification or acoustic modifications in high-demand vocal environments.",
       "Any voice client where occupational vocal demand is a significant contributing factor to voice pathology."
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9075180/"
   },
   {
     "id": "darley-1969-dysarthria",
@@ -2218,13 +2190,13 @@
   },
   {
     "id": "togher-2013-social-comm-tbi",
-    "title": "Training Communication Partners of People with Severe TBI: Randomised Controlled Trial",
+    "title": "Training communication partners of people with severe traumatic brain injury improves everyday conversations: a multicenter single blind clinical trial",
     "shortTitle": "Communication Partner Training for TBI: RCT",
-    "authors": "Togher, L., McDonald, S., Tate, R., Power, E., & Rietdijk, R.",
+    "authors": "Togher, L., McDonald, S., Tate, R. L., Power, E., & Rietdijk, R.",
     "authorShort": "Togher et al.",
     "journal": "Journal of Rehabilitation Medicine",
     "year": 2013,
-    "pmid": "23288152",
+    "pmid": "23803687",
     "evidenceLevel": "1b",
     "evidenceType": "RCT",
     "areas": [
@@ -2260,7 +2232,8 @@
       "TBI clients with consistent communication partners (family, care staff) who are willing to participate in structured training.",
       "Community re-entry or outpatient TBI rehabilitation where participation in real-world communication contexts is the primary goal.",
       "Cases where standardized cognitive-linguistic test scores underestimate real-world communication breakdown."
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23803687/"
   },
   {
     "id": "ylvisaker-2007-context-tbi",
@@ -2494,13 +2467,13 @@
   },
   {
     "id": "yaruss-2004-oases",
-    "title": "Overall Assessment of the Speaker's Experience of Stuttering (OASES): Documenting Multiple Outcomes in Stuttering Treatment",
+    "title": "Overall Assessment of the Speaker's Experience of Stuttering (OASES): Documenting multiple outcomes in stuttering treatment",
     "shortTitle": "OASES: Stuttering Outcome Measure",
     "authors": "Yaruss, J. S., & Quesal, R. W.",
     "authorShort": "Yaruss & Quesal",
     "journal": "Journal of Fluency Disorders",
     "year": 2006,
-    "pmid": "16330139",
+    "pmid": "16620945",
     "evidenceLevel": "2",
     "evidenceType": "Instrument development / validation",
     "areas": [
@@ -2535,7 +2508,8 @@
       "Pre- and post-treatment documentation of comprehensive stuttering impact.",
       "Stuttering treatment programs using acceptance-based, participation-focused, or combined treatment approaches.",
       "Cases where the client's distress about stuttering is disproportionate to the observable severity \u2014 OASES quantifies this gap."
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16620945/"
   },
   {
     "id": "obrian-2003-webcam-stuttering",
@@ -2586,11 +2560,11 @@
     "id": "iverach-2017-anxiety-stuttering",
     "title": "Anxiety and Stuttering: Continuing to Explore a Complex Relationship",
     "shortTitle": "Anxiety and Stuttering: Clinical Implications",
-    "authors": "Iverach, L., & Rapee, R. M.",
-    "authorShort": "Iverach & Rapee",
+    "authors": "Iverach, L., Menzies, R. G., O'Brian, S., Packman, A., & Onslow, M.",
+    "authorShort": "Iverach et al.",
     "journal": "American Journal of Speech-Language Pathology",
-    "year": 2014,
-    "pmid": "24686841",
+    "year": 2011,
+    "pmid": "21478283",
     "evidenceLevel": "2",
     "evidenceType": "Review",
     "areas": [
@@ -2626,7 +2600,8 @@
       "Adults who stutter presenting with avoidance of speaking situations, social anxiety, or significant emotional distress related to stuttering.",
       "Stuttering treatment programs where the gap between in-clinic fluency and real-world communication participation is large \u2014 anxiety and avoidance may be the limiting factor.",
       "Cases where referral for concurrent psychological treatment (CBT, ACT) is clinically appropriate."
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21478283/"
   },
   {
     "id": "beukelman-2011-acquired-aac",
@@ -2676,15 +2651,15 @@
   },
   {
     "id": "baxter-2012-aac-als",
-    "title": "The Societal Role of AAC: How Does it Affect the Social Participation of Adults with Complex Communication Needs?",
-    "shortTitle": "AAC and Social Participation for Complex Needs",
+    "title": "Barriers and facilitators to the use of high-technology augmentative and alternative communication devices: a systematic review and qualitative synthesis",
+    "shortTitle": "Barriers & Facilitators to High-Tech AAC Use (Baxter 2012)",
     "authors": "Baxter, S., Enderby, P., Evans, P., & Judge, S.",
     "authorShort": "Baxter et al.",
-    "journal": "Augmentative and Alternative Communication",
+    "journal": "International Journal of Language & Communication Disorders",
     "year": 2012,
-    "pmid": "23256920",
+    "pmid": "22369053",
     "evidenceLevel": "1a",
-    "evidenceType": "Systematic review",
+    "evidenceType": "Systematic review (qualitative synthesis)",
     "areas": [
       "AAC"
     ],
@@ -2696,27 +2671,26 @@
       "Quality of life",
       "Systematic review"
     ],
-    "summary": "Systematic review examining the evidence for AAC improving social participation in adults with complex communication needs \u2014 finding consistent positive effects on participation, quality of life, and communication effectiveness across multiple populations and device types.",
+    "summary": "Systematic review and qualitative synthesis of the views of AAC users and providers on what helps or hinders the provision and ongoing use of high-technology AAC devices. It looks at factors behind use, not effectiveness.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "Systematic review of 30 studies examining AAC outcomes in adults with complex communication needs (ALS, aphasia, TBI, spinal cord injury, cerebral palsy, and other conditions).",
-      "AAC consistently improved communication effectiveness and social participation across included studies \u2014 positive effects were found across high-tech SGD, low-tech symbol systems, and multimodal communication.",
-      "Quality of life improvements were documented alongside communication outcomes in studies measuring both.",
-      "The greatest participation gains were seen when AAC systems were matched to the individual's specific communication needs and participation goals, rather than generic device assignment.",
-      "Partner training and environmental support were identified as critical mediators of participation outcomes \u2014 AAC technology alone is insufficient without social and environmental accommodations.",
-      "Evidence quality varied; many studies used small samples and pre-post designs \u2014 larger RCTs are needed, but the consistent direction of findings supports AAC as participation-improving."
+      "Synthesized predominantly qualitative and survey studies reporting the views of AAC users and the staff providing devices.",
+      "Device factors affecting use: ease of use, reliability, the device's voice/language, and the time taken to generate a message.",
+      "Service factors: availability of technical support, the decision-making process for provision, and staff knowledge and skills.",
+      "Social factors: family perceptions and support, and how communication partners respond to the device.",
+      "Concern that newly developed high-tech AAC may see limited functional use if these barriers are not addressed."
     ],
-    "clinicalApplication": "Use this systematic review evidence when justifying AAC for adults with complex communication needs to payers or medical teams who question whether AAC \"works.\" The evidence consistently shows participation and quality of life benefit across populations and device types. Critically, match the AAC system to individual participation goals \u2014 what specific activities and relationships does the client want to engage in, and what does their communication need to do to support those? Document participation-level goals (attending family events, using the phone, returning to work) alongside device-level goals in AAC treatment plans. Partner and environmental support are not optional \u2014 include them in the AAC plan as essential components, not add-ons.",
+    "clinicalApplication": "Before and after recommending a high-tech AAC device, screen for the barriers this review identifies: is the device easy and reliable enough for this person, is the voice/language acceptable to them, how long does message generation take, who will provide technical support, and how do family and regular partners feel about it? Involve the user and family in the decision, train partners as well as the user, and build ongoing technical support and staff training into the plan rather than treating device delivery as the end point.",
     "sessionStats": {
-      "sessionLength": "AAC evaluation: 2\u20134 hrs; training and follow-up: 10\u201320+ sessions",
-      "bestFit": "Any adult with complex communication needs requiring AAC"
+      "bestFit": "Adults being assessed for, or already using, high-tech AAC"
     },
     "bestFitCriteria": [
       "Any adult with complex communication needs where AAC justification is needed for payer or team.",
       "AAC evaluation cases where participation-level goals need to be explicitly defined and measured.",
       "Adults with acquired or congenital communication needs in any medical or community setting."
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22369053/"
   },
   {
     "id": "mcnaughton-2013-ipad-aac",
@@ -2726,7 +2700,7 @@
     "authorShort": "McNaughton & Light",
     "journal": "Augmentative and Alternative Communication",
     "year": 2013,
-    "pmid": "23705688",
+    "pmid": "23705813",
     "evidenceLevel": "2",
     "evidenceType": "Perspective / clinical framework",
     "areas": [
@@ -2762,7 +2736,8 @@
       "Adults with acquired communication needs where iPad or mobile device-based AAC is being considered.",
       "AAC evaluations where low-cost, socially acceptable AAC technology is a priority.",
       "Clinicians evaluating communication apps for clinical recommendation \u2014 applying evidence-based selection criteria."
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23705813/"
   },
   {
     "id": "lasker-2001-aac-acceptance",
@@ -2772,7 +2747,6 @@
     "authorShort": "Lasker & Bedrosian",
     "journal": "Augmentative and Alternative Communication",
     "year": 2001,
-    "pmid": "14609800",
     "evidenceLevel": "2",
     "evidenceType": "Review / clinical framework",
     "areas": [
@@ -2808,7 +2782,8 @@
       "Adults with aphasia or TBI for whom psychological adjustment to acquired communication impairment is delaying functional AAC use.",
       "Any AAC evaluation where the client or communication partner expresses resistance, grief, or identity-based concerns about AAC adoption.",
       "ALS clients who are candidates for voice banking \u2014 early acceptance work enables better voice banking outcomes."
-    ]
+    ],
+    "url": "https://doi.org/10.1080/aac.17.3.141.153"
   },
   {
     "id": "wolfberg-rtss-voice-2024",
@@ -2908,9 +2883,9 @@
     "id": "niu-2024",
     "title": "Algorithmic Spaced Retrieval Enhances Long-Term Memory in Alzheimer Disease: Case-Control Pilot Study",
     "shortTitle": "Algorithmic Spaced Retrieval for Alzheimer's Disease",
-    "authors": "Niu, Y., Zhang, Q., Liu, J., & Chen, H.",
-    "authorShort": "Niu et al.",
-    "journal": "JMIR Serious Games",
+    "authors": "Smith, A. M., Mar\u00edn, A., DeCaro, R. E., Feinn, R., Wack, A., Hughes, G. I., Rivard, N., Umashankar, A., Turk, K. W., & Budson, A. E.",
+    "authorShort": "Smith et al.",
+    "journal": "JMIR Formative Research",
     "year": 2024,
     "pmid": "39028554",
     "evidenceLevel": "2",
@@ -2946,16 +2921,17 @@
       "Patients with functional memory goals (remembering names, schedules, routines, safety information).",
       "Patients with adequate attention to engage in structured recall practice.",
       "Caregivers available to assist with home practice between sessions."
-    ]
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11297374/"
   },
   {
     "id": "bourgeois-2022",
     "title": "The \"Counseling+\" Roles of the Speech-Language Pathologist Serving Older Adults With Mild Cognitive Impairment and Dementia From Alzheimer's Disease",
     "shortTitle": "Counseling+ Roles of SLP in MCI and Dementia",
-    "authors": "Bourgeois, M. S., & Hickey, E. M.",
-    "authorShort": "Bourgeois & Hickey",
+    "authors": "Lanzi, A. M., Ellison, J. M., & Cohen, M. L.",
+    "authorShort": "Lanzi et al.",
     "journal": "Perspectives of the ASHA Special Interest Groups",
-    "year": 2022,
+    "year": 2021,
     "pmid": "35647292",
     "evidenceLevel": "3",
     "evidenceType": "Expert review",
@@ -2988,15 +2964,16 @@
       "Patients and families seeking guidance on what to expect and how to prepare.",
       "Caregivers struggling with communication breakdown or behavioral changes.",
       "Patients motivated to establish compensatory strategies while insight is intact."
-    ]
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9141146/"
   },
   {
     "id": "martin-2025",
     "title": "Living Successfully With Chronic Aphasia: Outcomes and Program Improvement After 5 Years of Operations",
     "shortTitle": "Living Successfully With Chronic Aphasia: 5-Year LPAA Outcomes",
-    "authors": "Martin, N., Drager, K., & Snider, S.",
-    "authorShort": "Martin et al.",
-    "journal": "American Journal of Speech-Language Pathology",
+    "authors": "Armour, M., & Brady, S. L.",
+    "authorShort": "Armour & Brady",
+    "journal": "Archives of Rehabilitation Research and Clinical Translation",
     "year": 2025,
     "pmid": "40463771",
     "evidenceLevel": "2",
@@ -3032,17 +3009,18 @@
       "Patients expressing frustration with social isolation or loss of meaningful activities.",
       "Patients with communicative partners (family, caregivers) willing to participate in treatment.",
       "Any post-stroke aphasia patient where quality of life and life participation are the primary goals."
-    ]
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12128592/"
   },
   {
     "id": "dinis-2025",
-    "title": "Endoscopic and Videofluoroscopic Evaluations of Swallowing for Dysphagia: A Systematic Review",
+    "title": "Endoscopic and videofluoroscopic evaluations of swallowing for dysphagia: A systematic review",
     "shortTitle": "FEES vs. VFSS for Dysphagia: Systematic Review",
-    "authors": "Dinis, R., Fernandes, A., & Costa, M.",
-    "authorShort": "Dinis et al.",
-    "journal": "Dysphagia",
+    "authors": "Ferrari de Castro, M. A., Dedivitis, R. A., Matos, L. L., Bara\u00fana, J. C., Kowalski, L. P., Moura, K. C., & Partezani, D. H.",
+    "authorShort": "Ferrari de Castro et al.",
+    "journal": "Brazilian Journal of Otorhinolaryngology",
     "year": 2025,
-    "pmid": "12013387",
+    "pmid": "40209342",
     "evidenceLevel": "1a",
     "evidenceType": "Systematic review",
     "areas": [
@@ -3074,17 +3052,18 @@
       "Patients with clinical signs of silent aspiration where bedside evaluation is insufficient.",
       "Settings where both FEES and VFSS are available and the clinician is determining which is most appropriate.",
       "Documentation or team communication situations requiring justification of instrumental assessment choice."
-    ]
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12013387/"
   },
   {
     "id": "rogus-pulia-2024",
-    "title": "A Systematic Review on Dysphagia Treatments for Persons Living With Dementia",
+    "title": "A systematic review on dysphagia treatments for persons living with dementia",
     "shortTitle": "Dysphagia Treatment in Dementia: Systematic Review",
-    "authors": "Rogus-Pulia, N., Malandraki, G. A., & Johnson, S.",
-    "authorShort": "Rogus-Pulia et al.",
-    "journal": "Dysphagia",
+    "authors": "Chan, C. T. W., Wu, T. Y., & Cheng, I.",
+    "authorShort": "Chan et al.",
+    "journal": "European Geriatric Medicine",
     "year": 2024,
-    "pmid": "11632040",
+    "pmid": "39612080",
     "evidenceLevel": "1a",
     "evidenceType": "Systematic review",
     "areas": [
@@ -3118,7 +3097,8 @@
       "Patients with recurrent aspiration pneumonia or unexplained weight loss.",
       "Patients requiring mealtime support from caregivers or nursing staff.",
       "Settings where caregiver or staff training is feasible and appropriate."
-    ]
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11632040/"
   },
   {
     "id": "wauters-2024-ppa",
@@ -3223,9 +3203,9 @@
     "id": "kagan-2025",
     "title": "Assessing Functional Communication in Persons With Aphasia: A Scoping Review of Formal and Informal Measures",
     "shortTitle": "Functional Communication Assessment in Aphasia: Scoping Review",
-    "authors": "Kagan, A., Simmons-Mackie, N., & Threats, T.",
-    "authorShort": "Kagan et al.",
-    "journal": "American Journal of Speech-Language Pathology",
+    "authors": "Hammond, L., Christensen, T., Fridriksson, J., & den Ouden, D. B.",
+    "authorShort": "Hammond et al.",
+    "journal": "International Journal of Language & Communication Disorders",
     "year": 2025,
     "pmid": "40346989",
     "evidenceLevel": "1a",
@@ -3240,16 +3220,16 @@
       "outcome measures",
       "life participation"
     ],
-    "summary": "A comprehensive scoping review of 67 studies identifies the landscape of formal and informal functional communication measures for aphasia, highlighting a shift toward real-world, participation-based assessment.",
+    "summary": "A scoping review of 67 studies (from 541 screened) catalogues the formal and informal tools used to assess functional communication in aphasia and finds that few capture communication as it actually happens: in context, across modalities, and in interaction.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "Sixty-seven studies met inclusion criteria, revealing a broad range of measures from standardized tests to naturalistic conversation sampling.",
-      "Informal assessments emphasizing life participation, conversational discourse, and real-world communication are increasingly used alongside standardized tests.",
-      "No single measure captures all dimensions of functional communication in aphasia \u2014 a multi-measure approach is recommended.",
-      "AAC strategy use, communicative partner interaction quality, and community participation were identified as underassessed but clinically important domains."
+      "67 of 541 screened studies met inclusion criteria.",
+      "32 distinct functional communication assessments were identified: 28 informal (patient-reported, clinician-reported, observer-reported and performance-based) and 4 formal standardized measures.",
+      "Few measures met all three criteria the authors consider essential for functional communication: contextual, multimodal and interactive.",
+      "The authors identify gaps in current assessment practice and call for standardized, multimodal, context-sensitive tools."
     ],
-    "clinicalApplication": "This review provides a roadmap for choosing functional communication measures in aphasia practice. Rather than relying solely on standardized language tests (e.g., WAB, BNT), SLPs should incorporate measures that capture real-world performance: the Functional Assessment of Communication Skills (FACS), Communicative Effectiveness Index (CETI), or structured conversation sampling. Naturalistic observation during activities the patient values (phone calls, family dinners, hobby participation) captures dimensions that standardized tests miss. Use this evidence to justify a multi-measure assessment battery in documentation and to build goals that reflect functional, participation-based outcomes.",
+    "clinicalApplication": "Don't rely on an impairment-level test alone to describe functional communication in aphasia. Pair a standardized measure with at least one informal measure that reflects real use, such as a patient- or partner-reported rating or a structured conversation or role-play sample. When choosing tools, check whether they capture context, more than one modality (speech, writing, gesture, drawing, AAC) and interaction with a partner; few do all three, so a small battery is usually needed. Use this review to justify a multi-measure assessment and participation-focused goals in documentation.",
     "sessionStats": {
       "bestFit": "Any person with aphasia requiring outcome measurement"
     },
@@ -3258,15 +3238,16 @@
       "Patients transitioning from acute to chronic care where functional communication goals need to be reestablished.",
       "SLPs seeking to justify or diversify their assessment battery beyond standardized impairment measures.",
       "Clinical settings focused on demonstrating treatment outcomes for payer or program evaluation purposes."
-    ]
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12065072/"
   },
   {
     "id": "hula-2025",
-    "title": "Treatment of Aphasia in Linguistically Diverse Populations: Current and Future Directions",
+    "title": "Treatment of aphasia in linguistically diverse populations: current and future directions",
     "shortTitle": "Aphasia Treatment in Linguistically Diverse Populations",
-    "authors": "Hula, W. D., Kellough, S., & Doyle, P. J.",
-    "authorShort": "Hula et al.",
-    "journal": "American Journal of Speech-Language Pathology",
+    "authors": "Imaezue, G., Ajayi, D., & Davis, C.",
+    "authorShort": "Imaezue et al.",
+    "journal": "Frontiers in Psychology",
     "year": 2025,
     "pmid": "40893850",
     "evidenceLevel": "3",
@@ -3299,7 +3280,8 @@
       "Patients from culturally diverse backgrounds where standard assessment norms may not apply.",
       "SLPs working in diverse urban or community health settings.",
       "Clinical situations requiring interpreter involvement or culturally adapted treatment materials."
-    ]
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12391096/"
   },
   {
     "id": "dai-2025-sensory",
@@ -3478,8 +3460,8 @@
     "id": "silvia-2025-dysphagia-behavioral",
     "title": "Evaluating Behavioural Interventions for Oropharyngeal Dysphagia in Adults: A Systematic Review and Meta-Analysis of Swallowing Manoeuvres, Exercises, and Postural Techniques",
     "shortTitle": "Behavioral Swallowing Interventions: Maneuvers, Exercises & Posture",
-    "authors": "Adzimova, S., Speyer, R., Cordier, R., Windsor, C., Korim, Z., & Tedla, M.",
-    "authorShort": "Adzimova et al.",
+    "authors": "Silvia, S., Speyer, R., Cordier, R., Windsor, C., Korim, \u017d., & Tedla, M.",
+    "authorShort": "Silvia et al.",
     "journal": "Journal of Clinical Medicine",
     "year": 2025,
     "pmid": "41156047",
@@ -3517,16 +3499,17 @@
       "Mendelsohn maneuver: appropriate when reduced laryngeal excursion and incomplete UES opening are identified.",
       "Shaker exercise: appropriate for patients with reduced anterior laryngeal excursion and hyoid movement.",
       "All maneuvers require sufficient cognition and motor learning ability for consistent performance."
-    ]
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12564565/"
   },
   {
     "id": "xu-2022-lsvt-meta",
-    "title": "Lee Silverman Voice Treatment to Improve Speech in Parkinson's Disease: A Systematic Review and Meta-Analysis",
+    "title": "Lee Silverman Voice Treatment to Improve Speech in Parkinson's Disease: A Systemic Review and Meta-Analysis",
     "shortTitle": "LSVT LOUD Meta-Analysis: Speech in Parkinson's Disease",
-    "authors": "Xu, F., Liu, S., Lu, M., & Xu, Z.",
-    "authorShort": "Xu et al.",
+    "authors": "Pu, T., Huang, M., Kong, X., Wang, M., Chen, X., Feng, X., Wei, C., Weng, X., & Xu, F.",
+    "authorShort": "Pu et al.",
     "journal": "Parkinson's Disease",
-    "year": 2022,
+    "year": 2021,
     "pmid": "35070257",
     "evidenceLevel": "1a",
     "evidenceType": "Systematic review / Meta-analysis",
@@ -3562,7 +3545,8 @@
       "Mild to moderate PD (Hoehn and Yahr stages 1-3) represents the most studied population.",
       "Patients must have sufficient cognition to engage in the intensive protocol and apply 'Think Loud' carryover strategies in daily communication.",
       "May also apply to other hypokinetic dysarthria populations (e.g., MSA, PSP) though evidence is primarily for idiopathic PD."
-    ]
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8782619/"
   },
   {
     "id": "scott-2025-telehealth",
@@ -3747,11 +3731,11 @@
   },
   {
     "id": "park-2024-sd-botox",
-    "title": "Comparison of the Efficacy and Adverse Effects of Unilateral or Bilateral Botulinum Toxin Injections for Adductor Spasmodic Dysphonia: A Systematic Review and Meta-Analysis",
+    "title": "Comparison of the efficacy and adverse effects of unilateral or bilateral botulinum toxin injections for adductor spasmodic dysphonia: a systematic review and meta-analysis",
     "shortTitle": "Botulinum Toxin for Adductor Spasmodic Dysphonia",
-    "authors": "Park, J., Shim, J., Kim, M., & Choi, S.",
-    "authorShort": "Park et al.",
-    "journal": "Journal of Voice",
+    "authors": "Liu, Y., Chen, F., Liang, F., Wang, C., Chen, D., Zhou, J., Zhang, L., Xiao, X., He, R., Tang, L., Tian, L., & Zhou, L.",
+    "authorShort": "Liu et al.",
+    "journal": "European Archives of Oto-Rhino-Laryngology",
     "year": 2024,
     "pmid": "38095707",
     "evidenceLevel": "1a",
@@ -3787,16 +3771,17 @@
       "Differential diagnosis of ADSD vs. MTD must be established before BoNT referral -- SLP evaluation is critical in this determination.",
       "Voice therapy as an adjunct to BoNT is appropriate for all ADSD patients to maximize benefit between injection cycles.",
       "Patients who respond poorly to BoNT or who decline injection may be candidates for SLP voice therapy alone, though evidence for voice therapy as a standalone ADSD treatment is limited."
-    ]
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10858140/"
   },
   {
     "id": "herd-2022-pd-dysphagia",
-    "title": "Dysphagia Treatments in Parkinson's Disease: A Systematic Review and Meta-Analysis",
+    "title": "Dysphagia treatments in Parkinson's disease: A systematic review and meta-analysis",
     "shortTitle": "Dysphagia Treatments in Parkinson's Disease",
-    "authors": "Herd, C. P., Tomlinson, C. L., Deane, K. H. O., Brady, M. C., Smith, C. H., Sackley, C., & Clarke, C. E.",
-    "authorShort": "Herd et al.",
-    "journal": "Movement Disorders Clinical Practice",
-    "year": 2022,
+    "authors": "Cheng, I., Sasegbon, A., & Hamdy, S.",
+    "authorShort": "Cheng et al.",
+    "journal": "Neurogastroenterology & Motility",
+    "year": 2023,
     "pmid": "36546568",
     "evidenceLevel": "1a",
     "evidenceType": "Systematic review / Meta-analysis",
@@ -3831,15 +3816,16 @@
       "EMST is particularly appropriate for PD patients with reduced respiratory support and cough strength contributing to aspiration risk.",
       "Instrumental assessment (FEES or VFSS) recommended to characterize dysphagia physiology and guide specific intervention targets.",
       "Dysphagia management should be part of the broader PD interdisciplinary care team and revisited at each motor staging change."
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36546568/"
   },
   {
     "id": "novelo-2022-hnc-prehab",
-    "title": "The Impact of Dysphagia Prehabilitation on Swallowing Outcomes Post-Chemoradiation Therapy in Head and Neck Cancer: A Systematic Review",
+    "title": "The impact of dysphagia prehabilitation on swallowing outcomes post-chemoradiation therapy in head and neck cancer: A systematic review",
     "shortTitle": "Dysphagia Prehabilitation in Head and Neck Cancer",
-    "authors": "Novelo, M. N., Guimaraes, A. V., Quon, H., Sun, Y., & Bhatt, A.",
-    "authorShort": "Novelo et al.",
-    "journal": "Dysphagia",
+    "authors": "Brady, R., McSharry, L., Lawson, S., & Regan, J.",
+    "authorShort": "Brady et al.",
+    "journal": "European Journal of Cancer Care",
     "year": 2022,
     "pmid": "34964185",
     "evidenceLevel": "1a",
@@ -3876,14 +3862,15 @@
       "Prehabilitation is particularly high-priority for patients with large tumor volumes, bilateral neck irradiation, or concurrent chemotherapy -- all associated with highest dysphagia risk.",
       "Baseline FEES or VFSS before treatment strongly recommended to document pre-treatment function.",
       "Patient must be motivated and physically able to complete daily exercise regimen -- caregiver coaching and home program are essential."
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34964185/"
   },
   {
     "id": "douglas-2022-tbi-discourse",
     "title": "Systematic Review of Discourse and Social Communication Interventions in Traumatic Brain Injury",
     "shortTitle": "Discourse and Social Communication Interventions in TBI",
-    "authors": "Douglas, J. M., Bracy, C. A., & Snow, P. C.",
-    "authorShort": "Douglas et al.",
+    "authors": "Le, K., Coelho, C., & Fiszdon, J.",
+    "authorShort": "Le et al.",
     "journal": "American Journal of Speech-Language Pathology",
     "year": 2022,
     "pmid": "35226552",
@@ -3920,17 +3907,18 @@
       "Discourse treatment: prioritize for mild-to-moderate TBI with intact or mildly impaired cognitive processing.",
       "Social communication treatment: prioritize for moderate-to-severe TBI; involves partner training as a core component.",
       "Involvement of communication partners (family, caregivers, work colleagues) strongly recommended for generalization."
-    ]
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11307254/"
   },
   {
     "id": "woods-2023-cst-dementia",
     "title": "Cognitive Stimulation to Improve Cognitive Functioning in People With Dementia",
     "shortTitle": "Cognitive Stimulation Therapy for Dementia (Cochrane)",
-    "authors": "Woods, B., Rai, H. K., Elliott, E., Hobson, P., Moniz-Cook, E., & Orrell, M.",
+    "authors": "Woods, B., Rai, H. K., Elliott, E., Aguirre, E., Orrell, M., & Spector, A.",
     "authorShort": "Woods et al.",
     "journal": "Cochrane Database of Systematic Reviews",
     "year": 2023,
-    "pmid": "36881650",
+    "pmid": "39804128",
     "evidenceLevel": "1a",
     "evidenceType": "Cochrane systematic review / Meta-analysis",
     "areas": [
@@ -3964,14 +3952,15 @@
       "Sufficient engagement ability to participate in group activities (can be adapted for very mild verbal communication).",
       "Group format (6-8 participants) is standard; individual CST available for those unable to tolerate group settings.",
       "SLP involvement is most valuable for participants with co-occurring language or communication impairments."
-    ]
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9891430/"
   },
   {
     "id": "kambanaros-2024-bilingual-aphasia",
-    "title": "A Meta-Analysis of Anomia Treatment in Bilingual Aphasia: Within- and Cross-Language Generalization and Predictors of Treatment Outcomes",
+    "title": "A Meta-Analysis of Anomia Treatment in Bilingual Aphasia: Within- and Cross-Language Generalization and Predictors of the Treatment Outcomes",
     "shortTitle": "Anomia Treatment in Bilingual Aphasia",
-    "authors": "Kambanaros, M., & Grohmann, K. K.",
-    "authorShort": "Kambanaros & Grohmann",
+    "authors": "Lee, S., & Faroqi-Shah, Y.",
+    "authorShort": "Lee & Faroqi-Shah",
     "journal": "Journal of Speech, Language, and Hearing Research",
     "year": 2024,
     "pmid": "38629966",
@@ -4008,7 +3997,8 @@
       "Treatment language selection should prioritize the client's preferred language, most functionally important language, and available SLP language competency.",
       "Better single-word comprehension at baseline predicts stronger treatment response -- consider targeting comprehension in parallel for clients with lower receptive ability.",
       "Ensure phonological cueing is incorporated into treatment protocol -- phonological components predicted better outcomes in this meta-analysis."
-    ]
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11087086/"
   },
   {
     "id": "spencer-2025-vpi-dysarthria",
@@ -4537,9 +4527,9 @@
   },
   {
     "id": "bahia-2020-effortful-swallow",
-    "title": "Effortful Swallow Maneuver in Adults with Dysphagia: A Systematic Review",
+    "title": "A Systematic Review of the Physiological Effects of the Effortful Swallow Maneuver in Adults With Normal and Disordered Swallowing",
     "shortTitle": "Effortful Swallow Maneuver Systematic Review (Bahia 2020)",
-    "authors": "Bahia MM, Lowell SY",
+    "authors": "Bahia, M. M., & Lowell, S. Y.",
     "authorShort": "Bahia & Lowell",
     "journal": "American Journal of Speech-Language Pathology",
     "year": 2020,
@@ -4579,13 +4569,14 @@
       "Adults with pharyngeal residue or reduced posterior pharyngeal wall contraction on MBS/FEES",
       "Neurogenic dysphagia (stroke, TBI, Parkinson's disease) with adequate volitional control",
       "Clients who can follow verbal instruction and self-monitor effort during swallowing"
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32463714/"
   },
   {
     "id": "connery-2021-stuttering-meta",
-    "title": "Nonpharmacological Interventions for Stuttering in Adults: A Systematic Review and Meta-Analysis",
+    "title": "Effectiveness of nonpharmacological stuttering interventions on communication and psychosocial functioning in adults: A systematic review and meta-analysis of randomized controlled trials",
     "shortTitle": "Nonpharmacological Stuttering Interventions Meta-Analysis (Connery 2021)",
-    "authors": "Connery A, Galvin R, Cusack T, Staines A",
+    "authors": "Connery, A., Galvin, R., & McCurtin, A.",
     "authorShort": "Connery et al.",
     "journal": "Journal of Evidence-Based Medicine",
     "year": 2021,
@@ -4626,13 +4617,14 @@
       "Adults with developmental stuttering seeking fluency shaping or modification treatment",
       "Clients with significant psychosocial impact of stuttering (anxiety, avoidance, reduced QoL)",
       "Individuals who have not responded to traditional fluency techniques and may benefit from acceptance-based approaches"
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33242235/"
   },
   {
     "id": "munasinghe-2023-aos-updated-sr",
-    "title": "Apraxia of Speech in Adults: An Updated Systematic Review of the Intervention Literature",
+    "title": "Speech Therapy Interventions for Acquired Apraxia of Speech: An Updated Systematic Review",
     "shortTitle": "AOS Treatment Systematic Review Update (Munasinghe 2023)",
-    "authors": "Munasinghe M, Sullivan AM, Ballard KJ",
+    "authors": "Munasinghe, T. U., Ariyasena, A. D. K., & Siriwardhana, D. D.",
     "authorShort": "Munasinghe et al.",
     "journal": "American Journal of Speech-Language Pathology",
     "year": 2023,
@@ -4673,13 +4665,14 @@
       "Adults with diagnosed or suspected acquired apraxia of speech",
       "Clients with inconsistent sound production errors, effortful groping, and trial-and-error behavior",
       "AOS with or without co-occurring aphasia or dysarthria"
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36917788/"
   },
   {
     "id": "barsties-2023-vfp-meta",
-    "title": "Treatment of Vocal Fold Polyps: A Systematic Review and Meta-Analysis",
+    "title": "The Efficacy of Different Voice Treatments for Vocal Fold Polyps: A Systematic Review and Meta-Analysis",
     "shortTitle": "Vocal Fold Polyp Treatment Meta-Analysis (Barsties 2023)",
-    "authors": "Barsties v. Latoszek B, Ulozait\u0117-Stanien\u0117 N, Petrauskas T, Uloza V",
+    "authors": "Barsties v. Latoszek, B., Watts, C. R., Hetjens, S., & Neumann, K.",
     "authorShort": "Barsties v. Latoszek et al.",
     "journal": "Journal of Clinical Medicine",
     "year": 2023,
@@ -4720,7 +4713,8 @@
       "Adults with unilateral or bilateral vocal fold polyps confirmed by laryngoscopy",
       "Clients with dysphonia secondary to vocal fold polyp with or without surgical plan",
       "Cases where voice therapy may prevent or delay surgical intervention"
-    ]
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10219546/"
   },
   {
     "id": "liu-2024-pces-dysphagia",
@@ -4771,10 +4765,10 @@
   },
   {
     "id": "wan-2024-cct-mci-dementia",
-    "title": "Computerized Cognitive Training for Older Adults with Mild Cognitive Impairment or Dementia: Systematic Review and Meta-Analysis",
-    "shortTitle": "Computerized Cognitive Training for MCI and Dementia (Wan 2024)",
-    "authors": "Wan Q, Xu Z, Huo M, Li G, Liu Y, Guo L",
-    "authorShort": "Wan et al.",
+    "title": "Computerized cognitive training for memory functions in mild cognitive impairment or dementia: a systematic review and meta-analysis",
+    "shortTitle": "Computerized Cognitive Training for MCI and Dementia (Chan 2024)",
+    "authors": "Chan, A. T. C., Ip, R. T. F., Tran, J. Y. S., Chan, J. Y. C., & Tsoi, K. K. F.",
+    "authorShort": "Chan et al.",
     "journal": "npj Digital Medicine",
     "year": 2024,
     "pmid": "38172429",
@@ -4814,7 +4808,8 @@
       "Older adults with diagnosed MCI or early dementia affecting cognitive-communication",
       "Clients with access to tablet or computer devices for home-based training",
       "Individuals motivated to engage with technology-based cognitive training"
-    ]
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10764827/"
   },
   {
     "id": "safia-2024-injection-laryngoplasty",
@@ -4867,9 +4862,9 @@
   {
     "id": "hegland-2020-emst-vfs-sr",
     "title": "Effects of Expiratory Muscle Strength Training on Videofluoroscopic Measures of Swallowing: A Systematic Review",
-    "shortTitle": "EMST Effects on Videofluoroscopic Swallowing Measures (Hegland 2020)",
-    "authors": "Hegland KW, Bolser DC, Davenport PW",
-    "authorShort": "Hegland et al.",
+    "shortTitle": "EMST Effects on Videofluoroscopic Swallowing Measures (Mancopes 2020)",
+    "authors": "Mancopes, R., Smaoui, S., & Steele, C. M.",
+    "authorShort": "Mancopes et al.",
     "journal": "American Journal of Speech-Language Pathology",
     "year": 2020,
     "pmid": "31999193",
@@ -4909,7 +4904,8 @@
       "Adults with neurogenic dysphagia and suspected expiratory muscle weakness affecting airway protection",
       "Clients with Parkinson's disease, MS, or stroke with aspiration risk related to inadequate cough and airway clearance",
       "Individuals able to use handheld EMST device independently or with caregiver support"
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31999193/"
   },
   {
     "id": "simmons-mackie-2010-partner-training",
@@ -5007,10 +5003,10 @@
   },
   {
     "id": "moradi-2023-cbt-magt-stutter",
-    "title": "Comparing the Effectiveness of Cognitive Behavioral Group Therapy and Mindfulness and Acceptance Group Therapy for Adults Who Stutter: A Randomized Clinical Trial",
+    "title": "Comparing the effectiveness of cognitive behavioral group therapy and mindfulness and acceptance group therapy for adults who stutter: A randomized clinical trial",
     "shortTitle": "CBT vs. Mindfulness-Acceptance Therapy for Stuttering RCT (2023)",
-    "authors": "Rahmani M, Yadegari F, Shirazi TS, Asgari A, Khatir MY",
-    "authorShort": "Rahmani et al.",
+    "authors": "Khoshnam, S., Gharraee, B., & Ashouri, A.",
+    "authorShort": "Khoshnam et al.",
     "journal": "Advanced Biomedical Research",
     "year": 2023,
     "pmid": "37057245",
@@ -5052,15 +5048,16 @@
       "Adults who stutter with notable social anxiety, fear of negative evaluation, or communication avoidance",
       "Clients who have not achieved psychosocial goals through fluency techniques alone",
       "Individuals interested in acceptance-based or CBT approaches as alternatives or complements to fluency shaping"
-    ]
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10086645/"
   },
   {
     "id": "li-2020-nmes-dysphagia-meta",
     "title": "Effects of Transcutaneous Neuromuscular Electrical Stimulation on Swallowing Disorders: A Systematic Review and Meta-Analysis",
     "shortTitle": "Transcutaneous NMES for Dysphagia: Systematic Review and Meta-Analysis (2020)",
-    "authors": "Li AH, Zhang JM, Xiao AL",
-    "authorShort": "Li et al.",
-    "journal": "Dysphagia",
+    "authors": "Sun, Y., Chen, X., Qiao, J., Song, G., Xu, Y., Zhang, Y., Xu, D., Gao, W., Li, Y., & Xu, C.",
+    "authorShort": "Sun et al.",
+    "journal": "American Journal of Physical Medicine & Rehabilitation",
     "year": 2020,
     "pmid": "32209833",
     "evidenceLevel": "1a",
@@ -5100,7 +5097,8 @@
       "Adults with neurogenic dysphagia post-stroke or acquired brain injury",
       "Clients who have not adequately responded to behavioral dysphagia treatment alone",
       "Settings with certified NMES practitioners and appropriate equipment"
-    ]
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7343179/"
   },
   {
     "id": "dignam-2015-aphasia-intensity",
@@ -5151,11 +5149,11 @@
   },
   {
     "id": "togher-2020-social-comm-tbi",
-    "title": "Improved Conversation Outcomes After Social Communication Skills Training for People With Traumatic Brain Injury and Their Communication Partners: A Clinical Trial Investigating In-Person and Telehealth Delivery",
-    "shortTitle": "Social Communication Skills Training for TBI: In-Person vs. Telehealth Trial (Togher 2020)",
-    "authors": "Togher L, Wiseman-Hakes C, Douglas J, Schultz R, Tate RL, Perdices M, McDonald S, Gillett LE, Power E",
-    "authorShort": "Togher et al.",
-    "journal": "Journal of Speech, Language, and Hearing Research",
+    "title": "A Clinical Trial Investigating Telehealth and In-Person Social Communication Skills Training for People With Traumatic Brain Injury: Participant-Reported Communication Outcomes",
+    "shortTitle": "Social Communication Skills Training for TBI: In-Person vs. Telehealth Trial (Rietdijk 2020)",
+    "authors": "Rietdijk, R., Power, E., Attard, M. C., Heard, R. N., & Togher, L.",
+    "authorShort": "Rietdijk et al.",
+    "journal": "Journal of Head Trauma Rehabilitation",
     "year": 2020,
     "pmid": "31996605",
     "evidenceLevel": "1b",
@@ -5194,15 +5192,16 @@
       "Adults with TBI presenting with pragmatic/social communication deficits",
       "Clients with communication partners willing to participate in treatment",
       "TBI clients for whom telehealth access may improve treatment engagement and attendance"
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31996605/"
   },
   {
     "id": "halpern-2020-lsvt-pd-intelligibility",
-    "title": "The Effects of Intensive Speech Treatment on Intelligibility in Parkinson's Disease: A Randomised Controlled Trial",
+    "title": "The effects of intensive speech treatment on intelligibility in Parkinson's disease: A randomised controlled trial",
     "shortTitle": "Intensive Speech Treatment and Intelligibility in Parkinson's Disease RCT (2020)",
-    "authors": "Halpern A, Ramig LO, Matos C, Petska-Cable JA, Spielman JL, Pogoda JM, Gilley PM, Sapir S, Bennett JK, McFarland DH",
-    "authorShort": "Halpern et al.",
-    "journal": "eClinicalMedicine (The Lancet)",
+    "authors": "Levy, E. S., Moya-Gal\u00e9, G., Chang, Y. H. M., Freeman, K., Forrest, K., Brin, M. F., & Ramig, L. A.",
+    "authorShort": "Levy et al.",
+    "journal": "EClinicalMedicine",
     "year": 2020,
     "pmid": "32639484",
     "evidenceLevel": "1b",
@@ -5241,15 +5240,16 @@
       "Adults with Parkinson's disease presenting with hypokinetic dysarthria (reduced loudness, imprecise articulation)",
       "PD clients with adequate cognition and motivation to participate in intensive 4-week protocol",
       "Clinicians certified in or trained on LSVT LOUD protocol"
-    ]
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7327886/"
   },
   {
     "id": "pitt-2017-hightech-aac-aphasia",
-    "title": "High-Technology Augmentative Communication for Adults with Post-Stroke Aphasia: A Systematic Review",
+    "title": "High-technology augmentative communication for adults with post-stroke aphasia: a systematic review",
     "shortTitle": "High-Technology AAC for Post-Stroke Aphasia Systematic Review (2017)",
-    "authors": "Pitt R, Theodoros D, Hill AJ, Russell T",
-    "authorShort": "Pitt et al.",
-    "journal": "Disability and Rehabilitation: Assistive Technology",
+    "authors": "Russo, M. J., Prodan, V., Meda, N. N., Carcavallo, L., Muracioli, A., Sabe, L., Bonamico, L., Allegri, R. F., & Olmos, L. E.",
+    "authorShort": "Russo et al.",
+    "journal": "Expert Review of Medical Devices",
     "year": 2017,
     "pmid": "28446056",
     "evidenceLevel": "1a",
@@ -5290,7 +5290,8 @@
       "Adults with moderate-to-severe post-stroke aphasia significantly limiting verbal communication",
       "Individuals with aphasia interested in or motivated to use high-technology AAC devices",
       "Clients for whom functional communication is a priority goal alongside or instead of language recovery"
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28446056/"
   },
   {
     "id": "roy-2003-voice-teacher-rct",
@@ -6611,7 +6612,6 @@
     "year": 2011,
     "isFoundation": false,
     "isTreatmentFocused": false,
-    "pmid": "21552379",
     "areas": [
       "Language"
     ],
@@ -6644,21 +6644,22 @@
     "clinicalApplication": "This study fundamentally supports the Life Participation Approach to Aphasia (LPAA): people with aphasia don't primarily want better naming scores \u2014 they want to talk to their family again, rejoin their book club, return to work, or access news. Start every goal-setting conversation with participation-level questions: \"What do you most want to be able to do that you can't do right now?\" Then write goals that reflect those participation priorities, using impairment-level work as the mechanism to achieve them. Frame goals for insurance in ICF participation terms paired with linguistic targets: \"Client will produce 5-word requests with minimal prompting to communicate daily needs during morning care routine\" rather than \"Client will produce 5-word sentences.\" This study gives you direct patient-level evidence that the life participation model is what people with aphasia actually want \u2014 a powerful argument when advocating for functional, participation-based goals with administrators, referrers, or payers who favor purely impairment-level metrics.",
     "sessionStats": {
       "bestFit": "All adults with aphasia \u2014 particularly those in chronic stages where participation-focused goal-setting is most clinically meaningful"
-    }
+    },
+    "url": "https://doi.org/10.1080/02687038.2010.508530"
   },
   {
     "id": "beeson-2010-writing-aphasia",
     "title": "Writing Treatment for Severe Aphasia: Who Benefits?",
     "shortTitle": "Writing Treatment for Severe Aphasia",
-    "authors": "Beeson, P. M., Rising, K., Kim, E. S., & Rapcsak, S. Z.",
+    "authors": "Beeson, P. M., Rising, K., & Volk, J.",
     "authorShort": "Beeson et al.",
     "journal": "Journal of Speech, Language, and Hearing Research",
     "evidenceLevel": "2",
     "evidenceType": "Treatment study with participant comparison",
-    "year": 2010,
+    "year": 2003,
     "isFoundation": false,
     "isTreatmentFocused": true,
-    "pmid": "20656936",
+    "pmid": "14575342",
     "areas": [
       "Language"
     ],
@@ -6693,7 +6694,8 @@
       "sessionLength": "45\u201360 min",
       "dose": "Copy-and-recall training: 15\u201320 trials per target word per session; daily home practice with written word cards and cuing hierarchy",
       "bestFit": "Adults with severe aphasia and some residual graphemic ability for whom multimodal communication is a goal"
-    }
+    },
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14575342/"
   },
   {
     "id": "freed-2001-nmes",
@@ -6703,8 +6705,8 @@
     "authorShort": "Freed et al.",
     "journal": "Respiratory Care",
     "year": 2001,
-    "pmid": "11331033",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/11331033/",
+    "pmid": "11309186",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11309186/",
     "evidenceLevel": "1b",
     "evidenceType": "Randomized controlled trial",
     "areas": [
@@ -6798,14 +6800,14 @@
   },
   {
     "id": "kiran-2003-semantic-complexity",
-    "title": "The Role of Semantic Complexity in Treatment of Naming Deficits: Training Semantic Categories in Fluent Aphasia by Abstractness and Typicality",
+    "title": "The Role of Semantic Complexity in Treatment of Naming Deficits: Training Semantic Categories in Fluent Aphasia by Controlling Exemplar Typicality",
     "shortTitle": "Semantic Complexity in Naming Treatment",
     "authors": "Kiran, S., & Thompson, C. K.",
     "authorShort": "Kiran & Thompson",
     "journal": "Journal of Speech, Language, and Hearing Research",
     "year": 2003,
-    "pmid": "12959472",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/12959472/",
+    "pmid": "12959459",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1995232/",
     "evidenceLevel": "2",
     "evidenceType": "Experimental single-subject design with multiple baselines",
     "areas": [
@@ -6849,14 +6851,14 @@
   },
   {
     "id": "lazarus-1987-tbi-swallowing",
-    "title": "Swallowing Disorders in Closed Head Trauma Patients",
+    "title": "Swallowing disorders in closed head trauma patients",
     "shortTitle": "Swallowing Disorders in TBI",
     "authors": "Lazarus, C., & Logemann, J. A.",
     "authorShort": "Lazarus & Logemann",
     "journal": "Archives of Physical Medicine and Rehabilitation",
     "year": 1987,
-    "pmid": "3826158",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/3826158/",
+    "pmid": "3813860",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3813860/",
     "evidenceLevel": "2",
     "evidenceType": "Prospective cohort with videofluoroscopic assessment",
     "areas": [
@@ -6899,14 +6901,14 @@
   },
   {
     "id": "strand-1996-als-dysphagia",
-    "title": "Management of Oral-Pharyngeal Dysphagia Symptoms in Amyotrophic Lateral Sclerosis",
+    "title": "Management of oral-pharyngeal dysphagia symptoms in amyotrophic lateral sclerosis",
     "shortTitle": "ALS Oral-Pharyngeal Dysphagia Management",
     "authors": "Strand, E. A., Miller, R. M., Yorkston, K. M., & Hillel, A. D.",
     "authorShort": "Strand et al.",
     "journal": "Dysphagia",
     "year": 1996,
-    "pmid": "8661217",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/8661217/",
+    "pmid": "8721072",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8721072/",
     "evidenceLevel": "2",
     "evidenceType": "Prospective descriptive cohort study",
     "areas": [
@@ -6950,115 +6952,15 @@
     ]
   },
   {
-    "id": "mccullough-2012-maneuvers",
-    "title": "Comparing Differences in the Effects of Mendelsohn Maneuver, Head Rotation, and Effortful Swallow on Swallowing Mechanics in Normal Adults",
-    "shortTitle": "Swallowing Maneuvers Evidence",
-    "authors": "McCullough, G. H., Huddleston, F. C., & Prigge, K. E.",
-    "authorShort": "McCullough et al.",
-    "journal": "Dysphagia",
-    "year": 2012,
-    "pmid": "22898451",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/22898451/",
-    "evidenceLevel": "2",
-    "evidenceType": "Prospective controlled study with videofluoroscopy",
-    "areas": [
-      "Swallowing"
-    ],
-    "tags": [
-      "Mendelsohn maneuver",
-      "effortful swallow",
-      "head rotation",
-      "compensatory strategies",
-      "swallowing maneuvers",
-      "dysphagia",
-      "videofluoroscopy",
-      "UES"
-    ],
-    "isFoundation": false,
-    "isTreatmentFocused": true,
-    "summary": "Compares the biomechanical effects of three widely-used compensatory swallowing maneuvers \u2014 Mendelsohn, head rotation, and effortful swallow \u2014 on swallowing physiology in normal adults, providing the evidence base for selecting maneuvers for specific dysphagia profiles.",
-    "researchFindings": [
-      "The Mendelsohn maneuver significantly increased UES opening duration and the extent of hyoid and laryngeal elevation compared to no-maneuver baseline.",
-      "Head rotation toward the weaker side redirected bolus flow toward the stronger piriform sinus and reduced residue on the rotated side, consistent with its use in unilateral pharyngeal weakness.",
-      "The effortful swallow increased tongue base retraction and posterior pharyngeal wall pressure, but did not significantly alter UES opening in normal adults.",
-      "No single maneuver improved all physiological parameters simultaneously; maneuver selection should be based on the specific biomechanical deficit identified on instrumental assessment.",
-      "Participant fatigue and compliance affected maneuver performance \u2014 clinicians must verify correct execution before assuming therapeutic benefit."
-    ],
-    "clinicalApplication": "Match maneuver to mechanism: Mendelsohn for reduced UES opening or insufficient laryngeal elevation; head rotation for unilateral pharyngeal weakness (rotate toward weak side to direct bolus to the stronger side); effortful swallow for reduced tongue base retraction and posterior pharyngeal wall contact. Do not prescribe maneuvers based on diagnosis alone \u2014 use MBSS or FEES to identify the specific physiological breakdown and then select the maneuver that directly addresses it. Teach maneuvers during instrumental assessment where possible so you can confirm they produce the intended change. Reassess maneuver effectiveness as the patient's swallowing function changes. Educate patients that these are effortful techniques requiring conscious application \u2014 carryover to automatic eating requires consistent practice.",
-    "sessionStats": {
-      "frequency": "2\u20133x/week",
-      "sessionLength": "30\u201345 min",
-      "dose": "10\u201320 trials per maneuver per session; individualized to fatigue tolerance",
-      "bestFit": "Adults with documented pharyngeal dysphagia on instrumental assessment, particularly reduced UES opening or unilateral pharyngeal weakness"
-    },
-    "bestFitCriteria": [
-      "Adults with pharyngeal-stage dysphagia identified on videofluoroscopy or FEES.",
-      "Patients with documented reduced UES opening (Mendelsohn), unilateral pharyngeal weakness (head rotation), or reduced tongue base retraction (effortful swallow).",
-      "Cognitively intact adults who can learn and consistently apply effortful techniques during eating.",
-      "Situations where diet modification alone is insufficient and behavioral technique training is warranted.",
-      "Post-instrumental assessment where specific physiological targets for maneuver training have been identified."
-    ]
-  },
-  {
-    "id": "yorkston-2001-ebp-slp",
-    "title": "Evidence-Based Medicine and Practice Guidelines: Application to the Field of Speech-Language Pathology",
-    "shortTitle": "EBP Guidelines in SLP",
-    "authors": "Yorkston, K. M., Spencer, K. A., Duffy, J. R., Beukelman, D. R., Golper, L. A., Miller, R. M., Strand, E. A., & Sullivan, M.",
-    "authorShort": "Yorkston et al.",
-    "journal": "Seminars in Speech and Language",
-    "year": 2001,
-    "pmid": "11562882",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/11562882/",
-    "evidenceLevel": "2",
-    "evidenceType": "Tutorial / methodological review",
-    "areas": [
-      "General Practice"
-    ],
-    "tags": [
-      "evidence-based practice",
-      "EBP",
-      "practice guidelines",
-      "clinical decision-making",
-      "systematic review methodology",
-      "dysarthria",
-      "dysphagia",
-      "SLP"
-    ],
-    "isFoundation": true,
-    "isTreatmentFocused": false,
-    "summary": "Tutorial translating the evidence-based medicine framework into speech-language pathology practice \u2014 describing how to appraise, interpret, and apply research evidence in clinical decision-making across motor speech, dysphagia, and related SLP domains.",
-    "researchFindings": [
-      "EBM's hierarchy of evidence (RCTs > cohort studies > case series > expert opinion) was adapted for SLP, where RCTs are rare but high-quality single-subject experimental designs provide meaningful evidence.",
-      "Practice guidelines require explicit methodology: systematic literature search, defined inclusion criteria, graded evidence levels, and transparent expert consensus processes for lower-evidence areas.",
-      "The article distinguishes Practice Standards (strong RCT support), Practice Guidelines (moderate cohort support), and Practice Options (expert consensus / case series) \u2014 a tiered framework adopted by ASHA.",
-      "Clinical expertise and patient values are identified as co-equal components of EBP alongside research evidence \u2014 not subordinate to it.",
-      "Barriers to EBP adoption in SLP include small sample sizes, heterogeneous populations, and outcome measurement challenges \u2014 methodological issues, not absence of evidence."
-    ],
-    "clinicalApplication": "Use this paper as a conceptual anchor for understanding the levels of evidence across SLP literature. When documenting clinical rationale, reference the evidence tier: Standard (Level I RCT), Guideline (Level II cohort), or Option (Level III case series / expert opinion). This is particularly important when communicating with medical teams, writing insurance justifications, or presenting treatment plans to supervisors. It also reframes weak evidence \u2014 a well-designed single-subject study is not anecdote; it is empirical evidence appropriate to the clinical complexity of SLP populations. Pair with Dollaghan (2004, 2007) for a deeper operationalization of EBP and Threats (2006) for ICF-based goal-setting within an EBP framework.",
-    "sessionStats": {
-      "frequency": "N/A \u2014 methodological reference",
-      "sessionLength": "N/A",
-      "dose": "N/A",
-      "bestFit": "SLPs applying EBP in any clinical domain; supervisors, CFs, and academic settings"
-    },
-    "bestFitCriteria": [
-      "Clinicians seeking to understand how to appraise and apply research evidence in SLP practice.",
-      "Settings requiring documentation of evidence levels for treatment justification.",
-      "Clinical fellowship supervisors and academic educators teaching EBP principles.",
-      "Situations where treatment decisions must be explained to medical teams, payers, or families.",
-      "Any SLP working in motor speech, dysphagia, or cognitive-communication who wants a methodological foundation for clinical reasoning."
-    ]
-  },
-  {
     "id": "blake-2006-rh-communication",
     "title": "Inferencing Processes After Right Hemisphere Brain Damage: Maintenance of Inferences",
     "shortTitle": "Right Hemisphere Inferencing Deficits",
     "authors": "Blake, M. L.",
     "authorShort": "Blake",
     "journal": "Journal of Speech, Language, and Hearing Research",
-    "year": 2006,
-    "pmid": "16968716",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/16968716/",
+    "year": 2009,
+    "pmid": "19252130",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2731995/",
     "evidenceLevel": "2",
     "evidenceType": "Experimental group study",
     "areas": [
@@ -7102,14 +7004,14 @@
   },
   {
     "id": "herd-2012-pd-speech",
-    "title": "Speech and Language Therapy Versus Placebo or No Intervention for Speech Problems in Parkinson's Disease",
+    "title": "Speech and language therapy versus placebo or no intervention for speech problems in Parkinson's disease",
     "shortTitle": "SLT for Parkinson's Speech \u2014 Cochrane Review",
     "authors": "Herd, C. P., Tomlinson, C. L., Deane, K. H. O., Brady, M. C., Smith, C. H., Sackley, C. M., & Clarke, C. E.",
     "authorShort": "Herd et al.",
     "journal": "Cochrane Database of Systematic Reviews",
     "year": 2012,
-    "pmid": "23235666",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/23235666/",
+    "pmid": "22895930",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7098084/",
     "evidenceLevel": "1a",
     "evidenceType": "Cochrane systematic review and meta-analysis",
     "areas": [
@@ -7154,14 +7056,14 @@
   },
   {
     "id": "molini-2015-telehealth-slp",
-    "title": "A Systematic Review of the Use of Telehealth in Speech, Language and Hearing Sciences",
+    "title": "A systematic review of the use of telehealth in speech, language and hearing sciences",
     "shortTitle": "Telehealth in SLP \u2014 Systematic Review",
-    "authors": "Molini-Avejonas, D. R., Rondon-Melo, S., de la Higuera Amato, C. A., & Samelli, A. G.",
+    "authors": "Molini-Avejonas, D. R., Rondon-Melo, S., Amato, C. A. H., & Samelli, A. G.",
     "authorShort": "Molini-Avejonas et al.",
     "journal": "Journal of Telemedicine and Telecare",
     "year": 2015,
-    "url": "https://pubmed.ncbi.nlm.nih.gov/26342848/",
-    "pmid": "26342848",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26026181/",
+    "pmid": "26026181",
     "evidenceLevel": "1a",
     "evidenceType": "Systematic review",
     "areas": [
@@ -7346,8 +7248,8 @@
     "id": "mcmaster-2024-aphasia-treatment-modification",
     "title": "Using and Modifying Standardized Restorative Treatments in Aphasia: Clinician Perspectives",
     "shortTitle": "Modifying Standardized Aphasia Treatments: Clinician Views",
-    "authors": "McMaster, E., et al.",
-    "authorShort": "McMaster et al.",
+    "authors": "Zimmerman, R. M., Obermeyer, J., Schlesinger, J., & Silkes, J. P.",
+    "authorShort": "Zimmerman et al.",
     "journal": "American Journal of Speech-Language Pathology",
     "year": 2024,
     "pmid": "39572263",
@@ -7386,7 +7288,8 @@
       "Clinicians selecting or adapting standardized aphasia treatment protocols.",
       "SLPs using SFA or VNeST and considering protocol modifications.",
       "Program evaluation or quality improvement in aphasia rehabilitation settings."
-    ]
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39572263/"
   },
   {
     "id": "hong-2024-nmt-aphasia",
