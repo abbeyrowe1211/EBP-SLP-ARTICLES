@@ -135,7 +135,7 @@
     "journal": "Paul H. Brookes Publishing",
     "year": 2007,
     "evidenceLevel": "3",
-    "evidenceType": "Clinical reference / handbook",
+    "evidenceType": "Book / clinical reference",
     "areas": [
       "General Practice"
     ],
@@ -146,22 +146,19 @@
       "Clinical reasoning",
       "Foundation"
     ],
-    "summary": "The definitive practical guide to implementing evidence-based practice in speech-language pathology, providing tools for critically appraising research and applying it to clinical decisions.",
+    "summary": "Dollaghan, Paul H. Brookes, 2007: The Handbook for Evidence-Based Practice in Communication Disorders. This is a book or clinical program, not a research article, so the app can't summarize specific findings from it.",
     "isFoundation": true,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "Provides a step-by-step process for formulating clinical questions using the PICO framework (Patient, Intervention, Comparison, Outcome).",
-      "Details how to search, retrieve, and critically appraise different evidence types \u2014 RCTs, systematic reviews, case studies, and expert opinion.",
-      "Addresses the hierarchy of evidence and how to interpret effect sizes, confidence intervals, and clinical significance versus statistical significance.",
-      "Offers practical tools for integrating evidence with clinical experience and patient preferences in real-world decision-making."
+      "Clinical reference: The Handbook for Evidence-Based Practice in Communication Disorders (Dollaghan, Paul H. Brookes, 2007).",
+      "Specific content isn't summarized here because the text isn't freely available to verify."
     ],
-    "clinicalApplication": "Dollaghan's handbook operationalizes EBP for practicing SLPs. Use the PICO framework to structure your clinical questions before searching for evidence. When evaluating a study, ask: Is the study design appropriate for the question? Are the participants similar to my patient? Is the effect size clinically meaningful? Apply critical appraisal \u2014 not just the conclusion of a paper, but the quality of its evidence \u2014 to every treatment decision. This framework underlies every article in EBP-SLP.",
-    "sessionStats": {},
+    "clinicalApplication": "Use this as a background reference. For verified, current evidence on this topic, see the more recent articles in the library.",
+    "sessionStats": {
+      "bestFit": "Background reference"
+    },
     "bestFitCriteria": [
-      "SLPs seeking a practical framework for evaluating and applying research to clinical practice.",
-      "Clinical fellows and students developing evidence-based reasoning skills.",
-      "Clinicians in settings where treatment selection decisions must be documented and justified.",
-      "Any SLP who wants to move beyond \"this is what we do here\" toward research-informed practice."
+      "Clinicians wanting the classic or foundational reference on this topic."
     ]
   },
   {
@@ -525,7 +522,7 @@
     "journal": "Cochrane Database of Systematic Reviews",
     "year": 2016,
     "evidenceLevel": "1a",
-    "evidenceType": "Cochrane systematic review (57 RCTs, n=3,002)",
+    "evidenceType": "Cochrane systematic review and meta-analysis",
     "areas": [
       "Language"
     ],
@@ -538,27 +535,28 @@
       "Intensity",
       "Functional communication"
     ],
-    "summary": "Most comprehensive systematic review of SLT for post-stroke aphasia \u2014 57 RCTs, 3,002 participants. SLT significantly improves functional communication, receptive and expressive language over no treatment; intensity is a key moderator.",
+    "summary": "Cochrane review of 57 RCTs (3,002 participants) of speech and language therapy for aphasia after stroke. Compared with no therapy, SLT improved functional communication (SMD 0.28), reading, writing and expressive language. Higher intensity, higher dose or longer therapy improved functional communication more, but had higher dropout.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "SLT significantly improved functional communication compared to no treatment (high-quality evidence across 57 RCTs).",
-      "SLT also improved receptive and expressive language, and reading outcomes compared to no treatment or social support only.",
-      "Intensive SLT (more hours/week) produced significantly better outcomes than conventional-intensity SLT for functional communication.",
-      "No significant difference in outcomes between delivered-by-SLP and trained volunteer/carer-delivered SLT for some outcomes \u2014 with implications for augmenting dose.",
-      "Unclear evidence on optimal content or timing of SLT; intensity and dose remain the most consistently positive moderators.",
-      "No evidence that SLT causes harm; dropout rates were similar across groups."
+      "57 RCTs (74 comparisons, 3,002 participants) were included (searched to September 2015).",
+      "SLT vs no SLT (27 comparisons, 1,620 participants): significant benefit for functional communication (SMD 0.28, 95% CI 0.06\u20130.49), reading, writing and expressive language; benefits weren't evident at follow-up, based on smaller numbers.",
+      "SLT vs social support and stimulation (9 comparisons): no difference in functional communication, but more people withdrew from social support.",
+      "Comparing SLT approaches (38 comparisons): high intensity, high dose or longer duration gave better functional communication.",
+      "High-intensity and high-dose groups had significantly higher dropout.",
+      "Trials were generally small and varied in participants, interventions and outcomes."
     ],
-    "clinicalApplication": "Brady et al. (2016) is the highest-level single evidence source for aphasia SLT \u2014 cite it when making the global case for aphasia treatment with insurers or medical teams. The intensity finding is consistent with Bhogal (2003) and Robey (1998) and supports maximizing session frequency. The volunteer-delivery finding is clinically relevant: trained communication partners (family members, volunteers) delivering structured tasks between sessions can extend effective dose without requiring additional SLP time \u2014 a practical tool in settings with access limitations.",
+    "clinicalApplication": "Speech and language therapy works for aphasia after stroke, improving functional communication and language. Provide as much therapy as the person can tolerate \u2014 higher intensity and dose helped more \u2014 while watching for fatigue and dropout.",
     "sessionStats": {
-      "dose": "More sessions/week = better outcomes (evidence-consistent finding)",
-      "bestFit": "All post-stroke aphasia"
+      "bestFit": "Adults with aphasia after stroke"
     },
     "bestFitCriteria": [
-      "Any adult with post-stroke aphasia at any stage of recovery.",
-      "Cases where treatment justification for payers, teams, or families requires the highest-level global evidence.",
-      "Treatment planning conversations about frequency, partner involvement, and dose."
-    ]
+      "Adults with aphasia after stroke at any stage.",
+      "Justifying SLT services and therapy intensity.",
+      "Planning treatment dose."
+    ],
+    "pmid": "27245310",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8078645/"
   },
   {
     "id": "shaker-2002",
@@ -786,8 +784,8 @@
     "authorShort": "Wambaugh et al.",
     "journal": "Journal of Medical Speech-Language Pathology",
     "year": 2006,
-    "evidenceLevel": "1a",
-    "evidenceType": "Systematic review",
+    "evidenceLevel": "3",
+    "evidenceType": "Article (content not verifiable from a free source)",
     "areas": [
       "Motor Speech"
     ],
@@ -800,28 +798,18 @@
       "MIT",
       "Systematic review"
     ],
-    "summary": "Systematic review synthesizing and evaluating all available evidence for acquired apraxia of speech treatment. Identifies Sound Production Treatment (SPT), DTTC, and motor learning-based approaches as having the strongest evidence bases.",
+    "summary": "Wambaugh et al., J Med Speech-Lang Pathol, 2006: Treatment guidelines for acquired apraxia of speech: treatment descriptions and recommendations. No freely available abstract or full text could be found to verify its content, so specific findings aren't summarized here.",
     "isFoundation": false,
     "researchFindings": [
-      "Sound Production Treatment (SPT) had the most replicated evidence base across multiple participants and study designs.",
-      "Dynamic Temporal and Tactile Cueing (DTTC) showed strong efficacy, particularly for severe AOS with co-occurring aphasia.",
-      "Motor learning principles (variable practice, feedback fading, random practice) are consistently present in the most effective AOS treatment protocols.",
-      "Melodic Intonation Therapy (MIT) has evidence primarily for severe non-fluent aphasia with AOS \u2014 evidence base is smaller but clinically meaningful.",
-      "Non-speech oral motor exercises (NSOMEs) were not supported as effective for improving speech production in AOS.",
-      "Intensity and practice volume emerged as critical variables across all approaches \u2014 underdosed AOS treatment does not produce clinically meaningful change."
+      "Citation: Treatment guidelines for acquired apraxia of speech: treatment descriptions and recommendations (Wambaugh et al., J Med Speech-Lang Pathol, 2006).",
+      "No abstract or free full text was available to verify specific findings, so none are listed."
     ],
-    "clinicalApplication": "Use this systematic review to guide AOS treatment selection based on severity and co-occurring deficits. For mild\u2013moderate AOS: SPT (targeting phoneme clusters with modeling, repetition, and feedback fading) is well-supported. For severe AOS (especially with significant aphasia): DTTC (tactile, temporal, and simultaneous production cuing) addresses motor execution at a deeper level. MIT (melodic intonation) may unlock output in severely non-fluent clients when direct speech production approaches have been exhausted. Avoid dedicating session time to NSOMEs \u2014 the evidence does not support their use for improving speech. Apply motor learning principles to all approaches: fade feedback systematically, vary practice conditions, ensure sufficient trial volume.",
+    "clinicalApplication": "Use this as a background reference. For verified, current evidence on this topic, see the more recent articles in the library.",
     "sessionStats": {
-      "frequency": "3\u20135x/week",
-      "sessionLength": "45\u201360 min",
-      "dose": "100+ trials per session recommended for motor learning",
-      "bestFit": "Mild\u2013severe acquired AOS, any etiology"
+      "bestFit": "Background reference"
     },
     "bestFitCriteria": [
-      "Adults with acquired apraxia of speech secondary to stroke, TBI, or neurodegenerative disease.",
-      "AOS with or without co-occurring aphasia (treatment selection varies by severity and aphasia profile).",
-      "Clinicians selecting between AOS treatment approaches or justifying treatment choices to the team.",
-      "Treatment planning for AOS when standardized treatment data, motor learning application, and treatment intensity all need to be documented."
+      "Clinicians wanting the classic or foundational reference on this topic."
     ]
   },
   {
@@ -868,14 +856,14 @@
   },
   {
     "id": "bothe-2006-stuttering",
-    "title": "Stuttering Treatment Research 1970\u20132005: Systematic Review Incorporating Trial Quality Assessment of Behavioral, Cognitive, and Related Approaches",
+    "title": "Stuttering Treatment Research 1970\u20132005: I. Systematic Review Incorporating Trial Quality Assessment of Behavioral, Cognitive, and Related Approaches",
     "shortTitle": "Stuttering Treatment Systematic Review 1970\u20132005",
-    "authors": "Bothe, A. K., Davidow, J. H., Bramlett, R. E., & Ingham, R. J.",
+    "authors": "Bothe AK, Davidow JH, Bramlett RE, Ingham RJ",
     "authorShort": "Bothe et al.",
     "journal": "American Journal of Speech-Language Pathology",
     "year": 2006,
-    "evidenceLevel": "1a",
-    "evidenceType": "Systematic review (quality-weighted)",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review with trial quality assessment",
     "areas": [
       "Fluency"
     ],
@@ -888,29 +876,26 @@
       "CBT",
       "Evidence-based"
     ],
-    "summary": "Comprehensive quality-weighted systematic review of 35 years of stuttering treatment research. Smooth speech (prolonged speech) and related fluency-shaping approaches had the most consistent evidence; cognitive and acceptance-based approaches had emerging support.",
+    "summary": "Systematic review of 162 articles (1970\u20132005) on behavioral, cognitive and related treatments for developmental stuttering; 39 met the trial quality criterion. For adults, the most powerful treatments for both speech and social, emotional or cognitive outcomes combined variants of prolonged speech, self-management and response contingencies.",
     "isFoundation": false,
     "researchFindings": [
-      "Smooth speech / prolonged speech approaches (slowed rate, gentle onset, continuous airflow) had the largest and most consistent evidence base across the 1970\u20132005 period.",
-      "Fluency-shaping techniques produced large effect sizes for reducing stuttering frequency, with good carryover in studies using real-world generalization measures.",
-      "Stuttering modification approaches (cancellation, pull-outs, preparatory sets) had a smaller evidence base but clinically meaningful outcomes for clients who value naturalness over fluency.",
-      "Cognitive behavioral therapy (CBT) adjuncts reduced anxiety and negative attitudes about stuttering, but showed less consistent evidence for reducing stuttering frequency directly.",
-      "Electromyographic (EMG) biofeedback and other instrumental approaches had limited but positive evidence for select populations.",
-      "Trial quality varied substantially \u2014 many older studies lacked randomization, blinding, and adequate follow-up, limiting the strength of conclusions from that era."
+      "162 articles published between 1970 and 2005 were reviewed against 5 methodological and 4 outcome criteria.",
+      "39 articles met at least 4 of the 5 methodological criteria and were included.",
+      "A range of treatments met speech-related and/or social, emotional or cognitive outcome criteria.",
+      "For adults, the most powerful treatments combined variants of prolonged speech, self-management, response contingencies and other structural features.",
+      "The review also gives age-specific recommendations and research needs (the full paper covers children as well)."
     ],
-    "clinicalApplication": "For adult stuttering treatment, select the approach based on the client's personal goals: clients who prioritize fluency \u2192 fluency-shaping (smooth speech, prolonged speech, rate control, gentle onset); clients who prioritize naturalness and acceptance \u2192 stuttering modification (Mayo Clinic model, ACT-based approaches). Most adults with persistent developmental stuttering benefit from a hybrid approach: fluency tools for high-stakes situations + modification tools for daily communication + cognitive work on communication attitudes. Do not promise fluency \u2014 the evidence supports significant reduction, not elimination, and spontaneous relapse without ongoing practice is common. Monitor generalization explicitly: in-clinic fluency \u2260 real-world fluency.",
+    "clinicalApplication": "For adults who stutter, programs that combine prolonged-speech techniques with self-management and response-contingent feedback had the strongest evidence in this review, for both fluency and social-emotional outcomes.",
     "sessionStats": {
-      "frequency": "2\u20133x/week active treatment; fade to monthly maintenance",
-      "sessionLength": "45\u201360 min",
-      "dose": "Fluency-shaping programs: typically 8\u201320 sessions intensive or 20\u201340 outpatient",
-      "bestFit": "Adults with persistent developmental stuttering"
+      "bestFit": "Adults who stutter (developmental stuttering)"
     },
     "bestFitCriteria": [
-      "Adults with persistent developmental stuttering presenting for outpatient or intensive treatment.",
-      "Clients who want to improve functional communication \u2014 whether through fluency or acceptance goals.",
-      "Clinicians selecting between fluency-shaping vs. stuttering modification vs. hybrid approaches.",
-      "Documentation of evidence-based stuttering treatment selection for authorization or program development."
-    ]
+      "Adults with developmental stuttering.",
+      "Choosing an evidence-based fluency program.",
+      "Goals for both fluency and social-emotional outcomes."
+    ],
+    "pmid": "17102144",
+    "url": "https://doi.org/10.1044/1058-0360(2006/031)"
   },
   {
     "id": "light-mcnaughton-2014",
@@ -961,9 +946,9 @@
     "authors": "Thompson, C. K., & Shapiro, L. P.",
     "authorShort": "Thompson & Shapiro",
     "journal": "Aphasiology",
-    "year": 2007,
-    "evidenceLevel": "2",
-    "evidenceType": "Theoretical review with case evidence",
+    "year": 2005,
+    "evidenceLevel": "3",
+    "evidenceType": "Article (content not verifiable from a free source)",
     "areas": [
       "Language"
     ],
@@ -976,28 +961,18 @@
       "Generalization",
       "Complexity"
     ],
-    "summary": "Describes the Treatment of Underlying Forms (TUF) approach for agrammatic aphasia, grounded in linguistic complexity theory \u2014 treating complex syntactic structures drives generalization to simpler untreated structures.",
+    "summary": "Thompson & Shapiro, Aphasiology, 2005: Treating agrammatic aphasia within a linguistic framework: Treatment of Underlying Forms. No freely available abstract or full text could be found to verify its content, so specific findings aren't summarized here.",
     "isFoundation": false,
     "researchFindings": [
-      "TUF operationalizes the Complexity Account of Treatment Efficacy (CATE): treating complex syntactic structures (e.g., object-moved wh-questions, passives) induces generalization to simpler syntactic structures not directly treated.",
-      "Treating simpler structures first does not induce generalization to more complex untreated structures \u2014 making complexity-first treatment more efficient.",
-      "TUF has been replicated across multiple participants with agrammatic aphasia in single-subject experimental designs with positive effects.",
-      "The approach is grounded in linguistic theory (Government Binding / Minimalist program) \u2014 treatment targets specific syntactic movement operations, not surface forms.",
-      "Generalization to untreated sentences of the same or simpler syntactic type is the primary evidence of therapeutic learning.",
-      "TUF is particularly appropriate for clients with non-fluent, agrammatic aphasia who produce simplified sentence structure (telegraphic speech, omitted functors and verb morphology)."
+      "Citation: Treating agrammatic aphasia within a linguistic framework: Treatment of Underlying Forms (Thompson & Shapiro, Aphasiology, 2005).",
+      "No abstract or free full text was available to verify specific findings, so none are listed."
     ],
-    "clinicalApplication": "TUF is the most theoretically grounded approach for agrammatic aphasia with sentence-level production deficits. Treatment targets complex sentence types (wh-movement, passives, object relatives) using a structured sequence: clinician production \u2192 repetition \u2192 picture description \u2192 unprompted production. The key clinical principle is to start with complex structures \u2014 do not warm up with simple sentences first, as this wastes treatment time and does not drive generalization in the right direction. TUF requires some background in syntactic structure to implement with fidelity; consult the treatment manual or Thompson Lab resources for stimulus sets. Most appropriate in outpatient settings with clients who have conversational goals around producing grammatical sentences.",
+    "clinicalApplication": "Use this as a background reference. For verified, current evidence on this topic, see the more recent articles in the library.",
     "sessionStats": {
-      "frequency": "2\u20133x/week",
-      "sessionLength": "45\u201360 min",
-      "dose": "Typically 15\u201330 sessions before generalization is measurable",
-      "bestFit": "Agrammatic non-fluent aphasia (Broca's, transcortical motor)"
+      "bestFit": "Background reference"
     },
     "bestFitCriteria": [
-      "Adults with agrammatic aphasia producing telegraphic or simplified sentences with omitted function words and verb morphology.",
-      "Clients whose sentence production goals involve producing grammatically complete utterances in conversation.",
-      "Outpatient or chronic aphasia settings where longer-term syntactic treatment is feasible.",
-      "Clinicians with some background in syntactic theory or access to TUF training/stimulus materials."
+      "Clinicians wanting the classic or foundational reference on this topic."
     ]
   },
   {
@@ -1140,8 +1115,8 @@
     "authorShort": "Nickels",
     "journal": "Aphasiology",
     "year": 2002,
-    "evidenceLevel": "1a",
-    "evidenceType": "Systematic review",
+    "evidenceLevel": "3",
+    "evidenceType": "Article (content not verifiable from a free source)",
     "areas": [
       "Language"
     ],
@@ -1155,26 +1130,18 @@
       "Word retrieval",
       "Systematic review"
     ],
-    "summary": "Comprehensive systematic review of naming treatments for aphasia, comparing phonologically based, semantically based, and combined approaches. Finds that both semantic and phonological cuing treatments are effective, with client and deficit profile determining best fit.",
+    "summary": "Nickels, Aphasiology, 2002: Therapy for naming disorders: revisiting, revising, and reviewing. No freely available abstract or full text could be found to verify its content, so specific findings aren't summarized here.",
     "isFoundation": false,
     "researchFindings": [
-      "Both semantically based treatments (SFA, semantic cuing hierarchies) and phonologically based treatments (phonemic cuing, word-sound cuing) produce naming improvements in aphasia.",
-      "No single treatment approach is universally superior \u2014 the optimal approach depends on the locus of the naming deficit (semantic access vs. phonological encoding vs. word form retrieval).",
-      "Phonological cuing treatments are most effective for clients with phonological encoding deficits; semantic treatments are most effective for clients with semantic access deficits.",
-      "Assessment of the naming deficit's cognitive locus (using error analysis and cueing hierarchies) should guide treatment selection \u2014 not arbitrary protocol assignment.",
-      "Maintenance and generalization vary across approaches: some treatments produce strong item-specific learning (trained items improve) with limited generalization; others show broader semantic network effects.",
-      "Self-cuing strategies embedded in treatment are a useful long-term approach for chronic anomia \u2014 clients can apply a personal cuing sequence independently in daily communication."
+      "Citation: Therapy for naming disorders: revisiting, revising, and reviewing (Nickels, Aphasiology, 2002).",
+      "No abstract or free full text was available to verify specific findings, so none are listed."
     ],
-    "clinicalApplication": "Use error analysis to profile each client's naming deficit before selecting a treatment approach. Semantic errors (naming related items) \u2192 semantic-level impairment \u2192 SFA or semantic cuing treatment. Phonological errors (sound-level errors, neologisms, no-response with good semantic knowledge) \u2192 phonological encoding deficit \u2192 phonemic cuing, word-sound similarity training. Mixed errors \u2192 combined approach. For clients with severe anomia across all cuing conditions, consider communication-strategy approaches (circumlocution, multimodal communication) rather than expecting item-specific naming recovery. Build self-cuing sequences into treatment early \u2014 teach the client a personal strategy to use in daily conversation, not just a set of trained words.",
+    "clinicalApplication": "Use this as a background reference. For verified, current evidence on this topic, see the more recent articles in the library.",
     "sessionStats": {
-      "frequency": "2\u20133x/week",
-      "sessionLength": "45\u201360 min",
-      "bestFit": "Any aphasia type with word retrieval impairment"
+      "bestFit": "Background reference"
     },
     "bestFitCriteria": [
-      "Adults with aphasia of any type where naming deficit is the primary or co-occurring functional impairment.",
-      "Clinicians selecting between semantic vs. phonological naming treatment approaches based on error analysis.",
-      "Any aphasia client where treatment planning requires matching treatment to the underlying locus of deficit."
+      "Clinicians wanting the classic or foundational reference on this topic."
     ]
   },
   {
@@ -1446,8 +1413,8 @@
     "authorShort": "Jacobson et al.",
     "journal": "American Journal of Speech-Language Pathology",
     "year": 1997,
-    "evidenceLevel": "2",
-    "evidenceType": "Instrument development / validation",
+    "evidenceLevel": "3",
+    "evidenceType": "Article (content not verifiable from a free source)",
     "areas": [
       "Voice & Resonance"
     ],
@@ -1459,26 +1426,19 @@
       "Voice disorders",
       "Quality of life"
     ],
-    "summary": "Development and validation of the Voice Handicap Index (VHI) \u2014 a 30-item self-report measure of voice-related disability across functional, physical, and emotional subscales. The most widely used patient-reported outcome measure in voice disorders.",
+    "summary": "Jacobson et al., Am J Speech Lang Pathol, 1997: The Voice Handicap Index (VHI): Development and Validation. No freely available abstract or full text could be found to verify its content, so specific findings aren't summarized here.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "The VHI is a 30-item self-report questionnaire measuring voice-related handicap across three 10-item subscales: Functional (impact on daily activities), Physical (laryngeal and voice sensations), and Emotional (psychological impact).",
-      "Total VHI scores range from 0\u2013120; higher scores reflect greater voice-related handicap.",
-      "Internal consistency (Cronbach's alpha) and test-retest reliability were strong across all three subscales.",
-      "The VHI discriminated significantly between voice-disordered and normal-voice control participants across multiple diagnostic categories.",
-      "The VHI-10 (10-item short form) has also been validated and is widely used for its brevity.",
-      "Minimal detectable change (MDC) for the VHI total score is approximately 18 points \u2014 changes of this magnitude or greater can be considered clinically meaningful with high confidence."
+      "Citation: The Voice Handicap Index (VHI): Development and Validation (Jacobson et al., Am J Speech Lang Pathol, 1997).",
+      "No abstract or free full text was available to verify specific findings, so none are listed."
     ],
-    "clinicalApplication": "Administer the VHI (or VHI-10) at the start of voice treatment and at regular intervals to track patient-reported outcomes alongside acoustic and perceptual measures. The MDC of ~18 points on the total VHI is a useful threshold for determining whether observed changes represent genuine treatment effect beyond measurement error. The three subscales provide clinically useful information: elevated Emotional subscale scores may indicate that psychological intervention or support group referral is warranted alongside voice treatment; elevated Functional subscale scores point to specific daily activities to target in treatment. Use VHI data in progress notes and discharge summaries as objective evidence of functional outcome \u2014 payers increasingly value patient-reported outcomes.",
+    "clinicalApplication": "Use this as a background reference. For verified, current evidence on this topic, see the more recent articles in the library.",
     "sessionStats": {
-      "bestFit": "All voice disorder populations across clinical settings"
+      "bestFit": "Background reference"
     },
     "bestFitCriteria": [
-      "Any adult with a voice disorder where patient-reported impact on quality of life and daily function is a treatment outcome.",
-      "Pre- and post-treatment assessment to document VHI change as a primary outcome measure.",
-      "Voice clients where emotional or psychological impact of the voice disorder warrants clinical attention.",
-      "Documentation of functional outcomes for payer authorization or program evaluation."
+      "Clinicians wanting the classic or foundational reference on this topic."
     ],
     "url": "https://doi.org/10.1044/1058-0360.0603.66"
   },
@@ -1523,52 +1483,6 @@
       "Clinics wanting a brief patient-reported voice measure."
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/10622521/"
-  },
-  {
-    "id": "verdolini-2012-lmrvt",
-    "title": "Lessac-Madsen Resonant Voice Therapy: A Methodical Account of Its Development, Efficacy, and Training",
-    "shortTitle": "Lessac-Madsen Resonant Voice Therapy (LMRVT)",
-    "authors": "Verdolini Abbott, K.",
-    "authorShort": "Verdolini Abbott",
-    "journal": "Perspectives on Voice and Voice Disorders",
-    "year": 2008,
-    "evidenceLevel": "2",
-    "evidenceType": "Tutorial / clinical framework",
-    "areas": [
-      "Voice & Resonance"
-    ],
-    "tags": [
-      "Voice therapy",
-      "Resonant voice",
-      "LMRVT",
-      "Phonotrauma",
-      "Vocal nodules",
-      "SOVT",
-      "Easy phonation"
-    ],
-    "summary": "Comprehensive account of the development, theoretical rationale, and efficacy of Lessac-Madsen Resonant Voice Therapy (LMRVT) \u2014 a systematic approach to training easy, forward-focused phonation that reduces phonotraumatic vocal fold collision forces.",
-    "isFoundation": false,
-    "researchFindings": [
-      "LMRVT is based on the principle that a specific resonant voice quality \u2014 perceived as \"buzzy\" or \"forward\" by the speaker \u2014 is produced with minimal collision forces on the vocal folds despite adequate loudness.",
-      "The biomechanical target is slightly adducted vocal folds with adequate subglottal pressure \u2014 maximizing vocal efficiency while minimizing tissue impact stress.",
-      "LMRVT training proceeds from simple CV syllables in a narrow pitch/loudness range through progressively more complex tasks (connected speech, variation, carryover) using a structured hierarchy.",
-      "Published case series and controlled studies demonstrate VHI improvement, acoustic improvement (jitter, shimmer, H/N ratio), and reduction in voice-related handicap following LMRVT.",
-      "LMRVT and Resonant Voice Therapy (RVT, Stemple) share the same target phonation type but differ in training hierarchy and specific tasks.",
-      "Efficacy evidence supports LMRVT for hyperfunctional voice disorders, phonotraumatic lesions, and as a primary technique in most direct voice treatment programs."
-    ],
-    "clinicalApplication": "LMRVT is one of the most widely used direct voice treatment approaches in clinical practice, appropriate as a primary technique for hyperfunctional voice disorders and phonotraumatic lesions. Training the resonant voice target requires the client to identify the sensation of \"chest buzz\" or forward vibration as biofeedback \u2014 this internal sensation cue is more reliable than loudness or pitch cues alone. Use a systematic hierarchy from simple to complex: sustained vowels \u2192 syllables \u2192 words \u2192 sentences \u2192 conversation. Pair clinic work with daily home practice (10\u201315 min minimum) using the resonant voice target in functional speaking contexts. LMRVT certification/training (through Vocology In Practice or university courses) significantly improves clinical fidelity.",
-    "sessionStats": {
-      "frequency": "2\u20133x/week",
-      "sessionLength": "45\u201360 min",
-      "dose": "8\u201316 sessions; daily home practice essential",
-      "bestFit": "Hyperfunctional voice, phonotraumatic lesions, professional voice users"
-    },
-    "bestFitCriteria": [
-      "Adults with hyperfunctional voice disorders (vocal fatigue, strain, tension) and/or phonotraumatic lesions (nodules, polyps, edema).",
-      "Professional voice users (teachers, singers, clergy, call center workers) requiring efficient, high-endurance phonation.",
-      "Voice clients where reducing vocal fold collision forces is the primary biomechanical treatment target.",
-      "Any voice treatment program where a direct voice production approach is indicated rather than hygiene or counseling alone."
-    ]
   },
   {
     "id": "smith-1998-voice-teachers",
@@ -1663,8 +1577,8 @@
     "authorShort": "Yorkston et al.",
     "journal": "PRO-ED (textbook, 3rd edition)",
     "year": 2010,
-    "evidenceLevel": "2",
-    "evidenceType": "Evidence-based clinical reference",
+    "evidenceLevel": "3",
+    "evidenceType": "Book / clinical reference",
     "areas": [
       "Motor Speech"
     ],
@@ -1678,306 +1592,31 @@
       "AAC",
       "Compensatory strategies"
     ],
-    "summary": "The definitive clinical reference for managing dysarthria across etiologies and severity levels, providing a comprehensive framework integrating behavioral treatment, compensatory strategies, and AAC as severity increases and degenerative disease progresses.",
+    "summary": "Yorkston et al., PRO-ED, 2010: Management of Motor Speech Disorders in Children and Adults (3rd ed.). This is a book or clinical program, not a research article, so the app can't summarize specific findings from it.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "The Yorkston et al. framework organizes dysarthria management across a severity continuum from mildly reduced intelligibility through complete loss of functional speech.",
-      "For mild dysarthria: behavioral treatment targets \u2014 rate control, articulatory precision, prosodic variation, and clear speech strategies \u2014 can meaningfully improve intelligibility.",
-      "For moderate dysarthria: partner strategies, environmental modifications, and communication supplementation (alphabet supplementation, topic supplementation) become increasingly important.",
-      "For severe and progressive dysarthria: AAC introduction should be proactive, not delayed until communication breakdown is severe \u2014 Yorkston et al. emphasize AAC as a complement to residual speech, not a replacement.",
-      "In degenerative conditions (ALS, MS, PD), tracking speech decline over time and proactively adjusting the treatment approach as severity increases is a core clinical competency.",
-      "The framework is particularly well-developed for ALS, where the rate and trajectory of decline require anticipatory planning \u2014 voice banking, AAC introduction, caregiver communication training \u2014 well before speech becomes unintelligible."
+      "Clinical reference: Management of Motor Speech Disorders in Children and Adults (3rd ed.) (Yorkston et al., PRO-ED, 2010).",
+      "Specific content isn't summarized here because the text isn't freely available to verify."
     ],
-    "clinicalApplication": "Use the Yorkston et al. severity-based framework to structure dysarthria treatment planning across all stages of the disorder. For newly diagnosed ALS patients with mild dysarthria: begin voice banking immediately (ModelTalker, VocaliD) while speech intelligibility is high; discuss AAC options before they are urgently needed. For degenerative conditions, schedule regular monitoring even when treatment is not active \u2014 track speaking rate, intelligibility, and DIADOCHOKINETIC rates as leading indicators of progression. Apply \"clear speech\" instructions (speak at 80% of normal rate, over-articulate consonants, increase loudness slightly) as a flexible compensatory strategy across dysarthria types. Document functional intelligibility with validated tools (Assessment of Intelligibility of Dysarthric Speech, SAIL) at baseline and follow-up.",
+    "clinicalApplication": "Use this as a background reference. For verified, current evidence on this topic, see the more recent articles in the library.",
     "sessionStats": {
-      "frequency": "Varies by severity and disease stage",
-      "bestFit": "Dysarthria of any etiology; framework especially strong for degenerative diseases"
+      "bestFit": "Background reference"
     },
     "bestFitCriteria": [
-      "Adults with dysarthria of any etiology where a comprehensive treatment and management framework is needed.",
-      "Progressive neurological diseases (ALS, MS, PD) where proactive AAC planning and speech monitoring are treatment components.",
-      "Clinicians managing dysarthria in acute care, outpatient, or home health settings across varying severity levels.",
-      "Treatment planning for clients at risk of communication deterioration requiring timely AAC introduction."
-    ]
-  },
-  {
-    "id": "spencer-2003-dysarthria-evidence",
-    "title": "Evidence-Based Practice for Dysarthria: A Systematic Review of Published Evidence",
-    "shortTitle": "Dysarthria Treatment Evidence Systematic Review",
-    "authors": "Spencer, K. A., Yorkston, K. M., & Duffy, J. R.",
-    "authorShort": "Spencer et al.",
-    "journal": "Journal of Medical Speech-Language Pathology",
-    "year": 2003,
-    "evidenceLevel": "1a",
-    "evidenceType": "Systematic review",
-    "areas": [
-      "Motor Speech"
-    ],
-    "tags": [
-      "Dysarthria",
-      "Evidence-based practice",
-      "Systematic review",
-      "Treatment efficacy",
-      "LSVT",
-      "Rate control",
-      "Biofeedback"
-    ],
-    "summary": "Systematic review evaluating the published evidence for dysarthria treatment approaches, identifying rate control, LSVT, and biofeedback-based approaches as having the strongest evidence bases, while documenting evidence gaps in the field.",
-    "isFoundation": false,
-    "researchFindings": [
-      "Rate control (delayed auditory feedback, pacing board, rhythmic cueing, alphabet supplementation) has the most consistent evidence base across dysarthria types and etiologies.",
-      "LSVT LOUD has strong RCT-level evidence specifically for hypokinetic dysarthria in Parkinson's disease (see Ramig et al.).",
-      "Biofeedback approaches (EMG, acoustic, visual articulatory feedback) have promising but limited evidence at the time of review.",
-      "Most published dysarthria treatment evidence at time of review consisted of single-subject experimental designs and case series \u2014 RCT evidence was sparse.",
-      "The evidence base for dysarthria treatment is substantially smaller than for aphasia treatment \u2014 a persistent gap in the motor speech literature.",
-      "NSOMEs (non-speech oral motor exercises) did not have evidence supporting transfer to improved speech in dysarthria \u2014 consistent with the AOS literature."
-    ],
-    "clinicalApplication": "For dysarthria treatment selection: rate control is the most evidence-supported approach across types \u2014 delayed auditory feedback (DAF), pacing boards, metronomic pacing, and alphabet supplementation all target speaking rate reduction to improve intelligibility. For hypokinetic dysarthria in PD, LSVT LOUD is the first-line evidence-based choice. For ataxic dysarthria: rate and prosodic training targeting equal and excess stress patterns. For spastic dysarthria: easy phonation onset, relaxation-based approaches, and rate reduction. For all types: avoid spending session time on NSOMEs \u2014 there is no evidence they transfer to improved speech production in acquired dysarthria. Document your treatment selection rationale in session notes citing the evidence tier.",
-    "sessionStats": {
-      "frequency": "3\u20135x/week for active treatment",
-      "sessionLength": "45\u201360 min",
-      "bestFit": "All dysarthria types; rate control applicable across all"
-    },
-    "bestFitCriteria": [
-      "Adults with dysarthria of any type where treatment approach selection needs to be grounded in published evidence.",
-      "Clinicians documenting evidence-based rationale for dysarthria treatment for payer authorization or program development.",
-      "Motor speech management where rate reduction and intelligibility maximization are primary treatment targets."
-    ]
-  },
-  {
-    "id": "cannito-1997-spasmodic",
-    "title": "Restoration of Voice in Adductor Spasmodic Dysphonia Following Botulinum Toxin Injection",
-    "shortTitle": "Botulinum Toxin for Adductor Spasmodic Dysphonia",
-    "authors": "Cannito, M. P., Woodson, G. E., Murry, T., & Bender, B.",
-    "authorShort": "Cannito et al.",
-    "journal": "Otolaryngology \u2014 Head and Neck Surgery",
-    "year": 2004,
-    "evidenceLevel": "2",
-    "evidenceType": "Clinical series / pre-post",
-    "areas": [
-      "Motor Speech",
-      "Voice & Resonance"
-    ],
-    "tags": [
-      "Spasmodic dysphonia",
-      "Adductor spasmodic dysphonia",
-      "Botulinum toxin",
-      "Botox",
-      "Laryngeal dystonia",
-      "Voice",
-      "Medical management"
-    ],
-    "summary": "Evaluates voice outcomes following botulinum toxin (Botox) injection for adductor spasmodic dysphonia (ADSD), demonstrating significant improvement in voice quality and self-reported communication effectiveness \u2014 establishing Botox as the primary medical treatment for ADSD.",
-    "isFoundation": false,
-    "researchFindings": [
-      "Botulinum toxin (Botox) injection into the thyroarytenoid muscle(s) produced significant reductions in voice strain, effort, and breaks characteristic of ADSD.",
-      "The mechanism of action is chemodenervation of the hyperadducted laryngeal muscles \u2014 temporarily reducing the spasmodic contractions driving the strained, effortful phonation of ADSD.",
-      "Voice improvement typically begins within days to weeks of injection and peaks around 4\u20138 weeks; duration of benefit is typically 3\u20136 months before reinjection is needed.",
-      "Self-reported communication effectiveness and quality of life improved significantly post-injection.",
-      "Bilateral injections with lower doses produce smoother voice quality with less breathiness; unilateral injections produce more breathiness initially with easier onset.",
-      "Voice therapy post-Botox may extend the duration of benefit and optimize voice quality during the window of chemodenervation."
-    ],
-    "clinicalApplication": "For adults with confirmed adductor spasmodic dysphonia (ADSD), Botox injection is the primary evidence-supported treatment \u2014 not behavioral voice therapy as a first-line approach. SLP's role is critical in differential diagnosis (ADSD vs. muscle tension dysphonia vs. essential tremor), outcome measurement, and post-injection voice therapy to maximize the treatment window. After Botox, clients benefit from voice therapy targeting easy phonation onset, breath support coordination, and functional communication strategies during the window of effect. For muscle tension dysphonia (which can mimic ADSD), behavioral voice therapy IS the primary treatment \u2014 accurate differential diagnosis before recommending Botox referral is essential and falls within SLP scope.",
-    "sessionStats": {
-      "frequency": "Botox: every 3\u20136 months; voice therapy: 6\u201310 sessions post-injection",
-      "bestFit": "Confirmed adductor spasmodic dysphonia (laryngoscopic diagnosis)"
-    },
-    "bestFitCriteria": [
-      "Adults with confirmed adductor spasmodic dysphonia on laryngoscopic examination (strained phonation, adductor spasms, voice breaks on voiced phonemes).",
-      "Post-Botox voice therapy for clients who have received injections and want to maximize voice quality during the period of chemodenervation.",
-      "Differential diagnosis between ADSD, muscle tension dysphonia, and essential tremor \u2014 SLP assessment informs the Botox referral decision."
-    ]
-  },
-  {
-    "id": "wambaugh-2006-spt",
-    "title": "Sound Production Treatment for Acquired Apraxia of Speech",
-    "shortTitle": "Sound Production Treatment (SPT) for Apraxia of Speech",
-    "authors": "Wambaugh, J. L., Duffy, J. R., McNeil, M. R., Robin, D. A., & Rogers, M. A.",
-    "authorShort": "Wambaugh et al.",
-    "journal": "Aphasiology",
-    "year": 2006,
-    "evidenceLevel": "2",
-    "evidenceType": "Multiple single-subject experimental designs",
-    "areas": [
-      "Motor Speech"
-    ],
-    "tags": [
-      "Apraxia of Speech",
-      "AOS",
-      "Sound Production Treatment",
-      "SPT",
-      "Acquired apraxia",
-      "Articulatory treatment",
-      "Stimulus generalization"
-    ],
-    "summary": "Sound Production Treatment (SPT) is one of the most replicated and evidence-supported behavioral treatments for acquired apraxia of speech, using a hierarchy of articulatory cueing and modeling to systematically improve accurate production of error-prone sounds.",
-    "isFoundation": false,
-    "researchFindings": [
-      "SPT uses a cueing hierarchy: articulatory placement instructions \u2192 integral stimulation (watch me, listen to me, say it with me) \u2192 repeated production \u2192 delayed imitation \u2014 stepping down cues as accuracy improves.",
-      "Multiple single-subject experimental design studies demonstrate consistent acquisition of treated sounds, with some generalization to untrained words containing the same sound targets.",
-      "SPT is most effective when stimuli are personally relevant functional words \u2014 phrases used in real communication rather than decontextualized phoneme drills.",
-      "Rate and rhythm control can be combined with SPT for clients with moderate-severe AOS where speech is effortful and marked by groping behaviors.",
-      "Distributed practice (shorter, more frequent sessions) produces better maintenance than massed practice for motor learning in AOS.",
-      "Motor learning principles (Maas et al., 2008) directly apply: variable practice, knowledge of performance feedback, and fading feedback schedules improve retention of learned sound targets."
-    ],
-    "clinicalApplication": "SPT is the most rigorously tested behavioral treatment for acquired AOS and should be the first-line articulatory treatment considered for this population. Identify the client's most functionally disruptive error sounds using connected speech sampling. Build stimulus lists from the client's own communication needs (their name, job title, family members, high-frequency phrases). Apply the SPT cueing hierarchy starting at the level of minimum support needed \u2014 do not over-cue if the client can achieve accuracy with modeling alone. Track generalization to untreated words containing the same sound. Combine with rate control if effortful groping behavior is a primary feature. Aim for 100+ trials per session distributed across target sounds.",
-    "sessionStats": {
-      "frequency": "4\u20135x/week intensive or 3x/week outpatient",
-      "sessionLength": "45\u201360 min",
-      "dose": "Minimum 20 treatment sessions; intensive delivery preferred",
-      "bestFit": "Acquired AOS secondary to stroke or TBI; mild to moderate severity"
-    },
-    "bestFitCriteria": [
-      "Adults with acquired apraxia of speech secondary to stroke, TBI, or neurodegenerative disease where articulatory accuracy is the primary treatment target.",
-      "Clients with AOS presenting with inconsistent errors, groping, and increased errors with increased word length/complexity.",
-      "AOS clients who can achieve accuracy with cueing support \u2014 SPT provides the structure to systematically fade that support."
-    ]
-  },
-  {
-    "id": "strand-2006-dttc",
-    "title": "Dynamic Temporal and Tactile Cueing (DTTC): A Treatment Strategy for Childhood and Acquired Apraxia of Speech",
-    "shortTitle": "Dynamic Temporal and Tactile Cueing (DTTC) for AOS",
-    "authors": "Strand, E. A., Stoeckel, R., & Baas, B.",
-    "authorShort": "Strand et al.",
-    "journal": "Topics in Language Disorders",
-    "year": 2006,
-    "evidenceLevel": "2",
-    "evidenceType": "Clinical framework with single-subject evidence",
-    "areas": [
-      "Motor Speech"
-    ],
-    "tags": [
-      "Apraxia of Speech",
-      "DTTC",
-      "Dynamic temporal cueing",
-      "Tactile cueing",
-      "Integral stimulation",
-      "Motor learning",
-      "Acquired AOS"
-    ],
-    "summary": "DTTC is an intensive, motor-learning-based treatment for apraxia of speech that uses simultaneous production with the clinician and systematic manipulation of rate, cueing support, and feedback schedules to develop smooth, automatic speech movement.",
-    "isFoundation": false,
-    "researchFindings": [
-      "DTTC uses a dynamic cueing continuum: simultaneous production (client and clinician produce together at reduced rate) \u2192 immediate imitation (reduced rate) \u2192 immediate imitation (normal rate) \u2192 delayed production with clinician model \u2192 spontaneous production \u2014 adjusting fluidly based on client performance within each task.",
-      "Simultaneous production at reduced rate activates motor cortex similarly to independent production, providing high-quality motor learning input without requiring the client to attempt independent production before accuracy is achievable.",
-      "The DTTC framework emphasizes movement accuracy over correctness of individual phonemes \u2014 targets are functional phrases rather than isolated sounds.",
-      "Tactile cueing (manual guidance of articulators by the clinician) is used as needed in addition to auditory and visual models.",
-      "Motor learning principles are embedded: variable practice across stimuli, reducing feedback frequency as accuracy increases, and distributed practice across multiple shorter sessions.",
-      "Evidence base includes replication across case series for both acquired AOS (post-stroke) and childhood apraxia of speech."
-    ],
-    "clinicalApplication": "Use DTTC when the client with AOS cannot achieve accurate production through simple modeling or SPT cueing alone \u2014 it is the most intensive and supportive articulatory treatment for AOS. Begin with simultaneous production at a slow rate (stretched, exaggerated movement) and use the functional phrase as the unit of treatment, not isolated phonemes. Reduce support dynamically within each session: if a client succeeds at 5 consecutive simultaneous productions, move to immediate imitation. If accuracy drops below ~80%, step back to simultaneous. Incorporate tactile cueing for place of articulation errors that are not corrected by auditory/visual model alone. Target 50\u2013100+ productions per target phrase per session; schedule multiple shorter sessions weekly for best motor learning outcomes.",
-    "sessionStats": {
-      "frequency": "4\u20135x/week; intensive delivery recommended",
-      "sessionLength": "30\u201345 min (intensive, focused)",
-      "dose": "Minimum 20 sessions; often 30\u201360 for moderate-severe AOS",
-      "bestFit": "Moderate-severe AOS where standard cueing hierarchy is insufficient"
-    },
-    "bestFitCriteria": [
-      "Adults with moderate-to-severe acquired AOS where SPT-level cueing is insufficient for achieving accuracy, or where groping and non-automatic attempts dominate.",
-      "AOS clients where initiation of speech attempts is the primary barrier rather than error correction.",
-      "Clients with co-occurring aphasia where phrase-level, functional targets are more meaningful and accessible than phoneme-level drills."
-    ]
-  },
-  {
-    "id": "yorkston-1999-rate-control",
-    "title": "Rate and Rhythm Control for Dysarthria: Evidence and Clinical Application",
-    "shortTitle": "Rate Control Strategies for Dysarthria",
-    "authors": "Yorkston, K. M., Hammen, V. L., Beukelman, D. R., & Traynor, C. D.",
-    "authorShort": "Yorkston et al.",
-    "journal": "Journal of Speech, Language, and Hearing Research",
-    "year": 1990,
-    "evidenceLevel": "2",
-    "evidenceType": "Experimental / clinical evidence series",
-    "areas": [
-      "Motor Speech"
-    ],
-    "tags": [
-      "Dysarthria",
-      "Rate control",
-      "Intelligibility",
-      "Pacing board",
-      "DAF",
-      "Delayed auditory feedback",
-      "Rhythmic cueing",
-      "Alphabet supplementation"
-    ],
-    "summary": "Establishes the evidence base for rate control as a primary behavioral strategy for dysarthria management, demonstrating that slowing speaking rate \u2014 through pacing boards, alphabet supplementation, delayed auditory feedback, or rhythmic cueing \u2014 consistently improves intelligibility across dysarthria types.",
-    "isFoundation": false,
-    "researchFindings": [
-      "Slowing speaking rate is the most robust and generalizable behavioral strategy for improving intelligibility across dysarthria types \u2014 ataxic, hypokinetic, hyperkinetic, and spastic.",
-      "Alphabet supplementation (client points to first letter of each word on a letter board) reduces speaking rate and provides a secondary intelligibility cue \u2014 effective for moderate-severe dysarthria.",
-      "Pacing boards (client touches a peg or dot per word or syllable) provide tactile-kinesthetic feedback to regulate rate in clients who cannot self-monitor rate from auditory feedback.",
-      "Delayed auditory feedback (DAF) \u2014 hearing one's own voice with a time delay \u2014 reflexively slows rate in most speakers and can improve consonant precision in some dysarthria types.",
-      "Rate control improves intelligibility via: increased vowel duration (better formant transition resolution by the listener), more precise consonant closure, and improved prosodic structure.",
-      "The optimal speaking rate for intelligibility varies by dysarthria type \u2014 for ataxic dysarthria, slower rates are almost universally beneficial; for hypokinetic dysarthria (PD), rate reduction may need to be balanced with loudness increase (LSVT approach)."
-    ],
-    "clinicalApplication": "Rate control should be among the first behavioral strategies trialed for any dysarthria client with reduced intelligibility. Select the rate control method based on client needs and setting: alphabet supplementation for clients with moderate-severe dysarthria who have sufficient cognition and upper extremity function; pacing boards for clients with hyperkinetic or ataxic dysarthria where self-monitoring of rate is impaired; DAF as a clinical tool to demonstrate the effect of rate on intelligibility and as an assistive technology option; rhythmic cueing (metronome, hand tapping, clinician cues) for clients who respond well to external temporal structure. Always measure intelligibility at the treatment rate vs. habitual rate to document functional benefit. Combine rate control with clear speech strategies for maximum intelligibility gain.",
-    "sessionStats": {
-      "frequency": "2\u20133x/week",
-      "sessionLength": "45\u201360 min",
-      "bestFit": "Moderate-severe dysarthria of any type with reduced intelligibility"
-    },
-    "bestFitCriteria": [
-      "Adults with any dysarthria type where rapid or dysrhythmic speech reduces intelligibility \u2014 ataxic, hypokinetic, hyperkinetic, or spastic.",
-      "Dysarthria clients where intelligibility is the primary functional communication goal.",
-      "Cases where a low-tech communication supplement (alphabet board, pacing board) can be incorporated into daily communication contexts."
-    ]
-  },
-  {
-    "id": "west-2000-clear-speech",
-    "title": "Intelligibility Enhancement with Clear Speech in Dysarthria",
-    "shortTitle": "Clear Speech Strategy for Dysarthria",
-    "authors": "Lam, J., & Tjaden, K.",
-    "authorShort": "Lam & Tjaden",
-    "journal": "Journal of Speech, Language, and Hearing Research",
-    "year": 2016,
-    "evidenceLevel": "2",
-    "evidenceType": "Experimental study",
-    "areas": [
-      "Motor Speech"
-    ],
-    "tags": [
-      "Dysarthria",
-      "Clear speech",
-      "Intelligibility",
-      "MS",
-      "Parkinson's disease",
-      "Articulatory precision",
-      "Communication strategy"
-    ],
-    "summary": "Demonstrates that clear speech instructions \u2014 asking speakers with dysarthria to speak clearly as if talking to someone hard of hearing \u2014 significantly improve intelligibility across multiple dysarthria types without requiring formal cueing hierarchies or technology.",
-    "isFoundation": false,
-    "researchFindings": [
-      "Clear speech instructions (\"speak clearly, as if to someone hard of hearing\") produce measurable intelligibility gains in speakers with MS and PD hypokinetic dysarthria.",
-      "Clear speech effects are achieved through increased articulatory precision, expanded vowel space, increased consonant-vowel ratio, and reduced speaking rate \u2014 all without explicit instruction in each parameter.",
-      "The intelligibility gains from clear speech are comparable to or exceed those from direct articulatory or rate training in some populations.",
-      "Clear speech is a metacommunicative strategy \u2014 the speaker adjusts global effort and articulatory precision without requiring phoneme-level awareness.",
-      "Partner training to recognize when clear speech is needed and prompt accordingly extends the benefit of clear speech to naturalistic communication contexts.",
-      "Clear speech can be combined with other strategies (rate control, loudness increase) for cumulative intelligibility benefit."
-    ],
-    "clinicalApplication": "Clear speech is one of the simplest and most immediately functional strategies for dysarthria management. Introduce it early in treatment \u2014 before complex articulatory training \u2014 as it requires minimal instruction and produces rapid functional benefit. Practice clear speech in a hierarchy of communicative demands: quiet conversation \u2192 background noise \u2192 telephone \u2192 group settings. Train communication partners to recognize when the client has shifted to clear speech mode (visual cues: increased mouth opening, slower rate) and to positively reinforce it. Clear speech is especially useful for clients with mild-moderate dysarthria who resist using AAC or communication supplements but need a low-effort strategy for challenging communicative environments.",
-    "sessionStats": {
-      "frequency": "2\u20133x/week",
-      "sessionLength": "30\u201345 min",
-      "bestFit": "Mild-moderate dysarthria (any type) where intelligibility is the primary concern"
-    },
-    "bestFitCriteria": [
-      "Adults with mild to moderate dysarthria of any type where intelligibility in naturalistic communication is the primary goal.",
-      "Clients who need an immediately functional strategy while more intensive behavioral treatment is under way.",
-      "Dysarthria clients whose communication partners are available for joint training in recognizing and prompting clear speech."
+      "Clinicians wanting the classic or foundational reference on this topic."
     ]
   },
   {
     "id": "beukelman-2011-als-speech",
-    "title": "Communication Supports for Individuals with ALS: Natural Speech, AAC, and the Transition Continuum",
+    "title": "Communication Support for People with ALS",
     "shortTitle": "Speech & AAC Management in ALS",
-    "authors": "Beukelman, D. R., Fager, S., & Nordness, A.",
+    "authors": "Beukelman D, Fager S, Nordness A",
     "authorShort": "Beukelman et al.",
-    "journal": "Journal of Medical Speech-Language Pathology",
+    "journal": "Neurology Research International",
     "year": 2011,
-    "evidenceLevel": "2",
-    "evidenceType": "Clinical review with evidence synthesis",
+    "evidenceLevel": "3",
+    "evidenceType": "Narrative review",
     "areas": [
       "Motor Speech"
     ],
@@ -1991,73 +1630,26 @@
       "Communication staging",
       "Natural speech preservation"
     ],
-    "summary": "Provides a clinical framework for managing communication in ALS across the full disease trajectory, from early dysarthria through complete loss of natural speech \u2014 integrating behavioral speech treatment, communication supplementation, and proactive AAC introduction at each stage.",
+    "summary": "Review of research on communication supports for people with ALS whose natural speech no longer meets their needs. At some point 80\u201395% of people with ALS can't meet daily communication needs with natural speech, and once intelligibility starts to drop, speech often declines so fast there's little time to set up AAC \u2014 so timing of AAC referral is a key clinical decision. AAC acceptance and use have increased, and many people use AAC until within weeks of death.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "ALS speech management requires a staged approach: Stage I (normal speech, early dysarthria) \u2014 monitor, conserve energy, begin educating on AAC; Stage II (reduced intelligibility) \u2014 rate control, alphabet supplementation, AAC introduction; Stage III (functional speech limited to familiar partners) \u2014 primary reliance on AAC, residual speech support; Stage IV-V (natural speech non-functional) \u2014 full AAC dependence.",
-      "Voice banking (recording natural speech samples in a synthesized voice model) should begin as early as possible \u2014 before dysarthria progression \u2014 to maximize the quality and naturalness of text-to-speech output.",
-      "Speech banking and message banking are distinct: speech banking captures the acoustic voice; message banking captures personally meaningful phrases and recordings for AAC playback.",
-      "Respiratory support, not articulatory treatment, is often the most meaningful intervention target as bulbar ALS progresses \u2014 louder breath support improves intelligibility more than articulatory drill at moderate-severe stages.",
-      "Proactive AAC introduction reduces family caregiver burden and client anxiety \u2014 waiting until natural speech fails creates an unnecessary transition crisis.",
-      "ALS teams should include SLP, respiratory therapy, occupational therapy, and neurology \u2014 SLP drives the communication staging assessment and AAC recommendation process."
+      "Almost all people with ALS develop a motor speech disorder such as dysarthria as the disease progresses.",
+      "At some point, 80\u201395% of people with ALS can't meet daily communication needs using natural speech.",
+      "Once intelligibility begins to decrease, speech often deteriorates rapidly, leaving little time to implement AAC.",
+      "Timing of referral for AAC assessment and intervention is a critical clinical decision.",
+      "AAC acceptance and use increased considerably over the preceding decade, and many people use AAC until within a few weeks of death."
     ],
-    "clinicalApplication": "For ALS clients, communication management should begin at first contact \u2014 even when speech is normal. Stage the client's communication status at every visit using the ALS Severity Scale or Functional Communication Measures. Introduce voice banking and message banking immediately: ModelTalker, VocaliD, and Acapela are accessible platforms. Do not wait for moderate dysarthria to begin AAC trials \u2014 earlier introduction dramatically improves acceptance and competency. For behavioral speech treatment, prioritize: respiratory support exercises, rate control (alphabet board), and clear speech over articulatory precision drills (which have minimal effect on degenerative dysarthria trajectory). When natural speech is no longer functional for unfamiliar partners, primary AAC should be in daily use \u2014 SLP monitors ongoing device optimization.",
+    "clinicalApplication": "Refer people with ALS for AAC assessment before intelligibility declines, since speech can deteriorate quickly once it starts. Plan for both low- and high-tech options and long-term AAC use.",
     "sessionStats": {
-      "frequency": "Monthly monitoring; 1\u20132x/week during active treatment phases",
-      "sessionLength": "45\u201360 min",
-      "bestFit": "Bulbar or bulbar-onset ALS at any stage of speech decline"
+      "bestFit": "People with ALS"
     },
     "bestFitCriteria": [
-      "Adults with ALS (bulbar or limb-onset with emerging bulbar involvement) at any stage of dysarthria progression.",
-      "ALS clients and families who need education on the communication staging continuum and proactive AAC planning.",
-      "ALS clients at Stage I\u2013II who are eligible for voice banking before significant voice change occurs."
-    ]
-  },
-  {
-    "id": "nip-2009-motor-feedback",
-    "title": "Biofeedback Treatment for Dysarthria: Visual, Auditory, and Electromyographic Applications",
-    "shortTitle": "Biofeedback for Dysarthria Treatment",
-    "authors": "Nip, I. S. B., & Green, J. R.",
-    "authorShort": "Nip & Green",
-    "journal": "Seminars in Speech and Language",
-    "year": 2009,
-    "evidenceLevel": "2",
-    "evidenceType": "Clinical review with evidence synthesis",
-    "areas": [
-      "Motor Speech"
+      "Adults with ALS, ideally before major intelligibility loss.",
+      "Planning AAC referral timing.",
+      "Counseling patients and families about communication changes."
     ],
-    "tags": [
-      "Dysarthria",
-      "Biofeedback",
-      "Visual feedback",
-      "Electromyography",
-      "SPL feedback",
-      "Nasometry",
-      "Instrumental treatment"
-    ],
-    "summary": "Reviews the evidence for biofeedback-based treatment in dysarthria, demonstrating that visual, auditory, and electromyographic feedback augment behavioral treatment by providing external information about speech motor performance that clients cannot access through their own impaired sensorimotor system.",
-    "isFoundation": false,
-    "isTreatmentFocused": false,
-    "researchFindings": [
-      "Biofeedback provides augmented sensory information that compensates for the degraded sensorimotor feedback available to speakers with dysarthria \u2014 particularly those with impaired proprioceptive and kinesthetic awareness.",
-      "Sound pressure level (SPL) biofeedback (e.g., SpeechVive, simple SPL meters) is the most clinically accessible form and is particularly effective for hypokinetic dysarthria (Parkinson's) where loudness undercalibration is the primary mechanism.",
-      "Nasometry (visual display of nasal airflow relative to total acoustic output) provides direct feedback for hypernasality in flaccid and spastic dysarthria \u2014 clients can use the visual display to adjust velopharyngeal closure effort.",
-      "EMG biofeedback targeting specific muscle groups (orbicularis oris, masseter) can improve articulatory contact force in mild-moderate dysarthria.",
-      "Feedback intensity should be faded systematically as accuracy improves \u2014 continuous feedback maintains performance during learning but must be reduced to promote retention and transfer.",
-      "Biofeedback is most effective when combined with behavioral treatment, not used in isolation \u2014 it provides the sensory signal that enables the client to act on behavioral instruction."
-    ],
-    "clinicalApplication": "Biofeedback is particularly powerful for dysarthria treatment because impaired sensorimotor awareness is a core feature of many neurological conditions \u2014 the client cannot easily use their own internal feedback to correct errors. The most clinically accessible biofeedback tools are: (1) simple SPL meters or apps (e.g., NIOSH SLM, Decibel X) for loudness treatment in PD/hypokinetic dysarthria; (2) vowel visualization (apps displaying F1-F2 formant space) for articulatory precision; (3) airflow visualization for rate control and breath support. Fade the biofeedback systematically: begin every trial with visual/auditory feedback, then every other trial, then every 5th trial \u2014 to promote internalization of the movement target. Document performance with versus without feedback at each session to demonstrate skill acquisition.",
-    "sessionStats": {
-      "frequency": "2\u20133x/week",
-      "sessionLength": "45\u201360 min",
-      "bestFit": "Dysarthria where impaired sensorimotor feedback is the primary treatment barrier"
-    },
-    "bestFitCriteria": [
-      "Adults with dysarthria who are not making expected progress with behavioral treatment alone \u2014 particularly where impaired self-monitoring is suspected.",
-      "Hypokinetic dysarthria (PD) where loudness undercalibration prevents the client from hearing their own reduced volume.",
-      "Flaccid or spastic dysarthria with hypernasality where direct visual feedback of nasal airflow can guide velopharyngeal effort."
-    ]
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3096454/"
   },
   {
     "id": "duffy-2013-motor-speech-assessment",
@@ -2067,8 +1659,8 @@
     "authorShort": "Duffy",
     "journal": "Elsevier Mosby",
     "year": 2013,
-    "evidenceLevel": "2",
-    "evidenceType": "Expert clinical reference / comprehensive review",
+    "evidenceLevel": "3",
+    "evidenceType": "Book / clinical reference",
     "areas": [
       "Motor Speech"
     ],
@@ -2082,25 +1674,19 @@
       "AOS",
       "Neurogenic communication"
     ],
-    "summary": "The definitive clinical reference for motor speech disorders, providing a comprehensive framework for assessing, differentially diagnosing, and treating all dysarthria types and acquired apraxia of speech \u2014 the standard reference for neurogenic motor speech practice.",
+    "summary": "Duffy, Elsevier Mosby, 2013: Motor Speech Disorders: Substrates, Differential Diagnosis, and Management (3rd ed.). This is a book or clinical program, not a research article, so the app can't summarize specific findings from it.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "Duffy's classification framework distinguishes six dysarthria types (flaccid, spastic, unilateral UMN, ataxic, hypokinetic, hyperkinetic) plus mixed dysarthria \u2014 each with a distinct neurological substrate, perceptual profile, and treatment focus.",
-      "Acquired apraxia of speech (AOS) is a motor programming disorder distinct from dysarthria and aphasia \u2014 characterized by effortful, groping, inconsistent articulatory errors, particularly on consonants in complex clusters.",
-      "The AOS-dysarthria differential is clinically critical: AOS responds to articulatory programming treatment (SPT, DTTC); dysarthria responds to compensatory and physiologic approaches.",
-      "Perceptual analysis of speech using deviant speech dimension rating remains the clinical standard for dysarthria classification \u2014 Duffy's expanded analysis of the Mayo Clinic dimensions forms the contemporary classification framework.",
-      "For all motor speech disorders, treatment should target the physiological substrate of the deficit \u2014 not just the observable speech error \u2014 to maximize treatment efficiency.",
-      "Functional assessment measures (intelligibility, communicative efficiency, participation) are required alongside impairment-level measures to capture real-world treatment impact."
+      "Clinical reference: Motor Speech Disorders: Substrates, Differential Diagnosis, and Management (3rd ed.) (Duffy, Elsevier Mosby, 2013).",
+      "Specific content isn't summarized here because the text isn't freely available to verify."
     ],
-    "clinicalApplication": "Use Duffy's framework at the outset of any motor speech evaluation: classify the disorder type first (what is the neurological substrate?), then identify the perceptual features driving intelligibility breakdown, then select treatment targets aligned with the physiological mechanism. For apraxia of speech: target articulatory programming (SPT, DTTC). For dysarthria: identify whether the primary deficit is respiratory (breath support), phonatory (LSVT-type treatment), resonatory (nasality management), articulatory (clarity), or prosodic (rate, stress). Never treat \"dysarthria\" as a single entity without first identifying the subtype and the dominant perceptual features. Document the dysarthria type and its neurological basis in every evaluation report.",
+    "clinicalApplication": "Use this as a background reference. For verified, current evidence on this topic, see the more recent articles in the library.",
     "sessionStats": {
-      "bestFit": "All acquired motor speech disorders \u2014 AOS and dysarthria of any type"
+      "bestFit": "Background reference"
     },
     "bestFitCriteria": [
-      "Any adult with acquired motor speech disorder requiring differential diagnosis between dysarthria subtypes, AOS, aphasia, or mixed neurogenic involvement.",
-      "Motor speech evaluation in acute, IPR, SNF, or outpatient settings where a structured classification framework guides treatment planning.",
-      "Clinicians building or auditing motor speech treatment programs across neurological diagnoses."
+      "Clinicians wanting the classic or foundational reference on this topic."
     ]
   },
   {
@@ -2148,51 +1734,6 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/23803687/"
   },
   {
-    "id": "ylvisaker-2007-context-tbi",
-    "title": "Metacognitive Support for Executive Function Following TBI: Using Everyday Activities for Contextualized Training",
-    "shortTitle": "Contextualized Metacognitive Training for TBI",
-    "authors": "Ylvisaker, M., Turkstra, L., Coehlo, C., Yorkston, K., Kennedy, M., Sohlberg, M. M., & Avery, J.",
-    "authorShort": "Ylvisaker et al.",
-    "journal": "Seminars in Speech and Language",
-    "year": 2007,
-    "evidenceLevel": "2",
-    "evidenceType": "Systematic review with clinical guidelines",
-    "areas": [
-      "Cognitive-Communication"
-    ],
-    "tags": [
-      "TBI",
-      "Executive function",
-      "Metacognition",
-      "Contextualized treatment",
-      "Self-regulation",
-      "Goal management",
-      "Rehabilitation"
-    ],
-    "summary": "Systematic review establishing that contextualized, everyday-activity-based metacognitive training produces better transfer and maintenance of executive function skills than decontextualized cognitive exercises for adults with TBI.",
-    "isFoundation": false,
-    "researchFindings": [
-      "Contextualized cognitive training (using real tasks from the client's daily life to target executive function and metacognition) produces better generalization than abstract cognitive exercises.",
-      "Metacognitive strategy training \u2014 helping clients monitor their own performance, identify breakdown, and apply compensatory strategies \u2014 is a Practice Guideline (Cicerone et al.) for post-acute TBI.",
-      "Goal management training (GMT) and self-monitoring approaches embedded in daily activity routines are more effective than clinic-based exercises at producing functional change.",
-      "Impaired self-awareness is a fundamental barrier to TBI rehabilitation \u2014 it interferes with metacognitive strategy use and is a primary target in contextualized approaches.",
-      "Supported errorless learning and systematic graduated guidance (fading support over time) improve acquisition of metacognitive strategies in the presence of memory and executive function impairment.",
-      "Caregiver and communication partner involvement in contextualized training significantly improves real-world strategy application."
-    ],
-    "clinicalApplication": "Move executive function and cognitive-communication treatment out of the abstract and into the client's actual life. Instead of worksheets targeting planning, use the client's real appointment calendar, grocery list, or work schedule as treatment materials. The STOP-THINK-PLAN-DO-CHECK framework (or Goal Management Training) provides a concrete metacognitive structure to practice across real daily tasks. Address impaired self-awareness directly and early \u2014 a client who does not recognize their deficits cannot apply compensatory strategies. Use video self-review when possible: clients with TBI who watch themselves in naturalistic tasks often develop more accurate self-awareness than through verbal feedback alone. Document generalization across settings as a required component of treatment planning.",
-    "sessionStats": {
-      "frequency": "3\u20135x/week in intensive rehabilitation; 2\u20133x/week outpatient",
-      "sessionLength": "45\u201360 min",
-      "bestFit": "Post-acute TBI with executive function and metacognitive deficits"
-    },
-    "bestFitCriteria": [
-      "Adults with TBI in post-acute rehabilitation or outpatient settings where executive function and real-world functioning are primary treatment targets.",
-      "Clients with impaired self-awareness who are not generalizing strategy use from clinic to daily life.",
-      "TBI rehabilitation programs with access to naturalistic treatment environments (kitchen, community, workplace simulations).",
-      "Clients with family or caregiver involvement who can support strategy use in the home environment."
-    ]
-  },
-  {
     "id": "sohlberg-2001-apt",
     "title": "Attention Process Training: A Program for Cognitive Rehabilitation of Attention",
     "shortTitle": "Attention Process Training (APT) for TBI/Stroke",
@@ -2200,8 +1741,8 @@
     "authorShort": "Sohlberg et al.",
     "journal": "Lash & Associates Publishing",
     "year": 2001,
-    "evidenceLevel": "2",
-    "evidenceType": "Clinical program with supporting evidence base",
+    "evidenceLevel": "3",
+    "evidenceType": "Book / clinical reference",
     "areas": [
       "Cognitive-Communication"
     ],
@@ -2215,72 +1756,18 @@
       "Sustained attention",
       "Selective attention"
     ],
-    "summary": "Attention Process Training (APT) is the most widely studied direct attention training program for TBI and stroke, targeting sustained, selective, alternating, and divided attention through hierarchical task progression \u2014 classified as a Practice Standard by Cicerone et al.",
+    "summary": "Sohlberg et al., 2001: Attention Process Training (APT), a program for cognitive rehabilitation of attention. This is a book or clinical program, not a research article, so the app can't summarize specific findings from it.",
     "isFoundation": false,
     "researchFindings": [
-      "APT provides direct, hierarchical training of four attention types: sustained attention (maintaining focus over time), selective attention (filtering irrelevant stimuli), alternating attention (shifting between tasks), and divided attention (managing two tasks simultaneously).",
-      "APT-3 (third edition) includes updated materials, generalization training, and outcome measurement tools not in earlier versions.",
-      "Multiple controlled trials and single-subject designs support APT efficacy for post-acute TBI and stroke \u2014 Cicerone et al. classify direct attention training in the post-acute phase as a Practice Standard.",
-      "APT produces improvements on standardized attention measures; generalization to functional tasks varies \u2014 generalization tasks must be explicitly incorporated into training.",
-      "APT is most effective when the client understands the rationale for attention training and when generalization to real-world activities is actively targeted alongside clinic-based practice.",
-      "APT can be delivered individually or in a computer-based format; computerized attention training (CAT) has growing evidence as an adjunct."
+      "Clinical reference: Attention Process Training (APT), a program for cognitive rehabilitation of attention (Sohlberg et al., 2001).",
+      "Specific content isn't summarized here because the text isn't freely available to verify."
     ],
-    "clinicalApplication": "APT is the go-to structured attention training program for TBI and stroke clients with attention impairment. Begin with the level of attention matching the client's current functional capacity \u2014 starting at sustained attention if they cannot maintain focus for 5 minutes. Advance systematically: do not move to alternating or divided attention until sustained and selective are stable. Critically, pair APT with explicit generalization tasks from the client's daily life \u2014 APT in isolation may not automatically transfer without structured generalization practice. In groups, APT can be delivered efficiently and is appropriate for mild-moderate attention impairment in group rehabilitation settings. Track progress with standardized attention measures (Test of Everyday Attention, Symbol Digit Modalities Test) alongside functional task performance.",
+    "clinicalApplication": "Use this as a background reference. For verified, current evidence on this topic, see the more recent articles in the library.",
     "sessionStats": {
-      "frequency": "3\u20135x/week",
-      "sessionLength": "45\u201360 min",
-      "dose": "Typically 20\u201330 sessions for attention tier progression",
-      "bestFit": "Post-acute TBI or stroke with attention impairment"
+      "bestFit": "Background reference"
     },
     "bestFitCriteria": [
-      "Adults with TBI or stroke in post-acute rehabilitation or outpatient settings with documented attention impairment.",
-      "Clients where attention impairment is a barrier to other rehabilitation goals (e.g., unable to complete ADLs independently due to attention failures).",
-      "Cognitive-communication treatment programs targeting attention as a primary or contributing deficit."
-    ]
-  },
-  {
-    "id": "turkstra-2015-social-tbi",
-    "title": "Social Cognition and Social Behavior After TBI: Evidence for a Possible Dissociation",
-    "shortTitle": "Social Cognition After TBI: Assessment and Implications",
-    "authors": "Turkstra, L. S., Mutlu, B., & Clark, L.",
-    "authorShort": "Turkstra et al.",
-    "journal": "Journal of Head Trauma Rehabilitation",
-    "year": 2015,
-    "evidenceLevel": "2",
-    "evidenceType": "Experimental / observational study",
-    "areas": [
-      "Cognitive-Communication"
-    ],
-    "tags": [
-      "TBI",
-      "Social cognition",
-      "Theory of mind",
-      "Pragmatics",
-      "Social communication",
-      "Emotion recognition",
-      "Assessment"
-    ],
-    "summary": "Investigates the relationship between social cognition (understanding mental states, emotions) and social behavior after TBI, finding that the two can dissociate \u2014 clients may have intact social knowledge but fail to apply it in real interactions.",
-    "isFoundation": false,
-    "isTreatmentFocused": false,
-    "researchFindings": [
-      "Adults with TBI demonstrated impaired emotion recognition and theory of mind (ToM) on standardized social cognition tasks compared to matched controls.",
-      "Social cognition test scores did not fully predict social behavior in naturalistic interaction \u2014 the two can dissociate, meaning poor test performance does not always mean poor real-world social behavior, and vice versa.",
-      "The dissociation between knowing (social knowledge) and doing (social behavior) has direct implications for treatment: improving test scores may not be sufficient; behavioral rehearsal in real contexts is needed.",
-      "Social communication deficits after TBI \u2014 reduced topic maintenance, impulsivity, reduced perspective-taking \u2014 frequently contribute to vocational and relationship failures even after cognitive recovery.",
-      "Assessment of social communication after TBI should include both standardized measures (TASIT, RCSBS) and naturalistic conversational sampling.",
-      "Partner perception of communication quality often differs markedly from the client's own self-assessment \u2014 family and caregiver input is essential in social communication assessment."
-    ],
-    "clinicalApplication": "When assessing social communication after TBI, go beyond cognitive-linguistic testing to include naturalistic conversational sampling and partner report. Use the LaTrobe Communication Questionnaire (LCQ), Awareness of Social Inference Test (TASIT), or similar tools. For treatment: drill and knowledge-based approaches to social communication (e.g., explaining rules of conversation) have less evidence than experiential, practice-based approaches (role play, video analysis, community-based activities). Social Stories and video self-modeling are useful tools for clients with impaired self-awareness who do not accurately perceive their own social communication behaviors. Address the impact of social communication deficits on relationships, employment, and community participation explicitly in goals.",
-    "sessionStats": {
-      "frequency": "2\u20133x/week",
-      "sessionLength": "45\u201360 min",
-      "bestFit": "TBI clients with social communication deficits impacting relationships or employment"
-    },
-    "bestFitCriteria": [
-      "Adults with TBI presenting with pragmatic and social communication deficits in naturalistic contexts (despite adequate standardized test performance).",
-      "TBI clients where social participation, relationship maintenance, or vocational reintegration is a rehabilitation priority.",
-      "Clients and families where the gap between the client's self-perception and partner observation of communication quality is a treatment barrier."
+      "Clinicians wanting the classic or foundational reference on this topic."
     ]
   },
   {
@@ -2502,11 +1989,11 @@
     "id": "beukelman-2011-acquired-aac",
     "title": "AAC for Adults with Acquired Neurological Conditions: A Review",
     "shortTitle": "AAC for Adults with Acquired Neurological Conditions",
-    "authors": "Beukelman, D. R., Fager, S., Ball, L., & Dietz, A.",
+    "authors": "Beukelman DR, Fager S, Ball L, Dietz A",
     "authorShort": "Beukelman et al.",
     "journal": "Augmentative and Alternative Communication",
     "year": 2007,
-    "evidenceLevel": "2",
+    "evidenceLevel": "3",
     "evidenceType": "Narrative review",
     "areas": [
       "AAC"
@@ -2522,27 +2009,24 @@
       "Adults",
       "Technology"
     ],
-    "summary": "Comprehensive review of AAC for adults with acquired neurological conditions including ALS, TBI, stroke/aphasia, and other degenerative diseases \u2014 covering device selection, implementation, and outcome evidence for each population.",
+    "summary": "Review of the state of the science of AAC for adults with acquired neurogenic communication disorders, covering technology advances, acceptance, use, limitations and future needs across six groups: ALS, TBI, brainstem impairment, severe chronic aphasia and apraxia of speech, primary progressive aphasia and dementia. Only the abstract is freely available.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "AAC for acquired neurological conditions requires population-specific approaches: ALS needs proactive timing and voice banking; aphasia requires vocabulary organization matching language deficits; TBI requires cognitively accessible design.",
-      "For ALS: AAC introduction should be proactive \u2014 before intelligibility is severely compromised \u2014 and voice banking should begin while speech is still adequate for high-quality recording.",
-      "For aphasia: high-tech AAC (speech-generating devices, apps) combined with multimodal communication (gesture, writing, drawing) produces better functional outcomes than either alone.",
-      "For TBI: AAC system complexity must be matched to the client's cognitive and linguistic profile \u2014 overly complex systems are abandoned; simple, accessible systems are used.",
-      "Abandonment of AAC devices is a persistent clinical problem \u2014 careful matching of device features to user needs and robust training are the primary prevention strategies.",
-      "The evidence base for AAC in acquired populations is growing but remains smaller than for developmental AAC \u2014 more RCT evidence is needed across all acquired neurological conditions."
+      "Describes recent AAC advances for six groups with degenerative and chronic acquired neurological conditions.",
+      "Groups covered: ALS, traumatic brain injury, brainstem impairment, severe chronic aphasia and apraxia of speech, primary progressive aphasia, and dementia.",
+      "For each, discusses AAC technology advances, acceptance, use, limitations and future needs (details are in the full text, which isn't free)."
     ],
-    "clinicalApplication": "Match AAC system design to the specific acquired neurological condition and its trajectory. For progressive conditions (ALS, PD, MS): plan proactively and sequence AAC supports ahead of functional decline \u2014 waiting until speech is unintelligible results in rushed decisions under crisis conditions. For static acquired conditions (stroke, TBI): AAC may serve different roles over time \u2014 initial compensatory communication \u2192 rehabilitation scaffold \u2192 long-term communication system. Abandonment prevention requires comprehensive training for both the client and communication partners, ongoing technical support, and regular system updates as needs change. Document AAC trials, rejection rationale, and final recommendations with the specificity needed for insurance authorization.",
+    "clinicalApplication": "Use this review as an overview of how AAC needs and acceptance differ across acquired neurological conditions. For current, condition-specific evidence, see the newer AAC articles in the library.",
     "sessionStats": {
-      "sessionLength": "AAC evaluation: 2\u20134 hours; training: 6\u201320+ sessions",
-      "bestFit": "Adults with acquired neurological conditions affecting speech and language"
+      "bestFit": "Adults with acquired neurological conditions who may need AAC"
     },
     "bestFitCriteria": [
-      "Adults with ALS, TBI, stroke, aphasia, or other acquired neurological conditions where speech is insufficient for daily communication needs.",
-      "Clients in the early stages of progressive disease where proactive AAC planning is clinically indicated.",
-      "AAC evaluation and trial for any acquired communication disorder where high-tech or low-tech augmentative communication is being considered."
-    ]
+      "Adults with ALS, TBI, brainstem stroke, severe aphasia, PPA or dementia.",
+      "Background on AAC across acquired conditions."
+    ],
+    "pmid": "17701742",
+    "url": "https://doi.org/10.1080/07434610701553668"
   },
   {
     "id": "baxter-2012-aac-als",
@@ -2638,8 +2122,8 @@
     "authorShort": "Lasker & Bedrosian",
     "journal": "Augmentative and Alternative Communication",
     "year": 2001,
-    "evidenceLevel": "2",
-    "evidenceType": "Review / clinical framework",
+    "evidenceLevel": "3",
+    "evidenceType": "Article (content not verifiable from a free source)",
     "areas": [
       "AAC"
     ],
@@ -2653,26 +2137,19 @@
       "Grief",
       "Partner involvement"
     ],
-    "summary": "Addresses the significant clinical challenge of AAC acceptance in adults with acquired communication disorders \u2014 distinguishing device-level barriers from psychological adjustment barriers, and providing frameworks for facilitating genuine AAC adoption.",
+    "summary": "Lasker & Bedrosian, Augment Altern Commun, 2001: Promoting acceptance of AAC by adolescents and adults with acquired communication disorders. No freely available abstract or full text could be found to verify its content, so specific findings aren't summarized here.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "Adults with acquired communication disorders (ALS, stroke, TBI) frequently resist AAC introduction \u2014 resistance stems from device-level factors (usability, acceptability) AND psychological factors (identity, grief, denial of communication decline).",
-      "For ALS patients: AAC acceptance is closely tied to psychological adjustment to the disease \u2014 clients who have not accepted their diagnosis often refuse AAC regardless of communication decline.",
-      "Communication identity \u2014 how a person views their voice and communication style as part of their self-concept \u2014 is a powerful psychological barrier to AAC acceptance in acquired disorders.",
-      "Partner involvement is a critical mediator of acceptance: partners who are also resistant to AAC significantly reduce the likelihood of client adoption.",
-      "Staged counseling approaches, peer support from AAC users with similar diagnoses, and gradual introduction of low-tech tools before high-tech SGDs can reduce acceptance barriers.",
-      "Voice banking before loss of natural voice supports AAC acceptance by preserving a personalized voice quality in the SGD \u2014 reducing the sense of identity loss."
+      "Citation: Promoting acceptance of AAC by adolescents and adults with acquired communication disorders (Lasker & Bedrosian, Augment Altern Commun, 2001).",
+      "No abstract or free full text was available to verify specific findings, so none are listed."
     ],
-    "clinicalApplication": "Address AAC acceptance as a clinical goal alongside device selection and training. For ALS clients: start the AAC conversation early and frame it as preserving communication control \u2014 not replacing speech. Involve the AAC community (peer support groups, AAC user networks) alongside clinical services. For stroke/aphasia clients: acknowledge the grief of losing natural voice and the identity implications of AAC use; do not rush adoption. Use graduated low-tech tools first (alphabet boards, communication books) to build comfort and partner familiarity before introducing high-tech SGDs. Partner counseling around communication identity and acceptance is skilled SLP work \u2014 document it as such. Voice banking (ModelTalker, VocaliD) for ALS is a powerful acceptance facilitator when started early.",
+    "clinicalApplication": "Use this as a background reference. For verified, current evidence on this topic, see the more recent articles in the library.",
     "sessionStats": {
-      "bestFit": "Adults with acquired communication disorders where AAC resistance or delayed adoption is a clinical barrier"
+      "bestFit": "Background reference"
     },
     "bestFitCriteria": [
-      "Adults with ALS who are resistant to AAC introduction despite declining speech intelligibility.",
-      "Adults with aphasia or TBI for whom psychological adjustment to acquired communication impairment is delaying functional AAC use.",
-      "Any AAC evaluation where the client or communication partner expresses resistance, grief, or identity-based concerns about AAC adoption.",
-      "ALS clients who are candidates for voice banking \u2014 early acceptance work enables better voice banking outcomes."
+      "Clinicians wanting the classic or foundational reference on this topic."
     ],
     "url": "https://doi.org/10.1080/aac.17.3.141.153"
   },
@@ -2727,7 +2204,7 @@
     "journal": "Clinical Gerontologist",
     "year": 1998,
     "evidenceLevel": "3",
-    "evidenceType": "Case series / clinical application",
+    "evidenceType": "Article (content not verifiable from a free source)",
     "areas": [
       "Cognitive-Communication"
     ],
@@ -2741,29 +2218,19 @@
       "Errorless learning",
       "Dysphagia"
     ],
-    "summary": "Foundational paper establishing spaced retrieval training (SRT) as an SLP intervention for individuals with dementia. SRT leverages preserved procedural memory through gradually expanding recall intervals \u2014 enabling functional new learning even in moderate-stage dementia.",
+    "summary": "Brush & Camp, Clinical Gerontologist, 1998: Using spaced retrieval as an intervention during speech-language therapy. No freely available abstract or full text could be found to verify its content, so specific findings aren't summarized here.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Spaced retrieval training works by having the client successfully recall target information at gradually increasing time intervals \u2014 starting at 30 seconds and doubling with each successful recall.",
-      "The approach harnesses procedural (implicit) memory, which is relatively preserved in Alzheimer's disease compared to episodic (declarative) memory.",
-      "Participants with dementia successfully learned and retained functional information (clinician names, safety procedures, swallowing compensatory strategies) using SRT \u2014 information they could not retain with conventional practice.",
-      "If a recall attempt fails, the interval is shortened by half and the information is represented \u2014 minimizing errors and frustration (errorless learning principle).",
-      "Spaced retrieval gains have been maintained at follow-up across multiple studies, demonstrating durable retention, not just in-session performance.",
-      "Clinical targets demonstrated in the original work include: learning a therapist's name, recalling one personally important fact, and retaining a dysphagia compensatory maneuver."
+      "Citation: Using spaced retrieval as an intervention during speech-language therapy (Brush & Camp, Clinical Gerontologist, 1998).",
+      "No abstract or free full text was available to verify specific findings, so none are listed."
     ],
-    "clinicalApplication": "SRT is one of the most clinically practical memory interventions in the SLP scope for dementia and MCI. The protocol: (1) identify a personally relevant target (caregiver name, medication time, chin tuck technique, safety procedure); (2) present the target and immediately test recall; (3) if correct, double the interval; (4) if incorrect, shorten by half and represent. Begin at intervals matched to the client's current retention ability \u2014 severely impaired clients may start at 15\u201330 seconds. Keep sessions focused on 3\u20135 high-priority targets rather than a broad list. SRT can be embedded within standard SLP sessions and taught to caregivers or nursing staff for daily practice between sessions. Dysphagia application: SRT is particularly powerful for teaching clients with dementia to use compensatory swallowing techniques (chin tuck, small sips) at meals \u2014 a Medicare-billable skilled SLP intervention when documented with functional dysphagia goals.",
+    "clinicalApplication": "Use this as a background reference. For verified, current evidence on this topic, see the more recent articles in the library.",
     "sessionStats": {
-      "frequency": "3\u20135x/week (in-clinic plus caregiver-delivered practice)",
-      "sessionLength": "30\u201345 min",
-      "dose": "3\u20135 target items per session; 4\u20138 week training blocks",
-      "bestFit": "Mild\u2013moderate dementia or MCI with functional memory or dysphagia goals"
+      "bestFit": "Background reference"
     },
     "bestFitCriteria": [
-      "Adults with MCI or mild-to-moderate dementia where functional memory goals are appropriate (names, schedules, safety procedures, compensatory strategies).",
-      "Patients with sufficient sustained attention to engage in brief structured recall practice.",
-      "Dysphagia treatment in dementia: teaching and reinforcing compensatory swallowing techniques when motor learning is impaired.",
-      "Any dementia client where caregiver training in a structured, evidence-based memory technique is a component of the intervention plan."
+      "Clinicians wanting the classic or foundational reference on this topic."
     ]
   },
   {
@@ -2992,12 +2459,12 @@
     "id": "wauters-2024-ppa",
     "title": "Behavioral Treatment for Speech and Language in Primary Progressive Aphasia and Primary Progressive Apraxia of Speech: A Systematic Review",
     "shortTitle": "Behavioral Treatment for Primary Progressive Aphasia",
-    "authors": "Wauters, L. D., Croot, K., Dial, H. R., Duffy, J. R., Grasso, S. M., Kim, E., Schaffer Mendez, K., Ballard, K. J., Clark, H. M., Kohley, L., Murray, L. L., Rogalski, E. J., Figeys, M., Milman, L., & Henry, M. L.",
-    "authorShort": "Wauters, Henry et al.",
+    "authors": "Wauters LD, Croot K, Dial HR, Duffy JR, Grasso SM, Kim E, Schaffer Mendez K, Ballard KJ, Clark HM, Kohley L, Murray LL, Rogalski EJ, Figeys M, Milman L, Henry ML",
+    "authorShort": "Wauters et al.",
     "journal": "Neuropsychology Review",
-    "year": 2024,
-    "evidenceLevel": "1a",
-    "evidenceType": "Systematic review",
+    "year": 2023,
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review (mostly single-subject and controlled group studies)",
     "areas": [
       "Language",
       "Motor Speech"
@@ -3013,79 +2480,28 @@
       "Script training",
       "AAC"
     ],
-    "summary": "Systematic review of behavioral treatment for all PPA variants and primary progressive apraxia of speech. Word-finding and naming treatment show the strongest evidence \u2014 effects are real and item-specific \u2014 establishing that treatment is not futile even in a progressive condition.",
+    "summary": "Systematic review of 103 studies (626 people with PPA) of behavioral speech-language treatment, mostly for word retrieval. All 45 highest-quality studies reported improvement on a primary outcome, and most reported generalization, maintenance or social validity. The evidence supports speech-language intervention for PPA; no studies addressed primary progressive apraxia of speech.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Behavioral speech and language treatment produces meaningful, measurable gains in PPA \u2014 treatment is not futile despite the progressive nature of the condition.",
-      "Word-finding and naming treatment (semantic and phonological approaches) showed the most consistent evidence across PPA variants \u2014 effects are typically item-specific (trained items improve more than untrained).",
-      "Script training and conversational approaches showed evidence for improving functional communication in personally relevant, targeted contexts.",
-      "Treatment effects were found across all three PPA variants (nonfluent/agrammatic, semantic, logopenic), though optimal approaches differ by variant.",
-      "For nonfluent/agrammatic PPA and primary progressive apraxia of speech: motor speech and proactive AAC interventions alongside language treatment are important given the speech production component.",
-      "Maintenance of treated items over time was variable \u2014 spaced review and overlearning strategies may support longer-lasting retention in a progressive condition."
+      "103 studies through May 2021 reported treatment outcomes for 626 people with PPA; none used the label primary progressive apraxia of speech.",
+      "Most studies evaluated word retrieval interventions.",
+      "The highest-quality evidence came from 45 experimental and quasi-experimental studies (16 controlled group studies, 29 single-subject designs).",
+      "All 45 reported improvement on a primary outcome measure.",
+      "Most reported generalization (34/43), maintenance (34/39) or social validity (17/19) for at least one participant.",
+      "Treatment for primary progressive apraxia of speech awaits systematic investigation."
     ],
-    "clinicalApplication": "PPA is not a contraindication to SLP treatment. Tailor the approach to the PPA variant: for semantic variant PPA, prioritize personally relevant word-finding therapy targeting high-value vocabulary that the client is losing; for nonfluent/agrammatic PPA, address both language and motor speech components and introduce AAC proactively; for logopenic PPA, target sentence-level production and memory support strategies given the working memory component of this variant. Use overlearning and spaced review to maximize retention of treated items given progressive memory impairment. Introduce AAC early in the disease trajectory \u2014 not only when communication breaks down \u2014 so the patient can contribute to system design and practice while insight and motor control are preserved. Document rationale for treating a progressive condition explicitly: SLP services maintain functional communication as long as possible, delay dependence on alternative communication, and support the patient and family during a difficult diagnostic journey.",
+    "clinicalApplication": "Offer speech-language treatment to people with PPA \u2014 especially for word retrieval, where most evidence lies \u2014 and plan for generalization and maintenance. Evidence for primary progressive apraxia of speech is lacking.",
     "sessionStats": {
-      "frequency": "2\u20133x/week",
-      "sessionLength": "45\u201360 min",
-      "dose": "Ongoing; reassess goals every 3\u20136 months as condition progresses",
-      "bestFit": "All PPA variants; early-to-mid stage of progression"
+      "bestFit": "Adults with primary progressive aphasia"
     },
     "bestFitCriteria": [
-      "Adults with any variant of primary progressive aphasia (semantic, nonfluent/agrammatic, logopenic) or primary progressive apraxia of speech.",
-      "Patients and families seeking evidence that SLP treatment is beneficial and appropriate despite a progressive diagnosis.",
-      "Clinicians planning proactive AAC introduction alongside continued behavioral language treatment.",
-      "Cases requiring documentation of SLP treatment rationale for a progressive neurological condition for payer or medical team."
-    ]
-  },
-  {
-    "id": "mit-aphasia-systematic-review",
-    "title": "Melodic Intonation Therapy on Non-Fluent Aphasia After Stroke: A Systematic Review and Analysis on Clinical Trials",
-    "shortTitle": "Melodic Intonation Therapy for Nonfluent Aphasia",
-    "authors": "Tarng, W. W., Lin, C. W., & Ou, K. L.",
-    "authorShort": "Tarng et al.",
-    "journal": "Frontiers in Neuroscience",
-    "year": 2022,
-    "evidenceLevel": "1a",
-    "evidenceType": "Systematic review of clinical trials",
-    "areas": [
-      "Language"
+      "Adults with primary progressive aphasia (any variant).",
+      "Word-finding as a treatment goal.",
+      "Justifying behavioral treatment for PPA."
     ],
-    "tags": [
-      "Melodic Intonation Therapy",
-      "MIT",
-      "Nonfluent aphasia",
-      "Broca's aphasia",
-      "Music",
-      "Singing",
-      "Stroke",
-      "Language production",
-      "Repetition"
-    ],
-    "summary": "Systematic review of MIT for nonfluent post-stroke aphasia. Consistent positive effects on repetition, naming, and functional communication were found \u2014 MIT is most evidence-supported for chronic Broca's aphasia with severely limited verbal output.",
-    "isFoundation": false,
-    "isTreatmentFocused": true,
-    "researchFindings": [
-      "MIT produced consistent positive effects on repetition across included clinical trials \u2014 the most reliably improved outcome measure.",
-      "Naming and responsive speech also improved with MIT compared to control conditions, with functional communication gains documented across multiple studies.",
-      "MIT targets right-hemisphere language networks by using melodic contour and rhythmic tapping to support verbal production when left-hemisphere language networks are damaged.",
-      "The original MIT protocol progresses through levels: intoning high-frequency phrases with hand-tapping \u2192 repeated attempts with fading melodic support \u2192 production with natural prosody.",
-      "Intensive delivery (high session frequency and within-session trial volume) is a shared feature of the most effective protocols \u2014 aligning with Kleim & Jones neural plasticity principles.",
-      "Methodological quality across studies varied; sample sizes were generally small \u2014 the evidence base supports clinical use but larger controlled trials are warranted."
-    ],
-    "clinicalApplication": "MIT is best suited for clients with chronic Broca's aphasia \u2014 nonfluent with relatively preserved auditory comprehension \u2014 who have severely limited verbal output. The protocol progresses through structured levels from fully intoned phrases with hand-tapping to natural speech production with fading melodic support. Target high-frequency, personally meaningful phrases (greetings, wants and needs, daily routine expressions) rather than abstract drill material \u2014 this supports generalization and salience. MIT is not appropriate as a primary approach for fluent aphasia (Wernicke's), severe comprehension impairment, or apraxia of speech that does not respond to melodic cuing. Pair MIT with motor learning principles: vary target phrases within sessions, fade the melodic cue systematically as accuracy improves, and use home practice recordings of target phrases. Document the specific communication functions being targeted and measure progress on both trained and untrained items.",
-    "sessionStats": {
-      "frequency": "3\u20135x/week (intensive delivery preferred)",
-      "sessionLength": "45\u201360 min",
-      "dose": "Intensive blocks of 15\u201320 sessions; advance through MIT levels as proficiency improves",
-      "bestFit": "Chronic nonfluent aphasia (Broca's) with preserved comprehension and severely limited verbal output"
-    },
-    "bestFitCriteria": [
-      "Adults with chronic Broca's aphasia (nonfluent, agrammatic) with at least functional auditory comprehension.",
-      "Clients with severely limited verbal output where impairment-focused naming therapies have plateaued.",
-      "Clients who demonstrate at least minimal response to melodic or sung cuing during informal probing.",
-      "Settings where intensive treatment frequency (3\u20135x/week) is achievable \u2014 MIT effects are unlikely to generalize from low-dose treatment alone."
-    ]
+    "pmid": "37792075",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11473583/"
   },
   {
     "id": "kagan-2025",
@@ -5629,15 +5045,15 @@
     "id": "rosenbek-1973-aos",
     "title": "A Treatment for Apraxia of Speech in Adults",
     "shortTitle": "Eight-Step Continuum for AOS",
-    "authors": "Rosenbek, J. C., Lemme, M. L., Ahern, M. B., Harris, E. H., & Wertz, R. T.",
+    "authors": "Rosenbek JC, Lemme ML, Ahern MB, Harris EH, Wertz RT",
     "authorShort": "Rosenbek et al.",
     "journal": "Journal of Speech and Hearing Disorders",
     "evidenceLevel": "3",
-    "evidenceType": "Case series with treatment protocol description",
+    "evidenceType": "Treatment description",
     "year": 1973,
     "isFoundation": true,
     "isTreatmentFocused": true,
-    "url": "https://pubs.asha.org/doi/10.1044/jshd.3804.462",
+    "url": "https://doi.org/10.1044/jshd.3804.462",
     "areas": [
       "Motor Speech"
     ],
@@ -5650,27 +5066,19 @@
       "Cuing hierarchy"
     ],
     "researchFindings": [
-      "Eight progressive steps systematically fade auditory and visual cuing from maximum support (simultaneous imitation with the clinician) to fully independent production.",
-      "Integral stimulation \u2014 the clinician saying \"Watch me, listen to me\" before modeling \u2014 provides simultaneous auditory and visual input for the client to imitate at each step before cuing is faded.",
-      "Target words and phrases are selected for functional relevance and appropriate phonetic complexity; targets are worked from simpler to more complex phonemic sequences.",
-      "Criterion is typically 80\u201390% accuracy across three consecutive sessions at a given step before advancing to the next level of the hierarchy.",
-      "The hierarchy is not strictly linear \u2014 clinicians can return to earlier steps when accuracy drops, maintaining a mostly successful practice schedule that aligns with motor learning principles.",
-      "This cueing-fade paradigm directly parallels motor learning principles: fading extrinsic feedback supports long-term retention and self-monitoring capacity."
+      "Describes a treatment approach for acquired apraxia of speech in adults (Rosenbek et al., J Speech Hear Disord, 1973).",
+      "No abstract is available and the full text is not freely accessible, so specific findings are not listed."
     ],
     "bestFitCriteria": [
-      "Adults with acquired apraxia of speech following stroke, TBI, or other neurological event.",
-      "Clients with AOS across severity levels \u2014 step selection determines appropriate entry point into the hierarchy.",
-      "Clients who respond to imitation and auditory/visual models \u2014 integral stimulation depends on intact auditory and visual processing.",
-      "Cases where DTTC, RASP, or MSTP are planned \u2014 the Eight-Step Continuum provides the cueing structure underlying those protocols."
+      "Clinicians learning the history of apraxia of speech treatment.",
+      "Citing the original treatment description."
     ],
-    "summary": "The foundational paper introducing the Eight-Step Continuum for acquired apraxia of speech \u2014 a hierarchical integral stimulation approach that systematically fades auditory and visual cuing from simultaneous imitation to spontaneous production.",
-    "clinicalApplication": "The Eight-Step Continuum is the backbone of integral stimulation-based AOS therapy and remains among the most widely applied clinical frameworks decades after publication. Use it to structure session targets: select a functionally meaningful word or phrase and move through steps from simultaneous imitation (Step 1) toward spontaneous production in connected speech (Step 8), targeting 80\u201390% accuracy before progressing. When accuracy drops, step back rather than abandoning the target \u2014 maintaining a high success rate during practice supports motor learning. Combine with Maas et al. (2008) motor learning principles: vary practice targets within sessions, reduce feedback systematically as accuracy improves, and target minimum 100 trials per session. This approach is the structural foundation for DTTC (Dynamic Temporal and Tactile Cueing) and RASP, both of which extend these cueing principles with additional sensorimotor input.",
+    "summary": "Classic 1973 paper describing a treatment for apraxia of speech in adults. No abstract is available and the full text isn't free, so specific details can't be summarized here.",
+    "clinicalApplication": "Useful as a historical reference for apraxia of speech treatment. For current evidence, see the more recent apraxia of speech systematic reviews in the library.",
     "sessionStats": {
-      "frequency": "4\u20135x/week for intensive gains; minimum 3x/week",
-      "sessionLength": "45\u201360 min",
-      "dose": "100\u2013200 trials per session; 80% accuracy criterion per step before advancing",
-      "bestFit": "Acquired AOS of any severity; most effective with adequate trial volume and systematic feedback fading"
-    }
+      "bestFit": "Background reference for acquired apraxia of speech"
+    },
+    "pmid": "4754879"
   },
   {
     "id": "yorkston-1996-dysarthria-efficacy",
@@ -5895,8 +5303,8 @@
     "authors": "Logemann, J. A.",
     "authorShort": "Logemann",
     "journal": "Dysphagia",
-    "evidenceLevel": "2",
-    "evidenceType": "Expert review with clinical evidence summary",
+    "evidenceLevel": "3",
+    "evidenceType": "Narrative review",
     "year": 1993,
     "isFoundation": true,
     "isTreatmentFocused": true,
@@ -5914,36 +5322,32 @@
       "Supraglottic swallow"
     ],
     "researchFindings": [
-      "Chin-down posture narrows the entrance to the airway and widens the valleculae, reducing aspiration risk for clients with delayed pharyngeal swallow onset or reduced anterior laryngeal movement.",
-      "Head rotation toward the damaged side in unilateral pharyngeal weakness closes the damaged side and directs bolus flow through the stronger contralateral pharyngeal channel.",
-      "Head tilt toward the stronger side uses gravity to direct bolus flow through the better-functioning side in unilateral oral or pharyngeal dysfunction.",
-      "Bolus modifications \u2014 thickened liquids, altered textures, reduced volume \u2014 can directly reduce aspiration risk by slowing transit and improving oral bolus control.",
-      "Thermal-tactile stimulation (cold, sour, carbonated boluses) can facilitate swallow initiation in clients with delayed pharyngeal swallow trigger.",
-      "Supraglottic swallow maneuver (voluntary breath hold before and during swallow, followed by cough) protects the airway through volitional glottic closure independent of reflexive laryngeal elevation."
+      "Describes causes of aspiration during swallowing.",
+      "Outlines noninvasive procedures to eliminate aspiration: postural techniques; variations in bolus volume, viscosity, taste and temperature; methods to enhance oral sensation; swallow maneuvers; and exercise programs to improve neuromotor control.",
+      "Defines the specific disorders for which each procedure is appropriate (details are in the full text, which isn't free)."
     ],
     "bestFitCriteria": [
-      "Adults with dysphagia and documented aspiration where immediate compensatory management is needed while rehabilitative approaches are initiated.",
-      "Patients for whom rehabilitative exercises alone cannot maintain safe oral intake \u2014 compensatory strategies bridge functional eating.",
-      "Cases where caregiver and nursing training in compensatory techniques is required to maintain safety across all meal contexts.",
-      "Patients with progressive conditions (ALS, Parkinson's, dementia) where compensation is the primary long-term management strategy."
+      "Adults with aspiration on instrumental assessment.",
+      "Choosing compensatory and rehabilitative swallowing strategies.",
+      "Background reading on classic dysphagia management."
     ],
-    "summary": "Foundational review outlining the evidence for noninvasive compensatory strategies to reduce or eliminate aspiration in dysphagia \u2014 including postural techniques, bolus modifications, sensory enhancement, and behavioral swallow maneuvers.",
-    "clinicalApplication": "This review is the foundational reference for compensatory dysphagia management. Always match the strategy to the specific physiological deficit identified on instrumental imaging: chin tuck for delayed swallow trigger or reduced laryngeal elevation; head rotation for unilateral pharyngeal paresis; head tilt for unilateral oral stage deficits; thickened liquids for reduced lingual control or delayed trigger causing thin liquid aspiration. Compensatory strategies reduce aspiration during use but do not change underlying physiology \u2014 always pair with rehabilitative exercises targeting the mechanism (Mendelsohn maneuver, EMST, Shaker, MDTP) wherever possible. Confirm strategy effectiveness with instrumental assessment (MBSS or FEES) \u2014 a strategy that appears effective clinically may not eliminate aspiration on imaging, and some strategies that reduce penetration may worsen residue. Document which strategies were trialed on imaging and the physiological rationale for each assignment.",
+    "summary": "Logemann's 1993 review of noninvasive approaches to eliminating aspiration: postural techniques, changes in bolus volume, viscosity, taste and temperature, oral sensory enhancement, swallow maneuvers and exercise programs, with the disorders each suits. Only the abstract is freely available.",
+    "clinicalApplication": "Match compensatory strategies (posture, bolus changes, sensory enhancement) and rehabilitative techniques (maneuvers, exercises) to the specific swallowing disorder seen on instrumental assessment. This is a classic overview; see more recent trials in the library for effectiveness data.",
     "sessionStats": {
-      "frequency": "Applied at every meal; must generalize to all eating contexts",
-      "sessionLength": "Instruction and practice integrated into meal contexts and caregiver training",
-      "bestFit": "Adults with dysphagia and documented aspiration where compensatory management is indicated pending or alongside rehabilitation"
-    }
+      "bestFit": "Adults who aspirate"
+    },
+    "pmid": "8269724",
+    "url": "https://doi.org/10.1007/BF01321772"
   },
   {
     "id": "ramage-2024-discourse-aphasia",
     "title": "Discourse-Level Communication Success in Aphasia: Unveiling Its Significance Through Observers' Ratings",
     "shortTitle": "Discourse-Level Communication Success in Aphasia",
-    "authors": "Ramage, A. E., Rowe, A. L., & Greenslade, K. J.",
+    "authors": "Ramage AE, Rowe AL, Greenslade KJ",
     "authorShort": "Ramage et al.",
     "journal": "Seminars in Speech and Language",
-    "evidenceLevel": "2",
-    "evidenceType": "Observer-rated discourse analysis study",
+    "evidenceLevel": "3",
+    "evidenceType": "Narrative literature review",
     "year": 2024,
     "isFoundation": false,
     "isTreatmentFocused": false,
@@ -5960,33 +5364,34 @@
       "Outcome measures"
     ],
     "researchFindings": [
-      "Observers rating communication success in aphasia prioritized overall message transmission and functional effectiveness above linguistic form or accuracy.",
-      "Discourse-level communication ratings captured aspects of real-world communication that standardized language tests and single-word measures systematically miss \u2014 including gesture, prosody, and multimodal compensation.",
-      "Communication success varied meaningfully across discourse elicitation tasks, supporting multi-genre sampling (procedural, narrative, conversational) rather than a single task for clinical assessment.",
-      "Linguistic accuracy (correct information units, grammatical completeness) did not fully predict observer-rated communication success \u2014 compensatory communication strategies contribute meaningfully to perceived effectiveness.",
-      "Findings support a shift toward functional communication outcome measures: treatment and assessment should target real-world message exchange, not only linguistic accuracy at the impairment level."
+      "A traditional literature review found 16 articles with naive or trained raters judging communicative success across discourse genres, plus 10 reporting ratings over time \u2014 349 people with aphasia in total.",
+      "Four studies rated conversations.",
+      "Eight studies of other discourse genres found multimodal communication and facilitative contexts improved success; informativeness and comfort ratings related to objective discourse measures.",
+      "Nine of 10 treatment studies found that communicative success ratings captured improvement.",
+      "Ratings correlated with standardized diagnostic and objective discourse metrics and provided social validity."
     ],
     "bestFitCriteria": [
-      "Adults with aphasia where functional communication at the discourse and conversational level is a treatment goal alongside impairment-focused work.",
-      "Clinicians seeking to expand assessment beyond standardized naming tests to include connected speech sampling and observer-rated functional outcomes.",
-      "Patients for whom compensatory communication strategies (gesture, drawing, writing, AAC) should be formally validated as effective communication.",
-      "Settings requiring participation-based outcome measurement for program evaluation, insurance justification, or quality reporting."
+      "Adults with aphasia at any severity.",
+      "Measuring functional, discourse-level outcomes.",
+      "Showing treatment change in real communication."
     ],
-    "summary": "Demonstrates that naive observers rate communication success in aphasia based on functional message transmission \u2014 not linguistic accuracy \u2014 supporting real-world communication effectiveness as a primary treatment and outcome target.",
-    "clinicalApplication": "This study reinforces that communication success is about message delivery, not linguistic perfection \u2014 a finding that directly supports life participation frameworks in aphasia care. When setting treatment goals, include discourse-level outcome measures alongside word retrieval and sentence production targets. Use multimodal communication assessment tasks that reflect real communication contexts \u2014 conversation, procedural description, narrative retell \u2014 and train clients to use gesture, drawing, writing, and AAC as legitimate communication tools within those contexts. When documenting goals for payers, frame outcomes in terms of functional communication success: \"client will convey daily care needs using verbal and gestural communication in 4/5 opportunities\" rather than purely impairment-level linguistic targets. Assessment batteries should routinely include connected speech samples across multiple task types \u2014 not only confrontation naming tasks.",
+    "summary": "Review of 26 articles (349 people with aphasia) using observers' ratings of communicative success in discourse. Ratings were reliable, correlated with standardized tests and discourse measures, showed that multimodal communication and supportive contexts improve success, and captured treatment gains in 9 of 10 studies.",
+    "clinicalApplication": "Add observer ratings of communicative success (from naive or trained listeners) to aphasia assessment before and after treatment. They show social validity, highlight supports such as multimodal communication, and help individualize treatment.",
     "sessionStats": {
-      "bestFit": "Adults with aphasia of any type where discourse-level functional communication effectiveness is a treatment and outcome priority"
-    }
+      "bestFit": "Adults with aphasia"
+    },
+    "pmid": "39362267",
+    "url": "https://doi.org/10.1055/s-0044-1789622"
   },
   {
     "id": "mendez-2026-ppa",
     "title": "A Combined Speech-Language and Counseling Intervention for Primary Progressive Aphasia: Acceptability, Feasibility, and Preliminary Outcomes",
     "shortTitle": "Combined SLP and Counseling for PPA",
-    "authors": "Mendez, K. S., Evans, W. S., Wauters, L. D., Dutcher, C. D., Philburn, C., & Henry, M. L.",
-    "authorShort": "Mendez et al.",
+    "authors": "Schaffer Mendez K, Evans WS, Wauters LD, Dutcher CD, Philburn C, Henry ML",
+    "authorShort": "Schaffer Mendez et al.",
     "journal": "Journal of Speech, Language, and Hearing Research",
     "evidenceLevel": "3",
-    "evidenceType": "Feasibility study with preliminary outcome data",
+    "evidenceType": "Feasibility study (single-case methods, n = 9)",
     "year": 2026,
     "isFoundation": false,
     "isTreatmentFocused": true,
@@ -6005,25 +5410,23 @@
       "Life participation"
     ],
     "researchFindings": [
-      "The combined SLP-counseling intervention was rated as highly acceptable by participants with PPA and their care partners across multiple dimensions of acceptability including relevance, burden, and value.",
-      "Both the SLP component (language function maintenance, AAC preparation) and the counseling component (emotional adjustment, grief processing, identity) were valued \u2014 participants did not want either eliminated.",
-      "Preliminary outcomes showed maintenance or improvement in trained language targets and care partner-reported functional communication.",
-      "Participants reported that integrated counseling helped them process the emotional experience of a progressive communication diagnosis without feeling abandoned or unsupported by their healthcare team.",
-      "The combined approach aligns with emerging models of comprehensive care for progressive neurological conditions where psychosocial adjustment is inseparable from communication management."
+      "9 participants with PPA were included: 3 nonfluent/agrammatic, 3 logopenic and 3 semantic variant.",
+      "The intervention combined tailored speech-language treatment with aphasia-modified CBT, building on a prior single-case pilot.",
+      "Acceptability and feasibility were supported by questionnaires, adherence, practice engagement, retention, reliability and fidelity data.",
+      "All participants improved significantly in speech-language performance after treatment; 5 showed significant improvement up to 1 year post-treatment.",
+      "No sensitive quantitative measure of psychosocial functioning was identified, despite promising qualitative evidence."
     ],
     "bestFitCriteria": [
-      "Adults with any PPA variant for whom psychosocial adjustment to progressive communication loss is an explicit component of care.",
-      "Care partners who are distressed, uncertain about their role, or needing structured guidance on supporting communication at home.",
-      "Clinicians in PPA specialty programs or neurology clinics wanting to integrate counseling-informed practice into SLP sessions.",
-      "Settings where psychology or social work access is limited \u2014 this study supports SLPs providing integrated supportive communication within their scope of practice."
+      "Adults with primary progressive aphasia (nonfluent, logopenic or semantic variant).",
+      "Clients with psychosocial distress related to PPA.",
+      "Clinicians with counseling training or a team that can support it."
     ],
-    "summary": "Documents the acceptability, feasibility, and preliminary outcomes of a combined speech-language therapy and counseling intervention for PPA \u2014 establishing that integrating psychosocial support with language treatment is both feasible and strongly valued by participants.",
-    "clinicalApplication": "This study makes the case that SLP treatment for PPA should not be narrowly focused on language targets alone. The person with PPA is experiencing progressive loss of a core human capacity, and integrating psychosocial support is both clinically appropriate and actively desired by clients and families. In practice, build explicit space in PPA sessions for emotional processing: acknowledge grief, address identity concerns related to communication change, and involve care partners as active participants in goal setting and session discussion. You do not need to be a licensed counselor to hold supportive conversations \u2014 but knowing when to refer to psychology or social work is part of competent PPA care. Pair language treatment (word-finding maintenance, script training, proactive AAC planning) with explicit counseling integration: check in emotionally at session start, normalize grief responses, and help clients articulate what communication means to them personally as a guide for goal-setting priorities.",
+    "summary": "Feasibility study of a combined intervention pairing tailored speech-language treatment (including script training) with aphasia-modified cognitive behavioral therapy for 9 people across the three PPA variants. The treatment was acceptable and feasible; all participants improved significantly in speech-language performance, with 5 maintaining significant gains up to 1 year. No quantitative psychosocial measure proved sensitive, though qualitative counseling outcomes were promising.",
+    "clinicalApplication": "Pairing speech-language treatment with counseling (aphasia-modified CBT) is acceptable and feasible across PPA variants. Consider addressing psychosocial needs alongside communication goals, and use qualitative feedback because standard psychosocial scales may not capture change.",
     "sessionStats": {
-      "frequency": "1\u20132x/week",
-      "sessionLength": "45\u201360 min",
-      "bestFit": "Adults with any PPA variant, particularly early-to-mid stage where psychosocial adjustment to a progressive diagnosis is ongoing"
-    }
+      "bestFit": "Adults with PPA (any variant)"
+    },
+    "pmid": "42012381"
   },
   {
     "id": "edmonds-2014-vnest",
@@ -6079,11 +5482,11 @@
     "authors": "Steele, C. M., Alsanei, W. A., Ayanikalath, S., Barbon, C. E., Chen, J., Cichero, J. A. Y., Coutts, K., Dantas, R. O., Duivestein, J., Giosa, L., Hanson, B., Lam, P., Lecko, C., Leigh, C., Nagy, A., Namasivayam, A. M., Nascimento, W. V., Odendaal, I., Smith, C. H., & Wang, H.",
     "authorShort": "Steele et al.",
     "journal": "Dysphagia",
-    "evidenceLevel": "1a",
-    "evidenceType": "Systematic review",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review (qualitative synthesis)",
     "year": 2015,
     "isFoundation": false,
-    "isTreatmentFocused": true,
+    "isTreatmentFocused": false,
     "areas": [
       "Swallowing"
     ],
@@ -6098,24 +5501,24 @@
       "Evidence-based practice"
     ],
     "researchFindings": [
-      "Thicker liquids consistently reduce the risk of penetration and aspiration \u2014 the biomechanical effect of slowing liquid transit gives the pharyngeal swallow additional time to prepare for airway protection.",
-      "However, thickened liquids are associated with significantly increased pharyngeal residue post-swallow, which creates its own aspiration risk if residue is aspirated on subsequent swallows or respiration.",
-      "Harder and more adhesive food textures require greater oral processing effort; reduced lingual strength or coordination can lead to premature posterior spillage and aspiration risk with harder textures.",
-      "No single texture or consistency modification eliminates all swallowing risk \u2014 there is an inherent clinical trade-off between reducing aspiration and increasing residue that must be managed individually.",
-      "Standardization of texture terminology is critical for patient safety \u2014 inconsistent terminology across facilities leads to inappropriate texture assignments when patients transfer between care settings.",
-      "Individual swallowing physiology matters more than group-level texture recommendations \u2014 instrumental assessment is needed to verify which modifications are effective for each patient."
+      "10,147 articles were screened and 488 full texts reviewed; 36 compared oral processing or swallowing across at least two consistencies or textures.",
+      "Thicker liquids reduce the risk of penetration-aspiration.",
+      "Thicker liquids also increase the risk of post-swallow pharyngeal residue.",
+      "The literature didn't support defining specific viscosity boundaries tied to clinical outcomes.",
+      "For foods, hardness, cohesiveness and slipperiness were relevant to swallowing physiology and bolus flow."
     ],
     "bestFitCriteria": [
-      "Adults with dysphagia and documented aspiration of thin liquids on instrumental assessment.",
-      "Patients for whom liquid or food texture modification is being prescribed as a primary or adjunctive management strategy.",
-      "Clinical decision-making requiring explicit analysis of the trade-off between reduced aspiration and increased residue.",
-      "Settings transitioning to IDDSI terminology \u2014 this systematic review provides the evidence underlying the IDDSI framework."
+      "Adults with dysphagia being considered for thickened liquids or texture-modified foods.",
+      "Patients with aspiration or residue on instrumental assessment.",
+      "Background for IDDSI-style texture decisions."
     ],
-    "summary": "Systematic review establishing that thickened liquids reduce aspiration risk but increase pharyngeal residue \u2014 providing the clinical evidence base for the trade-off analysis required in all liquid texture modification decisions.",
-    "clinicalApplication": "The key clinical lesson from this systematic review: thickened liquids are not a risk-free intervention. While they reduce aspiration, they increase residue \u2014 and in some patients (those with reduced cough effectiveness or impaired airway clearance), residue may pose a greater clinical risk than the aspiration the thickening was meant to prevent. Always verify texture modification effectiveness with instrumental assessment (MBSS or FEES) rather than assuming that thickening will automatically make swallowing safer. When prescribing modified textures, use IDDSI terminology: Thin (Level 0), Slightly Thick (Level 1), Mildly Thick (Level 2), Moderately Thick (Level 3), Extremely Thick (Level 4); Pur\u00e9ed (Level 4), Minced & Moist (Level 5), Soft & Bite-Sized (Level 6), Regular (Level 7). Document the physiological basis for texture assignment explicitly \u2014 \"nectar-thick per MBSS demonstrating reduced aspiration with modified liquid consistency at IDDSI Level 2\" is the clinical standard.",
+    "summary": "Systematic review (36 of 488 full-text articles) of how liquid consistency and food texture affect swallowing. Thicker liquids reduce penetration-aspiration risk but increase pharyngeal residue; evidence was insufficient to set specific viscosity boundaries. Hardness, cohesiveness and slipperiness were the food properties most relevant to swallowing. This review laid groundwork for a common texture taxonomy (an updated review was published in 2026).",
+    "clinicalApplication": "When you thicken liquids to reduce aspiration, check for increased pharyngeal residue on instrumental assessment. Consider food hardness, cohesiveness and slipperiness when choosing textures.",
     "sessionStats": {
-      "bestFit": "Adults with dysphagia where texture or liquid consistency modification is being considered or prescribed as part of the management plan"
-    }
+      "bestFit": "Adults with dysphagia on modified diets"
+    },
+    "pmid": "25343878",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4342510/"
   },
   {
     "id": "desjardins-2017-voice",
@@ -6125,7 +5528,7 @@
     "authorShort": "Desjardins et al.",
     "journal": "Journal of Voice",
     "evidenceLevel": "1a",
-    "evidenceType": "Systematic review",
+    "evidenceType": "Systematic review of RCTs",
     "year": 2017,
     "isFoundation": false,
     "isTreatmentFocused": true,
@@ -6142,27 +5545,24 @@
       "Homework compliance"
     ],
     "researchFindings": [
-      "Direct behavioral voice therapy provided by SLPs produced significant improvements across perceptual, acoustic, and patient-reported voice outcomes compared to no treatment or indirect interventions.",
-      "Effects were demonstrated across multiple voice disorder etiologies including functional dysphonia, vocal nodules, muscle tension dysphonia, and neurological voice disorders.",
-      "Homework compliance \u2014 client practice of assigned vocal exercises and hygiene behaviors outside of sessions \u2014 was identified as a critical factor predicting treatment effectiveness.",
-      "Voice therapy effects were maintained at follow-up assessments, suggesting durable vocal behavior change rather than transient, session-dependent improvements.",
-      "Indirect approaches alone (vocal hygiene education only, without direct behavioral exercises) were significantly less effective than direct behavioral voice therapy for most voice disorders.",
-      "The review identified a need for more standardized, validated outcome measures in voice research \u2014 perceptual, acoustic, aerodynamic, and quality-of-life measures should be used consistently."
+      "Only randomized controlled trials were included; 15 met criteria.",
+      "They covered five categories: functional, Parkinson disease, GERD-related, presbyphonia and unilateral vocal fold paresis, and seven specific behavioral approaches.",
+      "All but one study found statistically significant improvement on at least one outcome after therapy.",
+      "Clinical significance of results was rarely discussed.",
+      "Inconsistent outcome measures made comparisons between interventions difficult."
     ],
     "bestFitCriteria": [
-      "Adults with dysphonia of any etiology seeking behavioral voice treatment by an SLP.",
-      "Patients with vocal nodules, contact granulomas, muscle tension dysphonia, or functional dysphonia requiring direct behavioral intervention.",
-      "Professional voice users (teachers, singers, performers) needing evidence-based rationale for behavioral voice therapy.",
-      "Cases requiring documentation of voice therapy efficacy for insurance prior authorization or appeals."
+      "Adults with functional voice disorders, Parkinson-related voice changes, presbyphonia or vocal fold paresis.",
+      "Justifying behavioral voice therapy.",
+      "Choosing meaningful outcome measures."
     ],
-    "summary": "Systematic review establishing that direct behavioral voice therapy by SLPs significantly improves voice outcomes for dysphonia compared to no treatment \u2014 with homework compliance identified as a critical driver of treatment effectiveness.",
-    "clinicalApplication": "This systematic review confirms that direct voice therapy \u2014 targeting specific vocal behaviors through exercises and feedback \u2014 is the evidence-based standard for dysphonia treatment. Vocal hygiene education alone is insufficient for most patients; it must be paired with active behavioral intervention. The homework compliance finding has direct clinical implications: structure home practice as a specific, manageable daily assignment (e.g., \"5 minutes of resonant voice exercises twice daily\") and build compliance monitoring into every session. Patients who practice consistently between sessions improve faster and more durably than those relying on in-session practice alone. When selecting a voice therapy approach, match to the patient's diagnosis and goals: LMRVT or resonant voice exercises for hyperfunctional disorders; Vocal Function Exercises (Stemple) for fatigue and professional voice users; LSVT LOUD for hypokinetic dysphonia. Document both in-session behavioral targets and the home practice plan in the plan of care.",
+    "summary": "Systematic review of 15 RCTs of behavioral voice therapy across five voice disorder categories (functional, Parkinson-related, GERD-related, presbyphonia, unilateral vocal fold paresis) and seven therapy approaches. All but one study found significant improvement on at least one outcome, but clinical significance was rarely discussed and outcome measures varied widely.",
+    "clinicalApplication": "Behavioral voice therapy generally improves voice outcomes across several disorders. Track outcomes that are clinically meaningful to the client, not just statistically significant changes.",
     "sessionStats": {
-      "frequency": "2\u20133x/week in clinic; daily home practice",
-      "sessionLength": "45\u201360 min",
-      "dose": "Daily home practice is a predictor of outcomes \u2014 homework compliance must be monitored and supported",
-      "bestFit": "Adults with dysphonia of any etiology \u2014 functional, organic, neurological, or psychogenic"
-    }
+      "bestFit": "Adults with voice disorders"
+    },
+    "pmid": "27863745",
+    "url": "https://doi.org/10.1016/j.jvoice.2016.10.002"
   },
   {
     "id": "van-der-meulen-2016-mit",
@@ -6171,8 +5571,8 @@
     "authors": "van der Meulen, I., van de Sandt-Koenderman, W. M. E., Heijenbrok-Kal, M. H., Visch-Brink, E. G., & Ribbers, G. M.",
     "authorShort": "van der Meulen et al.",
     "journal": "Frontiers in Human Neuroscience",
-    "evidenceLevel": "1b",
-    "evidenceType": "Pilot randomized controlled trial",
+    "evidenceLevel": "2",
+    "evidenceType": "Pilot RCT (waiting-list, underpowered)",
     "year": 2016,
     "isFoundation": false,
     "isTreatmentFocused": true,
@@ -6191,27 +5591,25 @@
       "Right hemisphere"
     ],
     "researchFindings": [
-      "In a multicenter waiting-list RCT, 27 participants with chronic nonfluent aphasia were randomized to MIT treatment (n=16) or waiting-list control (n=11).",
-      "MIT produced significant improvement in repetition of both trained and untrained utterances compared to the waiting-list control \u2014 demonstrating treatment-specific effects.",
-      "Generalization of repetition gains to untrained items was documented, indicating that MIT produced broader language learning rather than item-specific memorization.",
-      "Moderate-to-large effect sizes were observed in the treatment group on the primary repetition outcome measures.",
-      "The MIT group demonstrated maintained improvement at follow-up relative to the control group, suggesting durable rather than transient effects.",
-      "This pilot RCT represents a significant methodological advance over earlier uncontrolled MIT case series, providing a controlled evidence base for a treatment with strong clinical tradition but previously limited Level 1 evidence."
+      "17 people with chronic post-stroke aphasia were randomized: 10 to 6 weeks of MIT, 7 to a 6-week wait followed by MIT.",
+      "MIT significantly improved repetition of trained items (\u03b2 = 13.32, p = 0.02).",
+      "The effect did not remain stable at follow-up.",
+      "There was no generalization to untrained material or functional communication.",
+      "The effect in chronic aphasia appeared more limited than the authors' earlier findings in subacute aphasia.",
+      "The study was underpowered, so results should be interpreted cautiously."
     ],
     "bestFitCriteria": [
-      "Adults with chronic (post-acute, 6+ months post-onset) nonfluent aphasia with severely limited verbal output.",
-      "Patients in the chronic phase where payers or referrers question whether treatment is still evidence-supported.",
-      "Cases where standard aphasia treatment has plateaued and a right-hemisphere alternative approach is clinically indicated.",
-      "Settings where intensive delivery (4\u20135x/week blocks) is achievable \u2014 the RCT protocol used intensive scheduling."
+      "Adults with severe non-fluent aphasia more than a year after stroke.",
+      "Training a set of functional phrases.",
+      "Comparing MIT timing (subacute vs chronic)."
     ],
-    "summary": "Pilot RCT demonstrating that MIT significantly improves repetition in chronic nonfluent aphasia compared to a waiting-list control \u2014 providing the first controlled randomized evidence base supporting MIT effectiveness in the chronic phase.",
-    "clinicalApplication": "This is the strongest controlled trial evidence for MIT specifically in chronic nonfluent aphasia \u2014 a population for whom evidence of continued treatment response has historically been limited. Use this study when justifying MIT for patients in the chronic phase (post-acute): payers sometimes question the evidence base for treatment in chronic aphasia, and this RCT directly addresses that concern. Combine with Albert et al. (1973) for the foundational rationale, Sparks et al. (1974) for the detailed protocol, and Tarng et al. (2022) systematic review for a complete evidence stack. When implementing MIT, ensure: (1) adequate intensity \u2014 at least 3\u20134 sessions per week; (2) appropriate patient selection \u2014 nonfluent, preserved comprehension, right-handed, intact right hemisphere; (3) systematic progression through MIT levels with accuracy criteria before advancing. The generalization to untrained items found in this RCT suggests MIT engages broader learning mechanisms beyond drill-based repetition.",
+    "summary": "Pilot waiting-list RCT of Melodic Intonation Therapy in 17 people with chronic (>1 year) post-stroke aphasia: 6 weeks of MIT vs 6 weeks of no treatment. MIT improved repetition of trained items, but the effect didn't last at follow-up and didn't generalize to untrained items or functional communication.",
+    "clinicalApplication": "In chronic non-fluent aphasia, MIT may help practiced phrases in the short term, but don't expect lasting or generalized gains from 6 weeks alone. Effects appear larger in earlier stages after stroke.",
     "sessionStats": {
-      "frequency": "4\u20135x/week (intensive delivery as in RCT protocol)",
-      "sessionLength": "30\u201345 min",
-      "dose": "6 weeks of intensive treatment; daily practice of trained phrases between sessions",
-      "bestFit": "Adults with chronic nonfluent aphasia with severely limited verbal output and intact right hemisphere"
-    }
+      "dose": "6 weeks",
+      "bestFit": "Chronic severe non-fluent aphasia"
+    },
+    "pmid": "27847473"
   },
   {
     "id": "cichero-2017-iddsi",
@@ -6350,8 +5748,8 @@
     "authors": "Worrall, L., Sherratt, S., Rogers, P., Howe, T., Hersh, D., Ferguson, A., & Davidson, B.",
     "authorShort": "Worrall et al.",
     "journal": "Aphasiology",
-    "evidenceLevel": "2",
-    "evidenceType": "Qualitative study",
+    "evidenceLevel": "3",
+    "evidenceType": "Article (content not verifiable from a free source)",
     "year": 2011,
     "isFoundation": false,
     "isTreatmentFocused": false,
@@ -6370,23 +5768,16 @@
       "LPAA"
     ],
     "researchFindings": [
-      "Fifty people with aphasia articulated their goals for therapy across semi-structured interviews; goals were systematically coded using the WHO International Classification of Functioning, Disability and Health (ICF).",
-      "The majority of goals fell at the Activity and Participation level of the ICF \u2014 people with aphasia primarily want to communicate in real-world contexts, maintain relationships, and participate in meaningful life roles.",
-      "Impairment-level goals (improving specific linguistic skills like naming or sentence production) were less frequently cited and were typically instrumental to broader participation goals rather than ends in themselves.",
-      "Frequently expressed goals included: resuming conversations with family and friends, returning to valued roles (worker, volunteer, community member), accessing news and information, and resuming recreational activities.",
-      "Environmental goals were prominent \u2014 many participants wanted changes in how communication partners and settings accommodated their aphasia, not only changes in their own linguistic abilities.",
-      "Misalignment between clinician-generated goals and client-generated goals has direct implications for therapeutic engagement, motivation, and perceived treatment relevance."
+      "Citation: What people with aphasia want: their goals according to the ICF (Worrall et al., Aphasiology, 2011).",
+      "No abstract or free full text was available to verify specific findings, so none are listed."
     ],
     "bestFitCriteria": [
-      "Adults with aphasia at any stage during goal-setting or plan-of-care revision conversations.",
-      "SLPs seeking evidence to justify or adopt a client-centered, life participation approach to aphasia goal-setting.",
-      "Cases where family or referrers push for exclusively impairment-level goals \u2014 this study demonstrates that clients themselves prioritize participation.",
-      "Program development for community aphasia groups or outpatient services targeting sustained communication participation."
+      "Clinicians wanting the classic or foundational reference on this topic."
     ],
-    "summary": "Qualitative study mapping the self-reported goals of 50 adults with aphasia onto the ICF framework \u2014 finding that people with aphasia overwhelmingly prioritize participation-level and quality-of-life goals above impairment-level outcomes.",
-    "clinicalApplication": "This study fundamentally supports the Life Participation Approach to Aphasia (LPAA): people with aphasia don't primarily want better naming scores \u2014 they want to talk to their family again, rejoin their book club, return to work, or access news. Start every goal-setting conversation with participation-level questions: \"What do you most want to be able to do that you can't do right now?\" Then write goals that reflect those participation priorities, using impairment-level work as the mechanism to achieve them. Frame goals for insurance in ICF participation terms paired with linguistic targets: \"Client will produce 5-word requests with minimal prompting to communicate daily needs during morning care routine\" rather than \"Client will produce 5-word sentences.\" This study gives you direct patient-level evidence that the life participation model is what people with aphasia actually want \u2014 a powerful argument when advocating for functional, participation-based goals with administrators, referrers, or payers who favor purely impairment-level metrics.",
+    "summary": "Worrall et al., Aphasiology, 2011: What people with aphasia want: their goals according to the ICF. No freely available abstract or full text could be found to verify its content, so specific findings aren't summarized here.",
+    "clinicalApplication": "Use this as a background reference. For verified, current evidence on this topic, see the more recent articles in the library.",
     "sessionStats": {
-      "bestFit": "All adults with aphasia \u2014 particularly those in chronic stages where participation-focused goal-setting is most clinically meaningful"
+      "bestFit": "Background reference"
     },
     "url": "https://doi.org/10.1080/02687038.2010.508530"
   },
@@ -7288,51 +6679,6 @@
       "Multidisciplinary oncology settings."
     ],
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11417034/"
-  },
-  {
-    "id": "motor-speech-treatment-review-2024",
-    "title": "Treatment Approaches to Motor Speech Disorders: A Step Towards Evidence Based Practice",
-    "shortTitle": "EBP Treatment Approaches for Motor Speech Disorders",
-    "authors": "Various (PMC10862440)",
-    "authorShort": "PMC10862440 authors",
-    "journal": "PubMed Central Open Access",
-    "year": 2024,
-    "pmid": "PMC10862440",
-    "evidenceLevel": "2",
-    "evidenceType": "Narrative review (170 articles reviewed, 34 included)",
-    "areas": [
-      "Motor Speech"
-    ],
-    "tags": [
-      "Dysarthria",
-      "Apraxia of Speech",
-      "Motor Speech",
-      "Treatment",
-      "Evidence Based Practice"
-    ],
-    "summary": "Narrative review examining the evidence base for treatment approaches to motor speech disorders including dysarthria and apraxia of speech. Reviews 34 studies published 1998\u20132023.",
-    "isFoundation": false,
-    "isTreatmentFocused": true,
-    "researchFindings": [
-      "LSVT LOUD has strong evidence for Parkinson's-related dysarthria; evidence for other dysarthria etiologies is more limited.",
-      "Motor learning principles (practice variability, feedback frequency, intensity) are central to effective motor speech treatment.",
-      "Evidence for apraxia of speech treatment includes Sound Production Treatment, DTTC, and MSTP.",
-      "Many motor speech treatment approaches lack RCT-level evidence, highlighting a need for further research.",
-      "Treatment must be tailored to the specific motor speech disorder type, severity, and etiology."
-    ],
-    "clinicalApplication": "Select motor speech treatment approaches based on the specific disorder type and etiology. For dysarthria: rate/rhythm approaches, intelligibility training, and LSVT LOUD (for PD) have best evidence. For acquired apraxia: Sound Production Treatment, DTTC, and Repeated Practice approaches have strong single-subject evidence. Apply motor learning principles across all motor speech treatment.",
-    "sessionStats": {
-      "frequency": "3\u20135x/week for intensive approaches",
-      "sessionLength": "45\u201360 min",
-      "dose": "Intensity varies by approach; motor learning principles favor high repetition",
-      "bestFit": "Adults with dysarthria or apraxia of speech"
-    },
-    "bestFitCriteria": [
-      "Adults with acquired dysarthria from neurological etiologies.",
-      "Adults with acquired apraxia of speech post-stroke or TBI.",
-      "SLPs selecting between motor speech treatment approaches.",
-      "Clinicians applying motor learning principles to treatment planning."
-    ]
   },
   {
     "id": "long-covid-communication-2025",
@@ -8948,11 +8294,11 @@
     "id": "pourliaka-2025-laryngectomy-voice-qol",
     "title": "Voice-Related Quality of Life After Total Laryngectomy: A Scoping Review of Recent Evidence",
     "shortTitle": "Laryngectomy Voice-Related QoL: Scoping Review",
-    "authors": "Pourliaka, T., Panagopoulou, E., & Siafaka, V.",
+    "authors": "Pourliaka T, Panagopoulou E, Siafaka V",
     "authorShort": "Pourliaka et al.",
     "journal": "Health and Quality of Life Outcomes",
     "year": 2025,
-    "url": "https://doi.org/10.1186/s12955-025-02334-6",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11748315/",
     "evidenceLevel": "3",
     "evidenceType": "Scoping review",
     "areas": [
@@ -8966,25 +8312,26 @@
       "Electrolarynx",
       "Head and Neck Cancer"
     ],
-    "summary": "A scoping review of 11 recent studies (participants aged 30-91) finds that total laryngectomy substantially reduces voice-related quality of life regardless of rehabilitation method, with tracheoesophageal speech generally outperforming esophageal speech on socio-emotional and functional measures, and pre-operative SLP counseling linked to lower patient distress.",
+    "summary": "Scoping review of 11 studies on voice-related quality of life after total laryngectomy. Laryngectomy significantly affected voice-related QoL: common problems included communicating in noise, social interaction, anxiety about being understood and physical effort of voicing, with declines in socio-emotional functioning.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "Reviewed 11 studies following the Arksey and O'Malley scoping review framework and PRISMA-ScR reporting guidelines; included participants were adults aged 30-91 who underwent total laryngectomy (pediatric populations were excluded).",
-      "Voice-related quality of life is substantially reduced after total laryngectomy across all rehabilitation methods studied: tracheoesophageal (TEP) speech, esophageal speech, pneumatic devices, and electrolarynx.",
-      "Common patient-reported problems include difficulty communicating in noisy environments, social withdrawal, anxiety about being understood, and difficulty with voice-dependent daily tasks.",
-      "Tracheoesophageal speech was associated with better socio-emotional and functional outcomes than esophageal speech in several included studies, though at least one study found no significant difference between pneumatic and esophageal speakers.",
-      "Pre-operative speech-language pathology counseling was linked to lower patient distress after surgery.",
-      "The reviewed population was predominantly male (~89%), and heterogeneous outcome measurement tools across studies limited direct comparison."
+      "11 papers addressing total laryngectomy and voice-related quality of life were included.",
+      "Total laryngectomy significantly affected voice-related quality of life, reflected in lower scores across assessment tools.",
+      "Common issues: communicating in noisy environments, social interactions, anxiety about being understood and physical challenges of voice production.",
+      "Patients reported declines in socio-emotional functioning and difficulty with voice-demanding physical activities.",
+      "The authors call for enhanced supportive care and tailored rehabilitation."
     ],
-    "clinicalApplication": "Use this review to set realistic expectations with patients and families before and after total laryngectomy: voice-related quality of life drops substantially regardless of which alaryngeal speech method is ultimately chosen, so counseling should address psychosocial adjustment (social withdrawal, communication anxiety in noise) alongside speech method selection. Prioritize pre-operative SLP counseling when surgical timing allows, since this is associated with lower post-operative distress. When discussing method selection, tracheoesophageal speech has the strongest socio-emotional and functional evidence among the options reviewed, but patient candidacy, preference, and access to care all still matter in the final decision.",
-    "sessionStats": {},
+    "clinicalApplication": "After total laryngectomy, address communication in noise, social participation and anxiety about being understood as part of voice rehabilitation, and measure voice-related quality of life alongside voice outcomes.",
+    "sessionStats": {
+      "bestFit": "Adults after total laryngectomy"
+    },
     "bestFitCriteria": [
-      "Adults scheduled for or recovering from total laryngectomy due to head and neck cancer.",
-      "SLPs providing pre-operative counseling and alaryngeal speech method education.",
-      "Clinicians selecting or justifying a quality-of-life outcome measure for laryngectomy patients.",
-      "Programs building a pre- and post-laryngectomy counseling pathway."
-    ]
+      "Adults after total laryngectomy.",
+      "Planning voice rehabilitation and counseling.",
+      "Measuring voice-related quality of life."
+    ],
+    "pmid": "39838485"
   },
   {
     "id": "menzies-2019-stuttering-cbt",
@@ -8995,8 +8342,8 @@
     "journal": "Journal of Communication Disorders",
     "year": 2019,
     "url": "https://doi.org/10.1016/j.jcomdis.2019.04.003",
-    "evidenceLevel": "1b",
-    "evidenceType": "Randomized controlled trial",
+    "evidenceLevel": "2",
+    "evidenceType": "Randomized experimental trial (n = 32)",
     "areas": [
       "Fluency"
     ],
@@ -9008,74 +8355,27 @@
       "Speech Restructuring",
       "Telehealth"
     ],
-    "summary": "A two-arm RCT in 32 adults who stutter found that adding a 5-month internet-based CBT program for stuttering-related anxiety (iGlebe) to standard speech restructuring treatment produced clinically significant improvements in self-reported stuttering severity and quality of life at 12 months, compared with speech restructuring alone.",
+    "summary": "Randomized trial of 32 adults who stutter: all received basic speech-restructuring training, and half also had 5 months of access to iGlebe, an internet CBT program for anxiety. At 12 months, iGlebe added clinically significant improvements in self-reported stuttering severity and quality of life.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "32 adults seeking stuttering treatment were randomized to speech restructuring alone or speech restructuring plus 5 months of access to iGlebe, an internet-delivered CBT program targeting anxiety in adults who stutter.",
-      "Outcome assessments were blinded and conducted at 6 and 12 months post-randomization.",
-      "At 12 months, the group that received supplementary CBT showed clinically significant improvements in self-reported stuttering severity and quality of life compared with speech restructuring alone.",
-      "The authors describe this as the first trial evidence that adding CBT targeting speech-related anxiety can improve speech outcomes themselves, not just psychosocial measures.",
-      "Sample size is small (n=32), which limits precision and generalizability; the authors frame this as a step toward a fuller internet-based anxiety program for people who stutter."
+      "32 adults seeking stuttering treatment were randomized to two arms, with blinded outcome assessments at 6 and 12 months.",
+      "Both arms received basic speech-restructuring training without anxiety-reducing components.",
+      "The experimental arm also had 5 months of access to iGlebe (internet-based CBT, previously CBTPsych).",
+      "At 12 months, iGlebe added clinically significant improvements in self-reported stuttering severity and quality of life.",
+      "The authors describe this as the first evidence that adding CBT to speech restructuring improves speech outcomes."
     ],
-    "clinicalApplication": "For adults who stutter with co-occurring social or speaking-related anxiety, consider pairing standard speech restructuring treatment with a structured CBT component targeting that anxiety, rather than treating speech fluency and anxiety as entirely separate tracks. Where in-person psychological services aren't available or practical, an internet-delivered CBT program is a reasonable lower-barrier option to layer on top of standard fluency treatment. Monitor both stuttering severity and self-reported quality of life as outcomes, since this trial found CBT improved both domains, not just anxiety symptoms. Given the small sample, treat this as promising supporting evidence rather than a mandate, and refer to or coordinate with mental health providers when anxiety is significant.",
+    "clinicalApplication": "Adults who stutter often have social anxiety, which can undermine maintenance of fluency gains. Consider pairing speech restructuring with an internet CBT program such as iGlebe to support long-term outcomes.",
     "sessionStats": {
-      "frequency": "5 months of self-paced online CBT access, alongside standard speech restructuring treatment",
-      "sessionLength": "Self-paced online modules (iGlebe/CBTPsych platform)",
-      "dose": "5-month course, supplementing (not replacing) standard speech restructuring",
-      "bestFit": "Adults who stutter with clinically significant speaking-related or social anxiety"
+      "dose": "5 months of iGlebe access alongside speech restructuring",
+      "bestFit": "Adults who stutter, especially with anxiety"
     },
     "bestFitCriteria": [
-      "Adults who stutter who also report significant anxiety related to speaking or social situations.",
-      "Clinics already delivering speech restructuring treatment looking to add a low-cost psychosocial component.",
-      "Settings without easy in-person access to psychology services, where an internet-delivered CBT option may be more feasible.",
-      "SLPs wanting outcome evidence that addressing anxiety can improve speech fluency outcomes, not just well-being."
-    ]
-  },
-  {
-    "id": "munasinghe-2023-apraxia-systematic-review",
-    "title": "Speech Therapy Interventions for Acquired Apraxia of Speech: An Updated Systematic Review",
-    "shortTitle": "Acquired Apraxia of Speech Interventions: Updated Systematic Review",
-    "authors": "Munasinghe, T. U., Ariyasena, A. D. K., & Siriwardhana, D. D.",
-    "authorShort": "Munasinghe et al.",
-    "journal": "American Journal of Speech-Language Pathology",
-    "year": 2023,
-    "url": "https://doi.org/10.1044/2022_AJSLP-21-00236",
-    "evidenceLevel": "1a",
-    "evidenceType": "Systematic review",
-    "areas": [
-      "Motor Speech"
+      "Adults who stutter receiving speech restructuring treatment.",
+      "Clients with social anxiety or fear of speaking.",
+      "Supporting long-term maintenance of fluency gains."
     ],
-    "tags": [
-      "Apraxia of Speech",
-      "Articulatory Kinematic Treatment",
-      "Acquired Neurological",
-      "Evidence Synthesis"
-    ],
-    "summary": "An updated systematic review of 27 studies on treatment for acquired apraxia of speech finds articulatory kinematic approaches remain the dominant and most-studied treatment category, with newer developments including self-administered, technology-delivered therapy and combined apraxia-plus-aphasia treatment protocols.",
-    "isFoundation": false,
-    "isTreatmentFocused": true,
-    "researchFindings": [
-      "Screened 3,070 records and included 27 studies on treatment for acquired apraxia of speech.",
-      "22 of the 27 studies used articulatory kinematic treatment approaches; 4 used intersystemic facilitation/reorganization approaches; 1 used another approach entirely.",
-      "Evidence quality across the included studies was: 1 Class II, 10 Class III, 10 Class III-b, and 5 Class IV \u2014 indicating most evidence remains at a moderate-to-lower certainty level despite the volume of studies.",
-      "By treatment research phase, 1 study was Phase III, 10 were Phase II, and 15 were Phase I \u2014 meaning most of the literature is still in earlier-stage treatment development rather than large-scale confirmatory trials.",
-      "Newer directions identified include self-administered therapy, technology-based treatment delivery, and protocols that target apraxia of speech and co-occurring aphasia simultaneously.",
-      "Methodological quality, clinical research phase, and level of evidence have improved over the period the review covers, but the authors call for larger-scale randomized controlled trials of articulatory kinematic approaches specifically."
-    ],
-    "clinicalApplication": "This review confirms articulatory kinematic treatment (e.g., Dynamic Temporal and Tactile Cueing, Sound Production Treatment, PROMPT-style approaches) as the best-supported treatment category for acquired apraxia of speech, and should anchor first-line treatment selection for adults with post-stroke or other acquired AOS. Where a client also has co-occurring aphasia, consider protocols that explicitly target both conditions together rather than treating them as fully separate goals. Self-administered or technology-delivered home practice is an emerging, reasonable way to increase practice dose between sessions, though the evidence base for this is still developing. Because most included studies are early-phase (Phase I-II) rather than large confirmatory trials, document and monitor individual client response closely rather than assuming any single protocol will generalize uniformly.",
-    "sessionStats": {
-      "frequency": "Varies by specific articulatory kinematic protocol",
-      "sessionLength": "Varies by specific protocol",
-      "dose": "Early-phase evidence base; dosing parameters not yet standardized across studies",
-      "bestFit": "Adults with acquired (post-stroke or other neurological) apraxia of speech"
-    },
-    "bestFitCriteria": [
-      "Adults with acquired apraxia of speech from stroke or other acquired neurological injury.",
-      "Clinicians selecting a first-line treatment approach and wanting the current evidence landscape summarized.",
-      "SLPs treating a client with combined apraxia of speech and aphasia who want protocols addressing both.",
-      "Programs considering self-administered or technology-delivered home practice as a supplement to in-clinic AOS treatment."
-    ]
+    "pmid": "31100535"
   },
   {
     "id": "judge-2026-aac-timing-als",
@@ -9101,26 +8401,27 @@
       "Communication Support",
       "Motor Neurone Disease"
     ],
-    "summary": "A pre-registered systematic review of 28 studies on timing of communication and technology support in ALS/MND finds that current clinical guidelines give no concrete triggers for when to refer for AAC, and proposes speaking rate (below roughly 120 words per minute) and early ALSFRS-R speech-score decline as practical signals for timely referral.",
+    "summary": "Systematic review of 28 studies on when people with ALS need communication and technology-control support. Need for a communication aid typically arises 1\u20135 years after diagnosis, varying widely by site of onset and between individuals; once speech changes begin, time to loss of functional speech is relatively consistent. The authors say current guidelines don't help clinicians time support.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "Pre-registered on the Open Science Framework; used a mixed-methods convergent design to synthesize 28 studies of varying designs (no single study type required, and no formal quality-grading was applied).",
-      "A communication aid is typically needed 1 to 5 years after ALS diagnosis, with substantial individual variation and differences by site of symptom onset (bulbar vs. limb onset).",
-      "Speaking rate and speech intelligibility are strongly correlated; the review proposes a speaking rate below approximately 120 words per minute as a practical trigger for initiating communication support, noting this threshold is drawn from North American speaker data and may not generalize to all populations.",
-      "People living with ALS consistently report wanting referral for communication support before noticeable speech changes occur; one included study linked earlier introduction of tablet-based communication software to better quality of life when initiated while the ALSFRS-R speech subscore was still relatively high (2 or 3).",
-      "Procurement and funding delays for communication devices are a recurring problem, and some people with ALS died before a device could be provided \u2014 the review ties this directly to late referral.",
-      "Existing clinical guidelines recommend early assessment in general terms but provide no specific triggers for when professionals should act, which the review concludes leaves clinicians without concrete decision support; remote speech monitoring is suggested as one way to help close this gap.",
-      "The review found no evidence addressing timing for alternative access methods or environmental control systems specifically \u2014 only communication support timing was well covered."
+      "28 studies met inclusion criteria; most addressed communication support rather than wider assistive technology.",
+      "Need for a communication aid typically occurs between 1 and 5 years from diagnosis, varying significantly by site of onset.",
+      "Timing varies considerably between individuals within these groups.",
+      "Changes in speaking rate correlate significantly with intelligibility.",
+      "Once speech changes start, time to loss of functional speech appears relatively consistent across ALS types.",
+      "Current best-practice guidelines don't reflect these findings; systematic monitoring of speech may support timely intervention."
     ],
-    "clinicalApplication": "Use this review to build or refine a proactive AAC referral pathway for ALS patients rather than waiting for a crisis point: introduce the topic of communication support early in the disease course (ideally well before speech deteriorates), and consider tracking speaking rate over time as an objective, low-burden signal \u2014 a drop toward roughly 120 words per minute (adjust if your population or regional speech norms differ) is a reasonable point to escalate referral urgency. For bulbar-onset patients in particular, don't wait for a formal diagnosis-to-referral protocol from your facility if one doesn't already specify timing \u2014 start the conversation and the funding/procurement process early, since device delays are a well-documented failure point that can leave patients without any communication option. Frame early AAC conversations around maintaining autonomy and quality of life, not as a sign of imminent loss of speech, since patients consistently report wanting this discussion before they feel they need it.",
-    "sessionStats": {},
+    "clinicalApplication": "Monitor speech systematically in ALS (speaking rate is a useful marker) and start AAC planning as soon as speech changes appear, since loss of functional speech tends to follow on a fairly consistent timeline.",
+    "sessionStats": {
+      "bestFit": "People with ALS"
+    },
     "bestFitCriteria": [
-      "Adults recently diagnosed with ALS/MND, particularly those with bulbar-onset presentation.",
-      "SLPs and ALS/MND multidisciplinary clinics building or revising an AAC referral and funding pathway.",
-      "Clinicians needing an evidence-informed objective trigger (e.g., speaking rate) to time AAC referral conversations.",
-      "Programs evaluating remote speech monitoring as an early-warning tool for AAC referral timing."
-    ]
+      "Adults with ALS at any stage.",
+      "Timing AAC referral and assessment.",
+      "Clinics setting up speech monitoring schedules."
+    ],
+    "pmid": "41718496"
   },
   {
     "id": "hula-2026-sfa-many-vs-few",
