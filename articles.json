@@ -5678,8 +5678,8 @@
     "authors": "Yorkston, K. M.",
     "authorShort": "Yorkston",
     "journal": "Journal of Speech and Hearing Research",
-    "evidenceLevel": "2",
-    "evidenceType": "Expert review",
+    "evidenceLevel": "3",
+    "evidenceType": "Narrative review",
     "year": 1996,
     "isFoundation": true,
     "isTreatmentFocused": false,
@@ -5698,25 +5698,21 @@
       "Staging"
     ],
     "researchFindings": [
-      "Evidence supports behavioral speech treatment for dysarthria across a range of neurological diagnoses including Parkinson's disease, TBI, stroke, and ALS.",
-      "The SLP's role encompasses four key functions: participation in differential diagnosis, provision of behavioral speech treatment, staging treatment appropriateness over time, and timely education about communication alternatives.",
-      "Treatment staging is critical in progressive conditions \u2014 the same intervention approach is not appropriate across all disease stages; behavioral treatment may be indicated early, shifting to AAC strategies as communication deteriorates.",
-      "Rate control treatment shows consistent evidence for improving intelligibility in dysarthria across multiple etiologies.",
-      "Behavioral treatment for Parkinson's disease dysarthria (loudness and rate approaches) produces measurable gains in intelligibility and communication function.",
-      "For ALS, staging of communication treatment is essential \u2014 early AAC introduction while speech remains functional improves long-term communication outcomes."
+      "Reviews dysarthria in Parkinson's disease, stroke, TBI, ALS and cerebral palsy.",
+      "SLP roles described: participating in differential diagnosis, providing speech treatment, staging treatment, and timely education so clients and families can make informed decisions about communication alternatives.",
+      "Scientific and clinical evidence suggests people with dysarthria benefit from SLP services.",
+      "Group-treatment studies, single-subject studies and case reports illustrate the effectiveness of various speech treatments.",
+      "Research on AAC for people with cerebral palsy is also presented."
     ],
     "bestFitCriteria": [
-      "Adults with dysarthria of any etiology requiring treatment planning, staging decisions, or payer justification.",
-      "Patients with progressive neurological conditions (ALS, Parkinson's, MS) where staging is required to time interventions appropriately.",
-      "SLPs documenting medical necessity for dysarthria treatment for payers, medical teams, or interdisciplinary rounds.",
-      "Cases requiring AAC pre-planning in the context of a progressive dysarthria diagnosis."
+      "Adults with dysarthria from PD, stroke, TBI or ALS.",
+      "Explaining the role of SLP in dysarthria management.",
+      "Planning staged treatment and family education."
     ],
-    "summary": "Foundational efficacy review synthesizing evidence for dysarthria treatment across the most common neurological diagnoses and defining the SLP's roles in diagnosis, staging, and intervention throughout the disease course.",
-    "clinicalApplication": "This review establishes the clinical framework still used for dysarthria management today: stage the client, then match the intervention to the stage. For progressive conditions like ALS, introduce AAC planning early \u2014 do not wait until speech becomes unintelligible, because the patient needs to participate in AAC system design while insight and motor control are preserved. For stable or improving conditions (post-TBI, post-stroke), behavioral approaches targeting intelligibility, rate, loudness, and respiratory support are evidence-supported. Use differential staging documentation in your reports: identify where the client sits on the continuum from \"optimize natural speech\" to \"natural speech insufficient as primary communication.\" This staging rationale justifies AAC consultation before it is urgently needed and frames SLP services as proactive management rather than reactive response.",
+    "summary": "Review of treatment efficacy for dysarthria in Parkinson's disease, stroke, TBI, ALS and cerebral palsy. It describes SLP roles (differential diagnosis, speech treatment, staging treatment and timely education about communication alternatives) and presents scientific and clinical evidence that people with dysarthria benefit from SLP services.",
+    "clinicalApplication": "This older review supports the general value of SLP services for dysarthria across common adult neurological diagnoses, including staging treatment over the course of a disease and educating families early about communication alternatives. For specific treatment choices, use more recent studies in the library.",
     "sessionStats": {
-      "frequency": "Varies by etiology and disease stage",
-      "sessionLength": "Varies",
-      "bestFit": "All dysarthria etiologies \u2014 provides the staging and evidence framework for treatment planning"
+      "bestFit": "Adults with dysarthria from neurological conditions"
     }
   },
   {
@@ -5745,26 +5741,22 @@
       "Medical necessity"
     ],
     "researchFindings": [
-      "121 participants with aphasia were randomized across multiple VA centers to clinic treatment (by SLP), home treatment (by trained volunteer), or deferred treatment followed by SLP treatment.",
-      "Clinic treatment by SLPs produced significantly greater language improvement than volunteer-delivered home treatment, despite equivalent hours of treatment exposure.",
-      "Deferred treatment participants showed significantly less improvement during the no-treatment phase, with gains accelerating markedly once SLP treatment began.",
-      "The superiority of clinic treatment over home volunteer treatment demonstrates that professional SLP expertise \u2014 not merely exposure to language stimulation \u2014 drives meaningful aphasia recovery.",
-      "All groups ultimately improved, but the rate and extent of improvement was significantly greater in the SLP-treated condition.",
-      "This large, multi-site RCT was among the first of its scale in aphasia research and remains a cornerstone of the aphasia treatment evidence base."
+      "Aphasic patients meeting stringent criteria were randomized to clinic treatment by an SLP (12 weeks, then 12 weeks without treatment), home treatment by a trained volunteer (12 weeks, then 12 weeks without), or deferred treatment (12 weeks without, then 12 weeks of SLP treatment).",
+      "At 12 weeks, clinic-treated patients improved significantly more on language measures than deferred-treatment patients.",
+      "Home-treated patients did not differ significantly from either clinic or deferred groups.",
+      "At 24 weeks, after the deferred group had received clinic treatment, there were no significant differences among groups.",
+      "The authors conclude clinic treatment for aphasia is efficacious and a 12-week delay does not compromise ultimate improvement."
     ],
     "bestFitCriteria": [
-      "Adults with acquired aphasia of any severity requiring professional SLP services \u2014 the primary citation for medical necessity.",
-      "Cases where insurance or payer authorization for SLP services is being challenged.",
-      "Settings where volunteer or caregiver substitution for formal SLP is proposed \u2014 this RCT demonstrates that professional expertise is not replaceable.",
-      "Patients in the first year post-onset where active treatment has the greatest documented impact."
+      "Adults with aphasia.",
+      "Justifying SLP-delivered aphasia treatment.",
+      "Discussing volunteer or home programs as alternatives."
     ],
-    "summary": "Landmark VA cooperative RCT demonstrating that SLP-provided clinic treatment significantly outperformed volunteer-delivered home treatment and deferred treatment for aphasia \u2014 establishing the medical necessity of professional speech-language intervention.",
-    "clinicalApplication": "The Wertz et al. VA study is the definitive evidence that SLP-delivered treatment for aphasia is superior to volunteer-based or deferred approaches. Use this citation when: (1) documenting medical necessity for aphasia treatment against payer denials; (2) educating family members who assume that conversational practice at home is equivalent to formal SLP intervention; (3) advocating for professional staffing rather than volunteer-supported programs as a substitute for SLP services. Pair with Robey 1998 (meta-analysis confirming aphasia treatment effect sizes), Bhogal 2003 (demonstrating dose-response relationship), and Brady et al. 2016 Cochrane review for a comprehensive, multi-level evidence stack supporting aphasia treatment authorization.",
+    "summary": "VA cooperative RCT: people with aphasia were randomized to 12 weeks of clinic treatment by an SLP, 12 weeks of home treatment by a trained volunteer, or 12 weeks of deferred treatment followed by clinic treatment. At 12 weeks, clinic treatment produced significantly more improvement than deferral; home treatment didn't differ from either. At 24 weeks, after the deferred group was treated, there were no differences.",
+    "clinicalApplication": "This classic RCT supports SLP-delivered aphasia treatment: clinic treatment beat no treatment at 12 weeks. Home treatment by trained volunteers was not clearly effective. In this study, delaying treatment by 12 weeks didn't reduce eventual improvement once treatment was given.",
     "sessionStats": {
-      "frequency": "3\u20135x/week in study",
-      "sessionLength": "1 hour",
-      "dose": "12 weeks of active treatment; studied across clinic, home volunteer, and deferred conditions",
-      "bestFit": "Any adult with post-stroke or acquired aphasia requiring professional SLP intervention"
+      "dose": "12 weeks of clinic treatment",
+      "bestFit": "Adults with aphasia after stroke"
     }
   },
   {
@@ -5775,7 +5767,7 @@
     "authorShort": "Albert, Sparks & Helm",
     "journal": "Archives of Neurology",
     "evidenceLevel": "3",
-    "evidenceType": "Original case series describing novel treatment",
+    "evidenceType": "Clinical report (classic)",
     "year": 1973,
     "isFoundation": true,
     "isTreatmentFocused": true,
@@ -5794,26 +5786,17 @@
       "Language production"
     ],
     "researchFindings": [
-      "MIT was developed based on the clinical observation that some patients with severe nonfluent aphasia could sing words they were unable to speak, suggesting right-hemisphere involvement in musical-linguistic processing.",
-      "The technique exaggerates the natural melodic and rhythmic contour of speech into a simple two-note sung pattern, combined with continuous left-hand tapping to reinforce rhythm.",
-      "Three treated patients with severe nonfluent aphasia demonstrated meaningful gains in verbal production, with one patient progressing to functional conversational speech.",
-      "The right-hemisphere recruitment hypothesis proposes that intact right-hemisphere language homologs \u2014 typically underdeveloped for speech production \u2014 can be activated by the melodic and rhythmic structure of MIT.",
-      "Patient selection criteria identified in this foundational paper include: nonfluent aphasia with severely limited verbal output, relatively preserved auditory comprehension, poor repetition, right-handedness, and high motivation.",
-      "MIT is explicitly not recommended for fluent aphasia types, patients with right-hemisphere damage, or globally aphasic patients with severely impaired comprehension."
+      "Albert, Sparks & Helm (1973), Archives of Neurology, 29(2):130\u2013131: early report on Melodic Intonation Therapy.",
+      "No abstract is available and the full text is not freely accessible, so specific findings are not listed."
     ],
     "bestFitCriteria": [
-      "Adults with chronic nonfluent aphasia (Broca's or similar) with severely limited verbal output and at least functional auditory comprehension.",
-      "Right-handed adults with left hemisphere damage \u2014 MIT mechanism depends on intact right-hemisphere networks.",
-      "Clients who demonstrate at least a minimal response to melodic or sung cuing during informal probing.",
-      "Cases where standard language stimulation approaches have plateaued and an alternative right-hemisphere approach is clinically indicated."
+      "Clinicians learning the origins of MIT.",
+      "Citing the original MIT report."
     ],
-    "summary": "The original 1973 paper introducing Melodic Intonation Therapy \u2014 the landmark approach using melodic contour, rhythm, and left-hand tapping to facilitate verbal production in nonfluent aphasia by recruiting intact right-hemisphere language networks.",
-    "clinicalApplication": "This foundational paper establishes the theoretical rationale and patient selection criteria for MIT that remain clinically standard today. MIT is indicated for adults with chronic nonfluent aphasia who have: very limited verbal output, relatively preserved auditory comprehension, and at least some response to sung or melodic cuing on informal probing. The three-level protocol described in the companion 1974 Sparks et al. paper begins with high-frequency, high-utility phrases (requests, greetings, daily expressions) sung in simple melodic contour with left-hand tapping, progressing through fading melodic support toward natural prosody. The hand-tapping component is not optional \u2014 it is a specified element of the protocol targeting right-hemisphere sensorimotor activation through contralateral hand control. When selecting candidates, note that the target population is severely nonfluent, not simply hesitant or apraxic \u2014 MIT was designed for patients with markedly limited spontaneous verbal output.",
+    "summary": "The 1973 paper by Albert, Sparks and Helm introducing Melodic Intonation Therapy for aphasia (Archives of Neurology). No abstract is available and the full text isn't free, so its specific content can't be summarized here.",
+    "clinicalApplication": "This is a historical reference for Melodic Intonation Therapy. For evidence on MIT's effectiveness, see the 2025 systematic review of music-based interventions and other recent MIT studies in the library.",
     "sessionStats": {
-      "frequency": "4\u20135x/week (intensive delivery)",
-      "sessionLength": "30\u201345 min",
-      "dose": "Minimum 15\u201320 sessions; advance through MIT levels based on 80% accuracy criterion",
-      "bestFit": "Chronic nonfluent aphasia with severely limited verbal output and relatively preserved auditory comprehension"
+      "bestFit": "Background reference for Melodic Intonation Therapy"
     }
   },
   {
@@ -5823,8 +5806,8 @@
     "authors": "Andrews, G., Craig, A., Feyer, A. M., Hoddinott, S., Howie, P., & Neilson, M.",
     "authorShort": "Andrews et al.",
     "journal": "Journal of Speech and Hearing Disorders",
-    "evidenceLevel": "2",
-    "evidenceType": "Comprehensive literature review",
+    "evidenceLevel": "3",
+    "evidenceType": "Narrative review (classic)",
     "year": 1983,
     "isFoundation": true,
     "isTreatmentFocused": false,
@@ -5844,23 +5827,21 @@
       "Natural recovery"
     ],
     "researchFindings": [
-      "Prevalence of stuttering in the general population is approximately 1%, with a 3:1 male-to-female ratio; onset typically occurs between ages 2\u20135 years.",
-      "Genetic factors play a meaningful role in stuttering risk \u2014 first-degree relatives of people who stutter have elevated rates, with concordance higher in monozygotic than dizygotic twins.",
-      "Natural recovery from stuttering occurs in approximately 80% of those who stutter in childhood, typically before or during early adolescence, with persistence more likely in males.",
-      "Behavioral treatments \u2014 including fluency shaping and stuttering modification approaches \u2014 produce significant reductions in stuttering frequency, but long-term maintenance is variable.",
-      "Fear, anxiety, and avoidance behaviors are not causes of stuttering but develop as secondary responses to the experience of stuttering; these must be addressed in comprehensive treatment.",
-      "No pharmacological or surgical treatment demonstrated consistent efficacy for stuttering at the time of this review."
+      "Only replicated findings were treated as established 'facts'.",
+      "Natural history facts: early childhood onset, probability of recovery, and the importance of a positive family history.",
+      "Corroborated differences between people who stutter and those who don't involved intelligence distribution, speech development, central auditory function and sensory-motor response.",
+      "Stuttering frequency changes predictably, and can be eliminated, under a wide variety of conditions.",
+      "Two therapies satisfied the most stringent criteria for good treatment.",
+      "The preferred model was a genetically determined reduction in central capacity for efficient sensory-motor integration, with secondary symptoms acquired through learning."
     ],
     "bestFitCriteria": [
-      "Adults who stutter presenting for evaluation where psychoeducation about stuttering etiology is a treatment component.",
-      "Clinicians needing foundational evidence to explain the neurological and genetic basis of stuttering to clients, families, or interdisciplinary teams.",
-      "Cases where avoidance behaviors, anxiety, or social withdrawal are secondary features requiring integrated behavioral and psychosocial intervention.",
-      "Clients or families who attribute stuttering to psychological causes or believe it could be \"cured\" with willpower."
+      "Clinicians wanting historical background on stuttering research.",
+      "Students studying stuttering theory."
     ],
-    "summary": "Comprehensive 1983 synthesis of stuttering research across epidemiology, etiology, genetics, assessment, and treatment \u2014 the foundational review framing the scientific basis of stuttering management still referenced in contemporary practice.",
-    "clinicalApplication": "This foundational review frames the multidimensional nature of stuttering that continues to guide evidence-based practice. The most clinically important takeaways: (1) stuttering has a strong genetic and neurological basis \u2014 it is not caused by anxiety, poor parenting, or psychological weakness; (2) the high natural recovery rate in childhood (~80%) has major implications for when and how to intervene in young children; (3) treatment for adults needs to address both the core stuttering behavior AND the avoidance, anxiety, and negative self-perception that have developed secondarily. Use this review in psychoeducation with clients and families when misattributions about stuttering causation are present. The distinction between fluency shaping (training new speech patterns) and stuttering modification (changing relationship with stuttering) is foundational for clinical decision-making about which approach matches the individual client's goals and values.",
+    "summary": "Classic 1983 review distilling only replicated findings ('facts') on stuttering: natural history, differences between people who stutter and those who don't, conditions that change stuttering, treatment, and theory. It identified two therapies meeting the most stringent criteria and favored a model of reduced central capacity for sensory-motor integration.",
+    "clinicalApplication": "This is a historical overview of what was known about stuttering in the early 1980s. Use it for background; for current treatment decisions, rely on recent reviews and trials in the library.",
     "sessionStats": {
-      "bestFit": "Adults who stutter seeking foundational understanding of stuttering etiology, epidemiology, and treatment rationale"
+      "bestFit": "Background reading on stuttering"
     }
   },
   {
@@ -5870,8 +5851,8 @@
     "authors": "Verdolini, K., Druker, D. G., Palmer, P. M., & Samawi, H.",
     "authorShort": "Verdolini et al.",
     "journal": "Journal of Voice",
-    "evidenceLevel": "2",
-    "evidenceType": "Controlled instrumental study",
+    "evidenceLevel": "3",
+    "evidenceType": "Laboratory study (n=12)",
     "year": 1998,
     "isFoundation": true,
     "isTreatmentFocused": false,
@@ -5889,26 +5870,21 @@
       "Biomechanics"
     ],
     "researchFindings": [
-      "Resonant voice is produced with a barely adducted or abducted laryngeal configuration \u2014 significantly different from the pressed phonation characteristic of hyperfunctional voice disorders.",
-      "Electroglottographic (EGG) closed quotient (CQ) for resonant voice falls between 0.5 and 0.6, objectively distinguishing it from pressed voice (high CQ) and breathy voice (low CQ).",
-      "Both speakers with healthy larynges and those with vocal nodules produced resonant voice with this barely-adducted configuration, demonstrating feasibility even in dysphonic speakers.",
-      "Biomechanically, the barely-adducted configuration produces efficient voicing while minimizing vocal fold collision forces \u2014 protecting tissue and reducing the biological cost of phonation.",
-      "Resonant voice was reliably distinguished from pressed and breathy voice types using EGG CQ, providing an objective measurement tool for clinical monitoring of treatment progress.",
-      "The EGG CQ finding supports the LMRVT clinical goal of training the \"Goldilocks zone\" of adduction: enough contact for efficient voicing, not so much as to produce tissue trauma."
+      "12 adult singers and actors took part: 6 with healthy larynges and 6 with vocal nodules.",
+      "Participants produced resonant, pressed, normal and breathy voice on sustained vowels; laryngeal adduction was rated blind from videoscopy.",
+      "Both groups produced resonant voice with a barely adducted or barely abducted laryngeal configuration, distinct from pressed and breathy (but not normal) voice.",
+      "EGG closed quotient distinguished resonant from pressed voice but inconsistently from breathy voice, and differed between healthy and nodule groups.",
+      "The authors conclude EGG closed quotient has limited use for estimating resonant voice without subject-specific calibration."
     ],
     "bestFitCriteria": [
-      "Adults with hyperfunctional voice disorders where reducing laryngeal adduction force is a primary treatment goal.",
-      "Patients with vocal nodules or contact granulomas resulting from excessive vocal fold collision during phonation.",
-      "Clinicians using LMRVT or other resonant voice approaches who need the biomechanical rationale for the technique.",
-      "High vocal demand users (teachers, singers, performers) where tissue-efficient phonation is essential for long-term vocal health."
+      "Clinicians using resonant voice therapy.",
+      "Adults with vocal nodules or hyperfunctional voice.",
+      "Understanding the physiology behind resonant voice."
     ],
-    "summary": "Established the biomechanical basis of resonant voice therapy, demonstrating that resonant voice is produced with barely adducted vocal folds \u2014 providing the theoretical foundation for LMRVT and all resonant voice-based clinical approaches.",
-    "clinicalApplication": "This paper provides the biomechanical rationale for Lessac-Madsen Resonant Voice Therapy (LMRVT) and all resonant voice-based approaches. When training resonant voice, you are training a specific laryngeal configuration \u2014 not simply \"forward resonance\" as a perceptual sensation, but an actual measurable change in vocal fold adduction. The EGG CQ metric (0.5\u20130.6) provides a physiological training target, and EGG biofeedback can be incorporated into treatment to help clients find and stabilize this configuration. For clients with hyperfunctional dysphonia, vocal nodules, or contact granulomas \u2014 conditions characterized by excessive adduction force \u2014 resonant voice reduces tissue trauma by lowering medial compression while maintaining voicing. Teach clients to recognize resonant voice through tactile and kinesthetic cues (buzzing sensation forward in the face, easy onset, minimal laryngeal tension) before relying on auditory monitoring alone. This is the foundational science underlying LMRVT's \"easy-onset, forward-placed\" phonation training.",
+    "summary": "Laboratory study of 12 adult singers and actors (6 with vocal nodules, 6 with healthy larynges) producing resonant, pressed, normal and breathy voice. Both groups produced resonant voice with a barely adducted or barely abducted laryngeal configuration, distinct from pressed and breathy voice. EGG closed quotient wasn't a reliable non-invasive way to identify resonant voice.",
+    "clinicalApplication": "Resonant voice is produced with the vocal folds barely touching or barely separated \u2014 between pressed and breathy \u2014 in people with and without nodules. This physiology supports resonant voice as a target in voice therapy. Don't rely on EGG closed quotient alone to confirm a client is producing resonant voice.",
     "sessionStats": {
-      "frequency": "2\u20133x/week",
-      "sessionLength": "45\u201360 min",
-      "dose": "Clinical protocols from the LMRVT program; foundational mechanism paper",
-      "bestFit": "Hyperfunctional voice disorders, vocal nodules, contact granulomas, muscle tension dysphonia"
+      "bestFit": "Background for resonant voice therapy (e.g., vocal nodules)"
     }
   },
   {
@@ -6056,7 +6032,7 @@
     "authorShort": "Edmonds et al.",
     "journal": "American Journal of Speech-Language Pathology",
     "evidenceLevel": "2",
-    "evidenceType": "Multiple baseline group treatment study",
+    "evidenceType": "Multiple-baseline design across participants (n=11) with group analysis",
     "year": 2014,
     "isFoundation": false,
     "isTreatmentFocused": true,
@@ -6077,26 +6053,22 @@
       "Word finding"
     ],
     "researchFindings": [
-      "VNeST produced significant improvements in verb retrieval, sentence production, and discourse measures in 11 participants with aphasia due to stroke using a multiple baseline design.",
-      "Generalization to untrained items and connected speech was documented \u2014 a critical advantage over item-specific naming approaches that do not generalize beyond trained targets.",
-      "VNeST targets verb-centered semantic networks by training clients to generate agent and patient thematic roles for each target verb, strengthening verb-argument structure at the lexical-semantic level.",
-      "Improvements in picture naming and discourse production co-occurred, suggesting that strengthening verb networks has cascading effects on sentence-level and discourse-level production.",
-      "Results replicated and extended earlier VNeST findings (Edmonds et al. 2009) with a larger, more diagnostically diverse participant group.",
-      "VNeST is particularly suited for clients with agrammatic or nonfluent aphasia who produce predominantly nouns with reduced verb retrieval and simplified, telegraphic sentence production."
+      "Multiple-baseline design across 11 participants with post-stroke aphasia; Wilcoxon tests and individual effect sizes were used.",
+      "VNeST targets verbs and their related thematic roles (e.g., measure: carpenter\u2013lumber).",
+      "Significant improvement at post-treatment and maintenance on trained and untrained sentence probes and on object and action naming.",
+      "Production of untargeted sentences was not significantly improved post-treatment but was at maintenance.",
+      "Discourse showed moderate increases in the percentage of complete utterances and overall informativeness.",
+      "Results replicate earlier single-subject findings."
     ],
     "bestFitCriteria": [
-      "Adults with nonfluent or agrammatic aphasia with reduced verb retrieval and telegraphic or simplified sentence structure.",
-      "Clients who have made gains in noun retrieval (via SFA or similar) but remain limited in sentence production and discourse.",
-      "Patients for whom generalization beyond trained items is a primary goal \u2014 VNeST demonstrates broader generalization than most targeted naming approaches.",
-      "Group aphasia treatment settings where verb-centered semantic discussion can be leveraged across multiple participants simultaneously."
+      "Adults with aphasia after stroke.",
+      "Goals for verb retrieval and sentence production.",
+      "Clients who would benefit from generalization to untrained items."
     ],
-    "summary": "Extension and replication study demonstrating that VNeST \u2014 targeting verbs and their thematic agent-patient roles \u2014 produces generalized gains in naming, sentence production, and discourse that extend beyond trained items in adults with aphasia.",
-    "clinicalApplication": "VNeST is one of the strongest generalization-producing aphasia treatments currently available. Unlike noun-focused word retrieval approaches (SFA, anagram treatments), VNeST targets verbs \u2014 the structural core of sentences \u2014 and produces broader improvements that carry over to discourse. The protocol: select a target verb (e.g., \"examine\") and train the client to generate agents who perform the action (doctor, nurse, student) and patients who receive it (patient, test, sample) through systematic semantic questioning. Practice naming, generating sentence frames, and elaborating with additional details. The verb-centered approach directly addresses agrammatism, telegraphic speech, and reduced sentence elaboration \u2014 common presenting features in Broca's and transcortical motor aphasia. Combine with ORLA or discourse-level practice for maximum generalization. VNeST works particularly well in group formats where multiple participants contribute agents and patients for each target verb, creating rich semantic discussion.",
+    "summary": "Group analysis of Verb Network Strengthening Treatment (VNeST) in 11 people with aphasia after stroke. Trained and untrained sentence probes and object and action naming improved significantly after treatment and at maintenance; untrained sentence production improved by maintenance, and discourse showed moderate gains in complete utterances and informativeness.",
+    "clinicalApplication": "VNeST can improve word retrieval and basic sentence production in post-stroke aphasia, with generalization to untrained items and some carry-over to discourse. Consider it when the goal is better sentence-level output rather than single-word naming alone. Evidence comes from small single-subject and group studies.",
     "sessionStats": {
-      "frequency": "3\u20135x/week",
-      "sessionLength": "45\u201360 min",
-      "dose": "2\u20134 verbs targeted per session; daily home practice with verb-cuing cards",
-      "bestFit": "Adults with aphasia with reduced verb retrieval, agrammatism, or simplified sentence production"
+      "bestFit": "Post-stroke aphasia with word retrieval and sentence production difficulty"
     }
   },
   {
@@ -6247,8 +6219,8 @@
     "authors": "Cichero, J. A. Y., Lam, P., Steele, C. M., Hanson, B., Chen, J., Dantas, R. O., Duivestein, J., Kayashita, J., Lecko, C., Murray, J., Pillay, M., Riquelme, L., & Stanschus, S.",
     "authorShort": "Cichero et al.",
     "journal": "Dysphagia",
-    "evidenceLevel": "2",
-    "evidenceType": "Consensus-based framework development with systematic evidence review",
+    "evidenceLevel": "3",
+    "evidenceType": "Framework development (surveys, systematic review and consensus)",
     "year": 2017,
     "isFoundation": true,
     "isTreatmentFocused": false,
@@ -6267,23 +6239,21 @@
       "Patient safety"
     ],
     "researchFindings": [
-      "Prior to IDDSI, texture and consistency terminology varied substantially across countries, hospitals, and care settings \u2014 creating patient safety risks at care transitions when the same modification level was named differently.",
-      "The IDDSI framework establishes 8 levels (0\u20137) defined by numbers, text descriptors, color codes, precise definitions, and standardized measurement methods applicable across all cultures and care settings.",
-      "Drink/fluid levels (0\u20134): Thin, Slightly Thick, Mildly Thick, Moderately Thick, Extremely Thick; Food levels (3\u20137): Liquidised, Pur\u00e9ed, Minced & Moist, Soft & Bite-Sized, Regular/Easy to Chew.",
-      "IDDSI was developed through an international, multidisciplinary consensus process incorporating systematic review of existing terminology, SLP expertise, dietetics, nursing, food science, and patient/caregiver input.",
-      "Simple, reproducible test methods (fork drip test, spoon tilt test, syringe flow test) can verify IDDSI level compliance without specialized equipment at the point of care.",
-      "IDDSI has been adopted as the standard by ASHA, Speech Pathology Australia, RCSLT, and health authorities in more than 40 countries."
+      "A survey of existing terminology received 2,050 responses from 33 countries; it found common use of 3\u20134 food texture levels (54 different names) and 3 or more liquid levels (27 different names), with strong support for international standardization.",
+      "A systematic review examined the effect of food texture and liquid consistency on swallowing.",
+      "A second stakeholder survey received 3,190 responses from 57 countries to refine the framework.",
+      "The IDDSI Framework (released November 2015) is a continuum of 8 levels (0\u20137) identified by numbers, text labels, color codes, definitions and measurement methods.",
+      "It is intended for people with dysphagia of all ages, in all care settings and cultures, and is recommended for worldwide implementation."
     ],
     "bestFitCriteria": [
-      "Adults with dysphagia requiring texture-modified foods or thickened fluids as part of the management plan.",
-      "Care transitions (acute to SNF, hospital to home) where consistent texture terminology is required for patient safety.",
-      "Settings establishing or updating dysphagia diet protocols \u2014 IDDSI is the evidence-based international standard.",
-      "Training programs for nursing, dietary, food service, and caregiver staff on diet modification standards and verification."
+      "Patients with dysphagia needing modified textures.",
+      "Facilities standardizing diet terminology.",
+      "Training caregivers and food service staff."
     ],
-    "summary": "The paper establishing the International Dysphagia Diet Standardisation Initiative (IDDSI) framework \u2014 the globally adopted 8-level classification system for texture-modified foods and thickened fluids that replaced inconsistent national terminology and is now the international clinical standard.",
-    "clinicalApplication": "IDDSI is the clinical standard for communicating diet modifications in dysphagia care. Every SLP managing dysphagia should be fluent in IDDSI levels and specify prescriptions using IDDSI terminology: \"IDDSI Level 6 (Soft & Bite-Sized) foods and IDDSI Level 2 (Mildly Thick) liquids\" rather than vague terms like \"soft diet with nectar-thick liquids.\" Use IDDSI test methods to verify that food preparation at your facility actually meets the prescribed level \u2014 preparation methods vary widely and visual inspection alone is unreliable. Train nursing, dietary, and caregiver staff in IDDSI levels and verification methods. When writing MBSS or FEES reports, document bolus trials and outcomes by IDDSI level number and name for clear communication to all care providers. IDDSI Level 0 (Thin) covers all unmodified liquids; do not default to facility-specific terminology when IDDSI is the adopted standard.",
+    "summary": "Development of the IDDSI framework: globally standardized terminology and definitions for texture-modified foods and thickened liquids. Developed through two international stakeholder surveys (2,050 and 3,190 responses), a systematic review and expert meetings, it is a continuum of 8 levels (0\u20137) with numbers, labels, color codes, definitions and testing methods.",
+    "clinicalApplication": "Use the IDDSI levels (0\u20137) and their testing methods to describe and check food and drink textures, so recommendations mean the same thing to patients, caregivers, food service and other clinicians in any setting.",
     "sessionStats": {
-      "bestFit": "All adults with dysphagia requiring texture-modified foods or thickened fluids \u2014 IDDSI is the communication standard for all diet prescriptions"
+      "bestFit": "Anyone with dysphagia on texture-modified food or thickened drinks"
     }
   },
   {
@@ -6313,26 +6283,23 @@
       "Life participation"
     ],
     "researchFindings": [
-      "Twenty-four participants with chronic aphasia were randomly assigned to immediate treatment or deferred treatment groups; all participants ultimately received treatment.",
-      "The treatment group received 5 hours per week of group communication treatment for 4 months, provided by an SLP with a functional communication exchange focus.",
-      "Treatment group participants showed significantly greater improvement on language measures (PICA) compared to the deferred group during the active treatment phase.",
-      "Both groups ultimately improved, but earlier treatment produced faster and more substantial gains \u2014 demonstrating the clinical cost of deferring treatment in chronic aphasia.",
-      "Psychosocial outcomes including communication confidence and participation were also reported as improved in the treatment group.",
-      "This is among the first RCTs specifically examining group communication treatment as a distinct, evidence-based service model for chronic aphasia."
+      "Participants with chronic aphasia were randomized to two treatment groups and two deferred-treatment groups, balanced for age, education and severity; 24 completed the 4-month trial.",
+      "Treatment: 5 hours a week of group communication treatment by an SLP, focused on initiating conversation and exchanging information by any communicative means.",
+      "Deferred groups took part in support, performance or movement groups to control for social contact.",
+      "Participants receiving treatment had significantly higher scores on communicative and linguistic measures than those not receiving treatment.",
+      "Significant gains were seen after 2 and 4 months of treatment, with no significant decline 4\u20136 weeks after treatment ended."
     ],
     "bestFitCriteria": [
-      "Adults with chronic aphasia who can participate in group communication exchange based on functional comprehension.",
-      "Patients transitioning from individual to group treatment as communication goals shift toward functional exchange and community participation.",
-      "Settings where group aphasia programs are established or being developed \u2014 this RCT provides Level 1b evidence justifying group SLP services.",
-      "Cases where insurance authorization for group treatment requires evidence \u2014 cite as Level 1b evidence for group aphasia intervention."
+      "Adults with chronic aphasia.",
+      "Clients who would benefit from group-based conversation practice.",
+      "Programs able to run regular SLP-led groups."
     ],
-    "summary": "RCT demonstrating that 5 hours per week of group communication treatment for adults with chronic aphasia produced significant language and communication gains compared to deferred treatment \u2014 establishing group SLP treatment as evidence-based.",
-    "clinicalApplication": "This RCT is your primary citation when justifying group aphasia treatment as a medically necessary, evidence-based service \u2014 not a social activity or maintenance program. Group aphasia treatment works: it produces measurable language gains in chronic aphasia when delivered by an SLP with a functional communication focus. The 5-hours-per-week dose in this study is high by many clinical standards \u2014 communicate to administrators that low-intensity group participation (1 hour per week) will produce fewer measurable gains than the study dose. Document group treatment as active SLP intervention with specific, measurable communication goals \u2014 not as supportive socialization. Use alongside Simmons-Mackie et al. (2016) partner training, Brady et al. (2016) Cochrane review, and Bhogal et al. (2003) intensity evidence to build a comprehensive multi-level evidence stack supporting aphasia services across individual, group, and partner training formats.",
+    "summary": "RCT of group communication treatment for chronic aphasia: 24 participants completed a 4-month trial of 5 hours a week of SLP-led group treatment, compared with deferred-treatment groups doing social activities. Treated participants scored significantly higher on communicative and linguistic measures, gains appeared at 2 and 4 months, and there was no significant decline at follow-up.",
+    "clinicalApplication": "SLP-led group communication treatment (5 hours a week over 4 months) improved both communication and language in chronic aphasia beyond the effect of social contact alone. Focus groups on starting conversations and exchanging information using any means of communication.",
     "sessionStats": {
-      "frequency": "5 hours/week in study (higher dose = greater gains); minimum 2\u20133 group sessions/week in practice",
-      "sessionLength": "60\u201390 min group sessions",
-      "dose": "4 months of active group treatment in study; dose-response relationship suggests more treatment time is better",
-      "bestFit": "Adults with chronic aphasia of any severity appropriate for group participation"
+      "frequency": "5 hours/week (group)",
+      "dose": "4 months",
+      "bestFit": "Chronic aphasia"
     }
   },
   {
@@ -6343,7 +6310,7 @@
     "authorShort": "Sparks, Helm & Albert",
     "journal": "Cortex",
     "evidenceLevel": "3",
-    "evidenceType": "Case series with detailed treatment protocol description",
+    "evidenceType": "Clinical report (classic)",
     "year": 1974,
     "isFoundation": true,
     "isTreatmentFocused": true,
@@ -6362,26 +6329,17 @@
       "Broca's aphasia"
     ],
     "researchFindings": [
-      "Eight severely nonfluent, right-handed aphasic patients with left hemisphere damage were treated with MIT \u2014 all demonstrated meaningful gains in verbal production.",
-      "The complete three-level MIT protocol is described: Level I (intoning phrases simultaneously with clinician using two-note melody and left-hand tapping), Level II (fading clinician support with client continuing alone), Level III (client produces targets with natural prosody and reduced melodic cuing).",
-      "Patient selection criteria are refined from Albert et al. 1973: ideal candidates have severely limited verbal output, relatively preserved auditory comprehension, poor articulation, right-handedness, left hemisphere lesion, and high motivation.",
-      "MIT is explicitly not indicated for globally aphasic patients with severely impaired comprehension, fluent aphasia types, patients with right hemisphere damage, and patients with severe oral apraxia limiting even simultaneous imitation.",
-      "Right-hemisphere recruitment is elaborated as the proposed neural mechanism: intact right-hemisphere language homologs are activated by melodic and rhythmic structure, allowing verbal production to be rerouted through undamaged tissue.",
-      "The left-hand tapping element is emphasized as a specific and essential protocol component \u2014 not decorative \u2014 designed to activate right-hemisphere sensorimotor networks through contralateral hand control."
+      "Sparks, Helm & Albert (1974), Cortex, 10(4):303\u2013316: early report on outcomes of Melodic Intonation Therapy.",
+      "No abstract is available, so specific findings are not listed."
     ],
     "bestFitCriteria": [
-      "Adults with severely nonfluent aphasia (Broca's or similar profile) with markedly limited verbal output and relatively preserved auditory comprehension.",
-      "Right-handed adults with left hemisphere damage \u2014 MIT mechanism requires intact right-hemisphere language networks.",
-      "Clinicians implementing MIT who need the original protocol hierarchy, level descriptions, and advancement criteria.",
-      "Cases where auditory-motor coupling through melodic and rhythmic structure may access verbal production that standard stimulation approaches have not unlocked."
+      "Clinicians learning the origins of MIT.",
+      "Citing early MIT outcome reports."
     ],
-    "summary": "The 1974 expansion of Melodic Intonation Therapy presenting the complete three-level protocol, eight treated cases, and refined patient selection criteria \u2014 the definitive clinical protocol reference alongside the original 1973 Albert et al. paper.",
-    "clinicalApplication": "This 1974 paper is the definitive protocol description for MIT and should be read alongside the original 1973 Albert et al. letter. It provides the full three-level treatment hierarchy with explicit criteria for advancing across levels \u2014 the practical implementation guide for MIT. Clinically: start target selection with high-frequency, high-utility phrases at Level I; the hand-tapping component is not optional; progress to Level III by systematically fading the melodic contour toward natural prosody; when clients spontaneously produce MIT-trained phrases in conversation, that represents protocol completion for that target. Patient selection: the ideal candidate is severely nonfluent (markedly limited spontaneous output \u2014 not simply hesitant or apraxic), has preserved comprehension, is right-handed, has left hemisphere lesion, intact right hemisphere, and can imitate at least minimally. Probe imitation ability informally before committing to MIT \u2014 if simultaneous production is not achievable even with maximum support, MIT may not be appropriate.",
+    "summary": "The 1974 paper by Sparks, Helm and Albert on aphasia rehabilitation with Melodic Intonation Therapy (Cortex). No abstract is available, so its specific content can't be summarized here.",
+    "clinicalApplication": "This is a historical reference for Melodic Intonation Therapy. For current evidence on MIT, see the 2025 systematic review of music-based interventions and other recent MIT studies in the library.",
     "sessionStats": {
-      "frequency": "4\u20135x/week intensive delivery",
-      "sessionLength": "30\u201345 min",
-      "dose": "Advance through MIT levels based on 80% accuracy criterion; minimum 15\u201320 sessions per target batch",
-      "bestFit": "Chronic, severely nonfluent aphasia in right-handed adults with left hemisphere lesion and preserved comprehension"
+      "bestFit": "Background reference for Melodic Intonation Therapy"
     }
   },
   {
@@ -6438,8 +6396,8 @@
     "authors": "Beeson, P. M., Rising, K., & Volk, J.",
     "authorShort": "Beeson et al.",
     "journal": "Journal of Speech, Language, and Hearing Research",
-    "evidenceLevel": "2",
-    "evidenceType": "Treatment study with participant comparison",
+    "evidenceLevel": "3",
+    "evidenceType": "Single-subject treatment series (n=8)",
     "year": 2003,
     "isFoundation": false,
     "isTreatmentFocused": true,
@@ -6458,26 +6416,23 @@
       "Copy-and-recall training"
     ],
     "researchFindings": [
-      "Writing treatment produced meaningful gains in written naming accuracy in several participants with severe aphasia \u2014 gains that were maintained at follow-up assessment.",
-      "Better preserved graphemic knowledge (the ability to produce letters) at baseline was the strongest predictor of treatment response \u2014 participants with some residual letter production showed the greatest gains.",
-      "Improvements in writing generalized to untrained items in some participants, suggesting engagement of broader orthographic processing networks beyond item-specific memorization.",
-      "Written naming improved even in participants whose verbal naming remained severely limited, establishing that written and spoken naming routes can be differentially targeted and strengthened.",
-      "Improved written naming expanded functional communication in daily life for participants who achieved gains \u2014 creating a multimodal communication option where verbal output was insufficient.",
-      "Treatment response varied considerably across participants, underscoring the importance of baseline graphemic assessment before committing to writing as a primary treatment approach."
+      "8 individuals with severe aphasia received writing treatment involving repeated copying and recall of target words (CART).",
+      "4 had strong positive responses, relearning spellings of 15 target words over 10\u201312 weeks, plus up to 5 more words in a month-long homework program.",
+      "3 learned some target words but didn't reach criterion; 1 had a poor outcome.",
+      "Factors associated with success: consistent, accurate daily homework; relatively preserved semantics; ability to discern words from nonwords; and adequate nonverbal visual problem-solving.",
+      "Aphasia severity and minimal pretreatment spelling didn't necessarily limit response.",
+      "Good responders improved spelling after repeated copying within a single session, so early stimulability helped predict outcome."
     ],
     "bestFitCriteria": [
-      "Adults with severe aphasia and severely limited verbal output who retain some residual letter writing or copying ability.",
-      "Patients for whom multimodal communication is a goal \u2014 written naming as an alternative channel alongside verbal, gestural, and AAC approaches.",
-      "Clients with nonfluent or global aphasia where writing may access orthographic routes relatively independently of severely impaired verbal production.",
-      "Cases where family and caregiver training in supporting written communication is part of the functional communication goal."
+      "Adults with severe aphasia and very limited spoken output.",
+      "Able to complete daily writing homework.",
+      "Relatively preserved semantic and nonverbal problem-solving skills."
     ],
-    "summary": "Identifies which adults with severe aphasia benefit from writing treatment, demonstrating that residual graphemic ability predicts treatment response and that improved written naming creates a functional multimodal communication channel when verbal output is severely limited.",
-    "clinicalApplication": "Writing treatment is an underutilized option for adults with severe aphasia who cannot rely on verbal output as the primary communication channel. If a client can produce some letters \u2014 even with errors \u2014 a structured writing treatment (copy-and-recall training, anagram and copy treatment) may open a functional written communication channel. Before beginning: assess baseline graphemic ability \u2014 can the client copy letters? Write any letters from memory? Recognize correct versus incorrect spellings of familiar words? Even partial ability suggests potential benefit. Target functionally meaningful words first: names of family members, daily care needs, frequently used verbs. Pair written production with other AAC supports \u2014 a communication book combining written words with picture symbols gives the client a comprehensive multimodal approach. Successfully writing a key word to convey a message is a real, clinically significant gain \u2014 document these functional communication outcomes explicitly in your progress notes. Combine with SFA or VNeST when lexical-semantic access limitations affect both written and verbal naming.",
+    "summary": "Copy and Recall Treatment (CART) for writing in 8 people with severe aphasia. Four responded strongly, relearning spellings of 15 target words over 10\u201312 weeks plus up to 5 more with a month of homework; three learned some words without reaching criterion, and one did poorly. Success was linked to completing daily homework, a relatively preserved semantic system, telling words from nonwords, and nonverbal problem-solving.",
+    "clinicalApplication": "Copy and Recall Treatment can help some people with severe aphasia relearn a small set of useful written words, even with very limited spelling. Choose candidates who can complete daily homework, have relatively intact semantics, can tell real words from nonwords and have good nonverbal problem-solving, and check whether spelling improves with copying in the first sessions.",
     "sessionStats": {
-      "frequency": "3\u20135x/week",
-      "sessionLength": "45\u201360 min",
-      "dose": "Copy-and-recall training: 15\u201320 trials per target word per session; daily home practice with written word cards and cuing hierarchy",
-      "bestFit": "Adults with severe aphasia and some residual graphemic ability for whom multimodal communication is a goal"
+      "dose": "10\u201312 weeks of treatment plus a month of homework (15\u201320 words)",
+      "bestFit": "Severe aphasia where writing could support communication"
     },
     "url": "https://pubmed.ncbi.nlm.nih.gov/14575342/"
   },
@@ -6491,8 +6446,8 @@
     "year": 2001,
     "pmid": "11309186",
     "url": "https://pubmed.ncbi.nlm.nih.gov/11309186/",
-    "evidenceLevel": "1b",
-    "evidenceType": "Randomized controlled trial",
+    "evidenceLevel": "2",
+    "evidenceType": "Controlled study with alternating (non-random) assignment",
     "areas": [
       "Swallowing"
     ],
@@ -6507,27 +6462,26 @@
     ],
     "isFoundation": false,
     "isTreatmentFocused": true,
-    "summary": "RCT comparing neuromuscular electrical stimulation (NMES/VitalStim) to thermal-tactile stimulation for dysphagia in stroke survivors \u2014 foundational study establishing NMES as a treatment modality for pharyngeal dysphagia.",
+    "summary": "Controlled study of stroke patients with dysphagia confirmed on MBS, alternately assigned to 1-hour daily transcutaneous electrical stimulation (ES) of the neck or thermal-tactile stimulation (TS). Both improved, but final swallow scores were higher with ES: 98% of ES patients improved, while 27% of TS patients stayed the same and 11% got worse, after similar numbers of treatments (about 6).",
     "researchFindings": [
-      "63% of the NMES group achieved normal swallowing function versus 23% in the thermal-tactile stimulation group \u2014 a statistically significant difference.",
-      "Dysphagia Outcome and Severity Scale (DOSS) scores improved significantly more in the NMES group across the 12-session treatment protocol.",
-      "NMES was applied externally to the anterior neck over the suprahyoid and infrahyoid muscles during active swallowing attempts.",
-      "Improvements were maintained at 6-month follow-up, suggesting durable changes in neuromuscular function rather than temporary compensation.",
-      "Treatment was delivered intensively (5 days/week) and both groups demonstrated some improvement, indicating task-specific swallowing practice contributes regardless of modality."
+      "Stroke patients with swallowing disorders confirmed by modified barium swallow were alternately (not randomly) assigned to ES or TS.",
+      "TS: touching the base of the anterior faucial arch with an iced metal probe. ES: hand-held battery-powered stimulator with electrodes on the neck. Treatments lasted 1 hour daily.",
+      "Swallow function was scored from 0 (aspirates own saliva) to 6 (normal swallow) on MBS before and after treatment.",
+      "Both groups improved, but final swallow scores were higher in the ES group.",
+      "98% of ES patients showed some improvement; 27% of TS patients stayed at their initial score and 11% got worse.",
+      "Groups received similar numbers of treatments (mean 5.5 ES, 6.0 TS)."
     ],
-    "clinicalApplication": "NMES (VitalStim) remains one of the most debated modalities in dysphagia rehabilitation. This foundational RCT established its efficacy for post-stroke pharyngeal dysphagia, but subsequent research has produced mixed results. Use NMES as an adjunct \u2014 not a standalone \u2014 combined with active swallowing tasks and traditional dysphagia therapy. Patient selection matters: best evidence supports pharyngeal-stage dysphagia in stroke with adequate sensation and cortical drive. Avoid in patients with pacemakers, active cancer over the treatment area, or impaired sensation. Document baseline function with DOSS or MBSImP, set electrode placement based on anatomy, and re-assess every 4\u20136 sessions. The Steele et al. (2015) IDDSI framework and Logemann aspiration risk work pair well with NMES to guide diet level decisions alongside active treatment.",
+    "clinicalApplication": "This early study found neck electrical stimulation gave better swallow scores than thermal-tactile stimulation after stroke. It wasn't randomized, and the swallow scale was study-specific, so weigh it alongside the later meta-analyses of NMES in the library.",
     "sessionStats": {
-      "frequency": "5x/week intensive or 3x/week maintenance",
-      "sessionLength": "30\u201360 min",
-      "dose": "30\u201360 min NMES per session; 12\u201320 sessions typical protocol",
-      "bestFit": "Post-stroke pharyngeal dysphagia with adequate sensation and cortical drive"
+      "frequency": "Daily",
+      "sessionLength": "60 min",
+      "dose": "Average ~6 treatments",
+      "bestFit": "Post-stroke dysphagia"
     },
     "bestFitCriteria": [
-      "Adults with pharyngeal-stage dysphagia following stroke or other neurological event.",
-      "Patients with documented aspiration or penetration on instrumental assessment (MBSS or FEES).",
-      "Adequate cutaneous sensation over the anterior neck for electrode placement.",
-      "Absence of contraindications: pacemaker, active malignancy over treatment site, seizure disorder.",
-      "Patients who can participate actively in swallowing tasks during stimulation."
+      "Adults with dysphagia after stroke confirmed on MBS.",
+      "Settings offering transcutaneous electrical stimulation.",
+      "Historical context for NMES evidence."
     ]
   },
   {
@@ -6557,29 +6511,23 @@
       "acquired brain injury"
     ],
     "isFoundation": true,
-    "isTreatmentFocused": true,
-    "summary": "Landmark systematic review establishing the evidence base for cognitive rehabilitation across attention, memory, language, visuospatial, and executive functions \u2014 the foundational reference for evidence-based cognitive-communication treatment following TBI and stroke.",
+    "isTreatmentFocused": false,
+    "summary": "First Cicerone et al. evidence review of cognitive rehabilitation after TBI or stroke: 171 studies (29 Class I, 35 Class II, 107 Class III) yielding Practice Standards, Guidelines and Options. Support exists for several forms of cognitive rehabilitation, with specific recommendations for language and perception after left and right hemisphere stroke, and for attention, memory, functional communication and executive functioning after TBI.",
     "researchFindings": [
-      "Attention training for mild TBI and stroke received strong (Practice Standard) recommendation based on consistent RCT evidence across multiple studies.",
-      "Visuospatial rehabilitation post-right hemisphere stroke received Practice Standard recommendation; interventions targeting scanning and compensation were most supported.",
-      "Cognitive-linguistic deficits post-stroke (language, memory, pragmatics) received Practice Guideline recommendations with moderate evidence.",
-      "Executive function and problem-solving interventions received Practice Guideline support, particularly metacognitive strategy training in post-acute TBI.",
-      "Compensatory memory strategy training \u2014 particularly external aids and errorless learning \u2014 received Practice Guideline support for moderate-to-severe TBI.",
-      "This review was updated in 2005 and 2011 (Cicerone et al.) with expanded evidence; the 2000 version established the tiered Practice Standard/Guideline/Option framework still used today."
+      "From 655 articles, 171 studies were evaluated: 29 Class I (RCTs), 35 Class II and 107 Class III.",
+      "Studies were categorized into attention, visual perception and constructional abilities, language and communication, memory, problem solving and executive functioning, multi-modal interventions, and comprehensive-holistic rehabilitation.",
+      "Recommendations were organized as Practice Standards, Practice Guidelines and Practice Options.",
+      "Specific recommendations were made for remediation of language after left hemisphere stroke and perception after right hemisphere stroke.",
+      "Specific recommendations were made for attention, memory, functional communication and executive functioning after TBI."
     ],
-    "clinicalApplication": "This is the first major systematic review to grade cognitive rehabilitation evidence using a tiered framework \u2014 Practice Standard (strong RCT support), Practice Guideline (Class II evidence), Practice Option (expert consensus). For cognitive-communication SLP practice: prioritize attention training (scanning, sustained/divided attention) for early post-acute care; use external compensatory strategies (notebooks, smartphones, alarms) for memory deficits with strong evidence support; address executive function through metacognitive strategy instruction and task-specific training rather than non-contextual drills. Pair with Sohlberg & Mateer APT-3 for attention and the Cicerone 2011 update for the most current evidence base. Document functional goals aligned with ICF participation domains \u2014 the review emphasizes participation-level outcomes as targets, not cognitive scores alone.",
+    "clinicalApplication": "This foundational review supports cognitive rehabilitation after TBI and stroke and set up the recommendation system updated in later Cicerone reviews (2011, 2019, also in the library). Use the most recent update for current recommendations.",
     "sessionStats": {
-      "frequency": "2\u20135x/week depending on acuity",
-      "sessionLength": "45\u201360 min",
-      "dose": "Domain-specific; attention training 20\u201330 sessions; memory strategy training 12\u201320 sessions",
-      "bestFit": "Adults with acquired cognitive-communication deficits from TBI or stroke in post-acute or outpatient settings"
+      "bestFit": "Adults with cognitive impairment after TBI or stroke"
     },
     "bestFitCriteria": [
-      "Adults with cognitive-communication impairments following traumatic brain injury (mild to severe).",
-      "Post-stroke adults with cognitive-linguistic deficits affecting memory, attention, or executive function.",
-      "Clinicians designing cognitive rehabilitation programs who need a tiered evidence framework.",
-      "Cases where attention, visuospatial, memory, or executive function is the primary treatment target.",
-      "Settings requiring documentation of evidence level for insurance justification or program development."
+      "Adults with cognitive-communication impairment after TBI or stroke.",
+      "Background on evidence-based cognitive rehabilitation.",
+      "Comparing with later updates."
     ]
   },
   {
@@ -6592,8 +6540,8 @@
     "year": 2003,
     "pmid": "12959459",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1995232/",
-    "evidenceLevel": "2",
-    "evidenceType": "Experimental single-subject design with multiple baselines",
+    "evidenceLevel": "3",
+    "evidenceType": "Single-subject experimental design across participants (n=4)",
     "areas": [
       "Language"
     ],
@@ -6610,27 +6558,22 @@
     ],
     "isFoundation": false,
     "isTreatmentFocused": true,
-    "summary": "Demonstrates that training atypical (harder) exemplars within a semantic category produces greater generalization to untrained items than training typical (easier) exemplars \u2014 establishing the Complexity Account of Treatment Efficacy (CATE) for anomia therapy.",
+    "summary": "Single-subject study of 4 people with fluent aphasia who received semantic feature treatment for naming either typical or atypical items in a category. Training atypical items generalized to naming of untrained intermediate and typical items, but training typical items didn't generalize to intermediate or atypical items.",
     "researchFindings": [
-      "Training atypical category members (e.g., penguin as a bird) resulted in generalization to untrained typical members (e.g., robin, eagle) but not vice versa.",
-      "Training typical exemplars produced little generalization to atypical items, suggesting the semantic network is best reorganized from its less-established edges.",
-      "The Complexity Account of Treatment Efficacy (CATE) predicts that treatment of more complex, marked items will generalize to simpler, more typical items within the same category.",
-      "Results held across participants with fluent aphasia, supporting the principle across different aphasia subtypes.",
-      "Semantic feature training focused on both shared category features and distinguishing features, aligning with the semantic feature analysis approach."
+      "4 people with fluent aphasia received semantic feature treatment for naming either typical or atypical category members; order was counterbalanced.",
+      "Generalization was tested on untrained items in the same category.",
+      "Participants trained on atypical items generalized to naming intermediate and typical items.",
+      "Participants trained on typical items showed no generalization to intermediate or atypical items.",
+      "Errors evolved during training from unrelated responses to mainly semantic and phonemic paraphasias, and standardized language test scores also changed."
     ],
-    "clinicalApplication": "Apply CATE by selecting atypical exemplars (unusual items within a category) as treatment targets rather than the most common or easily named items. For a patient targeting animal naming, train penguin and platypus before robin and dog \u2014 generalization is more likely to flow from complex to simple than the reverse. Pair with Semantic Feature Analysis (Boyle 2004) and VNeST (Edmonds 2014) for a comprehensive naming treatment protocol. Use baseline probes across both trained and untrained exemplars to document generalization \u2014 this is how the evidence is measured and how you'll justify treatment decisions. CATE applies beyond naming to syntax (Thompson 2003 TUF) and other language domains, making it a core theoretical framework for evidence-based aphasia treatment planning.",
+    "clinicalApplication": "When treating naming within a semantic category, train the less typical (atypical) members, such as 'penguin' for birds. In this study that approach generalized to untrained typical items, while training typical items didn't generalize. Evidence comes from four participants with fluent aphasia.",
     "sessionStats": {
-      "frequency": "3x/week",
-      "sessionLength": "45\u201360 min",
-      "dose": "Target 2\u20133 atypical exemplars per category; probe generalization weekly",
-      "bestFit": "Adults with fluent or nonfluent aphasia and word-finding deficits; any anomia treatment program"
+      "bestFit": "Fluent aphasia with naming deficits"
     },
     "bestFitCriteria": [
-      "Adults with aphasia and anomia as a primary treatment target.",
-      "Clients where naming generalization (trained to untrained items) is a therapy goal.",
-      "Clinicians using Semantic Feature Analysis who want to optimize target selection.",
-      "Cases where treatment efficiency is prioritized \u2014 CATE maximizes generalization per hour of treatment.",
-      "Fluent aphasia presentations including Wernicke's, anomic, or conduction aphasia."
+      "Adults with fluent aphasia and word-finding difficulty.",
+      "Category-based naming treatment.",
+      "Goals for generalization to untrained words."
     ]
   },
   {
@@ -6643,8 +6586,8 @@
     "year": 1987,
     "pmid": "3813860",
     "url": "https://pubmed.ncbi.nlm.nih.gov/3813860/",
-    "evidenceLevel": "2",
-    "evidenceType": "Prospective cohort with videofluoroscopic assessment",
+    "evidenceLevel": "3",
+    "evidenceType": "Descriptive videofluoroscopic study (n=53)",
     "areas": [
       "Swallowing"
     ],
@@ -6660,27 +6603,23 @@
     ],
     "isFoundation": true,
     "isTreatmentFocused": false,
-    "summary": "Foundational study characterizing the nature and frequency of swallowing disorders in closed head trauma patients via videofluoroscopy \u2014 establishing that TBI-related dysphagia is common, multistage, and distinct in profile from stroke-related dysphagia.",
+    "summary": "Videofluoroscopic study of 53 closed head trauma patients with dysphagia. 81% had a delayed or absent swallow reflex, about 50% had reduced tongue control and 33% reduced peristalsis; most had more than one problem. 20 aspirated, often without a reflexive cough, so the authors recommend videofluoroscopy over bedside assessment alone.",
     "researchFindings": [
-      "Swallowing disorders were present in the majority of closed head trauma patients assessed, with oral-stage and pharyngeal-stage abnormalities frequently co-occurring.",
-      "Aspiration was documented in a significant proportion of TBI patients, often occurring silently (without cough or behavioral indication).",
-      "Common dysphagia profiles included delayed pharyngeal swallow, reduced tongue control, and impaired laryngeal closure \u2014 patterns differing from typical post-stroke presentations.",
-      "Reduced oral transit time and disorganized oral bolus management were frequently observed, reflecting the diffuse cortical and subcortical involvement typical of closed head injury.",
-      "Cognitive and behavioral factors (impulsivity, distractibility, reduced self-monitoring) were identified as contributors to dysphagia risk beyond the physiological swallowing abnormalities."
+      "53 closed head trauma patients with dysphagia were examined with videofluoroscopy.",
+      "81% showed a delayed or absent swallowing reflex; about 50% had reduced tongue control; 33% had reduced peristalsis.",
+      "Laryngeal disorders and cricopharyngeal dysfunction occurred in a small number of patients.",
+      "The average patient had more than one swallowing motility problem.",
+      "20 patients aspirated, most often due to a delayed or absent swallow reflex, and many didn't cough reflexively when they aspirated.",
+      "Because the pharyngeal stage is hard to assess at bedside, the authors consider videofluoroscopy invaluable."
     ],
-    "clinicalApplication": "In TBI populations, do not rely solely on clinical observation or behavioral signs to rule out aspiration \u2014 instrumental assessment (FEES or MBSS) is essential given the high rate of silent aspiration documented in this foundational study. Factor in cognitive status when designing dysphagia management: impulsivity, reduced self-monitoring, and agitation can undermine even physiologically intact swallowing. Compensatory strategies may need to be simplified or externally cued given TBI-related executive and memory deficits. Coordinate with the medical team on level of consciousness, medication effects on swallowing, and tracheostomy status. Reassess frequently \u2014 TBI dysphagia often improves with neurological recovery and should not be treated as static.",
+    "clinicalApplication": "People with dysphagia after closed head injury often have several swallowing problems at once and may aspirate silently. Use instrumental assessment rather than relying on a bedside exam and cough to detect aspiration.",
     "sessionStats": {
-      "frequency": "2\u20133x/week, coordinated with medical rehab team",
-      "sessionLength": "30\u201345 min",
-      "dose": "Individualized based on severity; re-assess every 4\u20136 weeks",
-      "bestFit": "Adults with closed head TBI in acute, subacute, or inpatient rehab settings"
+      "bestFit": "Adults with dysphagia after traumatic brain injury"
     },
     "bestFitCriteria": [
-      "Adults with closed head traumatic brain injury and suspected or confirmed dysphagia.",
-      "TBI patients who have failed clinical swallowing evaluation and require instrumental workup.",
-      "Patients with cognitive impairment complicating dysphagia management (impulsivity, reduced self-monitoring).",
-      "Inpatient rehabilitation or acute care settings where TBI dysphagia protocols are being developed.",
-      "Cases where aspiration pneumonia history or recurring respiratory events warrant dysphagia screening."
+      "Adults with dysphagia after closed head injury.",
+      "Patients at risk of silent aspiration.",
+      "Deciding on instrumental assessment."
     ]
   },
   {
@@ -6693,8 +6632,8 @@
     "year": 1996,
     "pmid": "8721072",
     "url": "https://pubmed.ncbi.nlm.nih.gov/8721072/",
-    "evidenceLevel": "2",
-    "evidenceType": "Prospective descriptive cohort study",
+    "evidenceLevel": "3",
+    "evidenceType": "Clinical review",
     "areas": [
       "Swallowing"
     ],
@@ -6710,29 +6649,22 @@
       "palliative"
     ],
     "isFoundation": true,
-    "isTreatmentFocused": true,
-    "summary": "Describes the clinical course of oral-pharyngeal dysphagia in ALS patients and proposes a staged management framework \u2014 foundational for understanding how dysphagia progresses in ALS and how intervention should evolve with disease stage.",
+    "isTreatmentFocused": false,
+    "summary": "Clinical paper on managing oral and pharyngeal dysphagia in ALS, which results from progressive loss of bulbar and respiratory muscle function. Clinicians should know the common clinical findings and usual pattern of progression, and monitor function carefully to intervene in time to prevent complications such as malnutrition and dehydration.",
     "researchFindings": [
-      "Dysphagia in ALS follows a predictable progressive course tied to upper and lower motor neuron involvement, with distinct oral and pharyngeal presentations depending on the predominant UMN vs. LMN profile.",
-      "Early ALS dysphagia often presents as prolonged meal times and fatigue during eating, with pharyngeal dysphagia and aspiration risk increasing as disease progresses.",
-      "Diet modification (texture and liquid alteration) remains the most consistent intervention across disease stages, but must be titrated to avoid caloric restriction.",
-      "Compensatory strategies (chin tuck, head rotation, small bolus volumes, altered positioning) may provide short-term benefit in early-to-mid-stage disease but lose efficacy as pharyngeal weakness progresses.",
-      "Gastrostomy tube (PEG) placement should be discussed proactively \u2014 ideally while FVC remains above 50% \u2014 not reactively after severe aspiration or weight loss.",
-      "Patients and families require ongoing counseling about the progressive nature of swallowing decline and the relationship between dysphagia management, nutrition, and quality of life."
+      "Oral and pharyngeal dysphagia is common in ALS and results from progressive loss of bulbar and respiratory muscle function.",
+      "Clinicians should be familiar with common clinical findings and the usual pattern of progression over time.",
+      "Preventing secondary complications such as nutritional deficiency and dehydration requires careful monitoring of each patient's functional status.",
+      "Timely intervention with appropriate management techniques is needed."
     ],
-    "clinicalApplication": "In ALS dysphagia management, adopt a proactive staging approach: early = compensatory strategies and dietary counseling; middle = texture modification, caloric supplementation, fatigue management; late = PEG discussion, palliative eating goals, comfort feeding. The critical clinical window for PEG referral is before respiratory function drops below 50% FVC \u2014 raise this with the ALS clinic team early and often, not reactively. Use the ALSFRS-R bulbar subscale alongside your own dysphagia assessment to track progression. Diet modification conversations must weigh aspiration risk against quality of life \u2014 many ALS patients choose to accept some aspiration risk to continue oral eating. Always involve the patient's goals in these decisions. Coordinate with palliative care and the ALS multidisciplinary team.",
+    "clinicalApplication": "In ALS, monitor swallowing and nutrition regularly and plan management ahead of decline, intervening early enough to prevent malnutrition and dehydration. Specific staging and techniques are described in the full paper, which isn't freely available.",
     "sessionStats": {
-      "frequency": "Monthly in early-mid stage; more frequent as disease progresses",
-      "sessionLength": "30\u201345 min",
-      "dose": "Reassessment-focused; treatment is largely compensatory and counseling-based",
-      "bestFit": "Adults with bulbar or mixed ALS at any disease stage"
+      "bestFit": "Adults with ALS and dysphagia"
     },
     "bestFitCriteria": [
-      "Adults diagnosed with ALS (bulbar-onset or with bulbar involvement in limb-onset disease).",
-      "Patients with progressive weight loss, prolonged mealtimes, or reported choking/aspiration episodes.",
-      "ALS clinic settings where SLP coordinates with neurology, nutrition, pulmonology, and palliative care.",
-      "Families and care partners requiring counseling on evolving dysphagia management and PEG decision-making.",
-      "Cases where instrumental swallowing assessment is needed to guide diet level and aspiration risk."
+      "Adults with ALS, especially bulbar onset.",
+      "Planning regular swallowing and nutrition monitoring.",
+      "Team discussions about timing of interventions."
     ]
   },
   {
@@ -6745,8 +6677,8 @@
     "year": 2009,
     "pmid": "19252130",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2731995/",
-    "evidenceLevel": "2",
-    "evidenceType": "Experimental group study",
+    "evidenceLevel": "3",
+    "evidenceType": "Experimental group comparison (n=14 RHD, 14 controls)",
     "areas": [
       "Cognitive-Communication"
     ],
@@ -6763,27 +6695,22 @@
     ],
     "isFoundation": false,
     "isTreatmentFocused": false,
-    "summary": "Examines inferencing deficits following right hemisphere brain damage (RHD) \u2014 demonstrating that difficulty maintaining and revising inferences during discourse comprehension is a core feature of RHD communication, beyond simple literal comprehension.",
+    "summary": "Study comparing 14 adults with right hemisphere damage (RHD) and 14 without brain damage on generating and maintaining predictive inferences while reading short narratives. Most participants in both groups generated and maintained inferences; adults with RHD were more likely to be slow in generating and integrating inferences.",
     "researchFindings": [
-      "Adults with RHD showed deficits in maintaining elaborative inferences (world-knowledge-based conclusions drawn during text comprehension) over time, even when initial inference generation was intact.",
-      "RHD participants had difficulty revising incorrect inferences when contradictory information was introduced later in discourse \u2014 suggesting a perseveration or suppression deficit rather than a failure to generate inferences.",
-      "Performance differences were evident on indirect measures (reading time, priming tasks) as well as explicit comprehension tasks, suggesting the deficit is not purely metalinguistic.",
-      "These findings support the Suppression Deficit Hypothesis \u2014 RHD disrupts the ability to suppress contextually inappropriate interpretations, leading to overreliance on salient or literal meanings.",
-      "Inferencing deficits contribute to the pragmatic comprehension impairments observed clinically, including difficulty with indirect requests, humor, sarcasm, and narrative coherence."
+      "14 adults with RHD and 14 adults without brain damage read short narratives suggesting a predictive inference; reading times measured inference generation, maintenance and integration.",
+      "Most participants in both groups generated and maintained inferences.",
+      "Among the few who didn't maintain inferences, adults without brain damage always deactivated them, while adults with RHD showed either deactivation or slowed selection.",
+      "Adults with RHD were more likely to show slowing in inference generation and integration.",
+      "Unlike the original study, most participants with RHD maintained inferences; slowed selection appeared to be a process specific to RHD."
     ],
-    "clinicalApplication": "When assessing adults with RHD, include inferencing tasks beyond literal comprehension: test understanding of implied meanings, humor, sarcasm, idioms, and indirect requests. Deficits often emerge on discourse-level tasks when sentence-level comprehension appears intact. For treatment, use structured discourse activities targeting the client's ability to generate, maintain, and revise inferences \u2014 for example, open-ended story completion, prediction tasks, and error detection in incongruent stories. Togher (2013), Turkstra (2015), and Tompkins are key companion references for the broader RHD communication profile. Remember that RHD communication deficits are frequently underdiagnosed because clients may pass traditional aphasia screeners; always assess discourse and pragmatics.",
+    "clinicalApplication": "Adults with right hemisphere damage may understand implied meaning but process it more slowly. When assessing or supporting comprehension of discourse, allow extra processing time and watch for slowed inferencing rather than assuming inferences are absent.",
     "sessionStats": {
-      "frequency": "2\u20133x/week",
-      "sessionLength": "45\u201360 min",
-      "dose": "Discourse-based tasks; 10\u201315 trials per session across inferencing types",
-      "bestFit": "Adults with RHD and pragmatic/discourse comprehension deficits passing basic aphasia screens"
+      "bestFit": "Adults with right hemisphere damage and discourse comprehension concerns"
     },
     "bestFitCriteria": [
-      "Adults with right hemisphere brain damage (stroke, TBI) and reported communication difficulties despite intact sentence-level language.",
-      "Patients whose family members report conversational breakdowns, difficulty with humor, or social communication changes.",
-      "Clinicians assessing RHD and needing to differentiate pragmatic from linguistic impairments.",
-      "Settings where discourse and inferencing assessment (not just aphasia batteries) is available.",
-      "Post-acute or outpatient settings where higher-level cognitive-communication goals are appropriate."
+      "Adults after right hemisphere stroke.",
+      "Concerns about understanding implied meaning in conversation or reading.",
+      "Assessment planning for discourse comprehension."
     ]
   },
   {
@@ -6815,27 +6742,22 @@
     ],
     "isFoundation": false,
     "isTreatmentFocused": true,
-    "summary": "Cochrane review comparing SLT interventions (primarily LSVT LOUD) to placebo or no treatment for speech and voice problems in Parkinson's disease \u2014 finding significant treatment effects on vocal loudness and intelligibility that support the use of SLT for PD speech.",
+    "summary": "Cochrane review of 3 RCTs (63 participants) comparing speech and language therapy with placebo or no treatment for speech problems in Parkinson's disease. Two trials showed increases in reading loudness (6.3 and 11.0 dB) and monologue loudness, with one showing gains still present at 6 months, but the authors found insufficient evidence to conclusively support or refute SLT because of small samples and methodological flaws.",
     "researchFindings": [
-      "SLT (primarily LSVT LOUD) produced significant improvements in vocal intensity and functional speech loudness compared to no treatment or placebo in adults with PD.",
-      "Intelligibility improved significantly in the treatment groups, with effects documented across both self-report and listener-based outcome measures.",
-      "Benefits were demonstrated in the short term (immediately post-treatment); evidence for long-term maintenance was more limited and called for further study.",
-      "LSVT LOUD was the most frequently studied intervention, providing the strongest individual evidence base; other approaches (Lee Silverman generics, respiratory training, oromotor exercises) had weaker evidence.",
-      "The review highlighted methodological heterogeneity and small sample sizes as limitations but concluded the overall direction of evidence supported SLT for PD speech."
+      "3 RCTs (63 participants) compared SLT with placebo for speech disorders in PD; data were available from 41 participants in 2 trials (searched to April 2011).",
+      "Reading loudness increased by 6.3 dB in one trial and 11.0 dB in another; monologue loudness increased by 5.4 dB and 11.0 dB.",
+      "At 6 months, one trial still showed significant increases of 4.5 dB (reading) and 3.5 dB (monologue).",
+      "Measures of monotony and articulation were non-significant.",
+      "Because of small samples, methodological flaws and possible publication bias, the authors conclude there is insufficient evidence to conclusively support or refute SLT for speech problems in PD."
     ],
-    "clinicalApplication": "This Cochrane review is the highest-level evidence supporting SLT for Parkinson's speech and is your go-to citation when justifying treatment for hypokinetic dysarthria. LSVT LOUD \u2014 the most-studied protocol \u2014 targets vocal loudness as the entry point for broader speech improvement, leveraging the PD speaker's ability to recalibrate internal sensory targets for loudness ('think loud'). If LSVT certification is not available, intensive approaches using similar principles (high repetition, loudness calibration, minimal feedback delay) can be used with reference to the Ramig et al. RCT evidence. Reassessment of loudness (dB SPL) and intelligibility at baseline and post-treatment is essential for documenting change. Coordinate with the neurology team around medication timing \u2014 speech function often varies with on/off cycles in advanced PD.",
+    "clinicalApplication": "Small placebo-controlled trials showed loudness gains after speech therapy for Parkinson's disease, but this 2012 Cochrane review judged the evidence insufficient for firm conclusions. Use it alongside the larger, more recent trials in the library (e.g., PD COMM 2024, Levy 2020).",
     "sessionStats": {
-      "frequency": "4x/week intensive (LSVT model); 2\u20133x/week for modified protocols",
-      "sessionLength": "50\u201360 min",
-      "dose": "16 sessions over 4 weeks (LSVT standard); home practice daily",
-      "bestFit": "Adults with Parkinson's disease and hypokinetic dysarthria with reduced vocal loudness and intelligibility"
+      "bestFit": "Parkinson's disease with speech or voice problems"
     },
     "bestFitCriteria": [
-      "Adults with idiopathic Parkinson's disease and hypokinetic dysarthria (reduced loudness, monotone, imprecise articulation).",
-      "PD patients with self-reported or partner-reported communication difficulty in daily life.",
-      "Clients early enough in disease progression to engage in intensive treatment (adequate cognition and motivation).",
-      "Clinicians needing highest-level evidence to support SLT referral or insurance justification for PD communication treatment.",
-      "Settings where LSVT LOUD or equivalent intensive loudness-focused protocols can be delivered."
+      "Adults with Parkinson's disease and reduced loudness or intelligibility.",
+      "Understanding the history of the evidence for PD speech therapy.",
+      "Comparing with more recent trials."
     ]
   },
   {
@@ -6867,27 +6789,23 @@
     ],
     "isFoundation": false,
     "isTreatmentFocused": false,
-    "summary": "Systematic review of telehealth applications across speech, language, and hearing sciences \u2014 finding that telepractice produces equivalent outcomes to in-person delivery across a range of SLP clinical areas, supporting its use as a valid service delivery model.",
+    "summary": "Systematic review of 103 papers on telehealth in speech-language and hearing sciences (to August 2014). Most focused on hearing, then speech, language, voice and swallowing, split evenly between assessment and intervention. 85.5% concluded telehealth had advantages over the non-telehealth alternative, while barriers in technology, training, regulation and acceptance remained.",
     "researchFindings": [
-      "Telehealth interventions across aphasia, fluency, voice, dysarthria, and hearing demonstrated equivalent outcomes to in-person treatment in the majority of studies reviewed.",
-      "Assessment via telehealth yielded comparable reliability and validity to face-to-face assessment for most speech and language domains evaluated.",
-      "Patient satisfaction with telehealth services was consistently high, particularly among clients with mobility limitations, rural access challenges, or caregiver constraints.",
-      "Aphasia treatment and fluency interventions had the strongest evidence base for telehealth delivery; dysphagia teletherapy had more limited evidence but was emerging.",
-      "Technical barriers (internet connectivity, equipment), assessment standardization, and regulatory/licensure issues were identified as ongoing implementation challenges."
+      "103 papers were included (databases searched to August 2014).",
+      "Areas: hearing 32.1%, speech 19.4%, language 16.5%, voice 8.7%, swallowing 5.8%, multiple areas 13.6%, other 3.9%.",
+      "Most studies focused on assessment (36.9%) or intervention (36.9%).",
+      "The USA (32%) and Australia (29%) published the most studies.",
+      "85.5% of studies concluded telehealth had advantages over the non-telehealth approach; 13.6% found it unclear.",
+      "Barriers included technology, training, regulation and acceptance by the public and professionals."
     ],
-    "clinicalApplication": "Telehealth is a clinically supported service delivery model, not a second-tier option. For aphasia and fluency, the evidence for equivalence to in-person treatment is strongest \u2014 use this review to justify teletherapy referrals and reimbursement requests. For swallowing, telehealth assessment requires additional validation, though behavioral teletherapy for compensatory strategies is increasingly supported. Best practices: ensure adequate bandwidth and device quality; conduct tech checks before first sessions; adapt materials for screen-sharing; build informal observation time to compensate for reduced physical proximity. Document the telehealth modality in session notes per ASHA and payer requirements. In rural, underserved, or mobility-limited populations, telehealth may be the primary access point for SLP services \u2014 this review provides the evidence base to advocate for its expansion.",
+    "clinicalApplication": "Telehealth has been widely studied across speech, language, voice, swallowing and hearing, and most studies report advantages. Address the practical barriers this review identified \u2014 technology, training, regulation and acceptance \u2014 when setting up telehealth services.",
     "sessionStats": {
-      "frequency": "Equivalent to in-person frequency recommendations per area",
-      "sessionLength": "45\u201360 min (slightly shorter to reduce screen fatigue)",
-      "dose": "Evidence equivalent to in-person; adjust for tech and access factors",
-      "bestFit": "Adults with aphasia, fluency disorders, or voice disorders with geographic, mobility, or scheduling barriers to in-person care"
+      "bestFit": "SLP services considering telehealth delivery"
     },
     "bestFitCriteria": [
-      "Adults requiring SLP services who face geographic, transportation, or mobility barriers to in-person care.",
-      "Aphasia and fluency clients where telehealth equivalence evidence is strongest.",
-      "Settings developing or justifying a telepractice program for speech-language services.",
-      "Clinicians seeking evidence to support reimbursement for telehealth SLP services.",
-      "Patients in rural or underserved areas where in-person SLP access is limited."
+      "Clinics planning or expanding telehealth.",
+      "Clients with access barriers to in-person care.",
+      "Identifying barriers to telehealth adoption."
     ]
   },
   {
