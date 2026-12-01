@@ -6817,8 +6817,8 @@
     "journal": "Journal of the American Medical Directors Association",
     "year": 2024,
     "pmid": "38109943",
-    "evidenceLevel": "2",
-    "evidenceType": "Retrospective chart review (120 records, 25 SNFs)",
+    "evidenceLevel": "3",
+    "evidenceType": "Retrospective record review (n=120)",
     "areas": [
       "Swallowing"
     ],
@@ -6830,28 +6830,25 @@
       "Instrumental Assessment",
       "Long-Term Care"
     ],
-    "summary": "Retrospective review examining clinical decision-making for swallowing in skilled nursing facilities, specifically when patients' health status changes. Argues that a new instrumental assessment is required any time medical status changes\u2014not just at admission.",
+    "summary": "Retrospective review of 120 skilled nursing facility patients referred for FEES across 25 SNFs. Pre-FEES diets didn't match swallowing severity, but post-FEES diets did. 67% of patients on modified solids or liquids had no dysphagia, all patients without dysphagia were receiving swallowing treatment, and 61% of patients with feeding tubes had no dysphagia.",
     "isFoundation": false,
-    "isTreatmentFocused": true,
+    "isTreatmentFocused": false,
     "researchFindings": [
-      "Only 33% of SNF patients recommended for FEES actually demonstrated dysphagia on imaging.",
-      "Only 4% of patients ultimately required continued alternative nutrition after instrumental assessment.",
-      "Many patients were kept on unnecessarily restricted diets without updated imaging following health status changes.",
-      "A new instrumental assessment is clinically required to inform diet decisions whenever medical status changes significantly.",
-      "Relying solely on clinical swallow evaluation at health status change is insufficient to ensure accurate diet recommendations."
+      "Records of 120 SNF patients recommended for FEES, from 25 facilities, were reviewed; FEES severity was rated with DIGEST-FEES.",
+      "There was no agreement between pre- and post-imaging diet levels; pre-imaging diets didn't fit the severity ratings, while post-imaging recommendations did.",
+      "67% of patients receiving modified solids and/or liquids did not have dysphagia.",
+      "100% of patients without dysphagia were receiving swallowing treatment.",
+      "61% of patients with feeding tubes had no dysphagia; 45% of NPO patients had imaging during their acute stay.",
+      "The authors conclude carrying acute-care diet recommendations into the SNF increases cost and may harm quality of life and health, and that new imaging is needed when medical status changes."
     ],
-    "clinicalApplication": "In SNF settings, do not assume a patient's dysphagia status remains stable when their medical condition changes. Request updated instrumental assessment (FEES or VFSS) before modifying or maintaining diet restrictions. This study supports advocating for timely imaging access in long-term care and challenges the practice of indefinite diet restrictions without re-evaluation.",
+    "clinicalApplication": "In skilled nursing facilities, don't simply continue acute-care diet recommendations. In this review, two-thirds of patients on modified diets didn't have dysphagia on FEES. Re-assess instrumentally when a patient's medical status changes, and base diet and treatment decisions on current findings.",
     "sessionStats": {
-      "frequency": "As indicated by health status change",
-      "sessionLength": "45\u201360 min (instrumental)",
-      "dose": "Re-evaluate with imaging at each significant status change",
-      "bestFit": "Adult dysphagia in SNF/long-term care"
+      "bestFit": "SNF patients on modified diets or tube feeding"
     },
     "bestFitCriteria": [
-      "Adults with dysphagia residing in skilled nursing facilities.",
-      "Patients whose medical status has changed since last swallowing evaluation.",
-      "SLPs making diet modification decisions in long-term care.",
-      "Advocating for FEES program implementation in SNF settings."
+      "SNF residents on modified diets carried over from acute care.",
+      "Patients with feeding tubes or NPO status whose condition has changed.",
+      "Facilities reviewing dysphagia management practices."
     ]
   },
   {
@@ -6955,8 +6952,8 @@
     "journal": "American Journal of Speech-Language Pathology",
     "year": 2024,
     "pmid": "39572263",
-    "evidenceLevel": "2",
-    "evidenceType": "Mixed-methods survey study",
+    "evidenceLevel": "3",
+    "evidenceType": "Clinician survey (n=47)",
     "areas": [
       "Language"
     ],
@@ -6968,28 +6965,25 @@
       "Clinical Decision Making",
       "Clinician Perspectives"
     ],
-    "summary": "Investigates which standardized aphasia treatments clinicians use most frequently, how and why they modify them, and what sources guide their modifications.",
+    "summary": "Survey of 47 SLPs (32 with detailed responses) on how they use and modify standardized restorative aphasia treatments. Semantic Feature Analysis and VNeST were used most, because they're easy to administer, enjoyable and seen as effective. Most clinicians often modify protocols \u2014 to fit patients' linguistic profiles and to meet time and productivity demands \u2014 mainly guided by personal experience.",
     "isFoundation": false,
-    "isTreatmentFocused": true,
+    "isTreatmentFocused": false,
     "researchFindings": [
-      "Semantic Feature Analysis (SFA) and Verb Network Strengthening Treatment (VNeST) were the most frequently used standardized aphasia treatments.",
-      "Clinicians regularly modify standardized protocols to fit individual client needs, goals, and contexts.",
-      "Little published research describes how clinicians modify protocols or which sources guide those modifications.",
-      "Clinicians reported using client characteristics, treatment response, and clinical experience as primary guides for modification.",
-      "Treatment individualization is a common and necessary practice in aphasia therapy, but the evidence base for specific modifications remains limited."
+      "47 SLPs responded to an online survey (January\u2013June 2023); 32 gave detailed responses about current treatment practices.",
+      "Semantic Feature Analysis and Verb Network Strengthening Treatment were the most-used restitutive aphasia treatments.",
+      "Reasons: easy to administer, patients enjoy them and they're perceived as effective.",
+      "Most clinicians often modify treatment protocols, e.g., changing stimuli or presentation modality to match patients' linguistic profiles, and to meet time constraints and productivity standards.",
+      "Modifications are guided mostly by personal experience, colleagues' suggestions and linguistic theory.",
+      "The authors call for clinician\u2013researcher partnerships and research on active treatment ingredients to guide modifications."
     ],
-    "clinicalApplication": "SFA and VNeST are your most evidence-supported starting points for naming/word retrieval treatment in aphasia. When individualizing, document your rationale clearly. This study validates the clinical need for treatment adaptation, but encourages SLPs to evaluate client response systematically when deviating from standardized protocols.",
+    "clinicalApplication": "Modifying standardized aphasia treatments is common practice. When you adapt a protocol like SFA or VNeST, keep the elements thought to drive change, document what you changed and why, and track outcomes, since there's little research guidance on which modifications preserve effectiveness.",
     "sessionStats": {
-      "frequency": "2\u20135x/week",
-      "sessionLength": "45\u201360 min",
-      "dose": "Individualized based on protocol and client response",
-      "bestFit": "Anomia, fluent and nonfluent aphasia"
+      "bestFit": "Clinicians delivering aphasia treatment protocols"
     },
     "bestFitCriteria": [
-      "Adults with post-stroke or acquired aphasia presenting with word retrieval deficits.",
-      "Clinicians selecting or adapting standardized aphasia treatment protocols.",
-      "SLPs using SFA or VNeST and considering protocol modifications.",
-      "Program evaluation or quality improvement in aphasia rehabilitation settings."
+      "SLPs who adapt SFA, VNeST or other protocols.",
+      "Settings with time or productivity constraints.",
+      "Reflecting on treatment fidelity."
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/39572263/"
   },
@@ -7766,30 +7760,25 @@
       "orotracheal intubation",
       "aspiration"
     ],
-    "summary": "Meta-analysis of 10 RCTs (N=1,031) demonstrating that swallowing therapy significantly reduces dysphagia severity and aspiration risk in critically ill patients following extubation.",
+    "summary": "Systematic review and meta-analysis of 10 studies (1,031 participants) on dysphagia interventions after prolonged intubation (\u226548 hours) in critical care. Swallowing therapy reduced dysphagia severity, time to oral intake and aspiration pneumonia risk, and improved quality of life, but didn't change nutritional status. The authors consider the evidence limited.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "10 RCTs included, N=1,031 critically ill adults post-extubation.",
-      "Swallowing therapy significantly reduced dysphagia severity (SMD -0.88, 95% CI -1.31 to -0.44).",
-      "Interventions included traditional swallowing exercises, neuromuscular electrical stimulation (NMES), and acupuncture.",
-      "Treatment groups showed reduced aspiration rates and shorter time to return to oral intake.",
-      "Early initiation of swallowing therapy (within 48 hours of extubation) was associated with better outcomes.",
-      "No serious adverse events attributable to swallowing therapy were reported across studies."
+      "10 studies (RCTs, quasi-randomized and cohort studies) with 1,031 participants were included (searched to December 2023).",
+      "Interventions included swallowing stimulation, swallowing and respiratory muscle exercise, and neuromuscular electrical stimulation, compared with standard care or no treatment.",
+      "Swallowing therapy significantly reduced dysphagia severity, time to oral intake and risk of aspiration pneumonia, and improved quality of life.",
+      "No substantial difference was found in nutritional status.",
+      "Aspiration risk, ICU/hospital stay, residue severity and adverse events could only be described, not pooled.",
+      "The authors call for high-quality RCTs with standardized outcomes."
     ],
-    "clinicalApplication": "Initiate formal SLP dysphagia evaluation as soon as the patient is medically stable after extubation. Implement structured swallowing exercises targeting lingual strength, laryngeal elevation, and pharyngeal contraction. NMES (e.g., VitalStim) may be added as an adjunct to traditional therapy. Advocate for early SLP consultation post-extubation in ICU settings \u2014 waiting until oral intake is initiated increases aspiration pneumonia risk. Track return to oral diet, aspiration events, and time to decannulation as primary outcome metrics.",
+    "clinicalApplication": "For ICU patients with dysphagia after prolonged intubation, active swallowing therapy was associated with less severe dysphagia, faster return to oral intake and lower aspiration pneumonia risk. Start therapy when the patient is ready and monitor outcomes, while recognizing the evidence base is still limited.",
     "sessionStats": {
-      "frequency": "Daily",
-      "sessionLength": "30\u201345 min",
-      "dose": "5\u20137 days/week during acute recovery phase",
-      "bestFit": "ICU or acute inpatient adults recently extubated after mechanical ventilation"
+      "bestFit": "Critically ill adults after intubation \u226548 hours"
     },
     "bestFitCriteria": [
-      "Adults in ICU or acute care who were recently extubated following orotracheal intubation.",
-      "Presenting with suspected or confirmed post-extubation dysphagia.",
-      "Medically stable enough for active swallowing therapy participation.",
-      "Intubation duration \u226548 hours (highest risk group for dysphagia).",
-      "No contraindications to NMES if adjunct stimulation is planned."
+      "Adults with post-extubation dysphagia after prolonged intubation.",
+      "ICU or step-down settings.",
+      "Planning early swallowing rehabilitation."
     ]
   },
   {
@@ -7802,8 +7791,8 @@
     "year": 2024,
     "pmid": "38838243",
     "url": "https://doi.org/10.1044/2024_AJSLP-23-00321",
-    "evidenceLevel": "2",
-    "evidenceType": "Retrospective cohort study",
+    "evidenceLevel": "3",
+    "evidenceType": "Small single-group study (n=6)",
     "areas": [
       "Motor Speech"
     ],
@@ -7817,30 +7806,26 @@
       "communicative participation",
       "voice intensity"
     ],
-    "summary": "First published evidence showing SPEAK OUT! & LOUD Crowd delivered via telehealth produces significant improvements in communicative participation and functional speech measures in adults with Parkinson's disease.",
+    "summary": "Six adults with Parkinson's disease completed 12 individual SPEAK OUT! sessions over 4 weeks, then 5 weeks of LOUD Crowd group sessions, mostly by telehealth. Communicative participation improved significantly; two participants slowed their speaking rate, but intelligibility and naturalness didn't change significantly.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "First published evidence of positive SPEAK OUT! outcomes via telehealth delivery.",
-      "Significant improvement in Communicative Participation Item Bank (CPIB) scores post-treatment (p < .001).",
-      "Gains in voice quality, speech intelligibility, and loudness maintained at follow-up.",
-      "LOUD Crowd maintenance group program supported durability of functional gains.",
-      "Telehealth delivery did not significantly reduce outcomes compared to historical in-person norms.",
-      "Treatment adherence and patient satisfaction were high in the telehealth format."
+      "6 adults with PD completed 12 individual SPEAK OUT! sessions over 4 consecutive weeks, then 5 weeks of group LOUD Crowd sessions.",
+      "Most sessions were by telehealth; two participants did the SPEAK OUT! portion in person.",
+      "Communicative participation self-ratings improved significantly at the group level.",
+      "Two participants significantly decreased speaking rate and increased pause time.",
+      "Changes in intelligibility and naturalness were not significant.",
+      "The authors describe the findings as preliminary support, and the first evidence for the program delivered by telehealth."
     ],
-    "clinicalApplication": "SPEAK OUT! trains intentional speech \u2014 patients are coached to 'think loud, think sharp, think clear' rather than relying on automatic speech production. Combine with the LOUD Crowd group maintenance program to support long-term adherence and social engagement. Deliver via telehealth when in-person access is limited; this study confirms comparable outcomes. Schedule 12 sessions across 4 weeks, transitioning to group LOUD Crowd maintenance thereafter. Monitor loudness levels (SPL meter), intelligibility ratings, and communicative participation as primary outcomes.",
+    "clinicalApplication": "SPEAK OUT! followed by LOUD Crowd groups can be delivered by telehealth and improved self-reported communicative participation in this small study of people with mild-to-moderate hypokinetic dysarthria. Don't expect intelligibility changes from this evidence alone.",
     "sessionStats": {
-      "frequency": "3x/week",
-      "sessionLength": "60 min",
-      "dose": "12 individual sessions (4 weeks) + ongoing LOUD Crowd group maintenance",
-      "bestFit": "Adults with Parkinson's disease and hypokinetic dysarthria, including telehealth delivery"
+      "dose": "12 individual sessions over 4 weeks, then 5 weeks of group sessions",
+      "bestFit": "Mild-to-moderate hypokinetic dysarthria in PD"
     },
     "bestFitCriteria": [
-      "Adults diagnosed with idiopathic Parkinson's disease.",
-      "Presenting with hypokinetic dysarthria: reduced loudness, monotone, reduced articulatory precision.",
-      "Mild-to-moderate severity; cognitively able to follow intentional speech instruction.",
-      "Interest in and access to ongoing group maintenance via LOUD Crowd.",
-      "Telehealth delivery appropriate for patients with mobility limitations or distance barriers."
+      "Adults with Parkinson's disease and mild-to-moderate hypokinetic dysarthria.",
+      "Clients who prefer telehealth.",
+      "Goals focused on communicative participation."
     ]
   },
   {
@@ -7853,8 +7838,8 @@
     "year": 2024,
     "pmid": "38508837",
     "url": "https://doi.org/10.1016/S1474-4422(24)00053-X",
-    "evidenceLevel": "2",
-    "evidenceType": "Narrative review",
+    "evidenceLevel": "3",
+    "evidenceType": "Narrative review (Lancet Neurology)",
     "areas": [
       "Swallowing"
     ],
@@ -7871,30 +7856,24 @@
       "texture modification",
       "IDDSI"
     ],
-    "summary": "Authoritative Lancet Neurology review synthesizing evidence on protective, rehabilitative, pharmacological, and neurostimulation interventions for post-stroke dysphagia, covering capsaicin, pharyngeal electrical stimulation, tDCS, and rTMS.",
+    "summary": "Lancet Neurology review of treatment advances for dysphagia after stroke. Protective interventions (diet adjustment, oral hygiene, nutritional support including tube feeding) remain the cornerstone; behavioral rehabilitation shows promise in small studies; and TRPV-1 agonists such as capsaicin and neurostimulation (tDCS, rTMS, pharyngeal electrical stimulation) are being explored.",
     "isFoundation": true,
-    "isTreatmentFocused": true,
+    "isTreatmentFocused": false,
     "researchFindings": [
-      "Post-stroke dysphagia affects the majority of acute stroke patients and increases aspiration pneumonia risk 3-fold.",
-      "Oral hygiene protocols reduce aspiration pneumonia rates; IDDSI-based texture modification reduces aspiration events.",
-      "Behavioral swallowing therapy shows promising effect sizes in small studies across acute and rehabilitation phases.",
-      "Capsaicin and TRPV-1 agonists alter pharyngeal sensory perception and show emerging evidence in post-stroke dysphagia.",
-      "Neurostimulation (pharyngeal electrical stimulation, tDCS, rTMS) may promote neuroplasticity in the sensorimotor swallowing network.",
-      "Evidence supports individualized, multimodal treatment combining rehabilitation, dietary management, and adjunctive strategies."
+      "Most patients have dysphagia after stroke, which can lead to aspiration pneumonia, malnutrition and poor functional outcomes.",
+      "Protective interventions remain the cornerstone: dietary adjustments and oral hygiene help reduce aspiration pneumonia risk; nutritional supplementation, including tube feeding, may be needed to prevent malnutrition.",
+      "Rehabilitative behavioral strategies have shown promise in small studies.",
+      "Pharmaceutical agents such as capsaicin and other TRPV-1 agonists, which alter pharyngeal sensory perception, have been investigated.",
+      "Neurostimulation (transcranial direct current stimulation, repetitive TMS, pharyngeal electrical stimulation) might promote neuroplasticity in the swallowing network."
     ],
-    "clinicalApplication": "For stroke patients with dysphagia, implement early screening (within 24 hours of admission) and formal assessment. Core treatment includes structured oral hygiene protocols to reduce aspiration pneumonia risk, IDDSI-based texture modification when needed, and active swallowing rehabilitation targeting the specific biomechanical deficit identified on instrumental assessment. Consider pharyngeal electrical stimulation or tDCS as adjunctive options for patients with persistent dysphagia. Track aspiration pneumonia events, nutritional status, and return to full oral intake as primary outcomes across all phases of recovery.",
+    "clinicalApplication": "After stroke, prioritize protective measures \u2014 appropriate diet, oral hygiene and nutritional support \u2014 while adding rehabilitative swallowing therapy. Sensory and neurostimulation treatments are emerging options; the evidence for each is still developing.",
     "sessionStats": {
-      "frequency": "Daily",
-      "sessionLength": "30\u201345 min",
-      "dose": "Throughout inpatient stay; continue as outpatient as indicated",
-      "bestFit": "Adults with confirmed oropharyngeal dysphagia secondary to ischemic or hemorrhagic stroke"
+      "bestFit": "Adults with dysphagia after stroke"
     },
     "bestFitCriteria": [
-      "Adults with dysphagia following ischemic or hemorrhagic stroke.",
-      "Any phase: acute (hospital), subacute (inpatient rehab/SNF), or chronic (outpatient).",
-      "At risk for aspiration pneumonia, malnutrition, or dehydration.",
-      "Candidates for texture-modified diet and structured oral hygiene program.",
-      "Selected patients with persistent dysphagia who may benefit from adjunctive neurostimulation."
+      "Adults with dysphagia after stroke.",
+      "Team planning across protective, rehabilitative and emerging treatments.",
+      "Background on current stroke dysphagia management."
     ]
   },
   {
@@ -7908,7 +7887,7 @@
     "pmid": "39217392",
     "url": "https://doi.org/10.1186/s40001-024-02024-x",
     "evidenceLevel": "1a",
-    "evidenceType": "Systematic review and meta-analysis",
+    "evidenceType": "Systematic review and meta-analysis of incidence (30 studies)",
     "areas": [
       "Swallowing"
     ],
@@ -7924,30 +7903,24 @@
       "aspiration",
       "pneumonia"
     ],
-    "summary": "Meta-analysis of 30 studies establishing a 36% pooled incidence of post-extubation dysphagia in ICU patients; incidence rises to >51% after intubation >48 hours, providing high-quality evidence for universal SLP screening protocols.",
+    "summary": "Meta-analysis of 30 studies estimating post-extubation dysphagia in ICU patients after orotracheal intubation. Pooled incidence was 36%, varying with assessment timing (28\u201349%), sample size and intubation duration.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "30 studies included; pooled incidence of post-extubation dysphagia = 36% (95% CI 28\u201344%).",
-      "Incidence rises to >51% when intubation duration exceeds 48 hours.",
-      "Key risk factors: prolonged intubation, older age, reintubation history, and underlying neurological or neuromuscular disease.",
-      "Post-extubation dysphagia strongly associated with aspiration pneumonia, prolonged hospitalization, and increased mortality.",
-      "Wide variability in reported incidence reflects inconsistent dysphagia screening protocols across institutions.",
-      "Findings support clinical pathways that automatically trigger SLP consultation after intubation \u226548 hours."
+      "30 of 4,144 studies were included (searched to August 2023, including Chinese databases).",
+      "Overall pooled incidence of post-extubation dysphagia was 36% (95% CI 29\u201344%).",
+      "By assessment time: \u22643 h 31%, 4\u20136 h 28%, \u226424 h 41%, \u226448 h 49%.",
+      "Sample size, assessment time and mean intubation time explained heterogeneity between studies.",
+      "The authors call for guidelines on the best timing and tools for assessing post-extubation dysphagia."
     ],
-    "clinicalApplication": "Use this evidence to advocate for institutional SLP screening protocols triggered automatically for all ICU patients post-extubation, particularly after intubation \u226548 hours. Conduct formal bedside swallowing evaluation before initiating oral intake; add VFSS or FEES for high-risk cases. Document intubation duration, diagnosis, and comorbidities as risk factors when writing referral justifications. This data supports standing orders or clinical pathways \u2014 a 36% incidence (rising to 51% with prolonged intubation) is a compelling institutional argument.",
+    "clinicalApplication": "About a third of ICU patients have dysphagia after orotracheal intubation, so screen extubated patients routinely rather than waiting for signs. Reported rates depend on when patients are assessed, so be consistent about timing.",
     "sessionStats": {
-      "frequency": "Single evaluation; re-screen if medical status changes",
-      "sessionLength": "30\u201360 min for initial evaluation",
-      "dose": "Screening at extubation; treatment as indicated by findings",
-      "bestFit": "ICU adults post-extubation, especially after intubation \u226548 hours"
+      "bestFit": "ICU patients after orotracheal intubation"
     },
     "bestFitCriteria": [
-      "Adults recently extubated in ICU or acute care (no prior SLP dysphagia evaluation post-extubation).",
-      "Intubation duration \u226548 hours (highest-risk group per this meta-analysis).",
-      "Older age (\u226565), prior neurological diagnosis, or history of reintubation.",
-      "Pre-screening before initiating oral diet after extubation.",
-      "Used for program development, advocacy, and clinical pathway design."
+      "Adults extubated after orotracheal intubation in the ICU.",
+      "ICU teams developing swallow screening protocols.",
+      "Explaining post-extubation dysphagia risk."
     ]
   },
   {
@@ -7976,30 +7949,24 @@
       "balloon dilation",
       "stroke rehab"
     ],
-    "summary": "Network meta-analysis of 33 RCTs (N=1,341) comparing 7 non-pharmacological interventions for post-stroke dysphagia; NMES combined with traditional swallowing therapy ranked highest for improving swallowing outcomes.",
+    "summary": "Network meta-analysis of 33 RCTs (1,341 patients) of non-pharmacological interventions for post-stroke dysphagia. Acupuncture ranked most effective for swallowing function (SMD \u22122.40) and for feeding and daily function, followed by chin tuck against resistance (CTAR, SMD \u22121.83). The authors recommend CTAR as a low-cost, feasible option.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "33 RCTs included, 1,341 patients; 7 distinct non-pharmacological interventions compared via network meta-analysis.",
-      "Combined NMES + traditional swallowing therapy ranked highest overall for swallowing function outcomes.",
-      "Traditional swallowing exercises alone significantly outperformed sham/control conditions.",
-      "Acupuncture showed evidence of benefit but with lower methodological quality in supporting studies.",
-      "Balloon dilation showed efficacy for patients with specific esophageal or cricopharyngeal involvement.",
-      "Network meta-analysis enables indirect comparison of interventions never directly compared in individual RCTs."
+      "33 RCTs involving 1,341 patients with post-stroke dysphagia were included (searched to September 2022).",
+      "Acupuncture ranked most effective for swallowing function (SUCRA 99.0%, SMD \u22122.40, 95% CI \u22123.38 to \u22121.43).",
+      "Chin tuck against resistance (CTAR) ranked second (SUCRA 89.9%, SMD \u22121.83, 95% CI \u22122.69 to \u22120.97).",
+      "Acupuncture was also most effective for feeding and daily function (SMD \u22121.62).",
+      "Given its low cost and feasibility, the authors suggest CTAR as a rehabilitation measure for post-stroke dysphagia."
     ],
-    "clinicalApplication": "For post-stroke patients with oropharyngeal dysphagia, prioritize combining traditional swallowing exercises with NMES (e.g., VitalStim) when equipment is available \u2014 this combination ranked highest in the network meta-analysis. If NMES is inaccessible, traditional swallowing exercises alone still produce meaningful, measurable improvement. Tailor intervention choice to the patient's deficit profile identified on VFSS or FEES. Reassess using validated outcome measures (MASA, PAS scale, IDDSI diet level) after 2\u20134 weeks and extend treatment if continued progress is demonstrated.",
+    "clinicalApplication": "For post-stroke dysphagia, CTAR is a low-cost, feasible exercise that ranked highly in this network meta-analysis and is within SLP scope. Acupuncture ranked highest but isn't an SLP intervention. The paper's details on dose are in the full text.",
     "sessionStats": {
-      "frequency": "5 days/week",
-      "sessionLength": "30\u201345 min",
-      "dose": "2\u20134 weeks; reassess and extend if continued progress",
-      "bestFit": "Adults with oropharyngeal dysphagia in inpatient or outpatient post-stroke rehabilitation"
+      "bestFit": "Post-stroke dysphagia"
     },
     "bestFitCriteria": [
-      "Adults with confirmed oropharyngeal dysphagia following ischemic or hemorrhagic stroke.",
-      "Dysphagia confirmed by clinical evaluation or instrumental assessment (VFSS/FEES).",
-      "Physically capable of participating in active swallowing exercises.",
-      "Access to NMES equipment preferred for optimal outcomes per this evidence.",
-      "Inpatient rehabilitation, SNF, or outpatient post-stroke setting."
+      "Adults with dysphagia after stroke.",
+      "Patients able to perform a chin tuck against resistance exercise.",
+      "Teams considering adjunct therapies."
     ]
   },
   {
@@ -8081,30 +8048,25 @@
       "group therapy",
       "post-stroke"
     ],
-    "summary": "Systematic review of 21 studies covering 13 ICAPs (N=485 adults with chronic aphasia) examining participant profiles, outcome measures, and treatment effectiveness; communicative participation consistently improved across programs.",
+    "summary": "Systematic review of 21 studies covering 13 Intensive Comprehensive Aphasia Programmes (ICAPs; 485 participants aged 18\u201386, 11\u2013335 months post-stroke). Participants improved and maintained gains in word-finding, communication, activity/participation and quality of life, but apart from word-finding the evidence came from isolated studies, and only 8 studies had analyzable experimental designs.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "21 studies included covering 13 distinct ICAPs; N=485 adults aged 18\u201386, 11\u2013335 months post-stroke.",
-      "ICAPs provided an average of 3\u20135 hours of therapy per day across 2\u20134 weeks.",
-      "Communicative participation, quality of life, and psychosocial outcomes improved across programs.",
-      "Communicative participation was the most consistently improved outcome across ICAPs.",
-      "Most programs accepted chronic aphasia (>6 months post-onset); inclusion criteria varied widely.",
-      "Inconsistent outcome measurement across programs limits direct comparison; standardized reporting is needed."
+      "21 studies covering 13 ICAPs were included (485 participants, aged 18\u201386, 11\u2013335 months post-stroke).",
+      "27 different participant selection criteria and 56 outcome measures were used, mostly at the body-function level of the ICF.",
+      "Only 8 studies used an experimental design with data suitable for analysis, and risk of bias was noted in these.",
+      "Participants improved in word-finding, communication, activity/participation and communication-related quality of life, and maintained gains; except for word-finding, evidence came from isolated studies.",
+      "Some drop-outs, missed sessions and fatigue were reported.",
+      "The authors call for justified selection criteria and use of the aphasia core outcome set."
     ],
-    "clinicalApplication": "ICAPs provide a high-intensity alternative to traditional low-frequency SLP services for adults with chronic aphasia. When designing or referring to an intensive program, expect 3\u20135 hours/day of structured therapy combining individual, group, and supported communication activities. Goal areas should include word retrieval, conversational speech, communicative participation, and psychosocial wellbeing. Measure outcomes using validated tools (WAB-R, CETI, CPIB) at intake and discharge. ICAPs are particularly appropriate for patients who have plateaued in standard therapy and have the stamina and motivation for intensive engagement.",
+    "clinicalApplication": "Intensive comprehensive aphasia programs can improve word-finding, and possibly communication and quality of life, for people with chronic aphasia, but much of the evidence beyond word-finding comes from single studies. When considering an ICAP, think about candidacy and fatigue, and measure outcomes across impairment, activity/participation and quality of life.",
     "sessionStats": {
-      "frequency": "Daily, Monday\u2013Friday",
-      "sessionLength": "3\u20135 hours/day (combined individual + group sessions)",
-      "dose": "2\u20134 weeks intensive block",
-      "bestFit": "Adults with chronic post-stroke aphasia (>6 months post-onset) seeking intensive rehabilitation"
+      "bestFit": "Chronic post-stroke aphasia"
     },
     "bestFitCriteria": [
-      "Adults with chronic aphasia secondary to stroke (typically >6 months post-onset).",
-      "Sufficient stamina and motivation for 3\u20135 hours/day of structured therapy.",
-      "Goals: returning to work, social activities, or independent communication.",
-      "May have plateaued with traditional outpatient therapy frequency.",
-      "Access to an ICAP program (hospital-based, university clinic, or private intensive center)."
+      "Adults with chronic aphasia after stroke.",
+      "Clients able to tolerate intensive, multi-component programs.",
+      "Programs designing or evaluating ICAPs."
     ]
   },
   {
@@ -8164,14 +8126,14 @@
     "id": "ms-dysphagia-prevalence-2023",
     "title": "Prevalence of Dysphagia in Patients With Multiple Sclerosis: A Systematic Review and Meta-Analysis",
     "shortTitle": "Dysphagia Prevalence in Multiple Sclerosis: Meta-Analysis",
-    "authors": "Authors from Multiple Sclerosis and Related Disorders (2023)",
-    "authorShort": "MSARD authors (2023)",
-    "journal": "Multiple Sclerosis and Related Disorders",
+    "authors": "Mirmosayyeb O, Ebrahimi N, Shekarian A, Afshari-Safavi A, Shaygannejad V, Barzegar M, Bagherieh S",
+    "authorShort": "Mirmosayyeb et al.",
+    "journal": "Journal of Clinical Neuroscience",
     "year": 2023,
     "pmid": "36630841",
-    "url": "https://doi.org/10.1016/j.msard.2022.104414",
-    "evidenceLevel": "1a",
-    "evidenceType": "Systematic review and meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36630841/",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review and meta-analysis of prevalence",
     "areas": [
       "Swallowing"
     ],
@@ -8186,30 +8148,24 @@
       "screening",
       "aspiration risk"
     ],
-    "summary": "Meta-analysis of 54 studies (N=11,266 MS patients) establishing 45% overall dysphagia prevalence; objective assessment detects dysphagia in up to 58% \u2014 far exceeding self-reported rates \u2014 underscoring the need for routine SLP screening in all MS patients.",
+    "summary": "Meta-analysis of 54 studies (11,266 people with MS) estimating dysphagia prevalence in multiple sclerosis. Pooled prevalence was 44.8% (95% CI 40.4\u201349.2%), with high heterogeneity between countries; studies using self-report screening were excluded.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "54 studies included; N=11,266 MS cases; overall dysphagia prevalence 44.8% (95% CI 40.4\u201349.2%).",
-      "Prevalence via subjective methods (self-report) was 37%; objective assessment detected 58%.",
-      "Dysphagia severity correlated with MS disease duration, number of relapses, and respiratory function.",
-      "Decreased pharyngeal peristalsis and delayed swallowing reflex were the most common physiological findings.",
-      "Dysphagia in MS strongly linked to aspiration risk, malnutrition, and reduced quality of life.",
-      "Significant underreporting by patients underscores the need for routine SLP screening \u2014 self-report alone misses more than 1 in 5 cases."
+      "Searched to May 2022; studies relying on self-report screening were excluded.",
+      "54 studies were pooled, including 11,266 people with MS, 5,047 of whom had dysphagia.",
+      "Overall pooled prevalence of dysphagia was 44.8% (95% CI 40.4\u201349.2%).",
+      "Heterogeneity between countries was high (I\u00b2 \u2248 95%).",
+      "The authors conclude dysphagia affects about 45% of people with MS, far higher than in the general population."
     ],
-    "clinicalApplication": "Routine SLP dysphagia screening should be integrated into MS care across all disease phases. Use validated MS-specific tools (e.g., DYMUS questionnaire) at regular follow-up visits. When screening is positive, conduct formal clinical swallowing evaluation and consider VFSS or FEES to characterize the physiological deficit. Treatment targets include pharyngeal contraction, timing of swallowing reflex, airway protection, and compensatory strategies. Counsel patients and caregivers on safe swallowing, appropriate diet texture per IDDSI, and increased aspiration risk during MS fatigue periods or relapse.",
+    "clinicalApplication": "Nearly half of people with MS have dysphagia, so ask about swallowing and screen routinely, even when patients don't raise it.",
     "sessionStats": {
-      "frequency": "Routine screening at each MS follow-up; treatment 1\u20132x/week",
-      "sessionLength": "30\u201360 min (evaluation); 45 min (treatment sessions)",
-      "dose": "Ongoing with disease reassessment every 3\u20136 months",
-      "bestFit": "Adults with multiple sclerosis at any disease stage, especially progressive MS or high EDSS scores"
+      "bestFit": "Adults with multiple sclerosis"
     },
     "bestFitCriteria": [
-      "Adults diagnosed with multiple sclerosis \u2014 routine dysphagia screening even without reported complaints.",
-      "Progressive MS or high EDSS scores (disability level correlates with dysphagia severity).",
-      "Respiratory or phonatory changes (may indicate reduced airway protection capacity).",
-      "Patient reports of prolonged mealtimes, coughing with meals, weight loss, or choking episodes.",
-      "Multidisciplinary MS clinic teams integrating SLP into standard follow-up care."
+      "Adults with multiple sclerosis.",
+      "MS clinics deciding on routine swallow screening.",
+      "Explaining dysphagia risk to patients and teams."
     ]
   },
   {
@@ -8284,25 +8240,25 @@
       "expressive communication",
       "ASD"
     ],
-    "summary": "A systematic review of 22 studies (256 autistic adults) found generally positive but highly variable effects of expressive communication interventions, with single-case designs showing medium-to-large effects.",
+    "summary": "Systematic review of 22 studies (14 single-case, 8 group; 256 participants) on interventions targeting expressive communication in adults with autism. Effects were positive overall but highly variable: most single-case studies showed medium-to-large effects with maintenance and generalization, while group studies ranged from near-zero to large effects.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "22 studies met inclusion criteria: 14 single-case design and 8 group design studies, totaling 256 autistic adults.",
-      "Single-case designs demonstrated medium-to-large treatment effects, with gains generally maintained over time.",
-      "Effects varied considerably across studies and intervention types, and overall study quality was rated as limited.",
-      "The review identifies a clear need for higher-quality, adult-specific intervention research in this population."
+      "22 experimental or quasi-experimental studies (14 single-case, 8 group design) with 256 adults with autism met inclusion criteria (from 7,196 articles).",
+      "Treatment effects were positive overall, with great variability between studies.",
+      "Single-case studies showed functional relations in all but one study, mostly with medium-to-large effects, plus maintenance and generalization.",
+      "Group design studies showed effects ranging from near-zero to large.",
+      "Differences in interventions, durations, participants and outcome measures prevented aggregating results.",
+      "The authors call for more high-quality research in this population."
     ],
-    "clinicalApplication": "Evidence for expressive communication intervention in autistic adults is encouraging but still developing. Because the evidence base is limited and heterogeneous, individualize intervention selection to the adult's specific communication profile and goals rather than assuming a single approach generalizes across the population. Track outcomes closely given the variability seen in the underlying research, and favor interventions with the strongest individual-study support (typically structured, single-case-validated approaches) until more robust adult-focused trials emerge.",
+    "clinicalApplication": "Interventions targeting expressive communication can help adults with autism, but effects vary widely and the research base is small. Choose approaches based on the individual's communication modality and goals, and measure progress carefully.",
     "sessionStats": {
-      "frequency": "Varies by intervention; most reviewed studies used 2-3x/week structured sessions",
-      "sessionLength": "20-45 min, intervention-dependent",
-      "bestFit": "Autistic adults with expressive communication goals in medical, community, or vocational settings"
+      "bestFit": "Adults (18+) with autism and expressive communication goals"
     },
     "bestFitCriteria": [
-      "Adult with autism spectrum disorder",
-      "Expressive communication goals (verbal or AAC-supported)",
-      "Able to participate in structured, individualized intervention"
+      "Adults with autism spectrum disorder.",
+      "Goals for expressive communication (spoken or AAC).",
+      "Clinicians selecting interventions with limited adult-specific evidence."
     ]
   },
   {
@@ -8315,7 +8271,7 @@
     "year": 2025,
     "pmid": "39488823",
     "evidenceLevel": "3",
-    "evidenceType": "Observational study",
+    "evidenceType": "Observational case study",
     "areas": [
       "Cognitive-Communication",
       "AAC"
@@ -8328,23 +8284,24 @@
       "communication access",
       "acute care"
     ],
-    "summary": "An observational study of a limited-speech autistic adult's interactions with 14 inpatient providers found providers took 93% of conversational turns, and the patient's AAC system was made available in only 4% of interactions \u2014 yet participation rose sharply whenever it was.",
+    "summary": "Observational study of 27 interactions between a young adult with autism and limited speech and 14 inpatient health care providers. Providers took 93% of turns, most of which didn't invite him to respond, and he had his communication system in only 1 of 27 interactions \u2014 when he did, he took more turns.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "Across observed interactions with 14 different inpatient healthcare providers, providers took 93% of conversational turns, leaving minimal space for patient-initiated communication.",
-      "The patient's communication (AAC) system was made accessible in only 4% of interactions.",
-      "Participation and turn-taking increased significantly in the interactions where the communication system was available.",
-      "Most providers showed limited reciprocal engagement or accommodation of the patient's communication needs."
+      "Naturalistic video-recordings of interactions between one young adult with autism and limited speech and 14 inpatient health care providers were coded.",
+      "Providers took 93% of conversational turns.",
+      "76% of provider turns were non-obligatory and didn't invite the young adult to take a turn.",
+      "He had access to his communication system in only 1 of 27 interactions (4%).",
+      "When he had access to his system, he showed higher levels of turn-taking."
     ],
-    "clinicalApplication": "This is a stark, real-world illustration of a solvable acute-care gap: consistently making an autistic adult's AAC system physically accessible (bedside, within reach, charged) and deliberately slowing conversational pace to allow turn-taking meaningfully increases patient participation. For medical-based SLPs, this supports two concrete actions: (1) build AAC-accessibility checks into inpatient care plans and nursing handoff communication, and (2) provide brief, targeted in-service training for nursing/medical staff on turn-taking and communication accommodation for patients with limited speech.",
+    "clinicalApplication": "In hospital, make sure patients with limited speech have their communication system available at every interaction, and coach staff to offer turns, ask questions that invite a response and allow wait time. This single-person study illustrates how often communication access is missed.",
     "sessionStats": {
-      "bestFit": "Autistic adults with limited speech in acute/inpatient medical settings"
+      "bestFit": "Inpatients with limited speech who use AAC"
     },
     "bestFitCriteria": [
-      "Autistic adult with limited natural speech",
-      "Uses or could benefit from an AAC system",
-      "Currently in or entering an inpatient/acute care setting"
+      "Hospitalized adults with limited speech, including autistic adults.",
+      "Patients who use AAC systems.",
+      "Training inpatient staff on communication access."
     ]
   },
   {
@@ -8369,25 +8326,24 @@
       "telehealth",
       "communication intervention"
     ],
-    "summary": "A randomized controlled trial found that the telehealth-delivered Communication Bridge-2 program produced meaningful communication benefits for people with primary progressive aphasia compared to usual care.",
+    "summary": "Communication Bridge-2: an RCT of 95 dyads (person with PPA plus care partner) from four countries, with speech-language intervention delivered by video chat and followed for about 12 months. The experimental arm achieved more communication-participation goals than the comparison arm (66.7% vs 49.1%, p = 0.006), with low dropout.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Randomized, controlled design comparing telehealth-delivered structured communication intervention (Communication Bridge-2) against a control condition in people with primary progressive aphasia.",
-      "The intervention group showed measurable improvements in communication outcomes attributable to the program.",
-      "Findings support telehealth as a viable, effective delivery model for sustained communication intervention in progressive neurodegenerative conditions.",
-      "Builds on the original Communication Bridge trial, adding a larger, more rigorously controlled sample."
+      "95 dyads (person with mild-to-moderate PPA and a communication partner) from four countries were randomized to one of two speech-language intervention arms delivered by video chat.",
+      "Primary outcomes were communication confidence and participation, analyzed across about 12 months.",
+      "The experimental arm was superior on goal attainment for communication participation (66.7% vs 49.1%, p = 0.006), supported by post-study interviews.",
+      "Dropout was low.",
+      "The authors describe it as the first international superiority trial of a video-chat intervention for PPA."
     ],
-    "clinicalApplication": "For adults with primary progressive aphasia \u2014 a dementia-spectrum diagnosis where communication decline is the presenting and often primary symptom \u2014 this trial supports offering structured, individualized communication intervention delivered via telehealth rather than assuming in-person delivery is required for benefit. This is particularly useful for maintaining consistent intervention access for patients with mobility limitations, rural/distance barriers, or caregiver transportation constraints.",
+    "clinicalApplication": "Person-centered speech-language intervention delivered by telehealth can improve communication participation goals for people with mild-to-moderate PPA and their partners. Set functional, participation-based goals with the dyad; the full text describes both intervention arms.",
     "sessionStats": {
-      "frequency": "Weekly, telehealth-delivered",
-      "sessionLength": "45-60 min",
-      "bestFit": "Adults with primary progressive aphasia (mild-moderate stage) with telehealth access"
+      "bestFit": "Mild-to-moderate PPA with a communication partner; telehealth"
     },
     "bestFitCriteria": [
-      "Diagnosis of primary progressive aphasia",
-      "Mild-to-moderate stage of communication decline",
-      "Access to telehealth technology and willing communication partner support"
+      "Adults with mild-to-moderate primary progressive aphasia.",
+      "A care or communication partner who can take part.",
+      "Clients able to join video-chat sessions."
     ]
   },
   {
@@ -8399,8 +8355,8 @@
     "journal": "ERJ Open Research",
     "year": 2021,
     "pmid": "34109239",
-    "evidenceLevel": "2",
-    "evidenceType": "Cohort study",
+    "evidenceLevel": "3",
+    "evidenceType": "Cross-sectional study with control group",
     "areas": [
       "Swallowing"
     ],
@@ -8412,24 +8368,25 @@
       "chest",
       "pulmonary"
     ],
-    "summary": "Hospitalized patients with a COPD exacerbation had much higher rates of both self-reported and clinically observed swallowing difficulty than cardiac controls (67% vs. 23% self-reported; 80% vs. 37% clinical signs), and worse lung function tracked with worse swallowing complaints.",
+    "summary": "Cross-sectional study of 30 patients hospitalized for a COPD exacerbation compared with 30 cardiac inpatients. Self-reported dysphagia (EAT-10) was more common in COPD (67% vs 23%), as were clinical signs on water and cookie swallow tests (80% vs 37%).",
     "isFoundation": false,
-    "isTreatmentFocused": true,
+    "isTreatmentFocused": false,
     "researchFindings": [
-      "Self-reported swallowing dysfunction: 67% in COPD-exacerbation patients vs. 23% in cardiac controls.",
-      "Clinically identified signs of swallowing dysfunction: 80% in COPD-exacerbation patients vs. 37% in cardiac controls.",
-      "Reduced lung function correlated with more severe subjective swallowing complaints.",
-      "Supports COPD exacerbation as a distinct, underrecognized dysphagia risk period, not just a stable-disease consideration."
+      "30 patients hospitalized for a COPD exacerbation were compared with 30 adults hospitalized with acute cardiac symptoms.",
+      "Measures: spirometry, 150 mL timed water swallow test, cookie swallow test, mMRC dyspnea scale and EAT-10.",
+      "Self-reported swallowing dysfunction: 67% COPD vs 23% control; clinical signs: 80% vs 37% (p \u2264 0.001).",
+      "In the COPD group, clinical signs were associated with self-reported dysphagia (p = 0.02) and xerostomia (p = 0.04).",
+      "Lower lung function correlated with self-reported dysphagia (r = \u22120.39) but not with clinically screened dysphagia.",
+      "Dyspnea (mMRC \u22652) was more common in COPD (90% vs 47%)."
     ],
-    "clinicalApplication": "Patients admitted for a COPD exacerbation should be screened for dysphagia as a routine part of the admission workup, not only when overt aspiration signs are already present \u2014 this population's swallowing-difficulty rate rivals or exceeds many classic dysphagia populations. Coordinate closely with respiratory therapy and nursing on diet texture, positioning, and breath-swallow coordination strategies during the acute exacerbation window, and reassess as lung function trends toward baseline.",
+    "clinicalApplication": "Patients hospitalized for a COPD exacerbation commonly have swallowing problems, so screen them. Self-report (EAT-10) and xerostomia were linked to clinical signs in this small study.",
     "sessionStats": {
-      "frequency": "Screen on admission; reassess with clinical status changes",
-      "bestFit": "Patients hospitalized for acute COPD exacerbation, especially with self-reported eating/swallowing complaints"
+      "bestFit": "Adults hospitalized for a COPD exacerbation"
     },
     "bestFitCriteria": [
-      "Acute hospitalization for COPD exacerbation",
-      "Self-reported or observed difficulty eating/drinking",
-      "Reduced lung function or increased work of breathing during meals"
+      "Adults hospitalized with a COPD exacerbation.",
+      "Patients reporting swallowing difficulty or dry mouth.",
+      "Inpatient teams setting up dysphagia screening."
     ]
   },
   {
@@ -8441,8 +8398,8 @@
     "journal": "Dysphagia",
     "year": 2018,
     "pmid": "29243086",
-    "evidenceLevel": "1a",
-    "evidenceType": "Systematic review",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review of diagnostic studies",
     "areas": [
       "Swallowing"
     ],
@@ -8454,23 +8411,25 @@
       "diagnostic accuracy",
       "COPD"
     ],
-    "summary": "A systematic review of 10 studies found pulse oximetry's sensitivity for detecting aspiration ranged wildly (10-87%) with confounding variables in every study \u2014 the evidence does not support using oxygen desaturation as a reliable aspiration indicator.",
+    "summary": "Systematic review of 10 studies comparing pulse oximetry with instrumental confirmation of aspiration. All studies were rated Level III-2 diagnostic evidence; sensitivity ranged from 10% to 87%, most studies found no association between aspiration and desaturation, and the authors conclude current evidence doesn't support pulse oximetry to detect aspiration.",
     "isFoundation": true,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "10 studies reviewed; sensitivity of pulse oximetry for detecting aspiration ranged from 10% to 87% across studies.",
-      "Potentially confounding variables (e.g. comorbid respiratory disease, supplemental oxygen use) were present in every study reviewed.",
-      "The majority of studies failed to demonstrate a reliable relationship between aspiration events and oxygen desaturation.",
-      "Authors conclude current evidence does not support relying on pulse oximetry to detect aspiration."
+      "Of 294 articles, 10 met inclusion criteria (pulse oximetry with simultaneous gold-standard instrumental confirmation of aspiration).",
+      "All 10 were rated Level III-2 on the Australian diagnostic levels of evidence.",
+      "Sensitivity for detecting aspiration ranged from 10% to 87%.",
+      "Confounds included defining desaturation within measurement error (~2%), mixed populations, mixed textures and lack of comparison groups.",
+      "Most studies failed to show an association between observed aspiration and oxygen desaturation.",
+      "Conclusion: current evidence does not support pulse oximetry to detect aspiration."
     ],
-    "clinicalApplication": "This is an important myth-correction for bedside practice: a drop in oxygen saturation during a swallow trial should not be treated as a reliable stand-alone sign of aspiration, and a stable oxygen level should not be used to rule aspiration out \u2014 especially in patients with underlying respiratory disease like COPD, where desaturation has many causes unrelated to swallowing. Continue to rely on validated clinical/instrumental assessment (e.g. cervical auscultation findings alongside FEES or MBSS) rather than pulse oximetry trends as your primary aspiration indicator.",
+    "clinicalApplication": "Don't rely on oxygen desaturation to rule aspiration in or out during a swallow assessment. Use instrumental assessment when you need to confirm aspiration.",
     "sessionStats": {
-      "bestFit": "Any patient undergoing bedside swallow evaluation, particularly those with comorbid respiratory disease"
+      "bestFit": "Adults undergoing swallow evaluation"
     },
     "bestFitCriteria": [
-      "Bedside swallow evaluation in progress or being planned",
-      "Comorbid respiratory disease (e.g. COPD) that could confound oximetry readings",
-      "Clinician currently using or considering pulse oximetry as part of aspiration risk assessment"
+      "Clinicians deciding on bedside aspiration screening methods.",
+      "Settings where pulse oximetry is used during swallow trials.",
+      "Patients whose aspiration status needs confirming."
     ]
   },
   {
@@ -8495,25 +8454,25 @@
       "device use",
       "adult"
     ],
-    "summary": "Survey of 216 adults with ALS on their AAC device use and service delivery experiences, identifying gaps in timing, access, and follow-up support.",
+    "summary": "Anonymous online survey of 216 people with ALS in the U.S. (2021) about AAC use and services. Over 70% had some speech disturbance and about half used aided communication face to face; among those with severe speech impairment, over 90% used speech-generating devices. Most had seen an SLP, but timing and frequency varied, and fewer than half said family had received communication education.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "Surveyed 216 people with ALS in the U.S. about real-world AAC use and service delivery",
-      "Identified patterns in how and when AAC was introduced relative to disease progression",
-      "Surfaced gaps between clinical AAC service delivery and what device users actually needed day to day"
+      "Cross-sectional data were collected from 216 people with ALS through an anonymous online questionnaire in 2021.",
+      "Over 70% reported at least some detectable speech disturbance; about half used aided communication in face-to-face interactions.",
+      "Among those with severe speech impairment, over 90% used speech-generating devices and just over half used low-tech AAC.",
+      "Most had met with an SLP about speech and communication, but timing of first intervention and frequency of follow-up varied.",
+      "Fewer than half reported that family or other important people had received communication education or support.",
+      "Respondents also described phone and video calls, access methods, mounting, word prediction, stored phrases, and message and voice banking."
     ],
-    "clinicalApplication": "Use this to inform AAC service delivery timing and follow-up practices with ALS patients \u2014 the survey highlights where standard AAC introduction/support workflows commonly fall short of patient need, which can guide when to introduce device trials and how to structure ongoing device support rather than a one-time evaluation.",
+    "clinicalApplication": "Refer people with ALS early for AAC, re-evaluate as needs change, include communication partners in education, and support multimodal communication (high- and low-tech).",
     "sessionStats": {
-      "frequency": "N/A \u2014 survey study, not a treatment protocol",
-      "sessionLength": "N/A",
-      "dose": "N/A",
-      "bestFit": "Adults with ALS at any stage being considered for AAC evaluation or already using AAC"
+      "bestFit": "Adults with ALS"
     },
     "bestFitCriteria": [
-      "Adult with ALS or progressive motor speech decline",
-      "Clinician evaluating when/how to introduce AAC",
-      "Program looking to improve AAC service delivery workflow"
+      "Adults with ALS at any stage.",
+      "Planning AAC referral timing and follow-up.",
+      "Involving family and communication partners."
     ]
   },
   {
@@ -8537,25 +8496,26 @@
       "adult onset",
       "case study"
     ],
-    "summary": "Single-subject case study of an adult with nine months of acquired functional stuttering, tracking assessment findings and outcomes of targeted treatment.",
+    "summary": "Single case study of an adult with a 9-month history of acquired stuttering. Assessment supported acquired functional stuttering; 8 tailored treatment sessions over two weeks, built on fluency improving during singing, reduced stuttered syllables across all speech tasks. The client regained natural fluency, improved quality of life and returned to work, with follow-up over 6 months.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Comprehensive baseline assessment supported a diagnosis of acquired functional stuttering",
-      "Stuttered syllable frequency reduced across all speech tasks following targeted treatment",
-      "Client achieved fluency restoration and returned to work"
+      "One adult with a 9-month history of acquired stuttering completed 2 baseline assessment sessions, then 8 treatment sessions over two weeks.",
+      "Baseline assessment supported a diagnosis of acquired functional stuttering.",
+      "Treatment was tailored to the client, based on the finding that fluency improved during singing.",
+      "Percent syllables stuttered decreased in conversation, picture description and reading.",
+      "The client regained previous natural fluency, improved in quality of life and resumed work shortly after treatment; 5 follow-up sessions over 6 months monitored maintenance.",
+      "The authors note differential diagnosis can be difficult and comprehensive assessment helps guide treatment."
     ],
-    "clinicalApplication": "For adults presenting with new-onset stuttering (no developmental history), this case supports a structured assessment-first approach to distinguish functional/acquired stuttering from neurogenic or developmental stuttering, followed by targeted, hierarchy-based treatment tracking stuttered syllables across tasks as the outcome measure.",
+    "clinicalApplication": "For adult-onset stuttering, complete a thorough assessment to tell neurogenic from functional stuttering, and use what improves fluency (here, singing) to shape treatment. This is a single case, so results may not generalize.",
     "sessionStats": {
-      "frequency": "1-2x/week",
-      "sessionLength": "45-60 min",
-      "dose": "Structured hierarchy from baseline speech tasks through generalization",
-      "bestFit": "Adults with acute/subacute acquired or functional stuttering onset"
+      "frequency": "8 sessions over 2 weeks",
+      "bestFit": "Adults with acquired (functional) stuttering"
     },
     "bestFitCriteria": [
-      "Adult with new-onset stuttering, no childhood stuttering history",
-      "Neurogenic and organic causes ruled out or being assessed concurrently",
-      "Motivated for structured behavioral intervention"
+      "Adults with stuttering that began in adulthood.",
+      "Cases where neurogenic vs functional stuttering is unclear.",
+      "Clients whose fluency improves in conditions such as singing."
     ]
   },
   {
@@ -8580,24 +8540,23 @@
       "neuromodulation",
       "adult"
     ],
-    "summary": "Narrative review of non-invasive neuromodulation (tDCS/TMS) as an adjunct to stuttering treatment, covering stimulation parameters and combined behavioral training.",
+    "summary": "Narrative review of non-invasive neuromodulation (tDCS and TMS) in stuttering \u2014 both as a way to study its nature and as an adjunct to treatment. It discusses factors that may affect efficacy (stimulation site, polarity, intensity, duration and pairing with behavioral training) and directions for future research.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "Reviews how stimulation site, polarity, intensity, and duration affect neuromodulation outcomes for stuttering",
-      "Discusses neuromodulation as an adjunct to, not replacement for, behavioral fluency treatment",
-      "Proposes future research directions addressing fluency alongside cognitive/psychological factors in people who stutter"
+      "tDCS and TMS have been widely used to boost treatment for neurogenic communication disorders and have recently drawn interest in stuttering.",
+      "They are being explored both to understand the nature of stuttering and as adjuncts to stuttering intervention.",
+      "Factors that may influence efficacy include stimulation location, polarity, intensity and duration, and whether stimulation is combined with behavioral training.",
+      "Future studies could target speech fluency as well as the psychological and cognitive aspects of stuttering."
     ],
-    "clinicalApplication": "Background reading for clinicians curious about emerging adjunctive neuromodulation approaches to stuttering treatment \u2014 useful context for counseling clients who ask about tDCS/TMS, though this is not itself a session protocol.",
+    "clinicalApplication": "Neuromodulation for stuttering is still a research area, not routine practice. This review helps you discuss emerging approaches with clients; behavioral treatment remains the core.",
     "sessionStats": {
-      "frequency": "N/A \u2014 narrative review, not a treatment protocol",
-      "sessionLength": "N/A",
-      "dose": "N/A",
-      "bestFit": "Clinicians researching adjunctive/emerging stuttering interventions"
+      "bestFit": "Background on emerging stuttering research"
     },
     "bestFitCriteria": [
-      "Clinician or client asking about non-invasive brain stimulation for stuttering",
-      "Programs considering research participation or adjunctive protocols"
+      "Adults who stutter asking about brain stimulation.",
+      "Clinicians keeping up with emerging adjunct treatments.",
+      "Not a stand-alone treatment protocol."
     ]
   },
   {
@@ -8623,24 +8582,27 @@
       "adult",
       "RCT"
     ],
-    "summary": "Multicenter RCT testing intensive swallowing rehabilitation combined with bilateral anodal tDCS versus intensive rehabilitation alone in adults with post-stroke dysphagia.",
+    "summary": "Multicenter double-blind RCT in ischemic stroke dysphagia: bilateral anodal tDCS or sham (1.5 mA, 20 min/day, 5 days/week for 2 weeks) combined with 6 weeks of intensive SLT. Both groups (46 completers) improved significantly on all outcomes (DOSS, PAS, MASA, SWAL-QoL), with no difference between active and sham tDCS. Exploratory analyses suggested extra MASA gains with tDCS after infratentorial stroke.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "Multicenter randomized design comparing intensive dysphagia rehab plus bilateral anodal tDCS vs. intensive rehab alone",
-      "Adds to a growing RCT evidence base for tDCS as an adjunct in post-stroke dysphagia recovery"
+      "Patients with supratentorial or infratentorial ischemic stroke and oropharyngeal dysphagia were randomized to bilateral anodal tDCS or sham.",
+      "Stimulation: 1.5 mA, 20 min/day, 5 days/week for 2 weeks, combined with intensive SLT over 6 weeks.",
+      "46 patients completed the protocol (24 active, 22 sham).",
+      "Both groups improved significantly on DOSS (primary), PAS, MASA and SWAL-QoL (p < 0.001), with no significant difference between active and sham.",
+      "DOSS was the most sensitive measure.",
+      "Exploratory: greater MASA gains with active tDCS in infratentorial strokes (p = 0.04); more severe baseline dysphagia was associated with larger gains."
     ],
-    "clinicalApplication": "Supports considering bilateral anodal tDCS as an adjunct to intensive swallowing rehabilitation in post-stroke dysphagia when tDCS equipment/protocols are available; otherwise reinforces the value of an intensive rehab dosing approach on its own.",
+    "clinicalApplication": "Intensive swallowing therapy drove meaningful recovery after stroke whether or not tDCS was added, so prioritize delivering intensive SLT. tDCS added no overall benefit in this trial; any benefit in subgroups is exploratory.",
     "sessionStats": {
-      "frequency": "Intensive protocol (multiple sessions/week per intensive rehab arm)",
-      "sessionLength": "Per intensive dysphagia rehab protocol",
-      "dose": "Intensive rehab +/- adjunctive bilateral anodal tDCS",
-      "bestFit": "Adults with post-stroke dysphagia in an intensive rehab setting"
+      "frequency": "Intensive SLT over 6 weeks; tDCS 5 days/week for the first 2 weeks",
+      "sessionLength": "tDCS 20 minutes/day",
+      "bestFit": "Post-stroke oropharyngeal dysphagia (ischemic stroke)"
     },
     "bestFitCriteria": [
-      "Adult post-stroke with confirmed dysphagia",
-      "Access to intensive rehab dosing and, optionally, tDCS equipment",
-      "No tDCS contraindications"
+      "Adults with oropharyngeal dysphagia after ischemic stroke.",
+      "Settings able to deliver intensive swallowing therapy.",
+      "Teams weighing whether to add tDCS."
     ]
   },
   {
@@ -8665,28 +8627,27 @@
       "Intensive Language Action Therapy",
       "Chronic Aphasia"
     ],
-    "summary": "A parallel-group RCT in 44 adults with chronic post-stroke aphasia found that Intensive Language Action Therapy (ILAT) \u2014 a communicative, game-based approach \u2014 produced significantly greater language gains and reduced depression compared to matched-intensity conventional naming/description therapy.",
+    "summary": "RCT of 44 people with chronic post-stroke aphasia comparing Intensive Language Action Therapy (ILAT, a development of constraint-induced aphasia therapy) with equally intensive conventional therapy (e.g., picture naming), each 2.5 h/day, 5 days/week for 2 weeks. ILAT produced significantly greater gains on a clinical language battery and also reduced depression scores.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "44 adults with chronic aphasia (\u226512 months post-stroke) were randomized to ILAT (n=23) or conventional therapy (CONV, n=21), both delivered at identical intensity: 2.5 hours/day, 5 days/week, for 2 weeks (12.5 hours/week).",
-      "ILAT used communicative language games (requesting, conversational planning) in small groups; CONV used matched picture-naming, description, and comprehension tasks.",
-      "Primary language outcome (Aachen Aphasia Test) showed a significant Time \u00d7 Therapy interaction (F(1,42)=7.42, P=0.009) \u2014 ILAT improved significantly (P<0.001) while CONV did not reach significance.",
-      "ILAT also produced a significant reduction in depression symptoms (BDI, P<0.001), with no significant change in the CONV group.",
-      "Everyday communication measures (ANELT, ACT) favored ILAT over CONV."
+      "44 people with chronic post-stroke aphasia were randomized to ILAT or conventional speech-language therapy.",
+      "Both were equally intensive: 2.5 hours/day, 5 days/week for 2 weeks.",
+      "ILAT practiced everyday communicative language use (e.g., requesting objects, proposing actions); conventional therapy included tasks such as picture naming.",
+      "A significant group \u00d7 time interaction (P = 0.009) showed stronger language gains with ILAT (P < 0.001), while conventional therapy gains weren't significant.",
+      "Depression scores (Beck Depression Inventory) were significantly reduced after ILAT."
     ],
-    "clinicalApplication": "For chronic post-stroke aphasia patients who have plateaued on traditional naming/description drills, ILAT offers an equally intensive but more communicatively-oriented alternative \u2014 structured requesting and conversational games delivered in small groups \u2014 that this trial found produced larger language gains and, notably, meaningfully reduced depression symptoms alongside communication improvement. Because both arms were matched for total treatment intensity, the comparison isolates the value of the communicative/game-based format itself, not just \"more therapy.\" Consider ILAT-style small-group, request-based games when a patient's engagement or mood has been a barrier to progress, not just their naming accuracy.",
+    "clinicalApplication": "When delivering intensive aphasia therapy, building it around communicative, everyday language use (as in ILAT) may give stronger language gains than conventional drill at the same intensity, with possible mood benefits.",
     "sessionStats": {
-      "frequency": "5 days/week",
-      "sessionLength": "2.5 hours/day (small groups of 3 patients + therapist)",
-      "dose": "2 weeks intensive (12.5 hours/week total)",
-      "bestFit": "Chronic post-stroke aphasia (\u226512 months post-onset)"
+      "frequency": "5 days/week for 2 weeks",
+      "sessionLength": "2.5 hours/day",
+      "dose": "About 25 hours total",
+      "bestFit": "Chronic post-stroke aphasia"
     },
     "bestFitCriteria": [
-      "Adults with chronic post-stroke aphasia, at least 12 months post-onset.",
-      "Patients who can tolerate an intensive 2-week, small-group therapy schedule.",
-      "Patients whose engagement, mood, or functional communication has plateaued with traditional naming/description therapy.",
-      "Settings that can support small-group (3:1) intensive scheduling."
+      "Adults with chronic aphasia after stroke.",
+      "Clients who can tolerate intensive daily therapy.",
+      "Settings able to run communicative group or game-based therapy."
     ]
   },
   {
@@ -8711,27 +8672,26 @@
       "Digital Health",
       "Speech Intelligibility"
     ],
-    "summary": "A South Korean multicenter RCT (n=73) found a smartphone-based speech therapy app was noninferior to traditional workbook-based dysarthria therapy for improving speech intelligibility in cognitively-intact poststroke patients without aphasia, over 4 weeks.",
+    "summary": "Single-blind noninferiority RCT at 3 South Korean hospitals: 73 adults with post-stroke dysarthria (cognitively intact, no aphasia, able to use a smartphone) received 4 weeks of either a smartphone speech-therapy app or conventional workbook-based therapy. Intelligibility improved in both groups (app 80.5\u219292.1; workbook 80.9\u219288.1), and the app was noninferior. Usability was high (SUS 89.6), adherence was 64.6%, and there were no treatment-related adverse events.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "73 poststroke patients with dysarthria (acute to chronic phases, cognitively intact, without aphasia) were randomized to a smartphone app-based therapy or traditional workbook-based therapy over 4 weeks.",
-      "Intelligibility scores rose from approximately 80 to 92 points in the digital group, meeting noninferiority criteria versus conventional workbook therapy.",
-      "The app scored 89.6/100 on usability measures, suggesting strong patient acceptance of the self-directed digital format.",
-      "Findings held across acute, subacute, and chronic stroke phases in this cognitively-intact sample."
+      "73 adults with post-stroke dysarthria were randomized: 38 to the smartphone app and 35 to workbook-based therapy, each for 4 weeks.",
+      "Eligibility: age \u226519, cognitively intact, no aphasia, able to use a smartphone; acute to chronic stroke phases.",
+      "Speech intelligibility (0\u2013100 perceptual rating) improved from 80.48 to 92.08 with the app and from 80.94 to 88.11 with the workbook.",
+      "Adjusted difference 4.49 (95% CI 0.61\u20138.37), meeting the prespecified noninferiority margin.",
+      "No significant group differences on secondary speech or psychological outcomes.",
+      "System Usability Scale 89.6; app-logged adherence 64.6%; no treatment-related adverse events."
     ],
-    "clinicalApplication": "This trial supports offering a self-directed smartphone app as a legitimate alternative to paper workbook homework for dysarthria therapy in cognitively intact stroke patients without co-occurring aphasia \u2014 intelligibility gains were comparable and patient-rated usability was high. Particularly useful for extending practice dose between sessions or supporting patients with limited direct SLP contact time (early discharge, rural/telehealth caseloads), while reserving direct clinician time for patients needing more hands-on cueing or with cognitive-linguistic complexity a self-directed app can't accommodate.",
+    "clinicalApplication": "A smartphone-based speech therapy app can be as effective as workbook home practice for mostly mild-to-moderate post-stroke dysarthria in cognitively intact adults without aphasia. Results may not apply to people with cognitive deficits, aphasia or limited smartphone skills.",
     "sessionStats": {
-      "frequency": "Self-directed app practice",
-      "sessionLength": "Not specified in abstract",
-      "dose": "4 weeks",
-      "bestFit": "Poststroke dysarthria, cognitively intact, without aphasia"
+      "frequency": "4-week program",
+      "bestFit": "Mild-to-moderate post-stroke dysarthria; cognitively intact smartphone users"
     },
     "bestFitCriteria": [
-      "Adults with poststroke dysarthria across acute to chronic phases.",
-      "Cognitively intact patients without co-occurring aphasia (population studied).",
-      "Patients comfortable with smartphone-based, self-directed home practice.",
-      "Settings looking to extend practice dose beyond direct clinician contact time."
+      "Adults with post-stroke dysarthria, mostly mild to moderate.",
+      "Cognitively intact, without aphasia.",
+      "Able to use a smartphone for home practice."
     ]
   },
   {
@@ -8756,25 +8716,25 @@
       "Device Configuration",
       "Usability"
     ],
-    "summary": "A controlled usability study found that grid size (32 vs. 50 icons) and background color interact to affect message-construction speed on gaze-controlled speech-generating devices \u2014 colored backgrounds erased the speed advantage of smaller grids, and grid-size effects only emerged from the second word onward.",
+    "summary": "Experiment on how grid size (32 vs 50 symbols) and background colors affect selection speed when a speech-generating device is operated by eye gaze. Participants built three-word messages; background colors coded by word category reduced the effect of grid size, weakening the speed advantage of the smaller grid. The small-grid advantage appeared for the second and third words, not the first.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "Participants constructed multi-word messages by selecting pictorial symbols via eye-gaze, using either a 32-icon or 50-icon grid layout, with varying background treatments (colored vs. plain).",
-      "A significant interaction emerged between grid size and background color: colored backgrounds diminished the selection-speed advantage that smaller (32-icon) grids otherwise provided.",
-      "Grid-size effects on selection speed only appeared for the second and third words in a message \u2014 not the first word \u2014 suggesting layout effects compound as message length increases."
+      "Participants selected pictorial symbols by gaze to construct three-word messages on a computer screen.",
+      "Symbols were shown in a small (32-icon) or large (50-icon) grid, organized by word category, with either distinct background colors or a uniform white background.",
+      "There was a significant interaction between grid size and background color: colors reduced the impact of grid size.",
+      "The faster selection speed of the small grid was weakened when background colors were used.",
+      "The small-grid advantage affected selection speed for the second and third words, not the first.",
+      "Findings were consistent with prior studies of manually operated SGDs."
     ],
-    "clinicalApplication": "When configuring a gaze-controlled speech-generating device, grid size and background styling aren't independent choices \u2014 a busier/colored background can cancel out the speed benefit of a simpler, smaller grid. For users composing longer, multi-word messages (where the effect was strongest), prioritize a smaller grid with a plain background rather than assuming a colorful, more \"engaging\" interface is neutral. Worth factoring into AAC device trials and configuration for adults using eye-gaze access, particularly those for whom selection speed and fatigue are limiting factors (e.g., ALS, severe motor impairment).",
+    "clinicalApplication": "When setting up an eye-gaze communication device, color-coding symbols by word category can help offset the slowdown of a larger grid. Consider grid size and color coding together when balancing vocabulary size against speed. The abstract doesn't describe the participants, so check the full text before generalizing.",
     "sessionStats": {
-      "frequency": "N/A \u2014 device configuration study, not a treatment protocol",
-      "sessionLength": "N/A",
-      "dose": "N/A",
-      "bestFit": "Adults using or being evaluated for gaze-controlled AAC/speech-generating devices"
+      "bestFit": "Eye-gaze SGD layout decisions"
     },
     "bestFitCriteria": [
-      "Adults using or being fitted for eye-gaze-controlled speech-generating devices.",
-      "Especially relevant for users composing longer, multi-word messages rather than single-word selections.",
-      "Useful during AAC device trials/configuration decisions, not a clinical treatment protocol."
+      "Clients using or trialing eye-gaze speech-generating devices.",
+      "Deciding on grid size and color coding.",
+      "AAC device setup and customization."
     ]
   },
   {
@@ -8802,29 +8762,26 @@
       "Parkinson's disease",
       "Compensatory strategies"
     ],
-    "summary": "Large multi-site RCT (n=515) testing whether chin-down posture or thickened liquids (nectar- vs. honey-thick) reduce 3-month pneumonia incidence in adults 50+ with dementia or Parkinson's disease who aspirate thin liquids. No intervention significantly outperformed another on pneumonia rates, and thickened liquids carried higher dehydration, UTI, and fever risk. Companion outcome paper to Logemann et al. 2008, from the same multi-site trial program.",
+    "summary": "RCT of 515 patients aged 50+ with dementia or Parkinson disease who aspirated thin liquids on videofluoroscopy, across 47 hospitals and 79 subacute facilities. Chin-down posture with thin liquids vs nectar- or honey-thick liquids gave similar 3-month pneumonia incidence (9.8% vs 11.6%); honey-thick trended worse than nectar (15.0% vs 8.4%, not significant). Thickened liquids were associated with more dehydration, UTI and fever.",
     "isFoundation": false,
     "researchFindings": [
-      "Multi-site RCT (n=515: chin-down n=259, nectar-thick n=133, honey-thick n=123) enrolled June 1998\u2013Sept 2005 across 47 hospitals and 79 subacute facilities.",
-      "Participants were adults 50+ with dementia or Parkinson's disease who showed thin liquid aspiration on videofluoroscopy.",
-      "Overall 3-month pneumonia incidence across all groups was 11%.",
-      "Chin-down posture vs. thickened liquids: 9.8% vs. 11.6% pneumonia incidence (HR 0.84, 95% CI 0.49\u20131.45, p=0.53) \u2014 not a statistically significant difference.",
-      "Nectar-thick vs. honey-thick liquids: 8.4% vs. 15.0% pneumonia incidence (HR 0.50, 95% CI 0.23\u20131.09, p=0.083) \u2014 a trend favoring nectar-thick that did not reach statistical significance.",
-      "Thickened-liquid groups had higher rates of dehydration (6% vs. 2%), urinary tract infection (6% vs. 3%), and fever (4% vs. 2%) compared to chin-down posture.",
-      "Study did not find a definitive superior intervention for reducing pneumonia incidence among the three compensatory strategies tested.",
-      "Limitations: no untreated control group, only 3 months of follow-up, unblinded treating clinicians, and wide confidence intervals limiting statistical power."
+      "515 patients aged 50+ with dementia or Parkinson disease who aspirated thin liquids on videofluoroscopy were randomized: chin-down posture (n = 259), nectar-thick (n = 133) or honey-thick liquids (n = 123) in a neutral head position; 504 were followed for 3 months.",
+      "Overall 3-month pneumonia incidence was 11%, lower than expected.",
+      "Chin-down 9.8% vs thickened liquids 11.6% (HR 0.84, 95% CI 0.49\u20131.45; P = 0.53).",
+      "Nectar-thick 8.4% vs honey-thick 15.0% (HR 0.50, 95% CI 0.23\u20131.09; P = 0.083).",
+      "Thickened liquids vs chin-down had more dehydration (6% vs 2%), urinary tract infection (6% vs 3%) and fever (4% vs 2%).",
+      "Limitations: no untreated control group, 3-month follow-up, unblinded care providers, wide confidence intervals; no definitive conclusion about superiority."
     ],
-    "clinicalApplication": "This is the primary pneumonia-outcome paper from the same multi-site trial that produced Logemann et al. 2008 \u2014 use the two together. Where Logemann 2008 showed honey-thick liquids reduced in-the-moment aspiration on videofluoroscopy, this trial's actual clinical outcome (3-month pneumonia incidence) showed no compensatory strategy was clearly superior, and thickened liquids came with a higher burden of dehydration, UTI, and fever. This is a key counterpoint when a family or care team assumes thicker liquids are automatically \"safer\": reduced aspiration on imaging did not translate into fewer pneumonias, and thickened liquids carry their own real medical risk. Use this evidence to support individualized decision-making \u2014 weighing aspiration risk, hydration status, palatability/compliance, and quality of life \u2014 rather than defaulting to maximal thickening. Document the rationale for whichever strategy is chosen in terms of this full risk-benefit picture.",
+    "clinicalApplication": "For people with dementia or Parkinson disease who aspirate thin liquids, neither chin-down posture nor thickened liquids was shown to be superior for preventing pneumonia. Watch for dehydration and other complications with thickened liquids, and be cautious about honey-thick liquids.",
     "sessionStats": {
-      "frequency": "Compensatory strategy \u2014 implemented daily at meals",
-      "bestFit": "Adults 50+ with dementia or PD and confirmed thin liquid aspiration on videofluoroscopy"
+      "bestFit": "Adults 50+ with dementia or Parkinson disease who aspirate thin liquids"
     },
     "bestFitCriteria": [
-      "Adults 50+ with dementia or Parkinson's disease and confirmed thin liquid aspiration on instrumental assessment.",
-      "Clinical decision-making between chin-down posture and liquid thickening as compensatory strategies.",
-      "Counseling conversations with families/care teams about pneumonia risk, hydration tradeoffs, and the limits of aspiration-reduction-as-proxy-for-pneumonia-prevention.",
-      "Goals-of-care discussions weighing quality of life against modest, non-significant risk differences between strategies."
-    ]
+      "Adults with dementia or Parkinson disease who aspirate thin liquids on instrumental assessment.",
+      "Deciding between postural strategies and thickened liquids.",
+      "Monitoring hydration in patients on thickened liquids."
+    ],
+    "isTreatmentFocused": true
   },
   {
     "id": "harvey-2025-pheed-dysphagia-stroke",
@@ -8883,8 +8840,8 @@
     "year": 2025,
     "pmid": "40189593",
     "url": "https://doi.org/10.1186/s42466-025-00380-5",
-    "evidenceLevel": "2",
-    "evidenceType": "Subgroup analysis of a prospective multicentre observational cohort",
+    "evidenceLevel": "3",
+    "evidenceType": "Subgroup analysis of a registry study (uncontrolled)",
     "areas": [
       "Swallowing"
     ],
@@ -8897,28 +8854,25 @@
       "Acute Care",
       "Neurogenic Dysphagia"
     ],
-    "summary": "A subgroup analysis of the PHADER cohort (14 centres, Austria/Germany/UK) in 57 adults with non-stroke neurogenic dysphagia after mechanical ventilation and tracheotomy found that a lower PES sensory threshold and earlier initiation of PES both predicted greater swallowing improvement.",
+    "summary": "Subgroup analysis of the PHADER registry: 57 patients with non-stroke neurogenic dysphagia (traumatic brain injury, critical illness polyneuropathy and other conditions) who had needed mechanical ventilation and tracheotomy and received pharyngeal electrical stimulation (PES). A lower perceptual threshold at the first PES session and earlier intervention predicted greater improvement in dysphagia severity.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "57 adults (mean age 63.6 years, 70.2% male) with non-stroke neurogenic oropharyngeal dysphagia requiring mechanical ventilation and tracheotomy were analyzed; etiologies included traumatic brain injury (38.6%), critical illness polyneuropathy (26.4%), and other neurological conditions (35.0%).",
-      "A lower PES perceptual sensory threshold at the first session (mean 15.3 mA) predicted greater Dysphagia Severity Rating Scale (DSRS) improvement at day 9 (p=0.027), suggesting better-preserved pharyngeal sensation drives faster early response.",
-      "Earlier initiation of PES after injury was associated with greater DSRS improvement at 3 months (p=0.004).",
-      "Findings support that earlier PES initiation in ICU-acquired, non-stroke neurogenic dysphagia is associated with better longer-term swallowing outcomes.",
-      "Limitations: no control group, small and heterogeneous etiology subgroups, limited data on disease trajectory/progression, and no standardized timing protocol for starting PES across sites."
+      "57 non-stroke patients who had required mechanical ventilation and tracheotomy were analyzed (mean age 63.6; 70% male).",
+      "Causes: traumatic brain injury 38.6%, critical illness polyneuropathy 26.4%, other neurological conditions 35.0%.",
+      "Regression predicted improvement on the Dysphagia Severity Rating Scale, adjusting for age, sex, time to PES, perceptual threshold and stimulation intensity.",
+      "A lower PES perceptual threshold at the first session predicted success at Day 9 (p = 0.027).",
+      "Earlier intervention predicted success at 3 months (p = 0.004).",
+      "The parent PHADER study had found PES can reduce dysphagia severity in this population."
     ],
-    "clinicalApplication": "In ICU, LTACH, or inpatient rehab settings managing tracheostomized, mechanically-ventilated patients with neurogenic dysphagia from TBI, critical illness polyneuropathy, or other non-stroke etiologies, this analysis supports advocating for earlier referral to a PES-capable team once the patient is medically stable, rather than waiting until late in the ICU course. A quick bedside check of pharyngeal sensory threshold during the first PES session may also help the team set expectations: patients with lower (better-preserved) sensory thresholds may show faster early gains. This is real-world, non-randomized predictor data (not a treatment protocol in itself), so it is most useful for timing/referral decisions and discussions with the medical team about when to pursue PES, rather than as a standalone session plan.",
+    "clinicalApplication": "Where PES is available, earlier treatment and a lower first-session perceptual threshold were linked to better outcomes in tracheotomized non-stroke neurogenic dysphagia. There was no control group, so these are predictors of improvement, not proof that PES caused it.",
     "sessionStats": {
-      "frequency": "Once daily for 3 consecutive days (standard PES protocol)",
-      "sessionLength": "Approximately 10 minutes per session",
-      "dose": "Stimulation intensity individualized to sensory/pain threshold at first session",
-      "bestFit": "Non-stroke neurogenic dysphagia after prolonged mechanical ventilation and tracheotomy (TBI, critical illness polyneuropathy, other etiologies)"
+      "bestFit": "Non-stroke neurogenic dysphagia after ventilation and tracheotomy"
     },
     "bestFitCriteria": [
-      "Adults with tracheostomy and ventilator-associated neurogenic dysphagia from non-stroke causes (TBI, ICU-acquired polyneuropathy, etc.).",
-      "ICU, LTACH, or inpatient rehab teams deciding when to refer for pharyngeal electrical stimulation.",
-      "Clinicians needing real-world predictor data (not just RCT efficacy data) to support timing of a neurostimulation referral.",
-      "Teams tracking PES response who want an early signal (sensory threshold) for likely trajectory."
+      "Adults with neurogenic (non-stroke) dysphagia in or after critical care.",
+      "Patients who needed mechanical ventilation and tracheotomy.",
+      "Settings that offer pharyngeal electrical stimulation."
     ]
   },
   {
@@ -8944,22 +8898,24 @@
       "Aphasia",
       "ALS"
     ],
-    "summary": "A scoping review of 10 studies identifies which tools exist to measure communication-related quality of life in adults with acquired neurological conditions who use AAC, and finds major gaps in how communication partners and accessibility accommodations are addressed.",
+    "summary": "Scoping review of tools for measuring communication-related quality of life (CRQoL) in adults with acquired neurological disorders who use AAC. Ten papers used CRQoL-related assessment tools; there was little information on how communication partners were involved or how AAC users could access the tools with adaptations or partner support.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "Searched six databases and identified 10 studies that used tools to measure communication-related quality of life (CRQoL) in adults with acquired neurological disorders (e.g., aphasia, ALS, TBI) who use AAC.",
-      "Existing CRQoL tools provide little information on how communication partners are involved in the assessment process.",
-      "Few tools explain how AAC users with co-occurring physical, cognitive, or language impairments can access the measure itself with adaptations or partner support \u2014 creating a validity gap for the very population being assessed.",
-      "The authors call for development of CRQoL tools, and accessible administration methods, designed explicitly for AAC users rather than adapted from general quality-of-life measures."
+      "Six databases were searched for tools that assess communication-related quality of life in adult AAC users with acquired neurological disorders.",
+      "10 papers used assessment tools related to CRQoL.",
+      "Data on how communication partners were involved in assessment were limited.",
+      "There was little information on how AAC users could access the tools through adaptations or partner support.",
+      "The authors call for research on CRQoL tools and access methods for AAC users."
     ],
-    "clinicalApplication": "When selecting an outcome measure to document communication-related quality of life for an adult AAC user (post-stroke aphasia, ALS, TBI, etc.), be aware that most available tools were not designed with AAC access needs in mind \u2014 review how a tool will actually be administered (self-report vs. proxy/partner-report) and whether format adaptations (e.g., larger print, partner-assisted scanning, simplified language) are needed before use. Document informally when a partner or facilitator was involved in completing a CRQoL measure, since this is rarely standardized across tools and affects how results should be interpreted. This review is a resource for choosing or critiquing QoL outcome measures, not a treatment protocol.",
-    "sessionStats": {},
+    "clinicalApplication": "When measuring quality of life with adults who use AAC, plan how they will access the measure \u2014 adapted formats, their AAC system or partner support \u2014 and document those adaptations, since few tools address this.",
+    "sessionStats": {
+      "bestFit": "Adults with acquired neurological disorders who use AAC"
+    },
     "bestFitCriteria": [
-      "Adults with acquired neurological AAC needs (post-stroke aphasia, ALS, TBI, etc.) where quality-of-life outcome tracking is part of the care plan.",
-      "SLPs selecting or critiquing a communication-related quality-of-life measure for documentation or research.",
-      "Programs building AAC outcome-measurement protocols who need to know current tool limitations.",
-      "Clinicians advocating for partner-inclusive or accessible administration of outcome measures."
+      "Adults who use AAC after stroke, TBI or progressive neurological disease.",
+      "Choosing quality-of-life outcome measures.",
+      "Clients with physical, cognitive or language barriers to standard questionnaires."
     ]
   },
   {
@@ -8969,10 +8925,10 @@
     "authors": "Gattie, M., Lieven, E., & Kluk, K.",
     "authorShort": "Gattie et al.",
     "journal": "Journal of Fluency Disorders",
-    "year": 2025,
+    "year": 2024,
     "pmid": "39708697",
     "url": "https://doi.org/10.1016/j.jfludis.2024.106085",
-    "evidenceLevel": "1a",
+    "evidenceLevel": "2",
     "evidenceType": "Systematic review (epidemiology/prevalence)",
     "areas": [
       "Fluency"
@@ -8984,23 +8940,24 @@
       "Adults",
       "Screening"
     ],
-    "summary": "A PRISMA systematic review evaluating methods for identifying stuttering in large populations estimates adult stuttering prevalence at roughly 0.6-0.7%, and highlights that because stuttering is rare, screening tools need very high specificity to avoid being swamped by false positives.",
+    "summary": "Systematic review of methods for identifying stuttering in large populations. Of 15 datasets appraised, 3 met quality criteria, putting adult stuttering prevalence at about 0.6\u20130.7%. Because stuttering is rare, population measures need very high specificity (~99.9%), and covert stuttering is likely underestimated.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
-      "Of 15 large-population datasets assessed for quality, only 3 met inclusion criteria, yielding adult prevalence estimates of 0.67% (ages 14-17), 0.21% (ages 16-20), and 0.63% (over 21).",
-      "The authors conclude best-estimate adult stuttering prevalence is between 0.6-0.7%, below the commonly cited ~1% figure.",
-      "Because stuttering is rare in the general population, even a small false-positive rate can outnumber true cases in large-scale screening; the authors recommend very high specificity (around 99.9%) for identification tools, with somewhat more tolerance for lower sensitivity (~90%).",
-      "Covert stuttering is likely under-captured by existing identification methods; a companion analysis by the same authors estimated prevalence at 0.96% after adjusting for this.",
-      "One outlier estimate (from military conscript/healthcare screening data) was flagged as likely biased by its sampling source rather than reflecting true population prevalence."
+      "15 datasets were assessed using an adapted Joanna Briggs Institute prevalence appraisal tool; 3 met inclusion criteria.",
+      "Estimates: 0.67% at ages 14\u201317, 0.21% at ages 16\u201320 (military conscript data, considered an outlier) and 0.63% over age 21.",
+      "The review concludes adult stuttering prevalence is between 0.6% and 0.7%.",
+      "Because prevalence is low, measures need very high specificity (99.9% suggested) to avoid false positives; sensitivity can be lower (90% suggested).",
+      "Covert stuttering is likely underestimated; the companion paper estimates 0.96%, in line with the commonly cited 1%."
     ],
-    "clinicalApplication": "This review is useful context rather than a treatment protocol: it helps medical SLPs and program administrators correctly estimate how many adults with stuttering to expect in a given population (e.g., when justifying caseload, staffing, or screening programs), and cautions against relying on screening or self-report tools with low specificity, which can substantially overestimate true prevalence. It is also useful for patient/family education \u2014 many adults who stutter are not aware of how common (or uncommon) the condition is, and accurate prevalence figures can help normalize their experience without overstating it.",
-    "sessionStats": {},
+    "clinicalApplication": "Use about 0.6\u20131% as the adult stuttering prevalence when educating clients or planning services, and remember that covert stuttering is likely missed by population surveys.",
+    "sessionStats": {
+      "bestFit": "Background on adult stuttering prevalence"
+    },
     "bestFitCriteria": [
-      "SLPs or administrators estimating expected caseload/prevalence of adults who stutter in a given population.",
-      "Clinicians or researchers designing or evaluating a large-scale stuttering screening or identification method.",
-      "Patient education contexts where accurate prevalence information is requested.",
-      "Programs building epidemiological or public-health-facing materials about stuttering."
+      "Counseling adults who stutter.",
+      "Service planning and advocacy.",
+      "Background reading on stuttering epidemiology."
     ]
   },
   {
@@ -9013,8 +8970,8 @@
     "year": 2025,
     "pmid": "41202268",
     "url": "https://doi.org/10.1044/2025_JSLHR-25-00336",
-    "evidenceLevel": "2",
-    "evidenceType": "Nonrandomized Type II hybrid implementation-effectiveness study",
+    "evidenceLevel": "3",
+    "evidenceType": "Nonrandomized implementation-effectiveness study (single group)",
     "areas": [
       "Language"
     ],
@@ -9027,29 +8984,27 @@
       "Implementation Science",
       "Public Health System"
     ],
-    "summary": "A real-world implementation study of the Comprehensive, High-Dose Aphasia Treatment (CHAT) program \u2014 about 50 hours of goal-directed therapy over 8 weeks \u2014 in an Australian public rehabilitation hospital found significant, durable gains in language, communication participation, and quality of life across 14 cohorts totaling 65 adults with post-stroke aphasia.",
+    "summary": "Nonrandomized hybrid implementation-effectiveness study of CHAT, a modified intensive comprehensive aphasia program offering 50 hours of goal-directed therapy over 8 weeks in an Australian public rehabilitation service. 65 of 67 adults with post-stroke aphasia completed it (average 46.6 hours), with significant gains in language impairment, communication activity/participation and quality of life after therapy and at 3 months; 89% improved meaningfully on at least one measure.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
-      "67 adults with post-stroke aphasia consented and 65 completed the CHAT program across 14 cohorts run between February 2021 and December 2023 at a public rehabilitation facility in Brisbane, Australia.",
-      "Participants received an average of 46.6 hours of therapy against a target dose of 50 hours over 8 weeks, combining individual therapy, group therapy, and self-management practice \u2014 a modified, system-feasible version of the Intensive Comprehensive Aphasia Programme (ICAP) model.",
-      "Group-level analyses showed statistically significant improvements in language impairment, communication activity and participation, and quality-of-life measures both immediately post-therapy and at 3-month follow-up (p < .05).",
-      "89% of participants showed significant improvement on at least one outcome measure.",
-      "The study demonstrates that a high-dose, ICAP-style program can be feasibly delivered within standard public health care resourcing, not just in specialized research clinics.",
-      "This is an implementation/effectiveness study (not a randomized controlled trial), so causal claims are more limited than an RCT, though the real-world, public-hospital setting strengthens its relevance to typical clinical practice."
+      "67 adults with post-stroke aphasia consented; 14 cohorts were delivered from February 2021 to December 2023.",
+      "CHAT provides 50 hours of goal-directed aphasia rehabilitation over 8 weeks.",
+      "65 participants completed the program, receiving an average of 46.6 hours of therapy.",
+      "Group-level improvements in language impairment, communication activity and participation, and quality of life were significant (p < .05) after therapy and at 3-month follow-up.",
+      "89% of participants showed significant change (beyond minimal detectable change) on at least one outcome measure.",
+      "There was no control group."
     ],
-    "clinicalApplication": "For medical SLPs in hospital or public rehabilitation settings considering whether an intensive, high-dose aphasia program is feasible outside a specialized research clinic, CHAT offers a replicable, system-tested model: roughly 50 hours of combined individual and group therapy delivered over 8 weeks, run in repeating cohorts to manage caseload. Programs do not need to hit the full target dose to see meaningful change \u2014 this cohort averaged 46.6 of 50 target hours and still saw significant, durable gains. Use this as a template for proposing or structuring an intensive aphasia program within existing hospital resourcing, and to set realistic expectations with administrators about dose, cohort size, and staffing needed to replicate these outcomes.",
+    "clinicalApplication": "A modified ICAP of about 50 hours over 8 weeks can be delivered within a public health service, with lasting gains across impairment, function and quality of life. Without a control group, the size of the treatment effect can't be separated from other factors.",
     "sessionStats": {
-      "frequency": "Repeating 8-week cohorts combining daily individual and group therapy",
-      "sessionLength": "Varies by component (individual + group + self-management)",
-      "dose": "Target 50 hours over 8 weeks (cohort average: 46.6 hours delivered)",
-      "bestFit": "Adults with post-stroke aphasia who can commit to an 8-week intensive program in a public hospital/rehab system"
+      "frequency": "8 weeks",
+      "dose": "50 hours planned (average 46.6 delivered)",
+      "bestFit": "Post-stroke aphasia; public rehabilitation settings"
     },
     "bestFitCriteria": [
-      "Adults with post-stroke aphasia, at any severity or chronicity, able to tolerate an intensive multi-week program.",
-      "Hospital or public rehabilitation systems evaluating whether an ICAP-style program is feasible with existing staffing and resources.",
-      "Administrators or program managers who need real-world (not just research-clinic) evidence that high-dose aphasia treatment is deliverable at scale.",
-      "SLPs designing a cohort-based intensive therapy model rather than 1:1 scheduling."
+      "Adults with aphasia after stroke.",
+      "Clients able to attend a high-dose, multi-week program.",
+      "Services planning to implement an ICAP-style model."
     ]
   },
   {
