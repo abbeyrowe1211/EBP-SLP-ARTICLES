@@ -4,24 +4,30 @@
 // practice mode is Pediatric (asTab).
 
 import React, { useMemo, useState } from 'react';
-import { View, Text, ScrollView, Pressable, TextInput, StyleSheet } from 'react-native';
+import { View, Text, ScrollView, Pressable, TextInput, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter, useLocalSearchParams } from 'expo-router';
 import { colors } from '@/theme/colors';
 import { text } from '@/theme/typography';
 import { EVIDENCE_COLORS } from '@/data/articles';
-import { SearchIcon } from '@/components/icons/NavIcons';
+import { SearchIcon, SavedIcon } from '@/components/icons/NavIcons';
+import { toggleSavedArticle } from '@/store/savedArticlesStore';
+import { hapticLight } from '@/utils/haptics';
+import { useSavedIds } from '../useSavedIds';
+import { isPremium } from '@/config/premium';
+import { BrowseAudienceSwitch } from '../components/AudienceSwitch';
 import { usePedsArticles } from '../pedsArticles';
 import { PEDS_AREAS, AGE_RANGES, pedsAreaMeta } from '../options';
 import type { AgeRangeId, PedsArea } from '../types';
 
-export const PedsBrowseScreen: React.FC<{ asTab?: boolean }> = ({ asTab = false }) => {
+export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: boolean }> = ({ asTab = false, showAudienceSwitch = false }) => {
   const router = useRouter();
   const params = useLocalSearchParams<{ area?: string }>();
   const articles = usePedsArticles();
   const [area, setArea] = useState<PedsArea | null>((params.area as PedsArea) || null);
   const [age, setAge] = useState<AgeRangeId | null>(null);
   const [query, setQuery] = useState('');
+  const savedIds = useSavedIds();
 
   const shown = useMemo(() => {
     const rank: Record<string, number> = { '1a': 0, '1b': 1, '2': 2, '3': 3 };
@@ -34,6 +40,24 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean }> = ({ asTab = false 
       .filter((a) => (!area || a.areas.includes(area)) && (!age || a.ageRanges.includes(age)) && matches(a))
       .sort((a, b) => (rank[a.evidenceLevel] ?? 4) - (rank[b.evidenceLevel] ?? 4) || b.year - a.year);
   }, [articles, area, age, query]);
+
+  // Lightning bolt — generate a session plan (treatment-focused articles only)
+  const handleGenerate = (a: (typeof articles)[number]) => {
+    Alert.alert(
+      '⚡ Generate session plan',
+      `Create an evidence-based plan from:\n"${a.shortTitle}"`,
+      [
+        { text: 'Cancel', style: 'cancel' },
+        {
+          text: 'Generate',
+          onPress: () => {
+            if (!isPremium()) { router.push('/paywall'); return; }
+            router.push({ pathname: '/peds/builder', params: { articleId: a.id } });
+          },
+        },
+      ],
+    );
+  };
 
   return (
     <SafeAreaView edges={['top']} style={styles.container}>
@@ -53,6 +77,8 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean }> = ({ asTab = false 
           <View style={{ width: 50 }} />
         </View>
       )}
+
+      {showAudienceSwitch && <BrowseAudienceSwitch />}
 
       <View style={styles.searchBar}>
         <SearchIcon color={colors.textMuted} size={18} />
@@ -110,9 +136,29 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean }> = ({ asTab = false 
                   <View style={[styles.ev, { backgroundColor: ev.bg }]}>
                     <Text allowFontScaling={false} style={[styles.evText, { color: ev.text }]}>{a.evidenceLevel.toUpperCase()}</Text>
                   </View>
-                  <Text allowFontScaling={false} style={styles.meta}>
+                  <Text allowFontScaling={false} style={[styles.meta, { flex: 1 }]}>
                     {a.ageRanges.map((r) => AGE_RANGES.find((x) => x.id === r)?.short ?? r).join(' · ')}
                   </Text>
+                  {a.isTreatmentFocused !== false && (
+                    <Pressable
+                      onPress={(e) => { e.stopPropagation(); handleGenerate(a); }}
+                      hitSlop={8}
+                      style={styles.boltBtn}
+                      accessibilityLabel="Generate session plan"
+                      accessibilityRole="button"
+                    >
+                      <Text allowFontScaling={false} style={styles.boltIcon}>⚡</Text>
+                    </Pressable>
+                  )}
+                  <Pressable
+                    onPress={(e) => { e.stopPropagation(); hapticLight(); toggleSavedArticle(a.id); }}
+                    hitSlop={8}
+                    style={[styles.saveBtn, savedIds.has(a.id) && styles.saveBtnOn]}
+                    accessibilityLabel={savedIds.has(a.id) ? 'Remove from saved' : 'Save article'}
+                    accessibilityRole="button"
+                  >
+                    <SavedIcon color={savedIds.has(a.id) ? colors.surface : colors.primaryDeep} size={13} filled={savedIds.has(a.id)} />
+                  </Pressable>
                 </View>
                 <Text allowFontScaling={false} style={styles.cardTitle}>{a.shortTitle}</Text>
                 <Text allowFontScaling={false} style={styles.meta}>{a.authorShort} · {a.year} · {a.areas.map((x) => pedsAreaMeta(x).chip).join(', ')}</Text>
@@ -146,6 +192,13 @@ const styles = StyleSheet.create({
   list: { padding: 20, gap: 10 },
   card: { backgroundColor: colors.surface, borderRadius: 16, borderWidth: 1.5, borderColor: colors.border, padding: 14, gap: 6 },
   cardTop: { flexDirection: 'row', alignItems: 'center', gap: 8 },
+  boltBtn: {
+    width: 28, height: 28, borderRadius: 8, backgroundColor: '#FFF9C4',
+    alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: '#F9C700',
+  },
+  boltIcon: { fontSize: 13 },
+  saveBtn: { width: 28, height: 28, borderRadius: 8, backgroundColor: colors.primaryLighter, alignItems: 'center', justifyContent: 'center' },
+  saveBtnOn: { backgroundColor: colors.primary },
   ev: { paddingHorizontal: 8, paddingVertical: 2, borderRadius: 6 },
   evText: { ...text.badge },
   cardTitle: { ...text.h4, color: colors.text },

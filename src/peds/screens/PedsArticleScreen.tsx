@@ -8,6 +8,10 @@ import { colors } from '@/theme/colors';
 import { text } from '@/theme/typography';
 import { EVIDENCE_COLORS, EVIDENCE_LABELS } from '@/data/articles';
 import { useIsPremium } from '@/hooks/useIsPremium';
+import { SavedIcon } from '@/components/icons/NavIcons';
+import { toggleSavedArticle } from '@/store/savedArticlesStore';
+import { hapticLight } from '@/utils/haptics';
+import { useSavedIds } from '../useSavedIds';
 import { AGE_RANGES, pedsAreaMeta } from '../options';
 import type { PedsArticle } from '../types';
 
@@ -21,6 +25,7 @@ const Panel: React.FC<{ title: string; children: React.ReactNode }> = ({ title, 
 export const PedsArticleScreen: React.FC<{ article: PedsArticle }> = ({ article }) => {
   const router = useRouter();
   const premium = useIsPremium();
+  const saved = useSavedIds().has(article.id);
   const ev = EVIDENCE_COLORS[article.evidenceLevel];
   const link = article.url || (article.pmid ? `https://pubmed.ncbi.nlm.nih.gov/${article.pmid}/` : null);
   const stats = Object.entries(article.sessionStats ?? {}).filter(([, v]) => !!v) as [string, string][];
@@ -31,6 +36,15 @@ export const PedsArticleScreen: React.FC<{ article: PedsArticle }> = ({ article 
       <View style={styles.topBar}>
         <Pressable onPress={() => router.back()}>
           <Text allowFontScaling={false} style={styles.back}>← Back</Text>
+        </Pressable>
+        <Pressable
+          onPress={() => { hapticLight(); toggleSavedArticle(article.id); }}
+          hitSlop={8}
+          style={[styles.saveBtn, saved && styles.saveBtnOn]}
+          accessibilityLabel={saved ? 'Remove from saved' : 'Save article'}
+          accessibilityRole="button"
+        >
+          <SavedIcon color={saved ? colors.surface : colors.primaryDeep} size={15} filled={saved} />
         </Pressable>
       </View>
       <ScrollView contentContainerStyle={styles.scroll}>
@@ -115,7 +129,9 @@ export const PedsArticleScreen: React.FC<{ article: PedsArticle }> = ({ article 
 
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: colors.bg },
-  topBar: { paddingHorizontal: 20, paddingVertical: 10 },
+  topBar: { paddingHorizontal: 20, paddingVertical: 10, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+  saveBtn: { width: 34, height: 34, borderRadius: 10, backgroundColor: colors.primaryLighter, alignItems: 'center', justifyContent: 'center' },
+  saveBtnOn: { backgroundColor: colors.primary },
   back: { ...text.body, color: colors.primary, fontFamily: 'Quicksand_600SemiBold' },
   scroll: { paddingHorizontal: 20, gap: 12 },
   ev: { alignSelf: 'flex-start', paddingHorizontal: 10, paddingVertical: 3, borderRadius: 8 },

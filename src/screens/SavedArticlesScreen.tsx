@@ -29,6 +29,8 @@ import {
   type ArticleGroup,
 } from '@/store/articleGroupsStore';
 import { useArticles } from '@/context/ArticlesContext';
+import { usePedsArticles } from '@/peds/pedsArticles';
+import { pedsAreaMeta } from '@/peds/options';
 import { isPremium } from '@/config/premium';
 
 // ─── Browse all articles modal ────────────────────────────────────────────────
@@ -676,6 +678,7 @@ const GroupCard: React.FC<{
 export const SavedArticlesScreen: React.FC = () => {
   const router = useRouter();
   const { articles } = useArticles();
+  const pedsArticles = usePedsArticles(); // always [] when the peds flag is off
 
   const [savedArticles, setSavedArticles] = useState<Article[]>([]);
   const [notedIds, setNotedIds] = useState<Set<string>>(new Set());
@@ -800,6 +803,8 @@ export const SavedArticlesScreen: React.FC = () => {
   // Articles not in any group
   const allGroupedIds = new Set(groups.flatMap((g) => g.articleIds));
   const ungrouped = savedArticles.filter((a) => !allGroupedIds.has(a.id));
+  const savedPeds = pedsArticles.filter((a) => allSavedIds.has(a.id));
+  const totalSaved = savedArticles.length + savedPeds.length;
 
   // Move ungrouped article to a group
   const [movePickerArticleId, setMovePickerArticleId] = useState<string | null>(null);
@@ -831,7 +836,7 @@ export const SavedArticlesScreen: React.FC = () => {
       <View style={styles.header}>
         <View>
           <Text allowFontScaling={false} style={styles.headerTitle}>My Articles</Text>
-          <Text allowFontScaling={false} style={styles.headerSub}>{savedArticles.length} saved</Text>
+          <Text allowFontScaling={false} style={styles.headerSub}>{totalSaved} saved</Text>
         </View>
         <View style={styles.headerActions}>
           <Pressable style={styles.browseAllBtn} onPress={() => setAllBrowseVisible(true)}>
@@ -849,7 +854,7 @@ export const SavedArticlesScreen: React.FC = () => {
         </View>
       </View>
 
-      {savedArticles.length === 0 ? (
+      {totalSaved === 0 ? (
         <View style={styles.emptyState}>
           <Text allowFontScaling={false} style={styles.emptyIllustration}>📚</Text>
           <Text allowFontScaling={false} style={styles.emptyTitle}>Your article library</Text>
@@ -955,6 +960,50 @@ export const SavedArticlesScreen: React.FC = () => {
                           <Text allowFontScaling={false} style={styles.moveToGroupText}>→ Group</Text>
                         </Pressable>
                       )}
+                      <Pressable
+                        style={styles.unsaveBtn}
+                        onPress={() => handleUnsave(article.id)}
+                        hitSlop={8}
+                        accessibilityLabel="Remove from saved"
+                        accessibilityRole="button"
+                      >
+                        <Text allowFontScaling={false} style={styles.unsaveBtnText}>✕</Text>
+                      </Pressable>
+                    </View>
+                  </Pressable>
+                );
+              })}
+            </View>
+          )}
+
+          {/* Saved pediatric articles */}
+          {savedPeds.length > 0 && (
+            <View style={styles.ungroupedSection}>
+              <Text allowFontScaling={false} style={styles.ungroupedLabel}>
+                PEDIATRIC · {savedPeds.length}
+              </Text>
+              {savedPeds.map((article) => {
+                const evColor = EVIDENCE_COLORS[article.evidenceLevel];
+                return (
+                  <Pressable
+                    key={article.id}
+                    style={styles.articleRow}
+                    onPress={() => router.push({ pathname: '/peds/article/[id]', params: { id: article.id } })}
+                  >
+                    <View style={styles.articleRowLeft}>
+                      <View style={styles.articleBadgeRow}>
+                        <View style={[styles.evBadge, { backgroundColor: evColor.bg }]}>
+                          <Text allowFontScaling={false} style={[styles.evBadgeText, { color: evColor.text }]}>
+                            {EVIDENCE_LABELS[article.evidenceLevel]}
+                          </Text>
+                        </View>
+                      </View>
+                      <Text allowFontScaling={false} style={styles.articleRowTitle} numberOfLines={2}>{article.shortTitle}</Text>
+                      <Text allowFontScaling={false} style={styles.articleRowMeta}>
+                        {article.authorShort} · {article.year} · {pedsAreaMeta(article.areas[0]).chip}
+                      </Text>
+                    </View>
+                    <View style={styles.ungroupedActions}>
                       <Pressable
                         style={styles.unsaveBtn}
                         onPress={() => handleUnsave(article.id)}

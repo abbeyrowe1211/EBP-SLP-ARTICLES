@@ -34,6 +34,7 @@ import { getSavedArticleIds, subscribeSavedArticles, toggleSavedArticle } from '
 import { getGroups, createGroup, setGroupArticles, subscribeGroups, type ArticleGroup } from '@/store/articleGroupsStore';
 import { SavedIcon } from '@/components/icons/NavIcons';
 import { isPremium } from '@/config/premium';
+import { BrowseAudienceSwitch } from '@/peds/components/AudienceSwitch';
 
 // ─── Area definitions (in display order) ─────────────────────────────────────
 
@@ -169,7 +170,7 @@ const AreaSection: React.FC<{
 
 // ─── Browse Screen ────────────────────────────────────────────────────────────
 
-export const BrowseScreen: React.FC = () => {
+export const BrowseScreen: React.FC<{ showAudienceSwitch?: boolean }> = ({ showAudienceSwitch = false }) => {
   const insets = useSafeAreaInsets();
   const router = useRouter();
   const { articles: ARTICLES, isLoading, fetchError } = useArticles();
@@ -449,6 +450,8 @@ export const BrowseScreen: React.FC = () => {
           </>
         )}
       </View>
+
+      {showAudienceSwitch && !searchActive && <BrowseAudienceSwitch />}
 
       {/* Area filter chips — hide when searching */}
       {!searchActive && (
