@@ -49,6 +49,8 @@ export interface PedsArticle {
   summary: string;
   isFoundation: boolean;
   isTreatmentFocused?: boolean;
+  /** 'asha' = full text is free to ASHA members (log in on pubs.asha.org). Omitted = free full text for everyone. */
+  access?: 'asha';
   researchFindings: string[];
   clinicalApplication: string;
   sessionStats: {

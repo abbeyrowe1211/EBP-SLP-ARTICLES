@@ -161,6 +161,11 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
                   </Pressable>
                 </View>
                 <Text allowFontScaling={false} style={styles.cardTitle}>{a.shortTitle}</Text>
+                {a.access === 'asha' && (
+                  <View style={styles.ashaTag}>
+                    <Text allowFontScaling={false} style={styles.ashaTagText}>Free with ASHA login</Text>
+                  </View>
+                )}
                 <Text allowFontScaling={false} style={styles.meta}>{a.authorShort} · {a.year} · {a.areas.map((x) => pedsAreaMeta(x).chip).join(', ')}</Text>
               </Pressable>
             );
@@ -197,6 +202,8 @@ const styles = StyleSheet.create({
     alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: '#F9C700',
   },
   boltIcon: { fontSize: 13 },
+  ashaTag: { alignSelf: 'flex-start', backgroundColor: colors.pastelBlue, borderRadius: 6, paddingHorizontal: 8, paddingVertical: 2 },
+  ashaTagText: { ...text.badge, color: colors.pastelBlueDeep },
   saveBtn: { width: 28, height: 28, borderRadius: 8, backgroundColor: colors.primaryLighter, alignItems: 'center', justifyContent: 'center' },
   saveBtnOn: { backgroundColor: colors.primary },
   ev: { paddingHorizontal: 8, paddingVertical: 2, borderRadius: 6 },

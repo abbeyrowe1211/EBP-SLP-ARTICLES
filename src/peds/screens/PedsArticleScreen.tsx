@@ -78,6 +78,11 @@ export const PedsArticleScreen: React.FC<{ article: PedsArticle }> = ({ article 
             <Text allowFontScaling={false} style={styles.linkText}>🔗  See full article</Text>
           </Pressable>
         )}
+        {article.access === 'asha' && (
+          <Text allowFontScaling={false} style={styles.ashaNote}>
+            Free with your ASHA member login. Sign in on ASHAWire to read the full text.
+          </Text>
+        )}
 
         <Panel title="What the research found">
           {article.researchFindings.map((f, i) => (
@@ -142,6 +147,7 @@ const styles = StyleSheet.create({
   tag: { paddingHorizontal: 10, paddingVertical: 4, borderRadius: 999, backgroundColor: colors.primaryLighter },
   tagText: { ...text.caption, color: colors.primaryDeep, fontFamily: 'Quicksand_600SemiBold' },
   summary: { ...text.body, color: colors.text, lineHeight: 21 },
+  ashaNote: { ...text.caption, color: colors.textMuted, marginTop: 6 },
   linkBtn: { alignSelf: 'flex-start', paddingHorizontal: 14, paddingVertical: 8, borderRadius: 999, borderWidth: 1.5, borderColor: colors.primary },
   linkText: { ...text.bodySmall, color: colors.primaryDark, fontFamily: 'Quicksand_600SemiBold' },
   panel: { backgroundColor: colors.surface, borderRadius: 16, borderWidth: 1.5, borderColor: colors.border, padding: 14, gap: 6 },
