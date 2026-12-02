@@ -1,8 +1,8 @@
 // ─── Monthly recap + 1st-of-the-month notification ────────────────────────────
 // "Your November in EBP-SLP": plans built, sessions logged, articles read in
-// the previous month. Shown as a card on Home during the first days of each
-// month (until dismissed), and announced by one local notification on the 1st
-// that also points to the month's new research drop.
+// the previous month. Opened from the 📊 chip next to the streak on Home (with a
+// dot until it's been viewed that month), and announced by one local
+// notification on the 1st that also points to the month's new research drop.
 
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import * as Notifications from 'expo-notifications';
@@ -10,9 +10,8 @@ import { getSavedPlans } from './storage';
 import { getAllSessionData } from './sessionDataStorage';
 import { getArticlesReadInMonth, monthKey } from './activityLog';
 
-const KEY_DISMISSED = 'ebp_slp_recap_dismissed_month_v1';
+const KEY_SEEN = 'ebp_slp_recap_seen_month_v1';
 const KEY_NOTIF_SCHEDULED_FOR = 'ebp_slp_recap_notif_month_v1';
-export const RECAP_SHOW_DAYS = 10; // card visible on days 1–10 of the month
 
 export interface MonthlyRecap {
   month: string;      // YYYY-MM of the month being recapped (last month)
@@ -37,14 +36,11 @@ function inMonth(iso: string | undefined, month: string): boolean {
   return !isNaN(d.getTime()) && monthKey(d) === month;
 }
 
-/** Recap of last month, or null if the card shouldn't show right now. */
-export async function getRecapToShow(now: Date = new Date()): Promise<MonthlyRecap | null> {
+/** Last month's recap, or null if there was no activity to recap. */
+export async function getLastMonthRecap(now: Date = new Date()): Promise<MonthlyRecap | null> {
   try {
-    if (now.getDate() > RECAP_SHOW_DAYS) return null;
     const prev = previousMonth(now);
     const month = monthKey(prev);
-    if ((await AsyncStorage.getItem(KEY_DISMISSED)) === month) return null;
-
     const [plans, sessions, articlesRead] = await Promise.all([
       getSavedPlans(),
       getAllSessionData(),
@@ -57,7 +53,7 @@ export async function getRecapToShow(now: Date = new Date()): Promise<MonthlyRec
       sessionsLogged: sessions.filter((s) => inMonth(s.date, month)).length,
       articlesRead,
     };
-    // Nothing to celebrate → no card (the new-research section still shows).
+    // Nothing to recap → no 📊 chip.
     if (recap.plansSaved + recap.sessionsLogged + recap.articlesRead === 0) return null;
     return recap;
   } catch {
@@ -65,9 +61,18 @@ export async function getRecapToShow(now: Date = new Date()): Promise<MonthlyRec
   }
 }
 
-export async function dismissRecap(month: string): Promise<void> {
+/** True until the user opens this month's recap. */
+export async function isRecapUnseen(month: string): Promise<boolean> {
   try {
-    await AsyncStorage.setItem(KEY_DISMISSED, month);
+    return (await AsyncStorage.getItem(KEY_SEEN)) !== month;
+  } catch {
+    return false;
+  }
+}
+
+export async function markRecapSeen(month: string): Promise<void> {
+  try {
+    await AsyncStorage.setItem(KEY_SEEN, month);
   } catch {}
 }
 

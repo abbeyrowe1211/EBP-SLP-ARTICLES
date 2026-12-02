@@ -32,11 +32,11 @@ import { NEW_ARTICLES_SEEN_KEY, getPendingNewArticleIds } from '@/data/newArticl
 import { getArticleOfWeek } from '@/services/articleOfWeekService';
 import { getDraft, type SessionDraft } from '@/services/sessionDraftStorage';
 import { hapticMedium } from '@/utils/haptics';
-import { MonthlyRecapCard } from '@/components/MonthlyRecapCard';
+import { MonthlyRecapModal } from '@/components/MonthlyRecapCard';
 import { NewThisMonthSection } from '@/components/NewThisMonthSection';
 import { AnnualUpgradeCard } from '@/components/AnnualUpgradeCard';
 import { TopicRequestCard } from '@/components/TopicRequestCard';
-import { scheduleNextRecapNotification } from '@/services/monthlyRecap';
+import { scheduleNextRecapNotification, getLastMonthRecap, isRecapUnseen, markRecapSeen, type MonthlyRecap } from '@/services/monthlyRecap';
 import { PedsHomeSection } from '@/peds/components/PedsHomeSection';
 import { usePracticeMode, showsAdult, showsPeds } from '@/peds/practiceMode';
 import { areaVisual } from '@/components/icons/areaVisuals';
@@ -365,6 +365,9 @@ export const HomeScreen = () => {
   const [weekArticle, setWeekArticle]       = useState<Article | null>(null);
   const [notedArticles, setNotedArticles]   = useState<{ article: Article; note: string }[]>([]);
   const [draftSession, setDraftSession]     = useState<SessionDraft | null>(null);
+  const [recap, setRecap]                   = useState<MonthlyRecap | null>(null);
+  const [recapUnseen, setRecapUnseen]       = useState(false);
+  const [recapOpen, setRecapOpen]           = useState(false);
 
   const load = useCallback(async () => {
     const [lastEntry, seenRaw, profileRaw, recentlyViewedIds, notesRaw, streak, pendingNewIds, draft] = await Promise.all([
@@ -383,6 +386,10 @@ export const HomeScreen = () => {
     setDaysActive(streak);
     setNewArticleIds(pendingNewIds);
     setDraftSession(draft && draft.trials.length > 0 ? draft : null);
+
+    const lastRecap = await getLastMonthRecap();
+    setRecap(lastRecap);
+    setRecapUnseen(lastRecap ? await isRecapUnseen(lastRecap.month) : false);
 
     try {
       const seen: string[] = seenRaw ? JSON.parse(seenRaw) : [];
@@ -492,6 +499,8 @@ export const HomeScreen = () => {
 
   return (
     <SafeAreaView edges={['top']} style={styles.container}>
+      <MonthlyRecapModal recap={recap} visible={recapOpen} onClose={() => setRecapOpen(false)} />
+
       {/* App bar */}
       <View style={styles.appBar}>
         <View style={styles.brandInline}>
@@ -506,6 +515,18 @@ export const HomeScreen = () => {
         </View>
 
         <View style={styles.appBarRight}>
+          {recap && (
+            <Pressable
+              style={styles.recapChip}
+              onPress={() => { setRecapOpen(true); setRecapUnseen(false); markRecapSeen(recap.month); }}
+              hitSlop={6}
+              accessibilityLabel={`Your ${recap.monthName} recap`}
+              accessibilityRole="button"
+            >
+              <Text allowFontScaling={false} style={styles.recapText}>📊</Text>
+              {recapUnseen && <View style={[styles.unreadDot, styles.recapDot]} />}
+            </Pressable>
+          )}
           {daysActive > 0 && (
             <Pressable style={styles.streakChip} onPress={handleStreakPress} hitSlop={6}>
               <Text allowFontScaling={false} style={styles.streakText}>🔥 {daysActive}</Text>
@@ -564,9 +585,6 @@ export const HomeScreen = () => {
             <Text allowFontScaling={false} style={styles.draftBannerArrow}>›</Text>
           </Pressable>
         )}
-
-        {/* Last month's recap (first days of each month) */}
-        <MonthlyRecapCard />
 
         {/* Article of the week */}
         {showsAdult(practiceMode) && weekArticle && (() => {
@@ -797,6 +815,18 @@ const styles = StyleSheet.create({
     paddingHorizontal: 10,
     paddingVertical: 5,
   },
+  recapChip: {
+    backgroundColor: colors.pastelLavender,
+    borderWidth: 1.5,
+    borderColor: colors.border,
+    borderRadius: 999,
+    paddingHorizontal: 9,
+    paddingVertical: 4,
+  },
+  recapText: {
+    fontSize: 13,
+  },
+  recapDot: { top: -2, right: -2 },
   streakText: {
     fontFamily: 'Quicksand_700Bold',
     fontSize: 13,
