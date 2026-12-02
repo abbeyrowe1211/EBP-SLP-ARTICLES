@@ -1,39 +1,71 @@
 // ─── Pediatric Browse ─────────────────────────────────────────────────────────
-// Filter the pediatric library by Big Nine area and age range.
+// Filter the pediatric library by Big Nine area, age range and keyword.
+// Used both as a pushed screen (/peds/browse) and as the Browse tab when the
+// practice mode is Pediatric (asTab).
 
 import React, { useMemo, useState } from 'react';
-import { View, Text, ScrollView, Pressable, StyleSheet } from 'react-native';
+import { View, Text, ScrollView, Pressable, TextInput, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter, useLocalSearchParams } from 'expo-router';
 import { colors } from '@/theme/colors';
 import { text } from '@/theme/typography';
 import { EVIDENCE_COLORS } from '@/data/articles';
+import { SearchIcon } from '@/components/icons/NavIcons';
 import { usePedsArticles } from '../pedsArticles';
 import { PEDS_AREAS, AGE_RANGES, pedsAreaMeta } from '../options';
 import type { AgeRangeId, PedsArea } from '../types';
 
-export const PedsBrowseScreen: React.FC = () => {
+export const PedsBrowseScreen: React.FC<{ asTab?: boolean }> = ({ asTab = false }) => {
   const router = useRouter();
   const params = useLocalSearchParams<{ area?: string }>();
   const articles = usePedsArticles();
   const [area, setArea] = useState<PedsArea | null>((params.area as PedsArea) || null);
   const [age, setAge] = useState<AgeRangeId | null>(null);
+  const [query, setQuery] = useState('');
 
   const shown = useMemo(() => {
     const rank: Record<string, number> = { '1a': 0, '1b': 1, '2': 2, '3': 3 };
     return articles
-      .filter((a) => (!area || a.areas.includes(area)) && (!age || a.ageRanges.includes(age)))
+    const q = query.trim().toLowerCase();
+    const matches = (a: (typeof articles)[number]) =>
+      !q || [a.title, a.shortTitle, a.authors, a.summary, ...(a.tags ?? []), ...a.areas]
+        .some((f) => (f ?? '').toLowerCase().includes(q));
+    return articles
+      .filter((a) => (!area || a.areas.includes(area)) && (!age || a.ageRanges.includes(age)) && matches(a))
       .sort((a, b) => (rank[a.evidenceLevel] ?? 4) - (rank[b.evidenceLevel] ?? 4) || b.year - a.year);
-  }, [articles, area, age]);
+  }, [articles, area, age, query]);
 
   return (
     <SafeAreaView edges={['top']} style={styles.container}>
-      <View style={styles.topBar}>
-        <Pressable onPress={() => router.back()}>
-          <Text allowFontScaling={false} style={styles.back}>← Back</Text>
-        </Pressable>
-        <Text allowFontScaling={false} style={styles.title}>Pediatric research</Text>
-        <View style={{ width: 50 }} />
+      {asTab ? (
+        <View style={styles.tabHeader}>
+          <Text allowFontScaling={false} style={styles.tabTitle}>Browse</Text>
+          <Text allowFontScaling={false} style={styles.meta}>
+            Pediatric research · {shown.length} {shown.length === 1 ? 'article' : 'articles'}
+          </Text>
+        </View>
+      ) : (
+        <View style={styles.topBar}>
+          <Pressable onPress={() => router.back()}>
+            <Text allowFontScaling={false} style={styles.back}>← Back</Text>
+          </Pressable>
+          <Text allowFontScaling={false} style={styles.title}>Pediatric research</Text>
+          <View style={{ width: 50 }} />
+        </View>
+      )}
+
+      <View style={styles.searchBar}>
+        <SearchIcon color={colors.textMuted} size={18} />
+        <TextInput allowFontScaling={false}
+          style={styles.searchInput}
+          placeholder="Search pediatric articles, authors, tags…"
+          placeholderTextColor={colors.textMuted}
+          value={query}
+          onChangeText={setQuery}
+          autoCapitalize="none"
+          returnKeyType="search"
+          clearButtonMode="while-editing"
+        />
       </View>
 
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chips} style={{ flexGrow: 0 }}>
@@ -66,7 +98,7 @@ export const PedsBrowseScreen: React.FC = () => {
             <Text allowFontScaling={false} style={styles.emptyBody}>
               {articles.length === 0
                 ? 'Peer-reviewed pediatric and school-based research is being reviewed and added.'
-                : 'Try another area or age range.'}
+                : 'Try another keyword, area or age range.'}
             </Text>
           </View>
         ) : (
@@ -98,6 +130,14 @@ const styles = StyleSheet.create({
   topBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: 20, paddingVertical: 10 },
   back: { ...text.body, color: colors.primary, fontFamily: 'Quicksand_600SemiBold' },
   title: { ...text.h3, color: colors.text },
+  tabHeader: { paddingHorizontal: 20, paddingTop: 10, paddingBottom: 4, gap: 2 },
+  tabTitle: { ...text.h2, color: colors.text },
+  searchBar: {
+    flexDirection: 'row', alignItems: 'center', gap: 8, marginHorizontal: 20, marginTop: 6, marginBottom: 2,
+    backgroundColor: colors.surface, borderWidth: 1.5, borderColor: colors.border, borderRadius: 12,
+    paddingHorizontal: 12, paddingVertical: 10,
+  },
+  searchInput: { flex: 1, ...text.body, color: colors.text, paddingVertical: 2 },
   chips: { paddingHorizontal: 20, gap: 8, paddingVertical: 6 },
   chip: { paddingHorizontal: 14, paddingVertical: 7, borderRadius: 999, backgroundColor: colors.surface, borderWidth: 1.5, borderColor: colors.border },
   chipOn: { backgroundColor: colors.primary, borderColor: colors.primary },
