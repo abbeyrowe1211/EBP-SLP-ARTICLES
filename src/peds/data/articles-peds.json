@@ -1667,5 +1667,357 @@
     "population": "pediatric",
     "isFoundation": false,
     "isTreatmentFocused": true
+  },
+  {
+    "id": "arvedson-2010-oral-motor-preterm-ebsr",
+    "title": "Evidence-based systematic review: effects of oral motor interventions on feeding and swallowing in preterm infants",
+    "shortTitle": "Oral motor interventions for preterm infant feeding (ASHA EBSR)",
+    "authors": "Arvedson, J., Clark, H., Lazarus, C., Schooling, T., & Frymark, T.",
+    "authorShort": "Arvedson et al.",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2010,
+    "pmid": "20622046",
+    "url": "https://pubs.asha.org/doi/10.1044/1058-0360(2010/09-0067)",
+    "evidenceLevel": "2",
+    "evidenceType": "ASHA evidence-based systematic review (12 studies)",
+    "areas": [
+      "Feeding & Swallowing"
+    ],
+    "ageRanges": [
+      "birth-2"
+    ],
+    "tags": [
+      "preterm infants",
+      "NICU",
+      "nonnutritive sucking",
+      "oral stimulation",
+      "transition to oral feeding"
+    ],
+    "summary": "ASHA systematic review of 12 studies on oral motor interventions for preterm infants. Nonnutritive sucking, alone or with oral/perioral stimulation, showed strong positive findings for some feeding physiology measures and for shortening the transition to oral feeding; prefeeding stimulation was equivocal, and no intervention consistently improved weight gain.",
+    "researchFindings": [
+      "Literature from 1960 to 2007 was searched; 12 studies met criteria, with widely varying methodological quality.",
+      "Three interventions were studied: nonnutritive sucking (NNS), oral/perioral stimulation, and NNS plus oral/perioral stimulation.",
+      "NNS alone and with oral/perioral stimulation showed strong positive findings for some feeding/swallowing physiology variables.",
+      "These approaches also reduced the transition time to oral feeding.",
+      "Prefeeding stimulation showed equivocal results.",
+      "No oral motor intervention gave consistent positive results on weight gain or growth, and no study reported pulmonary health outcomes."
+    ],
+    "clinicalApplication": "In the NICU, nonnutritive sucking (with or without oral/perioral stimulation) has the strongest support for improving feeding physiology and speeding the move to oral feeding. Don't expect consistent effects on weight gain, and weigh the variable study quality.",
+    "sessionStats": {
+      "bestFit": "Preterm infants working toward oral feeding"
+    },
+    "bestFitCriteria": [
+      "Preterm infant",
+      "Transitioning to oral feeding",
+      "NICU or early feeding team"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": true,
+    "access": "asha"
+  },
+  {
+    "id": "chen-2021-oral-motor-preterm-meta",
+    "title": "Effect of Oral Motor Intervention on Oral Feeding in Preterm Infants: A Systematic Review and Meta-Analysis",
+    "shortTitle": "Oral motor intervention for preterm infants: meta-analysis",
+    "authors": "Chen, D., Yang, Z., Chen, C., & Wang, P.",
+    "authorShort": "Chen et al.",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2021,
+    "pmid": "34314255",
+    "url": "https://pubs.asha.org/doi/10.1044/2021_AJSLP-20-00322",
+    "evidenceLevel": "1a",
+    "evidenceType": "Systematic review and meta-analysis (18 RCTs, n = 848)",
+    "areas": [
+      "Feeding & Swallowing"
+    ],
+    "ageRanges": [
+      "birth-2"
+    ],
+    "tags": [
+      "preterm infants",
+      "NICU",
+      "oral motor intervention",
+      "feeding efficiency",
+      "length of stay"
+    ],
+    "summary": "Meta-analysis of 18 RCTs (848 preterm infants). Oral motor intervention reduced the time to full oral feeds and length of hospital stay, and increased feeding efficiency and weight gain.",
+    "researchFindings": [
+      "Four databases were searched to July 2020; 18 RCTs with 848 participants were included.",
+      "Outcomes were transition time to oral feeding, length of hospital stay, feeding efficiency and weight gain.",
+      "Oral motor intervention reduced transition time to full oral feeds.",
+      "It reduced length of hospital stay.",
+      "It increased feeding efficiency and weight gain.",
+      "The authors call for studies identifying detailed intervention processes and durations."
+    ],
+    "clinicalApplication": "Oral motor intervention is supported for preterm infants learning to feed orally, with benefits for transition time, efficiency, weight gain and length of stay. Detailed protocols and dosing still need to be defined.",
+    "sessionStats": {
+      "bestFit": "Hospitalized preterm infants learning oral feeding"
+    },
+    "bestFitCriteria": [
+      "Preterm infant",
+      "Hospitalized (NICU)",
+      "Working toward full oral feeds"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "access": "asha"
+  },
+  {
+    "id": "gosa-2020-pfd-slp-psychologist-roles",
+    "title": "A Multidisciplinary Approach to Pediatric Feeding Disorders: Roles of the Speech-Language Pathologist and Behavioral Psychologist",
+    "shortTitle": "Pediatric feeding disorders: SLP and psychologist roles",
+    "authors": "Gosa, M. M., Dodrill, P., Lefton-Greif, M. A., & Silverman, A.",
+    "authorShort": "Gosa et al.",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2020,
+    "pmid": "32650658",
+    "url": "https://pubs.asha.org/doi/10.1044/2020_AJSLP-19-00069",
+    "evidenceLevel": "3",
+    "evidenceType": "Clinical focus review",
+    "areas": [
+      "Feeding & Swallowing",
+      "General Practice"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "pediatric feeding disorder",
+      "multidisciplinary team",
+      "behavioral feeding",
+      "can't vs won't eat",
+      "caregivers"
+    ],
+    "summary": "Clinical focus article reviewing the definition, contributing factors, diagnosis and current interventions for pediatric feeding disorders in infants and children. It highlights the SLP's role on the multidisciplinary team, especially in determining whether a child cannot or will not eat, and collaboration with behavioral psychologists and caregivers.",
+    "researchFindings": [
+      "Pediatric feeding disorders are described as complex because of varied underlying causes and their effects on health, safety, growth and psychosocial development.",
+      "A multidisciplinary team approach is described as essential for accurate diagnosis and prompt intervention.",
+      "The SLP has an integral role in determining whether a child cannot or will not eat.",
+      "Collaboration between SLPs, psychologists/behavioral specialists and parents/caregivers is described as essential to advancing therapy goals.",
+      "The authors conclude successful management is only possible with a multidisciplinary team that includes caregivers."
+    ],
+    "clinicalApplication": "For a child with a feeding disorder, work out whether the problem is \"can't eat\" (skill or physiology) or \"won't eat\" (behavioral), and plan intervention together with behavioral psychology, medical providers and caregivers rather than alone.",
+    "sessionStats": {
+      "bestFit": "Infants and children with pediatric feeding disorders"
+    },
+    "bestFitCriteria": [
+      "Infant or child with a feeding disorder",
+      "Multidisciplinary team available or needed",
+      "Caregivers involved in mealtimes"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": false,
+    "access": "asha"
+  },
+  {
+    "id": "nye-2013-stuttering-interventions-meta",
+    "title": "Behavioral stuttering interventions for children and adolescents: a systematic review and meta-analysis",
+    "shortTitle": "Behavioral stuttering treatment for children and teens: meta-analysis",
+    "authors": "Nye, C., Vanryckeghem, M., Schwartz, J. B., Herder, C., Turner, H. M., & Howard, C.",
+    "authorShort": "Nye et al.",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2013,
+    "pmid": "23275413",
+    "url": "https://pubs.asha.org/doi/10.1044/1092-4388(2012/12-0036)",
+    "evidenceLevel": "1a",
+    "evidenceType": "Systematic review and meta-analysis (9 studies, 327 treated participants)",
+    "areas": [
+      "Fluency"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "stuttering",
+      "behavioral treatment",
+      "children",
+      "adolescents",
+      "treatment efficacy"
+    ],
+    "summary": "Meta-analysis of 9 group-design studies (327 treated participants aged 2\u201318, 7 intervention types) of behavioral stuttering treatment. Treatment had significant positive effects approaching 1 standard deviation versus no treatment, with no significant differences between treatments compared head to head.",
+    "researchFindings": [
+      "Included studies used behavioral interventions with participants aged 2 to 18 in experimental or quasi-experimental group designs, with a stuttering outcome.",
+      "8 databases yielded 9 studies with 327 treated participants across 7 intervention types.",
+      "Treatment effects were significant and positive, approaching 1 SD, compared with no-treatment controls.",
+      "No significant differences emerged in studies comparing two treatments.",
+      "The authors note evidence exists for only a limited number of strategies, based on few methodologically acceptable studies."
+    ],
+    "clinicalApplication": "Behavioral stuttering treatment for children and teens works better than no treatment, with large effects. The evidence does not single out one approach as superior, so choose based on the child's age, needs and family.",
+    "sessionStats": {
+      "bestFit": "Children and adolescents (2\u201318) who stutter"
+    },
+    "bestFitCriteria": [
+      "Child or teen who stutters",
+      "Considering behavioral treatment",
+      "Choosing among treatment approaches"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": true,
+    "access": "asha"
+  },
+  {
+    "id": "kohmascher-2023-kids-stuttering-modification-rct",
+    "title": "Effectiveness of Stuttering Modification Treatment in School-Age Children Who Stutter: A Randomized Clinical Trial",
+    "shortTitle": "Stuttering modification (KIDS) for school-age children (RCT)",
+    "authors": "Kohm\u00e4scher, A., Prima\u00dfin, A., Heiler, S., Avelar, P. D. C., Franken, M. C., & Heim, S.",
+    "authorShort": "Kohm\u00e4scher et al.",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2023,
+    "pmid": "37801699",
+    "url": "https://pubs.asha.org/doi/10.1044/2023_JSLHR-23-00224",
+    "evidenceLevel": "1b",
+    "evidenceType": "Multicenter randomized wait-list controlled trial (n = 73)",
+    "areas": [
+      "Fluency"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "stuttering",
+      "stuttering modification",
+      "KIDS",
+      "school-age",
+      "OASES",
+      "impact of stuttering"
+    ],
+    "summary": "Multicenter RCT of the stuttering modification program Kinder D\u00fcrfen Stottern (KIDS) for 73 children aged 7\u201311. After 3 months, the impact of stuttering (OASES-S) improved significantly more than in the wait-list group, and gains held over 12 months alongside improvements in stuttering severity and frequency.",
+    "researchFindings": [
+      "73 children aged 7\u201311 were recruited from 34 speech therapy centers and randomized to immediate or 3-month delayed treatment.",
+      "26 clinicians delivered KIDS following a treatment manual.",
+      "The primary outcome was impact of stuttering (OASES-S); secondary outcomes were objective and subjective stuttering severity.",
+      "At 3 months, OASES-S change differed significantly between treatment (n = 33) and control (n = 29) groups (p = .026).",
+      "Over 12 months (n = 59), OASES-S showed large improvement over time.",
+      "Parent ratings and objective measures (stuttering severity, frequency and physical concomitants) also improved significantly."
+    ],
+    "clinicalApplication": "For school-age children who stutter, stuttering modification therapy such as KIDS reduces the impact of stuttering first (attitudes and feelings), with improvements in stuttering itself following over the year. Measure impact (e.g., OASES-S), not only stuttering frequency.",
+    "sessionStats": {
+      "bestFit": "Children aged 7\u201311 who stutter"
+    },
+    "bestFitCriteria": [
+      "Child aged 7\u201311 who stutters",
+      "Negative impact of stuttering on daily life",
+      "Individual therapy available"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "cirrin-2010-school-service-delivery-ebsr",
+    "title": "Evidence-based systematic review: effects of different service delivery models on communication outcomes for elementary school-age children",
+    "shortTitle": "School service delivery models (pullout vs classroom): ASHA EBSR",
+    "authors": "Cirrin, F. M., Schooling, T. L., Nelson, N. W., Diehl, S. F., Flynn, P. F., Staskowski, M., Torrey, T. Z., & Adamczyk, D. F.",
+    "authorShort": "Cirrin et al.",
+    "journal": "Language, Speech, and Hearing Services in Schools",
+    "year": 2010,
+    "pmid": "20421615",
+    "url": "https://pubs.asha.org/doi/10.1044/0161-1461(2009/08-0128)",
+    "evidenceLevel": "2",
+    "evidenceType": "ASHA evidence-based systematic review (5 studies)",
+    "areas": [
+      "General Practice"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "service delivery",
+      "pullout",
+      "classroom-based",
+      "consultation",
+      "SLPA",
+      "school-based"
+    ],
+    "summary": "ASHA systematic review of service delivery models for elementary school students. Only 5 studies met criteria; some evidence suggests classroom-based services are at least as effective as pullout for some goals, and that well-trained SLPAs using SLP-prepared manuals can serve some children with language problems.",
+    "researchFindings": [
+      "The review covered 30 years of peer-reviewed studies addressing 16 questions about service delivery for elementary school-age students.",
+      "Eligible designs were randomized trials, nonrandomized comparisons and single-subject designs.",
+      "Only 5 studies met criteria, addressing pullout, classroom-based and indirect-consultative models.",
+      "Some evidence suggests classroom-based direct services are at least as effective as pullout for some goals.",
+      "Highly trained speech-language pathology assistants using SLP-prepared manuals can provide effective services for some children with language problems.",
+      "Because evidence is limited, the authors say clinicians must rely on reason-based practice and their own data."
+    ],
+    "clinicalApplication": "Classroom-based services can be a reasonable alternative to pullout for some goals, and trained SLPAs can deliver manualized language intervention under SLP direction. With so little research, track your own students' data to judge which model works.",
+    "sessionStats": {
+      "bestFit": "Elementary school students receiving speech-language services"
+    },
+    "bestFitCriteria": [
+      "Elementary school student",
+      "Choosing pullout, classroom or consultative services",
+      "School SLP or SLPA team"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": false,
+    "access": "asha"
+  },
+  {
+    "id": "fox-2012-lsvt-loud-cerebral-palsy",
+    "title": "Intensive voice treatment (LSVT LOUD) for children with spastic cerebral palsy and dysarthria",
+    "shortTitle": "LSVT LOUD for children with cerebral palsy and dysarthria",
+    "authors": "Fox, C. M., & Boliek, C. A.",
+    "authorShort": "Fox & Boliek",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2012,
+    "pmid": "22232407",
+    "url": "https://pubs.asha.org/doi/10.1044/1092-4388(2011/10-0235)",
+    "evidenceLevel": "2",
+    "evidenceType": "Multiple-baseline single-subject design (5 children)",
+    "areas": [
+      "Voice & Resonance",
+      "Speech Sound Disorders"
+    ],
+    "ageRanges": [
+      "k-2"
+    ],
+    "tags": [
+      "cerebral palsy",
+      "dysarthria",
+      "LSVT LOUD",
+      "intensive voice treatment",
+      "loudness",
+      "home-based"
+    ],
+    "summary": "Single-subject study of LSVT LOUD with children aged 5\u20137 with spastic cerebral palsy and dysarthria. Treated children tolerated the intensive schedule; listeners preferred their post-treatment speech for most perceptual ratings and parents reported louder voices, though acoustic changes and 6-week maintenance varied by child.",
+    "researchFindings": [
+      "Five children aged 5\u20137 with predominantly spastic cerebral palsy took part in a nonconcurrent multiple-baseline single-subject design; the 5th participant did not receive treatment.",
+      "LSVT LOUD was 16 individual 1-hour sessions, 4 consecutive days a week for 4 weeks, with daily homework, delivered at home by an expert LSVT LOUD clinician.",
+      "Listeners consistently preferred immediately post-treatment speech over baseline for most perceptual characteristics.",
+      "Acoustic changes were not consistent across children and occurred more on maximum performance tasks than in speech.",
+      "Parents reported improved vocal loudness right after treatment; maintenance at 6 weeks varied.",
+      "No changes were seen in the untreated participant."
+    ],
+    "clinicalApplication": "Intensive LSVT LOUD is a feasible option for young children with spastic CP and dysarthria, who tolerated the 4-week, 4-days-a-week schedule and showed some perceptual gains. Evidence is preliminary (very small sample), so monitor maintenance closely.",
+    "sessionStats": {
+      "frequency": "4 consecutive days a week for 4 weeks",
+      "sessionLength": "60 minutes",
+      "dose": "16 sessions plus daily homework",
+      "bestFit": "Children aged 5\u20137 with spastic cerebral palsy and dysarthria"
+    },
+    "bestFitCriteria": [
+      "Child with spastic cerebral palsy and dysarthria",
+      "Reduced vocal loudness",
+      "Family able to support an intensive 4-week schedule"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
   }
 ]
