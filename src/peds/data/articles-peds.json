@@ -647,5 +647,621 @@
     ],
     "isFoundation": false,
     "isTreatmentFocused": true
+  },
+  {
+    "id": "goday-2019-pediatric-feeding-disorder-definition",
+    "title": "Pediatric Feeding Disorder: Consensus Definition and Conceptual Framework",
+    "shortTitle": "Pediatric feeding disorder: consensus definition",
+    "authors": "Goday, P. S., Huh, S. Y., Silverman, A., Lukens, C. T., Dodrill, P., Cohen, S. S., Delaney, A. L., Feuling, M. B., Noel, R. J., Gisel, E., Kenzer, A., Kessler, D. B., Kraus de Camargo, O., Browne, J., & Phalen, J. A.",
+    "authorShort": "Goday et al.",
+    "journal": "Journal of Pediatric Gastroenterology and Nutrition",
+    "year": 2019,
+    "pmid": "30358739",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6314510/",
+    "evidenceLevel": "3",
+    "evidenceType": "Consensus statement",
+    "areas": [
+      "Feeding & Swallowing",
+      "General Practice"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "pediatric feeding disorder",
+      "PFD",
+      "diagnosis",
+      "ICF",
+      "interdisciplinary",
+      "terminology"
+    ],
+    "summary": "Consensus statement proposing \"Pediatric Feeding Disorder\" (PFD) as a unifying diagnostic term: impaired oral intake that is not age-appropriate and is associated with medical, nutritional, feeding skill and/or psychosocial dysfunction. It is built on the WHO International Classification of Functioning, Disability and Health (ICF).",
+    "researchFindings": [
+      "Pediatric feeding disorders lacked a universally accepted definition; earlier diagnostic paradigms typically used the lens of a single professional discipline.",
+      "The authors state that feeding disorders need comprehensive assessment and treatment across 4 related domains: medical, psychosocial, feeding skill-based, and associated nutritional complications.",
+      "PFD is defined as impaired oral intake that is not age-appropriate and is associated with medical, nutritional, feeding skill and/or psychosocial dysfunction.",
+      "The criteria incorporate functional limitations, using the ICF framework.",
+      "The authors propose the criteria will help characterize heterogeneous patient groups, include all relevant disciplines in treatment planning, and promote common terminology for practice, research and policy."
+    ],
+    "clinicalApplication": "Use the PFD definition and its four domains (medical, nutritional, feeding skill, psychosocial) to frame feeding assessment and to bring the relevant disciplines into treatment planning, rather than viewing the feeding problem through one discipline alone.",
+    "sessionStats": {
+      "bestFit": "Infants and children with impaired oral intake that is not age-appropriate"
+    },
+    "bestFitCriteria": [
+      "Child with oral intake that is not age-appropriate",
+      "Feeding problem with medical, nutritional, skill or psychosocial involvement",
+      "Teams planning interdisciplinary feeding care"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": false
+  },
+  {
+    "id": "johnson-2019-parent-training-feeding-autism-rct",
+    "title": "Parent Training for Feeding Problems in Children With Autism Spectrum Disorder: Initial Randomized Trial",
+    "shortTitle": "Parent training for feeding problems in autism (pilot RCT)",
+    "authors": "Johnson, C. R., Brown, K., Hyman, S. L., Brooks, M. M., Aponte, C., Levato, L., Schmidt, B., Evans, V., Huo, Z., Bendixen, R., Eng, H., Sax, T., & Smith, T.",
+    "authorShort": "Johnson et al.",
+    "journal": "Journal of Pediatric Psychology",
+    "year": 2019,
+    "pmid": "30101320",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6365095/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Pilot randomized controlled trial (n = 42)",
+    "areas": [
+      "Feeding & Swallowing"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool",
+      "k-2"
+    ],
+    "tags": [
+      "autism",
+      "feeding problems",
+      "mealtime behavior",
+      "parent training",
+      "behavioral strategies",
+      "nutrition"
+    ],
+    "summary": "Pilot RCT of PT-F, an 11-session, individually delivered parent training program combining behavioral strategies and nutritional guidance, in 42 children aged 2 to 7 with autism and feeding problems. Compared with a waitlist, PT-F produced significantly greater reductions on both parent-reported feeding outcomes, with high attendance, satisfaction and fidelity.",
+    "researchFindings": [
+      "42 children aged 2 to 7 years 11 months with autism and feeding problems were assigned to 11 sessions of PT-F over 20 weeks or a waitlist control.",
+      "Attendance was 85% and 94% of parents would recommend the program; therapist integrity was 97% and parent adherence 94%.",
+      "PT-F children showed significantly greater reductions on the Brief Autism Mealtime Behavior Inventory-Revised (p = .003) and About Your Child's Eating (p = .001).",
+      "On the independent evaluator's Clinical Global Impression-Improvement, 48.8% of PT-F children were responders versus 0% on the waitlist (p = .006).",
+      "Disruptive behavior and caregiver stress showed nonsignificant trends favoring PT-F.",
+      "The authors describe this as an initial trial supporting a larger efficacy trial."
+    ],
+    "clinicalApplication": "For young autistic children with mealtime and feeding problems, a structured parent training program that pairs behavioral strategies with nutritional guidance is a feasible option with promising early results. This was a small pilot trial, so effects need confirming in a larger study.",
+    "sessionStats": {
+      "dose": "11 sessions over 20 weeks",
+      "bestFit": "Autistic children aged 2\u20137 with feeding problems and a parent available for training"
+    },
+    "bestFitCriteria": [
+      "Autistic child aged 2\u20137",
+      "Feeding or mealtime behavior problems",
+      "Parent able to attend individual sessions"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "sjostrand-2021-cochrane-stuttering-under-6",
+    "title": "Non-pharmacological interventions for stuttering in children six years and younger",
+    "shortTitle": "Cochrane: stuttering treatment in children 6 and under",
+    "authors": "Sj\u00f8strand, \u00c5., Kefalianos, E., Hofslundsengen, H., Guttormsen, L. S., Kirmess, M., Lerv\u00e5g, A., Hulme, C., & Bottegaard N\u00e6ss, K. A.",
+    "authorShort": "Sj\u00f8strand et al.",
+    "journal": "Cochrane Database of Systematic Reviews",
+    "year": 2021,
+    "pmid": "34499348",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8428330/",
+    "evidenceLevel": "1a",
+    "evidenceType": "Cochrane systematic review (4 RCTs, 151 children)",
+    "areas": [
+      "Fluency"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool",
+      "k-2"
+    ],
+    "tags": [
+      "stuttering",
+      "Lidcombe Program",
+      "early childhood",
+      "parent-delivered",
+      "Cochrane"
+    ],
+    "summary": "Cochrane review of non-pharmacological stuttering treatment for children 6 and younger. Four eligible RCTs (151 children aged 2\u20136), all comparing the Lidcombe Program with a wait-list. The Lidcombe Program produced lower stuttering frequency than wait-list, but the certainty of evidence was very low.",
+    "researchFindings": [
+      "Four RCTs met inclusion; all compared the Lidcombe Program with a wait-list control, with 151 children aged 2 to 6.",
+      "Lidcombe produced lower stuttering frequency (%SS) than wait-list at post-test (mean difference -2.16, 95% CI -3.48 to -0.84; very low-certainty evidence).",
+      "None of the children had completed the full Lidcombe Program (designed to take 1\u20132 years) at any data point.",
+      "Moderate-certainty evidence from one study showed Lidcombe may increase speech efficiency (articulation rate).",
+      "No included study reported stuttering severity, communication attitudes, psychosocial outcomes or adverse effects.",
+      "Three of four studies had high risk of bias; the authors call for independent trials of other interventions."
+    ],
+    "clinicalApplication": "The Lidcombe Program is the only early-childhood stuttering treatment with RCT evidence against no treatment in this review, and it reduced stuttering frequency. Interpret with caution given very low-certainty evidence, and note that outcomes such as communication attitudes were not measured.",
+    "sessionStats": {
+      "bestFit": "Children aged 2\u20136 who stutter"
+    },
+    "bestFitCriteria": [
+      "Child aged 6 or younger who stutters",
+      "Parent available to deliver treatment at home",
+      "Considering Lidcombe Program"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "millard-2025-palin-school-age-feasibility-rct",
+    "title": "Palin Stuttering Therapy for School aged Children and usual treatment: A randomised controlled trial feasibility study",
+    "shortTitle": "Palin therapy for school-age stuttering: feasibility RCT",
+    "authors": "Millard, S. K., Murphy, S., Barton, G., Rixon, L., Shepstone, L., Sims, E., & Joffe, V.",
+    "authorShort": "Millard et al.",
+    "journal": "Journal of Fluency Disorders",
+    "year": 2025,
+    "pmid": "40068403",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12178253/",
+    "evidenceLevel": "2",
+    "evidenceType": "Cluster-randomised feasibility trial (67 children, 37 SLTs)",
+    "areas": [
+      "Fluency"
+    ],
+    "ageRanges": [
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "stuttering",
+      "school-age",
+      "Palin",
+      "feasibility",
+      "parent involvement"
+    ],
+    "summary": "Feasibility trial comparing Palin Stammering Therapy for School aged Children (Palin STSC 8\u201314) with usual treatment, randomising therapists. Recruitment targets were exceeded, therapy and research processes were acceptable, and fidelity was high. It tested whether a full trial is feasible, not whether the therapy works.",
+    "researchFindings": [
+      "The authors note there is no high-level evidence of effective therapy for children who stutter aged 8\u201314.",
+      "Therapists were randomised (stratified by service); 67 children aged 8;0\u201314;11 and 37 SLTs were recruited, exceeding targets.",
+      "Children and parents completed questionnaires before therapy and six months later.",
+      "Research processes and Palin STSC therapy were largely acceptable; SLT adherence was 85.7%.",
+      "Children had a mean of 6.9 sessions in Palin STSC versus 3.5 in usual treatment.",
+      "Feasibility targets were met and the authors judge a full-scale effectiveness trial feasible and warranted."
+    ],
+    "clinicalApplication": "Palin STSC(8\u201314) is a structured option for school-age children who stutter that SLTs could deliver with high fidelity and that families found acceptable. Its effectiveness compared with usual care has not yet been tested.",
+    "sessionStats": {
+      "dose": "Mean 6.9 sessions (usual treatment 3.5)",
+      "bestFit": "Children aged 8\u201314 who stutter, with a parent involved"
+    },
+    "bestFitCriteria": [
+      "Child aged 8\u201314 who stutters",
+      "Parent available to take part",
+      "Clinician trained in Palin STSC"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "kasari-2014-sgd-minimally-verbal-autism-smart",
+    "title": "Communication interventions for minimally verbal children with autism: a sequential multiple assignment randomized trial",
+    "shortTitle": "Speech-generating devices for minimally verbal autistic children (SMART)",
+    "authors": "Kasari, C., Kaiser, A., Goods, K., Nietfeld, J., Mathy, P., Landa, R., Murphy, S., & Almirall, D.",
+    "authorShort": "Kasari et al.",
+    "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
+    "year": 2014,
+    "pmid": "24839882",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4030683/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Sequential multiple assignment randomized trial (n = 61)",
+    "areas": [
+      "AAC",
+      "Social Communication"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "autism",
+      "minimally verbal",
+      "speech-generating device",
+      "SGD",
+      "JASP",
+      "enhanced milieu teaching",
+      "adaptive intervention"
+    ],
+    "summary": "SMART trial of 61 minimally verbal autistic children aged 5\u20138 receiving a blended play-based intervention (JASP + EMT) with or without a speech-generating device (SGD). Starting with the SGD led to more spontaneous communicative utterances, novel words and comments than spoken words alone.",
+    "researchFindings": [
+      "61 minimally verbal autistic children aged 5 to 8 were randomised to JASP + EMT with or without an SGD for 6 months, with a 3-month follow-up.",
+      "Stage 1: all children received 2 sessions per week for 3 months; stage 2 was adapted (more sessions or adding the SGD) based on early response.",
+      "Primary outcome was total spontaneous communicative utterances; secondary outcomes were novel words and comments in a natural language sample.",
+      "Spontaneous communicative utterances, novel words and comments all favored starting with the SGD (JASP + EMT + SGD) over spoken words alone.",
+      "Starting with the SGD and intensifying it for slow responders led to better post-treatment outcomes."
+    ],
+    "clinicalApplication": "For school-aged minimally verbal autistic children, introduce a speech-generating device from the start of a play- and engagement-based language intervention rather than waiting. It supported spoken spontaneous language, not just device use. Intensify for slow responders.",
+    "sessionStats": {
+      "frequency": "2 sessions per week (stage 1, 3 months)",
+      "dose": "6 months of intervention plus 3-month follow-up",
+      "bestFit": "Minimally verbal autistic children aged 5\u20138"
+    },
+    "bestFitCriteria": [
+      "Autistic child aged 5\u20138",
+      "Minimally verbal",
+      "Candidate for a speech-generating device"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "crowe-2022-aac-idd-mega-review",
+    "title": "Augmentative and Alternative Communication for Children with Intellectual and Developmental Disability: A Mega-Review of the Literature",
+    "shortTitle": "AAC for children with IDD: mega-review",
+    "authors": "Crowe, B., Machalicek, W., Wei, Q., Drew, C., & Ganz, J.",
+    "authorShort": "Crowe et al.",
+    "journal": "Journal of Developmental and Physical Disabilities",
+    "year": 2022,
+    "pmid": "33814873",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8009928/",
+    "evidenceLevel": "2",
+    "evidenceType": "Review of reviews (84 reviews and meta-analyses)",
+    "areas": [
+      "AAC"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "AAC",
+      "aided AAC",
+      "intellectual disability",
+      "developmental disability",
+      "evidence base",
+      "AMSTAR 2"
+    ],
+    "summary": "Mega-review of 84 literature reviews, systematic reviews and meta-analyses (2000 to mid-2020) on aided AAC interventions for children with intellectual and developmental disabilities. Reviews have become slightly more rigorous over 20 years but still have methodological weaknesses that limit the strength of evidence.",
+    "researchFindings": [
+      "84 reviews and meta-analyses of aided AAC interventions for children with IDD, published 2000 to mid-2020, were included.",
+      "Participant and interventionist demographics, interventions, settings, outcomes and recommendations were summarized for each review.",
+      "Methodological rigor was rated with AMSTAR 2.",
+      "Rigor increased slightly over 20 years, but weaknesses remain that detract from the strength of evidence for AAC with this population.",
+      "The authors suggest ways to improve review rigor and identify areas for future AAC research."
+    ],
+    "clinicalApplication": "Use this as a map of the AAC review literature for children with IDD. When relying on a review to choose an aided AAC approach, check its methodological quality, because the authors found many reviews have weaknesses.",
+    "sessionStats": {
+      "bestFit": "Children with intellectual or developmental disability using or considering aided AAC"
+    },
+    "bestFitCriteria": [
+      "Child with intellectual or developmental disability",
+      "Using or considering aided AAC",
+      "Clinician appraising the AAC evidence base"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": false
+  },
+  {
+    "id": "lindsay-2015-abi-school-reintegration-sr",
+    "title": "A Systematic Review of Hospital-to-School Reintegration Interventions for Children and Youth with Acquired Brain Injury",
+    "shortTitle": "Hospital-to-school reintegration after ABI: systematic review",
+    "authors": "Lindsay, S., Hartman, L. R., Reed, N., Gan, C., Thomson, N., & Solomon, B.",
+    "authorShort": "Lindsay et al.",
+    "journal": "PLoS ONE",
+    "year": 2015,
+    "pmid": "25923534",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4414587/",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review (17 articles, 350 participants)",
+    "areas": [
+      "Cognitive-Communication"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "acquired brain injury",
+      "TBI",
+      "school reintegration",
+      "return to school",
+      "problem solving",
+      "family involvement"
+    ],
+    "summary": "Systematic review of interventions to improve hospital-to-school reintegration for children and youth with acquired brain injury (ABI). 17 articles (350 participants aged 4\u201319) met inclusion; 14 reported at least one significant improvement in cognitive, social, psychological or behavioral functioning or knowledge of ABI.",
+    "researchFindings": [
+      "17 of 6,933 articles met inclusion, reporting on 350 participants aged 4\u201319 (mean 11.5 years).",
+      "Interventions ranged from 1 to 119 sessions, lasting 20 minutes to 4 hours.",
+      "Most involved multiple one-to-one sessions with a trained clinician or educator, homework and parent involvement.",
+      "Interventions were delivered in hospitals, schools and online.",
+      "14 articles reported at least one significant improvement in cognitive, social, psychological or behavioral functioning or ABI knowledge; effect sizes ranged from small to large.",
+      "A meta-analysis was not possible because the studies were too heterogeneous."
+    ],
+    "clinicalApplication": "When planning return to school after brain injury, cognitive, behavioral and problem-solving interventions with homework and parent involvement have potential to help. The authors call for more comprehensive programs that link rehab clinicians, educators, students and families.",
+    "sessionStats": {
+      "bestFit": "Children and youth aged 4\u201319 returning to school after acquired brain injury"
+    },
+    "bestFitCriteria": [
+      "Child or adolescent with acquired brain injury",
+      "Transitioning from hospital to school",
+      "Family and school team available to coordinate"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "lonigan-2013-emergent-literacy-components-rct",
+    "title": "Evaluating the components of an emergent literacy intervention for preschool children at risk for reading difficulties",
+    "shortTitle": "Emergent literacy intervention components for at-risk preschoolers",
+    "authors": "Lonigan, C. J., Purpura, D. J., Wilson, S. B., Walker, P. M., & Clancy-Menchetti, J.",
+    "authorShort": "Lonigan et al.",
+    "journal": "Journal of Experimental Child Psychology",
+    "year": 2013,
+    "pmid": "23073367",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3724170/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized controlled trial (n = 324)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "preschool"
+    ],
+    "tags": [
+      "emergent literacy",
+      "phonological awareness",
+      "letter knowledge",
+      "dialogic reading",
+      "shared reading",
+      "reading risk"
+    ],
+    "summary": "RCT of 324 preschoolers from low-income backgrounds at risk for reading difficulties, randomized to combinations of meaning-focused (dialogic or shared reading) and code-focused (phonological awareness, letter knowledge, or both) interventions or control. Each intervention improved only its own skill area; combining them did not boost outcomes across areas.",
+    "researchFindings": [
+      "324 preschoolers (mean age 54 months) from low-income backgrounds were randomized to intervention combinations or a control group.",
+      "Meaning-focused options were dialogic reading or shared reading; code-focused options were phonological awareness, letter knowledge, or both.",
+      "Interventions had significant positive effects only on measures of their own skill domain.",
+      "Combining interventions did not enhance outcomes across domains.",
+      "The combined phonological awareness plus letter knowledge condition, with less time on each, did not produce smaller effects than nearly twice the time on either one alone."
+    ],
+    "clinicalApplication": "For preschoolers at risk for reading problems, target each weak area directly (vocabulary/oral language, phonological awareness, letter knowledge), since gains did not transfer across domains. A compact combined phonological awareness and letter knowledge intervention can address both code-focused skills.",
+    "sessionStats": {
+      "bestFit": "Preschoolers at risk for reading difficulties"
+    },
+    "bestFitCriteria": [
+      "Preschool child (around 4\u20135)",
+      "At risk for later reading difficulties",
+      "Weakness in oral language, phonological awareness or letter knowledge"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "burgoyne-2012-down-syndrome-reading-language-rct",
+    "title": "Efficacy of a reading and language intervention for children with Down syndrome: a randomized controlled trial",
+    "shortTitle": "Reading and language intervention for children with Down syndrome (RCT)",
+    "authors": "Burgoyne, K., Duff, F. J., Clarke, P. J., Buckley, S., Snowling, M. J., & Hulme, C.",
+    "authorShort": "Burgoyne et al.",
+    "journal": "Journal of Child Psychology and Psychiatry",
+    "year": 2012,
+    "pmid": "22533801",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3470928/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized controlled trial, waiting-list design (n = 57)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "Down syndrome",
+      "reading",
+      "literacy",
+      "vocabulary",
+      "phonics",
+      "teaching assistants",
+      "school-based"
+    ],
+    "summary": "RCT of a reading and language intervention delivered by trained teaching assistants in daily 40-minute sessions to 57 children with Down syndrome (aged about 5 to 10) in mainstream primary schools. After 20 weeks, the intervention group made greater progress in single-word reading, letter-sound knowledge, phoneme blending and taught vocabulary, with little transfer to untaught skills.",
+    "researchFindings": [
+      "57 children with Down syndrome in UK mainstream primary schools, aged 5;02 to 10;00 at the start, were randomized to immediate (40 weeks) or delayed (20 weeks) intervention.",
+      "Trained teaching assistants delivered individual daily 40-minute sessions.",
+      "After 20 weeks, the intervention group made significantly greater progress in single-word reading, letter-sound knowledge, phoneme blending and taught expressive vocabulary.",
+      "Effects did not transfer to nonword reading, spelling, standardized vocabulary, expressive information or grammar.",
+      "After 40 weeks the intervention group stayed numerically ahead on most key measures, but differences were not significant.",
+      "Younger children, those attending more sessions, and those with better initial receptive language made more progress."
+    ],
+    "clinicalApplication": "For school-age children with Down syndrome, daily structured reading and language teaching (which can be delivered by trained school staff) improves the skills directly taught. Teach target skills explicitly, since generalization to untaught skills was limited.",
+    "sessionStats": {
+      "frequency": "Daily",
+      "sessionLength": "40 minutes",
+      "dose": "20\u201340 weeks",
+      "bestFit": "Children with Down syndrome in primary school"
+    },
+    "bestFitCriteria": [
+      "Child with Down syndrome aged about 5\u201310",
+      "Attending mainstream school",
+      "Trained staff available for daily sessions"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "fujiki-2023-pediatric-voice-therapy-outcomes",
+    "title": "Voice Therapy Improves Acoustic and Auditory-Perceptual Outcomes in Children",
+    "shortTitle": "Voice therapy outcomes in children with vocal fold lesions",
+    "authors": "Fujiki, R. B., Braden, M., & Thibeault, S. L.",
+    "authorShort": "Fujiki et al.",
+    "journal": "The Laryngoscope",
+    "year": 2023,
+    "pmid": "35754165",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9790974/",
+    "evidenceLevel": "2",
+    "evidenceType": "Retrospective observational cohort (n = 129)",
+    "areas": [
+      "Voice & Resonance"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "pediatric dysphonia",
+      "benign vocal fold lesions",
+      "voice therapy",
+      "CAPE-V",
+      "cepstral peak prominence",
+      "acoustics"
+    ],
+    "summary": "Retrospective cohort of 129 children (aged about 3 to 17) with benign vocal fold lesions. After voice therapy, CAPE-V ratings and several acoustic measures (including cepstral peak prominence on vowels and connected speech) improved significantly.",
+    "researchFindings": [
+      "Sustained vowels from 129 children with benign vocal fold lesions (aged 3.11 to 17.5 years, mean 8.4) and connected speech from 47 children were analyzed.",
+      "Children had at least two voice therapy sessions.",
+      "CAPE-V ratings improved significantly after therapy (p < 0.001).",
+      "On sustained vowels, jitter, noise-to-harmonic ratio and cepstral peak prominence (CPP) improved; on connected speech, CPP and low-to-high ratio improved.",
+      "Dysphonia was more severe in younger children before and after therapy.",
+      "The authors conclude CPP effectively quantified therapy gains, including in connected speech."
+    ],
+    "clinicalApplication": "Voice therapy is supported for children with benign vocal fold lesions. Track progress with CAPE-V plus CPP, which can be measured on connected speech as well as sustained vowels. This was a retrospective study without a control group.",
+    "sessionStats": {
+      "bestFit": "Children with dysphonia from benign vocal fold lesions"
+    },
+    "bestFitCriteria": [
+      "Child or adolescent with dysphonia",
+      "Benign vocal fold lesion on laryngeal imaging",
+      "Able to attend voice therapy"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "fujiki-2022-pediatric-voice-therapy-sessions",
+    "title": "Pediatric Voice Therapy: How Many Sessions to Discharge?",
+    "shortTitle": "How many voice therapy sessions children need",
+    "authors": "Fujiki, R. B., & Thibeault, S. L.",
+    "authorShort": "Fujiki & Thibeault",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2022,
+    "pmid": "36198045",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9911102/",
+    "evidenceLevel": "2",
+    "evidenceType": "Observational cohort (n = 62)",
+    "areas": [
+      "Voice & Resonance"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "pediatric dysphonia",
+      "voice therapy",
+      "treatment duration",
+      "vocal fold lesions",
+      "laryngeal edema",
+      "prognosis"
+    ],
+    "summary": "Cohort study of 62 children (under 18, mean age 8) who completed voice therapy for benign vocal fold lesions or laryngeal edema. Children needed an average of 7.5 sessions before discharge; more severe baseline dysphonia and certain aerodynamic and stroboscopic findings predicted longer treatment.",
+    "researchFindings": [
+      "62 children who completed voice therapy with an SLP for dysphonia from benign vocal fold lesions or laryngeal edema were studied (mean age 8.06).",
+      "Children averaged 7.54 sessions before discharge.",
+      "Baseline auditory-perceptual severity, phonation threshold pressure, Glottal Function Index score and glottic closure pattern significantly predicted number of sessions.",
+      "More severe ratings and an hourglass glottic closure predicted longer treatment.",
+      "The regression model explained 62% of the variance in number of sessions (r\u00b2 = .62)."
+    ],
+    "clinicalApplication": "When counseling families or planning a pediatric voice therapy plan of care, expect around 7\u20138 sessions on average, and more for children with more severe dysphonia, higher phonation threshold pressure, higher Glottal Function Index scores or an hourglass closure pattern.",
+    "sessionStats": {
+      "dose": "Average 7.5 sessions to discharge",
+      "bestFit": "Children with dysphonia from benign vocal fold lesions or laryngeal edema"
+    },
+    "bestFitCriteria": [
+      "Child with dysphonia",
+      "Benign vocal fold lesion or laryngeal edema",
+      "Planning treatment length or counseling families"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "kaiser-2017-emt-pe-cleft-palate-pilot-rct",
+    "title": "The Effects of Enhanced Milieu Teaching With Phonological Emphasis on the Speech and Language Skills of Young Children With Cleft Palate: A Pilot Study",
+    "shortTitle": "EMT with phonological emphasis for toddlers with cleft palate",
+    "authors": "Kaiser, A. P., Scherer, N. J., Frey, J. R., & Roberts, M. Y.",
+    "authorShort": "Kaiser et al.",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2017,
+    "pmid": "28586828",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5829794/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Pilot randomized controlled trial (n = 19)",
+    "areas": [
+      "Speech Sound Disorders",
+      "Language"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool"
+    ],
+    "tags": [
+      "cleft lip and palate",
+      "enhanced milieu teaching",
+      "naturalistic intervention",
+      "early intervention",
+      "consonants",
+      "toddlers"
+    ],
+    "summary": "Pilot RCT of enhanced milieu teaching with phonological emphasis (EMT+PE) for 19 toddlers (15\u201336 months) with nonsyndromic cleft lip and/or palate. After forty-eight 30-minute sessions over 6 months, the treatment group had better receptive language and a higher percentage of consonants correct than business-as-usual.",
+    "researchFindings": [
+      "19 children aged 15\u201336 months (mean 25) with nonsyndromic cleft lip and/or palate and typical cognitive development were randomized to EMT+PE or business-as-usual.",
+      "The treatment group received forty-eight 30-minute sessions, twice weekly over 6 months, from trained SLPs in a university clinic.",
+      "Treatment fidelity was high.",
+      "At the end of intervention the treatment group had significantly better receptive language and percentage of consonants correct.",
+      "Gains favored treatment on most language measures, but only receptive language, parent-reported expressive vocabulary and consonants correct were significant.",
+      "The authors call for replication with a larger sample and long-term follow-up."
+    ],
+    "clinicalApplication": "For toddlers with cleft lip and/or palate, a naturalistic, play-based approach that models and expands target sounds and words (EMT+PE) is a promising early intervention for both speech and language. Evidence is from a small pilot trial.",
+    "sessionStats": {
+      "frequency": "Twice weekly for 6 months",
+      "sessionLength": "30 minutes",
+      "dose": "48 sessions",
+      "bestFit": "Toddlers 15\u201336 months with nonsyndromic cleft lip and/or palate"
+    },
+    "bestFitCriteria": [
+      "Toddler aged 15\u201336 months",
+      "Nonsyndromic cleft lip and/or palate",
+      "Typical cognitive development"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
   }
 ]
