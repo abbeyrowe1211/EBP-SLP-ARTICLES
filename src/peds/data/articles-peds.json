@@ -286,5 +286,361 @@
     ],
     "population": "pediatric",
     "isFoundation": false
+  },
+  {
+    "population": "pediatric",
+    "id": "bishop-2017-catalise-dld-terminology",
+    "title": "Phase 2 of CATALISE: A Multinational and Multidisciplinary Delphi Consensus Study of Problems with Language Development: Terminology",
+    "shortTitle": "CATALISE: consensus on the term Developmental Language Disorder",
+    "authors": "Bishop, D. V. M., Snowling, M. J., Thompson, P. A., Greenhalgh, T., & the CATALISE-2 consortium",
+    "authorShort": "Bishop et al.",
+    "journal": "Journal of Child Psychology and Psychiatry",
+    "year": 2017,
+    "pmid": "28369935",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5638113/",
+    "evidenceLevel": "3",
+    "evidenceType": "Expert consensus (Delphi study)",
+    "areas": [
+      "Language",
+      "General Practice"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "developmental language disorder",
+      "DLD",
+      "terminology",
+      "diagnosis",
+      "consensus",
+      "eligibility"
+    ],
+    "summary": "A 57-member international, multidisciplinary Delphi panel agreed on terminology for children's language problems. 'Language Disorder' describes language difficulties that cause functional impairment and are associated with poor prognosis; 'Developmental Language Disorder' (DLD) is used when there is no known biomedical cause.",
+    "researchFindings": [
+      "57 panel members from a range of professions and nationalities rated 21 statements over two Delphi rounds; 19 reached at least 78% agreement, condensed into 12 final consensus statements.",
+      "'Language Disorder' is recommended for a profile of difficulties that causes functional impairment in everyday life and is associated with poor prognosis.",
+      "'Developmental Language Disorder' (DLD) is endorsed when the language disorder is not associated with a known biomedical cause.",
+      "Risk factors (neurobiological or environmental) do not rule out a DLD diagnosis.",
+      "DLD can co-occur with other neurodevelopmental disorders such as ADHD.",
+      "DLD does not require a mismatch between verbal and nonverbal ability."
+    ],
+    "clinicalApplication": "Use 'Developmental Language Disorder' for children whose language difficulties affect everyday functioning and have no known biomedical cause. Don't require a gap between verbal and nonverbal scores, and don't rule out DLD because of risk factors or a co-occurring condition such as ADHD.",
+    "sessionStats": {
+      "bestFit": "Children and adolescents being assessed for language disorder"
+    },
+    "bestFitCriteria": [
+      "Children with language difficulties that affect daily life",
+      "Eligibility and diagnostic decisions",
+      "Explaining the DLD label to families and teams"
+    ],
+    "isFoundation": true,
+    "isTreatmentFocused": false
+  },
+  {
+    "population": "pediatric",
+    "id": "morgan-2018-cochrane-cas-interventions",
+    "title": "Interventions for Childhood Apraxia of Speech",
+    "shortTitle": "Cochrane review: treatments for childhood apraxia of speech",
+    "authors": "Morgan, A. T., Murray, E., & Li\u00e9geois, F. J.",
+    "authorShort": "Morgan et al.",
+    "journal": "Cochrane Database of Systematic Reviews",
+    "year": 2018,
+    "pmid": "29845607",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6494637/",
+    "evidenceLevel": "1a",
+    "evidenceType": "Cochrane systematic review",
+    "areas": [
+      "Speech Sound Disorders"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle"
+    ],
+    "tags": [
+      "childhood apraxia of speech",
+      "CAS",
+      "ReST",
+      "Nuffield Dyspraxia Programme",
+      "NDP-3",
+      "motor speech"
+    ],
+    "summary": "Cochrane review of RCTs for childhood apraxia of speech found only one trial: 26 children aged 4\u201312 with mild\u2013moderate CAS received intensive ReST or NDP-3 (1-hour sessions, 4 days a week for 3 weeks). Both improved word accuracy, consistency and connected speech at one month; neither can be recommended over the other.",
+    "researchFindings": [
+      "Only one RCT met inclusion criteria (searched to April 2017): 26 children aged 4\u201312 with mild\u2013moderate CAS of unknown cause.",
+      "It compared the Nuffield Dyspraxia Programme-3 (NDP-3) and Rapid Syllable Transition Treatment (ReST).",
+      "Treatment was intensive: 1-hour sessions, 4 days a week for 3 weeks.",
+      "Both treatments improved accuracy on treated and untreated words, speech consistency and connected speech at one month post-treatment (moderate-quality evidence).",
+      "The trial didn't measure functional communication, and the two treatments weren't formally compared.",
+      "No evidence currently supports other treatments for idiopathic CAS in children aged 4\u201312."
+    ],
+    "clinicalApplication": "For children with mild-to-moderate CAS, intensive ReST or NDP-3 (4 sessions a week for 3 weeks in the trial) has the best available evidence. The evidence rests on one small trial, so monitor progress closely.",
+    "sessionStats": {
+      "frequency": "4 days per week for 3 weeks",
+      "sessionLength": "60 minutes",
+      "dose": "12 sessions",
+      "bestFit": "Children 4\u201312 with mild\u2013moderate idiopathic CAS"
+    },
+    "bestFitCriteria": [
+      "Children aged 4\u201312 with CAS",
+      "Mild to moderate severity",
+      "Families able to attend intensive blocks of therapy"
+    ],
+    "isFoundation": true,
+    "isTreatmentFocused": true
+  },
+  {
+    "population": "pediatric",
+    "id": "lee-gibbon-2015-cochrane-nsomt",
+    "title": "Non-Speech Oral Motor Treatment for Children with Developmental Speech Sound Disorders",
+    "shortTitle": "Cochrane review: non-speech oral motor exercises for speech sound disorders",
+    "authors": "Lee, A. S., & Gibbon, F. E.",
+    "authorShort": "Lee & Gibbon",
+    "journal": "Cochrane Database of Systematic Reviews",
+    "year": 2015,
+    "pmid": "25805060",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6743085/",
+    "evidenceLevel": "1a",
+    "evidenceType": "Cochrane systematic review",
+    "areas": [
+      "Speech Sound Disorders"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "non-speech oral motor",
+      "NSOMT",
+      "oral motor exercises",
+      "articulation",
+      "speech sound disorders"
+    ],
+    "summary": "Cochrane review of non-speech oral motor treatments (e.g., blowing, lip and tongue exercises) for children with developmental speech sound disorders. Three small studies (22 children) were found; there is no strong evidence that these exercises work as a treatment or as an add-on to speech therapy.",
+    "researchFindings": [
+      "NSOMTs are non-speech activities (e.g., smiling, pursing, blowing horns or bubbles, lip massage) intended to improve speech production.",
+      "Three studies (one RCT, two quasi-randomized) with 22 children in total compared NSOMT added to speech intervention with speech intervention alone.",
+      "Two studies found NSOMT added no benefit \u2014 both groups improved similarly in articulation; the third reported results unclearly.",
+      "No study measured intelligibility, speech physiology, adverse effects or listener acceptability.",
+      "Overall evidence quality was low because of very small samples and methodological limitations.",
+      "Conclusion: no strong evidence that NSOMTs are effective, alone or as an adjunct, for developmental speech sound disorders."
+    ],
+    "clinicalApplication": "For children with speech sound disorders, spend therapy time on speech-based practice rather than non-speech oral motor exercises, which have no strong evidence of benefit.",
+    "sessionStats": {
+      "bestFit": "Children with developmental speech sound disorders"
+    },
+    "bestFitCriteria": [
+      "Children with articulation or phonological disorders",
+      "Deciding whether to include oral motor exercises",
+      "Explaining treatment choices to families or teams"
+    ],
+    "isFoundation": true,
+    "isTreatmentFocused": false
+  },
+  {
+    "population": "pediatric",
+    "id": "green-2010-pact-autism-rct",
+    "title": "Parent-Mediated Communication-Focused Treatment in Children with Autism (PACT): A Randomised Controlled Trial",
+    "shortTitle": "PACT: parent-mediated social communication therapy for autism",
+    "authors": "Green, J., Charman, T., McConachie, H., Aldred, C., Slonims, V., Howlin, P., Le Couteur, A., Leadbitter, K., Hudry, K., Byford, S., Barrett, B., Temple, K., Macdonald, W., Pickles, A., & PACT Consortium",
+    "authorShort": "Green et al.",
+    "journal": "The Lancet",
+    "year": 2010,
+    "pmid": "20494434",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2890859/",
+    "evidenceLevel": "1b",
+    "evidenceType": "RCT",
+    "areas": [
+      "Social Communication"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool"
+    ],
+    "tags": [
+      "autism",
+      "parent-mediated",
+      "PACT",
+      "social communication",
+      "parent-child interaction",
+      "early intervention"
+    ],
+    "summary": "RCT of 152 children with core autism aged 2\u20134 across three UK centres: PACT parent-mediated communication therapy plus usual care vs usual care alone. At 13 months PACT didn't significantly reduce autism symptom severity, but it clearly improved parent\u2013child social communication.",
+    "researchFindings": [
+      "152 children aged 2 years to 4 years 11 months with core autism were randomized to PACT plus treatment as usual (77) or treatment as usual (75).",
+      "Autism symptom severity (ADOS-G) fell 3.9 points with PACT vs 2.9 with usual care \u2014 a non-significant difference (effect size \u22120.24).",
+      "PACT improved parental synchronous responses to the child (effect 1.22) and child initiations with the parent (0.41).",
+      "Parent\u2013child shared attention showed a trend toward improvement (0.33).",
+      "Effects on directly assessed language and adaptive functioning in school were small.",
+      "The authors couldn't recommend PACT for reducing autism symptoms but noted a clear benefit for parent\u2013child dyadic social communication."
+    ],
+    "clinicalApplication": "Coaching parents to respond in sync with their young autistic child can improve parent\u2013child communication and the child's initiations with the parent. Don't expect it to reduce overall autism symptoms or change school language and adaptive outcomes much on its own.",
+    "sessionStats": {
+      "dose": "13-month outcome point",
+      "bestFit": "Autistic children aged 2\u20134 with a parent available for coaching"
+    },
+    "bestFitCriteria": [
+      "Autistic children aged 2\u20134",
+      "Parents able to take part in coaching",
+      "Goals for parent\u2013child interaction and child initiations"
+    ],
+    "isFoundation": true,
+    "isTreatmentFocused": true
+  },
+  {
+    "population": "pediatric",
+    "id": "pope-2025-ndbi-aac-autism-meta",
+    "title": "The Effect of Naturalistic Developmental Behavioral Interventions and Aided AAC on the Language Development of Children on the Autism Spectrum with Minimal Speech: A Systematic Review and Meta-analysis",
+    "shortTitle": "Adding aided AAC to NDBIs for minimally speaking autistic children",
+    "authors": "Pope, L., Light, J., & Laubscher, E.",
+    "authorShort": "Pope et al.",
+    "journal": "Journal of Autism and Developmental Disorders",
+    "year": 2025,
+    "pmid": "38848009",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12208088/",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review and meta-analysis (single-case and group designs)",
+    "areas": [
+      "AAC",
+      "Social Communication"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle"
+    ],
+    "tags": [
+      "AAC",
+      "autism",
+      "minimally speaking",
+      "NDBI",
+      "naturalistic intervention",
+      "aided language"
+    ],
+    "summary": "Systematic review of 29 studies (single-case and group) of naturalistic developmental behavioral interventions (NDBIs) for minimally speaking autistic children (age 13 and under). NDBIs had a strong effect on language with or without AAC, but effects were notably larger when aided AAC was built into the NDBI.",
+    "researchFindings": [
+      "29 studies were included, covering single-case and group designs; participants older than 13 were excluded.",
+      "Three studies directly compared NDBI with and without AAC.",
+      "NDBIs had a strong impact on language across study types.",
+      "Both aggregate and comparative effect sizes were notably larger when AAC was included in NDBI procedures.",
+      "The authors conclude that combining AAC with NDBIs may lead to better language outcomes than NDBIs alone."
+    ],
+    "clinicalApplication": "For minimally speaking autistic children, build aided AAC into naturalistic, play-based intervention rather than waiting to see if speech emerges. The combination produced larger language gains than naturalistic intervention alone.",
+    "sessionStats": {
+      "bestFit": "Minimally speaking autistic children aged 13 and under"
+    },
+    "bestFitCriteria": [
+      "Autistic children with minimal speech",
+      "Play-based or naturalistic intervention settings",
+      "Families and teams considering AAC"
+    ],
+    "isFoundation": false,
+    "isTreatmentFocused": true
+  },
+  {
+    "population": "pediatric",
+    "id": "morgan-2012-cochrane-peds-dysphagia-neuro",
+    "title": "Interventions for Oropharyngeal Dysphagia in Children with Neurological Impairment",
+    "shortTitle": "Cochrane review: dysphagia treatment in children with neurological impairment",
+    "authors": "Morgan, A. T., Dodrill, P., & Ward, E. C.",
+    "authorShort": "Morgan et al.",
+    "journal": "Cochrane Database of Systematic Reviews",
+    "year": 2012,
+    "pmid": "23076958",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11654901/",
+    "evidenceLevel": "1a",
+    "evidenceType": "Cochrane systematic review",
+    "areas": [
+      "Feeding & Swallowing"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "dysphagia",
+      "cerebral palsy",
+      "oral sensorimotor",
+      "neurological impairment",
+      "feeding"
+    ],
+    "summary": "Cochrane review of treatments for oropharyngeal dysphagia in children with neurological impairment. Only three small trials were found (two oral sensorimotor programs for cerebral palsy, one lip-strengthening study in myotonic dystrophy), and there was insufficient evidence to judge any oral-motor therapy effective.",
+    "researchFindings": [
+      "Three studies met criteria: two oral sensorimotor interventions for children with cerebral palsy vs standard care, and lip-strengthening exercises for children with myotonic dystrophy type 1 vs no treatment.",
+      "Participants in the included studies ranged from about 4 to 21 years.",
+      "Results couldn't be combined because populations and approaches differed too much.",
+      "Studies had small samples, and two had high risk of bias (attrition or unblinded parent-rated outcomes).",
+      "There is insufficient high-quality evidence to judge the effectiveness of any particular oral-motor therapy for these children.",
+      "The authors call for larger, adequately powered randomized trials."
+    ],
+    "clinicalApplication": "Evidence for oral sensorimotor or strengthening programs in children with neurological impairment is very limited. Base decisions on careful individual assessment, and track meaningful outcomes such as diet level, chest infections and growth.",
+    "sessionStats": {
+      "bestFit": "Children with dysphagia and neurological impairment (e.g., cerebral palsy)"
+    },
+    "bestFitCriteria": [
+      "Children with cerebral palsy or other neurological conditions and oropharyngeal dysphagia",
+      "Teams weighing oral-motor programs",
+      "Explaining the limits of current evidence to families"
+    ],
+    "isFoundation": true,
+    "isTreatmentFocused": false
+  },
+  {
+    "population": "pediatric",
+    "id": "kurowski-2014-caps-tbi-adolescents-rct",
+    "title": "Long-Term Benefits of an Early Online Problem-Solving Intervention for Executive Dysfunction After Traumatic Brain Injury in Children: A Randomized Clinical Trial",
+    "shortTitle": "Online counselor-assisted problem solving after adolescent TBI",
+    "authors": "Kurowski, B. G., Wade, S. L., Kirkwood, M. W., Brown, T. M., Stancin, T., & Taylor, H. G.",
+    "authorShort": "Kurowski et al.",
+    "journal": "JAMA Pediatrics",
+    "year": 2014,
+    "pmid": "24781374",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4113596/",
+    "evidenceLevel": "1b",
+    "evidenceType": "RCT (multisite, assessor-blinded)",
+    "areas": [
+      "Cognitive-Communication"
+    ],
+    "ageRanges": [
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "traumatic brain injury",
+      "executive function",
+      "problem solving",
+      "telehealth",
+      "adolescents"
+    ],
+    "summary": "Multisite RCT of 132 adolescents (12\u201317) within 7 months of moderate-to-severe TBI: web-based counselor-assisted problem solving (CAPS) vs an internet resource condition. In older adolescents (over 14), CAPS improved parent-rated executive function at 12 and 18 months; younger adolescents showed no difference.",
+    "researchFindings": [
+      "132 adolescents aged 12\u201317 with TBI 1\u20137 months earlier were randomized to web-based CAPS or an internet resource condition at five medical centers.",
+      "Primary outcome: parent-rated Global Executive Composite (BRIEF).",
+      "In older adolescents (over 14\u201317), CAPS was associated with better executive function at 12 months (\u03b2 = \u22120.46) and 18 months (\u03b2 = \u22120.52).",
+      "Older adolescents also showed better metacognition at 6, 12 and 18 months and behavior regulation at 18 months.",
+      "In younger adolescents (12\u201314), no group differences were found."
+    ],
+    "clinicalApplication": "For older adolescents after moderate-to-severe TBI, an early web-based problem-solving program with counselor support can improve executive function for at least 18 months. Younger adolescents didn't benefit in this trial, so consider other approaches for them.",
+    "sessionStats": {
+      "bestFit": "Adolescents (especially 15\u201317) within 7 months of moderate\u2013severe TBI"
+    },
+    "bestFitCriteria": [
+      "Adolescents with executive function difficulties after TBI",
+      "Families able to use web-based sessions",
+      "Early phase after injury"
+    ],
+    "isFoundation": false,
+    "isTreatmentFocused": true
   }
 ]
