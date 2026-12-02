@@ -10,7 +10,7 @@
     "pmid": "31107508",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6537769/",
     "evidenceLevel": "1a",
-    "evidenceType": "Systematic review & meta-analysis",
+    "evidenceType": "Systematic review and meta-analysis (59 RCTs, 17 non-randomized trials)",
     "areas": [
       "Language",
       "Social Communication"
@@ -27,22 +27,23 @@
       "autism",
       "naturalistic"
     ],
-    "summary": "Across 76 studies (59 RCTs) of children under 6, teaching parents to use language-support strategies was associated with moderate gains in child communication, engagement and language, and strong changes in what parents did.",
+    "summary": "Meta-analysis of 76 trials (59 RCTs; 5,848 participants, mean age 3.5) of language interventions in which parents were trained as the main implementers, for children under 6 with or at risk for language impairment. Parent training was associated with moderate gains in child communication, engagement and language, and large gains in parents' use of language-support strategies.",
     "researchFindings": [
-      "Moderate overall association between parent training and child communication, engagement and language outcomes (Hedges g \u2248 0.33)",
-      "Effects held across children with or at risk for language impairment, including autistic children",
-      "Strong associations were found for parent outcomes \u2014 parents reliably learned and used the strategies",
-      "Included only studies where the parent was the primary implementer of the intervention"
+      "76 studies (59 RCTs, 17 non-randomized) with 5,848 participants were included; children's mean age was 3.5 years.",
+      "63 studies used a naturalistic teaching approach and 16 a primarily dialogic reading approach.",
+      "Parent training was moderately associated with child communication, engagement and language outcomes (Hedges g 0.33).",
+      "The association with parents' use of language-support strategies was large (g 0.55).",
+      "Children with developmental language disorder showed large receptive (g 0.92) and expressive (g 0.83) language effects.",
+      "Children at risk for language impairment showed moderate effects on receptive language (g 0.28) and engagement (g 0.36)."
     ],
-    "clinicalApplication": "For birth-to-5 caseloads, coaching caregivers is an evidence-based core of language intervention, not an add-on. Pick 1\u20132 language-support strategies at a time (for example responding to and following the child's lead, modeling and expanding the child's words, and pausing to give turns), explain and demonstrate them, have the caregiver practice during a real routine or play while you coach, and give specific feedback. Plan carryover around routines the family already has (meals, bath, books) so practice happens every day.",
+    "clinicalApplication": "For children under 6 with or at risk for language impairment, train parents to use language-support strategies (naturalistic teaching or dialogic reading) as a core part of intervention. Gains were largest for children with DLD.",
     "sessionStats": {
-      "bestFit": "Children under 6 with or at risk for language impairment; caregiver available to participate"
+      "bestFit": "Children under 6 with or at risk for language impairment, with a parent available for training"
     },
     "bestFitCriteria": [
-      "Birth to 5 years",
-      "Late talkers, language delay/disorder, autism, or environmental risk",
-      "A caregiver can participate in sessions",
-      "Early intervention or home-based service model"
+      "Children under 6 with language delay or DLD",
+      "Children at risk for language impairment",
+      "A parent or caregiver who can be trained"
     ],
     "population": "pediatric",
     "isFoundation": false,
@@ -78,25 +79,25 @@
       "teaching assistants",
       "secondary school"
     ],
-    "summary": "358 secondary students (mean age 12.8) with language disorder in 21 mainstream schools received teaching-assistant\u2013delivered narrative, vocabulary, or combined programs (18 sessions over 6 weeks) or waited. All three programs improved narrative skills.",
+    "summary": "RCT in 21 mainstream secondary schools: 358 students (mean age 12.8) with language disorder received teaching-assistant\u2013delivered narrative, vocabulary or combined programs (3\u00d7/week, 45\u201360 minutes, 18 sessions over 6 weeks) or waited. All three programs improved narrative skills on a standardized measure, but not standardized vocabulary.",
     "researchFindings": [
-      "All three intervention groups improved on a standardized narrative measure (ERRNI-based latent variable, d \u2248 0.30) compared with waiting controls",
-      "No significant improvement on the overall standardized vocabulary measure",
-      "Each program improved the specific skills it taught (narrative tasks for narrative, taught vocabulary for vocabulary; the combined group improved on both)",
-      "Programs ran 3 times a week, 45\u201360 minutes, for 6 weeks (18 sessions), delivered by trained teaching assistants"
+      "358 students (mean age 12.8) with language disorder in 21 mainstream secondary schools were randomized to narrative, vocabulary or combined interventions, or a waiting control.",
+      "Teaching assistants delivered the programs in class 3 times a week for 45\u201360 minutes over 6 weeks (18 sessions).",
+      "All three intervention groups improved on a standardized narrative measure (ERRNI-based, d = 0.30) compared with controls.",
+      "There was no significant improvement on the overall standardized vocabulary measure.",
+      "On intervention-specific measures, each group improved most in what it practiced; the combined group improved on some narrative and all vocabulary tasks."
     ],
-    "clinicalApplication": "Language intervention still works in middle and high school, and it can be delivered by trained paraprofessionals under SLP guidance. Build sessions around story structure (characters, setting, problem, events, resolution) using retell and generation tasks, and teach curriculum vocabulary with explicit word-learning strategies. Expect gains mainly on the skills you directly target, so pick targets tied to the student's classes and IEP goals, and measure progress with task-specific probes as well as standardized tests.",
+    "clinicalApplication": "A short, teaching-assistant-delivered group program can improve narrative skills in secondary students with language disorder. Standardized vocabulary didn't change, so expect vocabulary gains mainly on the words actually taught.",
     "sessionStats": {
-      "frequency": "3 sessions per week for 6 weeks",
-      "sessionLength": "45\u201360 min",
+      "frequency": "3 times per week for 6 weeks",
+      "sessionLength": "45\u201360 minutes",
       "dose": "18 sessions",
-      "bestFit": "Secondary students with language disorder in mainstream schools"
+      "bestFit": "Secondary students (around 11\u201314) with language disorder in mainstream schools"
     },
     "bestFitCriteria": [
-      "Ages ~11\u201316",
-      "Language disorder affecting narrative and/or vocabulary",
-      "School-based, small-group delivery",
-      "Paraprofessional support available"
+      "Secondary students with language disorder",
+      "Schools with teaching assistants who can deliver group sessions",
+      "Narrative and vocabulary goals"
     ],
     "population": "pediatric",
     "isFoundation": false,
@@ -127,21 +128,22 @@
       "verbal contingencies",
       "early intervention"
     ],
-    "summary": "54 preschoolers (3\u20136 years) who stutter were randomized to the Lidcombe Program or no formal treatment. At 9 months, stuttering was 1.5% of syllables with Lidcombe versus 3.9% in controls.",
+    "summary": "RCT of 54 preschoolers (3\u20136 years) who stutter in two New Zealand clinics: the Lidcombe Program vs no Lidcombe treatment. At 9 months, stuttering was 1.5% of syllables with Lidcombe vs 3.9% in controls \u2014 more than double the minimum clinically worthwhile difference.",
     "researchFindings": [
-      "At 9 months, mean stuttering was 1.5% syllables stuttered with Lidcombe vs 3.9% for controls (P = .003)",
-      "Effect size of 2.3% syllables stuttered \u2014 more than double the minimum clinically worthwhile difference",
-      "Outcomes were measured from parent-collected recordings of everyday conversation, with blinded assessment",
-      "Supports early, direct intervention rather than waiting for natural recovery"
+      "54 children aged 3\u20136 stuttering at least 2% of syllables were randomized: 29 to the Lidcombe Program, 25 to control.",
+      "Stuttering was measured from parent-collected recordings of conversation outside the clinic, with blinded assessment.",
+      "At 9 months, stuttering was 1.5% syllables stuttered with Lidcombe vs 3.9% for controls (P = 0.003).",
+      "The 2.3% difference was more than double the minimum clinically worthwhile difference.",
+      "The authors conclude the Lidcombe Program is efficacious for preschool stuttering and support early intervention."
     ],
-    "clinicalApplication": "The Lidcombe Program is parent-delivered: the SLP trains the parent to give positive verbal responses to stutter-free speech (e.g., praise, 'that was smooth') and occasional gentle responses to stuttering (e.g., acknowledging it or inviting a self-correction), first in short daily structured conversations and then in natural conversation. Weekly clinic visits review the parent's severity ratings, check the parent's technique, and adjust practice. Keep contingencies mostly positive and the practice fun and brief.",
+    "clinicalApplication": "The Lidcombe Program is an efficacious, parent-delivered treatment for preschool children who stutter, so offer early treatment rather than waiting for natural recovery. The program details are in the full text and the Lidcombe treatment guide.",
     "sessionStats": {
       "bestFit": "Preschool children who stutter (3\u20136 years) with a parent available for daily practice"
     },
     "bestFitCriteria": [
-      "Age 3\u20136",
-      "Stuttering \u22652% syllables stuttered",
-      "Parent can do short daily practice and weekly visits"
+      "Children aged 3\u20136 who stutter",
+      "Stuttering at least 2% of syllables",
+      "A parent available to take part in treatment"
     ],
     "population": "pediatric",
     "isFoundation": false,
@@ -172,22 +174,22 @@
       "indirect treatment",
       "parent"
     ],
-    "summary": "199 preschoolers who stutter were randomized to direct treatment (Lidcombe) or indirect treatment (RESTART-DCM). Lidcombe reduced stuttering faster in the first 3 months, but at 18 months outcomes were comparable (about 3 in 4 children no longer stuttering in both groups).",
+    "summary": "RCT of 199 preschool children (3\u20136) who stutter: direct treatment (Lidcombe Program) vs indirect treatment (RESTART-DCM). Lidcombe reduced stuttering faster in the first 3 months, but at 18 months about three-quarters of children in both groups had stopped stuttering, with no significant difference.",
     "researchFindings": [
-      "At 18 months, 76.5% (direct/Lidcombe) vs 71.4% (indirect/RESTART-DCM) of children were not stuttering \u2014 no significant difference",
-      "Direct treatment reduced stuttering frequency more quickly over the first 3 months",
-      "Secondary outcomes (severity ratings, quality of life, speech attitude) did not differ significantly",
-      "Inclusion: ages 3\u20136, \u22653% syllables stuttered, stuttering for at least 6 months"
+      "199 children aged 3\u20136 (\u22653% syllables stuttered, onset \u22656 months earlier) were randomized to the Lidcombe Program (99) or RESTART-DCM (100).",
+      "At 18 months, 76.5% (Lidcombe) vs 71.4% (RESTART-DCM) were not stuttering (p = 0.42).",
+      "Stuttering declined faster with Lidcombe in the first 3 months (p = 0.005).",
+      "At 18 months, stuttering frequency was 1.2% vs 1.5% syllables stuttered.",
+      "Lidcombe scored slightly better on most secondary outcomes, but no differences were significant."
     ],
-    "clinicalApplication": "Both a direct (Lidcombe) and an indirect (Demands and Capacities\u2013based) approach are reasonable for preschoolers who stutter, so family fit can guide the choice. Lidcombe trains parents to respond to the child's fluent and stuttered speech; RESTART-DCM coaches parents to reduce communicative demands (e.g., slower, simpler talk, fewer questions, calm turn-taking) while supporting the child's speech and language capacities. Consider direct treatment when faster early change is a priority, and indirect treatment when families prefer not to comment on stuttering directly.",
+    "clinicalApplication": "Both the Lidcombe Program and RESTART-DCM gave similar outcomes for preschool stuttering by 18 months, with Lidcombe working faster early on. Choose based on family preference and what you can deliver.",
     "sessionStats": {
       "bestFit": "Preschoolers (3\u20136) stuttering for 6+ months"
     },
     "bestFitCriteria": [
-      "Age 3\u20136",
-      "Stuttering for at least 6 months",
-      "\u22653% syllables stuttered",
-      "Parents able to take part in treatment"
+      "Children aged 3\u20136 who stutter",
+      "Stuttering at least 3% of syllables for 6+ months",
+      "Families choosing between direct and indirect approaches"
     ],
     "population": "pediatric",
     "isFoundation": false,
@@ -219,23 +221,24 @@
       "direct therapy",
       "vocal hygiene"
     ],
-    "summary": "114 children aged 6\u201310 with vocal fold nodules were randomized to direct or indirect voice therapy for 8\u201312 weeks. Both improved voice-related quality of life; direct therapy showed a slightly larger, non-significant advantage.",
+    "summary": "Multicenter RCT of 114 children aged 6\u201310 with vocal fold nodules: direct voice therapy vs indirect (education-based) therapy for 8\u201312 weeks. Both improved voice-related quality of life (PVRQOL +19.2 vs +14.7), with no significant difference between them.",
     "researchFindings": [
-      "Both direct and indirect therapy significantly improved Pediatric Voice-Related Quality of Life (PVRQOL) scores",
-      "Mean PVRQOL gain: 19.2 points with direct therapy vs 14.7 with indirect (difference not significant)",
-      "61% of the direct group vs 53% of the indirect group reached a clinically meaningful improvement",
-      "Indirect therapy focused on education and voice principles; direct therapy used a stimulus\u2013response\u2013antecedent paradigm"
+      "114 children aged 6\u201310 with vocal fold nodules and dysphonia for over 12 weeks were randomized to direct or indirect voice therapy for 8\u201312 weeks.",
+      "Indirect therapy focused on education about voice; direct therapy used a stimulus\u2013response\u2013antecedent approach.",
+      "Both approaches significantly improved PVRQOL scores (direct +19.2, indirect +14.7; difference not significant).",
+      "61% (direct) and 53% (indirect) of children had a clinically meaningful PVRQOL improvement.",
+      "Post hoc, direct therapy showed stronger effects in older children.",
+      "Among children who had repeat imaging, nodules shrank in 31% and resolved in 11%."
     ],
-    "clinicalApplication": "Voice therapy helps school-age children with nodules. Indirect therapy teaches the child and family about the voice and how to reduce phonotrauma (yelling, throat clearing, loud play); direct therapy adds hands-on practice of healthy voice production with a clear model, the child's response, and feedback, built into games and carried over to classroom, recess and home. Use child-friendly language, involve parents and teachers in carryover, and track voice-related quality of life as an outcome, not just perceptual voice quality.",
+    "clinicalApplication": "Voice therapy improves voice-related quality of life for school-age children with vocal fold nodules, whether direct or education-based. Direct therapy may suit older children particularly well.",
     "sessionStats": {
       "dose": "8\u201312 weeks of therapy",
-      "bestFit": "Children 6\u201310 with vocal fold nodules and dysphonia >12 weeks"
+      "bestFit": "Children aged 6\u201310 with vocal fold nodules"
     },
     "bestFitCriteria": [
-      "Age ~6\u201310",
-      "Vocal fold nodules confirmed by ENT",
-      "Dysphonia for more than 12 weeks",
-      "Voice affects quality of life"
+      "Children aged 6\u201310 with vocal fold nodules",
+      "Dysphonia lasting more than 12 weeks",
+      "Families choosing between direct and education-based therapy"
     ],
     "population": "pediatric",
     "isFoundation": false,
@@ -250,7 +253,7 @@
     "journal": "Pediatrics",
     "year": 2017,
     "pmid": "28864712",
-    "url": "https://dspace.nal.gov.au/xmlui/handle/123456789/718",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5574730/",
     "evidenceLevel": "2",
     "evidenceType": "Prospective population cohort",
     "areas": [
@@ -268,21 +271,23 @@
       "early intervention",
       "LOCHI"
     ],
-    "summary": "In a prospective study of 350 Australian children with permanent hearing loss, earlier fitting of hearing aids or cochlear implants predicted better language at age 5 \u2014 and the benefit grew as hearing loss became more severe.",
+    "summary": "Prospective study of 350 children with permanent hearing loss: earlier amplification and cochlear implantation predicted better language at age 5, and the benefit grew with the degree of hearing loss. Newborn screening itself had no significant effect on outcomes after these factors were accounted for.",
     "researchFindings": [
-      "Earlier intervention (device fitting) was associated with better 5-year language outcomes",
-      "The benefit of early intervention increased as degree of hearing loss increased",
-      "No significant effect of newborn screening itself once age at intervention was accounted for",
-      "Analysis controlled for nonverbal IQ, degree of loss, sex, birth weight, maternal education, additional disabilities and communication mode"
+      "350 children with permanent childhood hearing loss were followed prospectively; language was measured at 5 years.",
+      "Analyses adjusted for nonverbal IQ, degree of hearing loss, sex, birth weight, maternal education, additional disabilities and communication mode.",
+      "The benefit of early intervention increased as hearing loss increased.",
+      "Amplification starting at 24 months vs 3 months was linked to poorer language (\u221211.8 points at 70 dB HL; \u22126.8 at 50 dB HL).",
+      "Cochlear implantation at 24 months vs 6 months was linked to poorer language (\u221221.4 points).",
+      "There was no significant effect of screening itself on outcomes."
     ],
-    "clinicalApplication": "Use this study to support urgency: when a young child has permanent hearing loss, push for prompt amplification or cochlear implant referral and early language intervention rather than waiting. In early intervention and preschool, help families keep devices on consistently, and pair device use with caregiver coaching on rich spoken and/or signed language input.",
+    "clinicalApplication": "For children with permanent hearing loss, support fast pathways to amplification and cochlear implantation after diagnosis, since earlier fitting predicts better language at age 5, especially with greater hearing loss.",
     "sessionStats": {
-      "bestFit": "Infants and young children with permanent hearing loss"
+      "bestFit": "Young children with permanent hearing loss"
     },
     "bestFitCriteria": [
-      "Permanent childhood hearing loss",
-      "Birth to 5",
-      "Family deciding on or using hearing technology"
+      "Infants and young children with permanent hearing loss",
+      "Teams coordinating with audiology on early amplification",
+      "Counseling families about timing"
     ],
     "population": "pediatric",
     "isFoundation": false
