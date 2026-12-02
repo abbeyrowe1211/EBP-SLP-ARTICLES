@@ -216,19 +216,6 @@ function getTopResults(results: ScoredArticle[], max = 8): ScoredArticle[] {
 
 
 
-// Primary: derive areas from which articles actually matched (works for any query phrasing)
-function detectAreasFromResults(results: ScoredArticle[]): string[] {
-  const areaCount: Record<string, number> = {};
-  for (const { article, score } of results) {
-    for (const area of (article.areas ?? [])) {
-      // Weight by score so higher-ranked articles influence the suggestion more
-      areaCount[area] = (areaCount[area] ?? 0) + score;
-    }
-  }
-  return Object.entries(areaCount)
-    .sort((a, b) => b[1] - a[1])
-    .map(([area]) => area);
-}
 
 // Secondary fallback: keyword-based area detection (used when results are empty)
 function detectAreasFromQuery(tokens: string[]): string[] {
@@ -247,10 +234,18 @@ function detectAreasFromQuery(tokens: string[]): string[] {
 
 // ─── Result card ──────────────────────────────────────────────────────────────
 
+type Audience = 'adult' | 'pediatric';
+interface AreaSuggestion { area: string; audience: Audience }
+const isPedsArticle = (a: Article) => (a as unknown as { population?: string }).population === 'pediatric';
+const PEDS_ONLY_AREAS = ['Speech Sound Disorders', 'Feeding & Swallowing'];
+const ADULT_ONLY_AREAS = ['Swallowing', 'Motor Speech'];
+
 const ResultCard: React.FC<{
   result: ScoredArticle;
   onPress: () => void;
-}> = ({ result, onPress }) => {
+  /** Both mode: label each result Adult or Pediatric. */
+  showAudience?: boolean;
+}> = ({ result, onPress, showAudience = false }) => {
   const { article, matchedTerms } = result;
   const evColor = EVIDENCE_COLORS[article.evidenceLevel] ?? EVIDENCE_COLORS['3'];
 
@@ -263,6 +258,13 @@ const ResultCard: React.FC<{
               {EVIDENCE_LABELS[article.evidenceLevel]}
             </Text>
           </View>
+          {showAudience && (
+            <View style={[styles.badge, { backgroundColor: colors.border }]}>
+              <Text allowFontScaling={false} style={[styles.badgeText, { color: colors.text }]}>
+                {isPedsArticle(article) ? 'Pediatric' : 'Adult'}
+              </Text>
+            </View>
+          )}
           {article.isTreatmentFocused !== false && (
             <View style={[styles.badge, { backgroundColor: '#FFF3E0' }]}>
               <Text allowFontScaling={false} style={[styles.badgeText, { color: '#E65100' }]}>⚡ Plan ready</Text>
@@ -306,7 +308,8 @@ export const PatientScenarioScreen: React.FC = () => {
   );
   const [query, setQuery] = useState('');
   const [results, setResults] = useState<ScoredArticle[]>([]);
-  const [suggestedAreas, setSuggestedAreas] = useState<string[]>([]);
+  const [suggestedAreas, setSuggestedAreas] = useState<AreaSuggestion[]>([]);
+  const bothMode = showsAdult(practiceMode) && showsPeds(practiceMode);
   const [hasSearched, setHasSearched] = useState(false);
   const [isSearching, setIsSearching] = useState(false);
   const [feedbackText, setFeedbackText] = useState('');
@@ -375,24 +378,34 @@ export const PatientScenarioScreen: React.FC = () => {
       const allResults = runSearch(q, articles);
       const topResults = getTopResults(allResults);
 
-      // Derive area suggestions from matched articles (works for any query phrasing).
-      // Fall back to keyword matching only when nothing matched.
-      const areasFromResults = detectAreasFromResults(allResults);
-      const areasFromKeywords = detectAreasFromQuery(tokens);
-
-      // Merge: results-based areas first, then fill in any additional from keywords
-      const seen = new Set(areasFromResults);
-      const mergedAreas = [...areasFromResults];
-      for (const area of areasFromKeywords) {
-        if (!seen.has(area)) { mergedAreas.push(area); seen.add(area); }
+      // Area suggestions, each tied to Adult or Pediatric so the same area name
+      // never appears twice without saying which library it opens.
+      const defaultAudience: Audience = showsAdult(practiceMode) ? 'adult' : 'pediatric';
+      const audienceForArea = (area: string): Audience[] => {
+        if (PEDS_ONLY_AREAS.includes(area)) return showsPeds(practiceMode) ? ['pediatric'] : [];
+        if (ADULT_ONLY_AREAS.includes(area)) return showsAdult(practiceMode) ? ['adult'] : [];
+        return bothMode ? ['adult', 'pediatric'] : [defaultAudience];
+      };
+      const score: Record<string, number> = {};
+      for (const { article, score: sc } of allResults) {
+        const aud: Audience = isPedsArticle(article) ? 'pediatric' : 'adult';
+        for (const area of article.areas ?? []) {
+          const k = `${aud}|${area}`;
+          score[k] = (score[k] ?? 0) + sc;
+        }
+      }
+      const suggestions: AreaSuggestion[] = Object.entries(score)
+        .sort((a, b) => b[1] - a[1])
+        .map(([k]) => { const [audience, area] = k.split('|'); return { area, audience: audience as Audience }; });
+      const have = new Set(suggestions.map((x) => `${x.audience}|${x.area}`));
+      for (const area of detectAreasFromQuery(tokens)) {
+        for (const audience of audienceForArea(area)) {
+          if (!have.has(`${audience}|${area}`)) { suggestions.push({ area, audience }); have.add(`${audience}|${area}`); }
+        }
       }
 
       setResults(topResults);
-      const pedsOnly = ['Speech Sound Disorders', 'Feeding & Swallowing'];
-      const adultOnly = ['Swallowing', 'Motor Speech'];
-      const visibleAreas = mergedAreas.filter((a) =>
-        (showsPeds(practiceMode) || !pedsOnly.includes(a)) && (showsAdult(practiceMode) || !adultOnly.includes(a)));
-      setSuggestedAreas(visibleAreas.slice(0, 4));
+      setSuggestedAreas(suggestions.slice(0, 4));
       setHasSearched(true);
       setIsSearching(false);
       setFeedbackText('');
@@ -426,13 +439,10 @@ export const PatientScenarioScreen: React.FC = () => {
     router.push({ pathname: '/article/[id]', params: { id: article.id } });
   };
 
-  const handleAreaPress = (area: string) => {
-    const pedsOnlyArea = !['Language', 'Swallowing', 'Voice & Resonance', 'Motor Speech', 'Cognitive-Communication', 'AAC', 'Fluency', 'General Practice', 'Social Communication'].includes(area);
-    if (practiceMode === 'pediatric' || pedsOnlyArea) {
-      if (PEDS_AREAS.some((a) => a.area === area)) {
-        router.push({ pathname: '/peds/browse', params: { area } });
-        return;
-      }
+  const handleAreaPress = ({ area, audience }: AreaSuggestion) => {
+    if (audience === 'pediatric') {
+      router.push({ pathname: '/peds/browse', params: { area } });
+      return;
     }
     setBrowseArea(area as AshaArea);
     router.push('/(tabs)/browse');
@@ -535,10 +545,12 @@ export const PatientScenarioScreen: React.FC = () => {
                   <View style={styles.areaSection}>
                     <Text allowFontScaling={false} style={styles.areaSectionLabel}>BROWSE BY TOPIC</Text>
                     <View style={styles.areaChipRow}>
-                      {suggestedAreas.map((area) => (
-                        <Pressable key={area} style={styles.areaChip} onPress={() => handleAreaPress(area)}>
-                          <Text allowFontScaling={false} style={styles.areaChipIcon}>{areaEmoji(area) ?? '📂'}</Text>
-                          <Text allowFontScaling={false} style={styles.areaChipText}>{area}</Text>
+                      {suggestedAreas.map((s) => (
+                        <Pressable key={`${s.audience}|${s.area}`} style={styles.areaChip} onPress={() => handleAreaPress(s)}>
+                          <Text allowFontScaling={false} style={styles.areaChipIcon}>{areaEmoji(s.area)}</Text>
+                          <Text allowFontScaling={false} style={styles.areaChipText}>
+                            {s.area}{bothMode ? (s.audience === 'pediatric' ? ' · Pediatric' : ' · Adult') : ''}
+                          </Text>
                         </Pressable>
                       ))}
                     </View>
@@ -553,6 +565,7 @@ export const PatientScenarioScreen: React.FC = () => {
                     key={r.article.id}
                     result={r}
                     onPress={() => handleArticlePress(r.article)}
+                    showAudience={bothMode}
                   />
                 ))}
                 <View style={styles.tipCard}>
@@ -567,10 +580,12 @@ export const PatientScenarioScreen: React.FC = () => {
                     <Text allowFontScaling={false} style={styles.areaSectionLabel}>CONTINUE SEARCHING</Text>
                     <Text allowFontScaling={false} style={styles.areaSectionHint}>Browse the full topic library for more articles</Text>
                     <View style={styles.areaChipRow}>
-                      {suggestedAreas.map((area) => (
-                        <Pressable key={area} style={styles.areaChip} onPress={() => handleAreaPress(area)}>
-                          <Text allowFontScaling={false} style={styles.areaChipIcon}>{areaEmoji(area) ?? '📂'}</Text>
-                          <Text allowFontScaling={false} style={styles.areaChipText}>{area}</Text>
+                      {suggestedAreas.map((s) => (
+                        <Pressable key={`${s.audience}|${s.area}`} style={styles.areaChip} onPress={() => handleAreaPress(s)}>
+                          <Text allowFontScaling={false} style={styles.areaChipIcon}>{areaEmoji(s.area)}</Text>
+                          <Text allowFontScaling={false} style={styles.areaChipText}>
+                            {s.area}{bothMode ? (s.audience === 'pediatric' ? ' · Pediatric' : ' · Adult') : ''}
+                          </Text>
                         </Pressable>
                       ))}
                     </View>
