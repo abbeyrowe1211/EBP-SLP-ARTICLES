@@ -1263,5 +1263,409 @@
     "population": "pediatric",
     "isFoundation": false,
     "isTreatmentFocused": true
+  },
+  {
+    "id": "gioia-2016-mtbi-return-to-school",
+    "title": "Medical-School Partnership in Guiding Return to School Following Mild Traumatic Brain Injury in Youth",
+    "shortTitle": "Return to school after concussion (mild TBI)",
+    "authors": "Gioia, G. A.",
+    "authorShort": "Gioia",
+    "journal": "Journal of Child Neurology",
+    "year": 2016,
+    "pmid": "25535055",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4636464/",
+    "evidenceLevel": "3",
+    "evidenceType": "Expert review and clinical framework",
+    "areas": [
+      "Cognitive-Communication"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "concussion",
+      "mild TBI",
+      "return to school",
+      "return to learn",
+      "academic accommodations",
+      "PACE"
+    ],
+    "summary": "Expert review proposing a systematic, gradual return-to-school process after mild traumatic brain injury in youth, built on a partnership between medical providers, schools and families. It describes recommended activity levels with criteria for advancing, intervention targets and strategies, and introduces the 10-element PACE model for managing symptom flare-ups.",
+    "researchFindings": [
+      "The author describes appropriate school return after mild TBI as particularly challenging for youth.",
+      "Medical providers need assessment and management skills with an understanding of school demands.",
+      "Schools need policies and procedures that prepare staff to support a gradual return with academic accommodations.",
+      "Ongoing communication between the family, student, school and medical provider is described as essential to recovery.",
+      "A gradual return-to-school process is proposed, with levels of recommended activity and criteria for advancing.",
+      "A 10-element Progressive Activities of Controlled Exertion (PACE) model is introduced to manage symptom exacerbation."
+    ],
+    "clinicalApplication": "When a student returns to school after a concussion, use a gradual, staged return with academic accommodations, advance based on symptoms, and keep the family, school team and medical provider communicating. This is an expert framework rather than a treatment trial.",
+    "sessionStats": {
+      "bestFit": "Students returning to school after mild traumatic brain injury"
+    },
+    "bestFitCriteria": [
+      "Student with a recent mild TBI or concussion",
+      "Returning to school",
+      "School team and medical provider able to coordinate"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": false
+  },
+  {
+    "id": "scherer-2020-emt-pe-cleft-speech-rct",
+    "title": "Effects of a naturalistic intervention on the speech outcomes of young children with cleft palate",
+    "shortTitle": "Naturalistic speech intervention for toddlers with cleft palate (RCT)",
+    "authors": "Scherer, N. J., Kaiser, A. P., Frey, J. R., Lancaster, H. S., Lien, K., & Roberts, M. Y.",
+    "authorShort": "Scherer et al.",
+    "journal": "International Journal of Speech-Language Pathology",
+    "year": 2020,
+    "pmid": "32164442",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10712350/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Stratified randomised controlled trial (n = 30)",
+    "areas": [
+      "Speech Sound Disorders",
+      "Voice & Resonance"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool"
+    ],
+    "tags": [
+      "cleft palate",
+      "enhanced milieu teaching",
+      "compensatory articulation",
+      "nasal emission",
+      "toddlers",
+      "naturalistic intervention"
+    ],
+    "summary": "RCT of enhanced milieu teaching with phonological emphasis (EMT+PE) for 30 toddlers (15\u201336 months) with nonsyndromic cleft palate with or without cleft lip. Treatment was not a significant predictor of consonant accuracy or inventory after intervention, but compensatory errors and nasal emission fell more in the treatment group, and children who used more words per minute benefited most.",
+    "researchFindings": [
+      "30 children aged 15\u201336 months (mean 25) with nonsyndromic cleft palate \u00b1 cleft lip and typical cognition were randomised to EMT+PE or business as usual.",
+      "The treatment group received 48 sessions of 30 minutes over 6 months from a trained SLP in a university clinic; fidelity was high.",
+      "Primary outcomes were percent consonants correct, consonant inventory, compensatory articulation errors and nasal emission.",
+      "Controlling for pre-intervention characteristics, intervention was not a significant predictor of post-intervention consonant accuracy or inventory.",
+      "Compensatory errors and nasal emission decreased in both groups, but more in the EMT+PE group.",
+      "Words per minute differentiated children who benefited from those who did not."
+    ],
+    "clinicalApplication": "For toddlers with cleft palate, EMT+PE is a promising naturalistic speech intervention, especially for children who already use words at a higher rate. Expect possible reductions in compensatory errors and nasal emission; consonant accuracy gains were not significant in this trial.",
+    "sessionStats": {
+      "sessionLength": "30 minutes",
+      "dose": "48 sessions over 6 months",
+      "bestFit": "Toddlers 15\u201336 months with nonsyndromic cleft palate"
+    },
+    "bestFitCriteria": [
+      "Toddler aged 15\u201336 months",
+      "Nonsyndromic cleft palate with or without cleft lip",
+      "Typical cognitive development"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "maggu-2021-complexity-ssd-meta",
+    "title": "Effect of Complexity on Speech Sound Development: Evidence From Meta-Analysis Review of Treatment-Based Studies",
+    "shortTitle": "Complexity approach for speech sound disorders: meta-analysis",
+    "authors": "Maggu, A. R., Kager, R., To, C. K. S., Kwan, J. S. K., & Wong, P. C. M.",
+    "authorShort": "Maggu et al.",
+    "journal": "Frontiers in Psychology",
+    "year": 2021,
+    "pmid": "33995208",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8113766/",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review and meta-analysis (12 treatment studies)",
+    "areas": [
+      "Speech Sound Disorders"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2"
+    ],
+    "tags": [
+      "speech sound disorder",
+      "complexity approach",
+      "phonological treatment",
+      "generalization",
+      "target selection"
+    ],
+    "summary": "Meta-analysis of 12 treatment studies using complex input for children with speech sound disorders (aged about 3\u00bd to 7). Treating complex targets improved production of the complex sounds treated and also generalized to untreated simpler sounds.",
+    "researchFindings": [
+      "280 studies were screened and 12 treatment-based studies using complex input were included.",
+      "Participants were native English speakers aged 3;5 to 6;10 with normal hearing.",
+      "Outcomes were improvement on treated sounds and generalization to untreated sounds.",
+      "Complex input improved production of complex speech sounds (d = 1.08, CI 0.98\u20131.19).",
+      "Complex input also facilitated production of untreated simple speech sounds (d = 2.69, CI 1.98\u20133.54)."
+    ],
+    "clinicalApplication": "When selecting targets for a child with a speech sound disorder, consider complex targets: in these studies, treating complex sounds improved those sounds and generalized to untreated simpler ones.",
+    "sessionStats": {
+      "bestFit": "Children aged about 3\u20137 with speech sound disorders"
+    },
+    "bestFitCriteria": [
+      "Child aged about 3\u20137",
+      "Speech sound disorder",
+      "Choosing treatment targets"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "preston-2017-ultrasound-residual-rhotics",
+    "title": "Motor-based treatment with and without ultrasound feedback for residual speech-sound errors",
+    "shortTitle": "Ultrasound vs motor-based treatment for residual /r/ errors",
+    "authors": "Preston, J. L., Leece, M. C., & Maas, E.",
+    "authorShort": "Preston et al.",
+    "journal": "International Journal of Language & Communication Disorders",
+    "year": 2017,
+    "pmid": "27296780",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5156595/",
+    "evidenceLevel": "2",
+    "evidenceType": "Multiple-baseline single-case design (n = 12)",
+    "areas": [
+      "Speech Sound Disorders"
+    ],
+    "ageRanges": [
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "residual speech sound errors",
+      "rhotics",
+      "/r/",
+      "ultrasound biofeedback",
+      "motor learning",
+      "chaining"
+    ],
+    "summary": "Single-case study of 12 children aged 10\u201316 with residual /r/ errors, each treated for 7 one-hour sessions with ultrasound visual feedback and 7 without, using a motor-learning chaining framework. Both treatments produced about a 30% average gain in accuracy on untreated words, with individual children responding differently.",
+    "researchFindings": [
+      "12 children aged 10\u201316 with residual errors on rhotics took part in a multiple-baseline single-case design with two treatment phases.",
+      "Each child had rhotics in one syllable position treated for 7 one-hour sessions with ultrasound feedback and in another position without it; order was counterbalanced.",
+      "Both phases used motor learning principles through chaining procedures.",
+      "On average, both treatments increased accuracy of untreated words by about 30% in seven sessions.",
+      "Some children responded better to one treatment, some to both, and some minimally to both."
+    ],
+    "clinicalApplication": "For older children with persistent /r/ errors, motor-based treatment with chaining, with or without ultrasound feedback, can improve accuracy. If a child is not progressing with one approach, the other may be worth trying.",
+    "sessionStats": {
+      "sessionLength": "60 minutes",
+      "dose": "7 sessions per treatment phase",
+      "bestFit": "Children aged 10\u201316 with residual /r/ errors"
+    },
+    "bestFitCriteria": [
+      "Child or teen aged 10\u201316",
+      "Residual speech sound errors on /r/",
+      "Motor-learning practice structure available"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "kent-walsh-2025-aac-gli-down-syndrome-rct",
+    "title": "Generative Language Intervention for Young Children With Down Syndrome Using Augmentative and Alternative Communication: A Randomized Controlled Trial",
+    "shortTitle": "AAC grammar intervention for young children with Down syndrome (RCT)",
+    "authors": "Kent-Walsh, J., Harrington, N., Hahs-Vaughn, D., & Binger, C.",
+    "authorShort": "Kent-Walsh et al.",
+    "journal": "Language, Speech, and Hearing Services in Schools",
+    "year": 2025,
+    "pmid": "40587257",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12303605/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized controlled trial",
+    "areas": [
+      "AAC",
+      "Language"
+    ],
+    "ageRanges": [
+      "preschool"
+    ],
+    "tags": [
+      "Down syndrome",
+      "AAC",
+      "aided language",
+      "grammar",
+      "MLU",
+      "play-based",
+      "parent workshop"
+    ],
+    "summary": "RCT of the AAC Generative Language Intervention (AAC-GLI) for young children with Down syndrome and severe speech impairment. All families got an AAC workshop and all children got AAC devices; the intervention group also had 4 months of twice-weekly play-based sessions and showed strong gains in aided grammar (mean length of utterance in symbols).",
+    "researchFindings": [
+      "Children were aged 3;0 to 5;11 with Down syndrome and severe speech impairment (under 50% intelligible with context).",
+      "Families in both groups attended half-day AAC implementation workshops, and all children received AAC devices.",
+      "The intervention group also received 4 months of twice-weekly play-based AAC-GLI sessions.",
+      "Progress was measured with a weighted mean length of utterance in symbols (W-MLUSym).",
+      "Strong effects favored the intervention group on W-MLUSym.",
+      "Enrollment was reduced and attrition increased because of COVID-19 shutdowns."
+    ],
+    "clinicalApplication": "For preschoolers with Down syndrome whose speech is hard to understand, provide aided AAC and teach expressive grammar through it in play-based sessions, rather than waiting for speech to develop.",
+    "sessionStats": {
+      "frequency": "Twice weekly for 4 months",
+      "bestFit": "Children aged 3\u20135 with Down syndrome and severe speech impairment"
+    },
+    "bestFitCriteria": [
+      "Child aged 3\u20135 with Down syndrome",
+      "Speech under 50% intelligible with context",
+      "Access to an aided AAC system"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "thiemann-bourque-2018-peer-mediated-sgd-autism-rct",
+    "title": "Incorporating a Peer-Mediated Approach Into Speech-Generating Device Intervention: Effects on Communication of Preschoolers With Autism Spectrum Disorder",
+    "shortTitle": "Peer-mediated speech-generating device use for autistic preschoolers (RCT)",
+    "authors": "Thiemann-Bourque, K., Feldmiller, S., Hoffman, L., & Johner, S.",
+    "authorShort": "Thiemann-Bourque et al.",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2018,
+    "pmid": "30054629",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6198922/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized controlled trial (45 children with autism, 95 peers)",
+    "areas": [
+      "AAC",
+      "Social Communication"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool"
+    ],
+    "tags": [
+      "autism",
+      "peer-mediated intervention",
+      "speech-generating device",
+      "iPad",
+      "preschool classroom",
+      "reciprocity"
+    ],
+    "summary": "RCT in preschool classrooms with 45 nonverbal or minimally verbal autistic children (aged about 3 to 5) and 95 typically developing peers. Training peers to use the same iPad speech-generating device increased the autistic children's rates of communication and balance of responses and initiations, with gains that generalized and were maintained.",
+    "researchFindings": [
+      "45 nonverbal or minimally verbal autistic children (aged 2;11 to 5;0) and 95 peers without disabilities took part, across 4 cohorts.",
+      "The SGD was an iPad 2 with a voice-output app; children were randomly assigned to trained peers or a business-as-usual condition with untrained peers.",
+      "Treatment children showed significantly higher rates of communication than the comparison group.",
+      "They showed more balanced responses and initiations, a measure of reciprocity.",
+      "Gains generalized and were maintained.",
+      "Fidelity was high for both school staff and peers."
+    ],
+    "clinicalApplication": "In preschool classrooms, teach typically developing peers to use the autistic child's speech-generating device during everyday activities. This increased communication and back-and-forth interaction beyond adult-only SGD instruction.",
+    "sessionStats": {
+      "bestFit": "Minimally verbal autistic preschoolers in classrooms with typically developing peers"
+    },
+    "bestFitCriteria": [
+      "Autistic child aged about 3\u20135",
+      "Nonverbal or minimally verbal",
+      "Classroom with peers who can be trained"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "storkel-2019-dose-frequency-book-reading-dld",
+    "title": "The Impact of Dose and Dose Frequency on Word Learning by Kindergarten Children With Developmental Language Disorder During Interactive Book Reading",
+    "shortTitle": "Dose and dose frequency in book-reading vocabulary treatment for DLD",
+    "authors": "Storkel, H. L., Komesidou, R., Pezold, M. J., Pitt, A. R., Fleming, K. K., & Romine, R. S.",
+    "authorShort": "Storkel et al.",
+    "journal": "Language, Speech, and Hearing Services in Schools",
+    "year": 2019,
+    "pmid": "31600474",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7210430/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized comparison of treatment formats (n = 34)",
+    "areas": [
+      "Language",
+      "General Practice"
+    ],
+    "ageRanges": [
+      "k-2"
+    ],
+    "tags": [
+      "developmental language disorder",
+      "vocabulary",
+      "interactive book reading",
+      "dose",
+      "treatment intensity",
+      "kindergarten"
+    ],
+    "summary": "Study of 34 kindergarteners with DLD learning words through interactive book reading under different combinations of dose (exposures per session) and dose frequency (number of sessions). Children learned words in every format, so varying dose and frequency did not change learning, but they forgot many newly learned words after treatment ended.",
+    "researchFindings": [
+      "34 kindergarten children with DLD (aged 5;0\u20136;2) were taught one word set using Dose 6 \u00d7 Dose Frequency 6.",
+      "They were taught another set using Dose 4 \u00d7 Dose Frequency 9 or Dose 9 \u00d7 Dose Frequency 4, assigned at random.",
+      "Children learned a significant number of words in every format.",
+      "Significant forgetting of newly learned words occurred in all formats once treatment stopped.",
+      "Individual differences in word learning were related to CELF Core Language and Understanding Spoken Paragraphs scores."
+    ],
+    "clinicalApplication": "When teaching vocabulary through interactive book reading to kindergartners with DLD, you can trade off exposures per session against number of sessions without changing learning, as long as overall intensity is adequate. Plan review of taught words, because forgetting after treatment was significant.",
+    "sessionStats": {
+      "dose": "About 36 exposures per word across formats",
+      "bestFit": "Kindergarten children with developmental language disorder"
+    },
+    "bestFitCriteria": [
+      "Kindergartner with DLD",
+      "Vocabulary goal",
+      "Interactive book reading in sessions"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
+  },
+  {
+    "id": "jensen-de-lopez-2022-pragmatic-interventions-dld-sr",
+    "title": "Efficacy, model of delivery, intensity and targets of pragmatic interventions for children with developmental language disorder: A systematic review",
+    "shortTitle": "Pragmatic language interventions for children with DLD: systematic review",
+    "authors": "Jensen de L\u00f3pez, K. M., Kraljevi\u0107, J. K., & Struntze, E. L. B.",
+    "authorShort": "Jensen de L\u00f3pez et al.",
+    "journal": "International Journal of Language & Communication Disorders",
+    "year": 2022,
+    "pmid": "35445482",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9544814/",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review (11 studies)",
+    "areas": [
+      "Social Communication",
+      "Language"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "developmental language disorder",
+      "pragmatics",
+      "conversation",
+      "narrative",
+      "service delivery",
+      "shared book reading"
+    ],
+    "summary": "Systematic review of 11 group studies of interventions targeting pragmatic language in children with developmental language disorder (mean ages 3\u201318). Interventions varied widely, mostly targeted conversation and narrative skills, and were feasible in individual, small-group and large-group formats.",
+    "researchFindings": [
+      "1,031 papers were screened and 11 group-design studies (RCTs or pre-post) published 2006\u20132020 were included.",
+      "Participants were monolingual children with DLD with mean ages from 3 to 18 years.",
+      "Studies varied widely in intensity, intervention targets and outcomes.",
+      "Pragmatic intervention was feasible in all delivery models: individual, small group and large group.",
+      "Most interventions encouraged conversation and narrative skills, often through parent-child interaction or shared book reading.",
+      "Indirect intervention, under continuous specialist supervision, also contributed to improved pragmatic skills."
+    ],
+    "clinicalApplication": "Children with DLD can have pragmatic difficulties too: explicitly teach conversation and narrative skills in structured intervention, in whatever group size fits your caseload. Parent- or staff-delivered pragmatic work can help when supervised by the SLP. Evidence is too varied to recommend a specific intensity.",
+    "sessionStats": {
+      "bestFit": "Children and teens with DLD and pragmatic language difficulties"
+    },
+    "bestFitCriteria": [
+      "Child or teen with DLD",
+      "Difficulty with conversation or narrative",
+      "Individual or group service delivery"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true
   }
 ]
