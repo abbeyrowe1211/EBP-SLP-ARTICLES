@@ -3,33 +3,35 @@
 // Kept apart from src/data/sessionOptions.ts (adult) on purpose.
 
 import { colors } from '@/theme/colors';
+import { areaVisual, type AreaVisual } from '@/components/icons/areaVisuals';
 import type { AgeRangeId, PedsArea, PedsGoal } from './types';
 
 // ─── Areas (ASHA Big Nine) ────────────────────────────────────────────────────
-export interface PedsAreaMeta {
+export interface PedsAreaMeta extends AreaVisual {
   area: PedsArea;
   label: string;      // shown on cards
   chip: string;       // short label for filter chips
-  emoji: string;
-  bg: string;
-  fg: string;
 }
 
-export const PEDS_AREAS: PedsAreaMeta[] = [
-  { area: 'Speech Sound Disorders',  label: 'Speech Sounds',        chip: 'Speech Sounds', emoji: '🗣️', bg: colors.pastelPink,     fg: colors.pastelPinkDeep },
-  { area: 'Language',                label: 'Language & Literacy',  chip: 'Language',      emoji: '📚', bg: colors.pastelBlue,     fg: colors.pastelBlueDeep },
-  { area: 'Fluency',                 label: 'Fluency',              chip: 'Fluency',       emoji: '🌊', bg: colors.pastelSky,      fg: colors.pastelSkyDeep },
-  { area: 'Voice & Resonance',       label: 'Voice & Resonance',    chip: 'Voice',         emoji: '🎵', bg: colors.pastelPeach,    fg: colors.pastelPeachDeep },
-  { area: 'Social Communication',    label: 'Social Communication', chip: 'Social Comm',   emoji: '🤝', bg: colors.pastelYellow,   fg: colors.pastelYellowDeep },
-  { area: 'AAC',                     label: 'AAC',                  chip: 'AAC',           emoji: '💬', bg: colors.pastelLavender, fg: colors.pastelLavenderDeep },
-  { area: 'Feeding & Swallowing',    label: 'Feeding & Swallowing', chip: 'Feeding',       emoji: '🥄', bg: colors.pastelMint,     fg: colors.pastelMintDeep },
-  { area: 'Cognitive-Communication', label: 'Cognitive-Comm',       chip: 'Cognitive',     emoji: '🧩', bg: colors.pastelIndigo,   fg: colors.pastelIndigoDeep },
-  { area: 'Hearing',                 label: 'Hearing & Listening',  chip: 'Hearing',       emoji: '👂', bg: colors.pastelTeal,     fg: colors.pastelTealDeep },
-  { area: 'General Practice',        label: 'General Practice',     chip: 'General',       emoji: '📋', bg: colors.pastelIndigo,   fg: colors.pastelIndigoDeep },
+// Icons, colors and emoji come from the shared area visuals
+// (src/components/icons/areaVisuals.ts) so each area matches its adult card.
+// Order mirrors the adult grid where the areas overlap.
+const PEDS_AREA_LIST: Omit<PedsAreaMeta, keyof AreaVisual>[] = [
+  { area: 'Fluency',                 label: 'Fluency',              chip: 'Fluency' },
+  { area: 'Voice & Resonance',       label: 'Voice & Resonance',    chip: 'Voice' },
+  { area: 'Language',                label: 'Language & Literacy',  chip: 'Language' },
+  { area: 'Feeding & Swallowing',    label: 'Feeding & Swallowing', chip: 'Feeding' },
+  { area: 'Cognitive-Communication', label: 'Cognitive-Comm',       chip: 'Cognitive' },
+  { area: 'AAC',                     label: 'AAC',                  chip: 'AAC' },
+  { area: 'Speech Sound Disorders',  label: 'Speech Sounds',        chip: 'Speech Sounds' },
+  { area: 'General Practice',        label: 'General Practice',     chip: 'General' },
+  { area: 'Social Communication',    label: 'Social Communication', chip: 'Social Comm' },
 ];
 
+export const PEDS_AREAS: PedsAreaMeta[] = PEDS_AREA_LIST.map((m) => ({ ...areaVisual(m.area), ...m }));
+
 export function pedsAreaMeta(area: PedsArea): PedsAreaMeta {
-  return PEDS_AREAS.find((a) => a.area === area) ?? PEDS_AREAS[1];
+  return PEDS_AREAS.find((a) => a.area === area) ?? PEDS_AREAS[2];
 }
 
 // ─── Age ranges ───────────────────────────────────────────────────────────────
@@ -127,7 +129,6 @@ export const DEFAULT_CUES_BY_AREA: Record<PedsArea, string[]> = {
   AAC: ['Aided language modeling (AAC)', 'Wait time / expectant pause', 'Communication temptations'],
   'Feeding & Swallowing': ['Verbal model', 'Visual (pictures, print, video)'],
   'Cognitive-Communication': ['Visual (pictures, print, video)', 'Metalinguistic / self-monitoring', 'Semantic cue'],
-  Hearing: ['Wait time / expectant pause', 'Visual (pictures, print, video)', 'Verbal model'],
   'General Practice': ['Wait time / expectant pause', 'Visual (pictures, print, video)', 'Verbal model'],
 };
 
@@ -237,14 +238,6 @@ export const PEDS_GOALS_BY_AREA: Record<PedsArea, PedsGoal[]> = {
     { text: 'Dynamic assessment to tell a language difference from a disorder (multilingual learners)' },
     { text: 'Progress monitoring and data collection across settings' },
     { text: 'Plan transition supports (preschool → school, school → adult services)', ages: ['preschool', 'high', 'adult'] },
-  ],
-  Hearing: [
-    { text: 'Spoken language development through listening (auditory-verbal)', ages: from('birth-2', 'preschool') },
-    { text: 'Consistent device use and care (hearing aids / cochlear implants) with family', ages: from('birth-2', 'k-2') },
-    { text: 'Auditory detection, discrimination and identification of speech sounds', ages: from('birth-2', 'k-2') },
-    { text: 'Listening in noise and classroom listening strategies', ages: from('k-2') },
-    { text: 'Speechreading and communication repair strategies', ages: from('k-2') },
-    { text: 'Self-advocacy: manage hearing technology and request accommodations', ages: from('grades-3-5') },
   ],
 };
 

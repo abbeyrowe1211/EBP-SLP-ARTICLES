@@ -28,6 +28,7 @@ import { setBrowseArea } from '@/store/browseStore';
 import { usePracticeMode, showsAdult, showsPeds } from '@/peds/practiceMode';
 import { usePedsArticles, getPedsArticleById } from '@/peds/pedsArticles';
 import { PEDS_AREAS } from '@/peds/options';
+import { areaEmoji } from '@/components/icons/areaVisuals';
 
 // ─── Keyword → area mapping ───────────────────────────────────────────────────
 
@@ -38,9 +39,6 @@ const AREA_KEYWORDS: Record<string, string[]> = {
     'articulation', 'phonolog', 'speech sound', 'apraxia', 'childhood apraxia', 'lisp',
     'intelligib', 'fronting', 'stopping', 'cluster reduction', 'final consonant',
     'r sound', 'motor speech', 'unintelligible',
-  ],
-  Hearing: [
-    'hearing', 'deaf', 'cochlear', 'hearing aid', 'auditory', 'listening', 'implant',
   ],
   'Feeding & Swallowing': [
     'feeding', 'picky', 'bottle', 'nipple', 'breastfeed', 'texture', 'g-tube', 'tube fed',
@@ -216,20 +214,7 @@ function getTopResults(results: ScoredArticle[], max = 8): ScoredArticle[] {
 
 // ─── Detect relevant areas from query tokens ──────────────────────────────────
 
-const AREA_ICONS: Record<string, string> = {
-  'Language': '💬',
-  'Swallowing': '🫁',
-  'Voice & Resonance': '🎙️',
-  'Motor Speech': '🗣️',
-  'General Practice': '📋',
-  'Cognitive-Communication': '🧠',
-  'Social Communication': '🤝',
-  'Speech Sound Disorders': '🗣️',
-  Hearing: '👂',
-  'Feeding & Swallowing': '🥄',
-  'Fluency': '🔄',
-  'AAC': '📱',
-};
+
 
 // Primary: derive areas from which articles actually matched (works for any query phrasing)
 function detectAreasFromResults(results: ScoredArticle[]): string[] {
@@ -403,7 +388,7 @@ export const PatientScenarioScreen: React.FC = () => {
       }
 
       setResults(topResults);
-      const pedsOnly = ['Speech Sound Disorders', 'Hearing', 'Feeding & Swallowing'];
+      const pedsOnly = ['Speech Sound Disorders', 'Feeding & Swallowing'];
       const adultOnly = ['Swallowing', 'Motor Speech'];
       const visibleAreas = mergedAreas.filter((a) =>
         (showsPeds(practiceMode) || !pedsOnly.includes(a)) && (showsAdult(practiceMode) || !adultOnly.includes(a)));
@@ -552,7 +537,7 @@ export const PatientScenarioScreen: React.FC = () => {
                     <View style={styles.areaChipRow}>
                       {suggestedAreas.map((area) => (
                         <Pressable key={area} style={styles.areaChip} onPress={() => handleAreaPress(area)}>
-                          <Text allowFontScaling={false} style={styles.areaChipIcon}>{AREA_ICONS[area] ?? '📂'}</Text>
+                          <Text allowFontScaling={false} style={styles.areaChipIcon}>{areaEmoji(area) ?? '📂'}</Text>
                           <Text allowFontScaling={false} style={styles.areaChipText}>{area}</Text>
                         </Pressable>
                       ))}
@@ -584,7 +569,7 @@ export const PatientScenarioScreen: React.FC = () => {
                     <View style={styles.areaChipRow}>
                       {suggestedAreas.map((area) => (
                         <Pressable key={area} style={styles.areaChip} onPress={() => handleAreaPress(area)}>
-                          <Text allowFontScaling={false} style={styles.areaChipIcon}>{AREA_ICONS[area] ?? '📂'}</Text>
+                          <Text allowFontScaling={false} style={styles.areaChipIcon}>{areaEmoji(area) ?? '📂'}</Text>
                           <Text allowFontScaling={false} style={styles.areaChipText}>{area}</Text>
                         </Pressable>
                       ))}

@@ -10,7 +10,6 @@ export type PedsArea =
   | 'Fluency'
   | 'Voice & Resonance'
   | 'Language'
-  | 'Hearing'
   | 'Feeding & Swallowing'
   | 'Cognitive-Communication'
   | 'Social Communication'

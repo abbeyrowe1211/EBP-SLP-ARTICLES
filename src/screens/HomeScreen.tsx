@@ -19,17 +19,6 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { colors } from '@/theme/colors';
 import { text } from '@/theme/typography';
 // Logo image (the new branded PNG)
-import {
-  FluencyIcon,
-  VoiceResonanceIcon,
-  LanguageIcon,
-  SwallowingIcon,
-  CogCommIcon,
-  AacIcon,
-  MotorSpeechIcon,
-  GeneralPracticeIcon,
-  SocialCommIcon,
-} from '@/components/icons/AreaIcons';
 import { BellIcon, SearchIcon } from '@/components/icons/NavIcons';
 import { AreaCard } from '@/components/AreaCard';
 import { ResumeCard } from '@/components/ResumeCard';
@@ -49,7 +38,22 @@ import { AnnualUpgradeCard } from '@/components/AnnualUpgradeCard';
 import { TopicRequestCard } from '@/components/TopicRequestCard';
 import { scheduleNextRecapNotification } from '@/services/monthlyRecap';
 import { PedsHomeSection } from '@/peds/components/PedsHomeSection';
-import { usePracticeMode, showsAdult } from '@/peds/practiceMode';
+import { usePracticeMode, showsAdult, showsPeds } from '@/peds/practiceMode';
+import { areaVisual } from '@/components/icons/areaVisuals';
+
+const AREA_AUDIENCE_KEY = 'ebp_slp_home_area_audience_v1';
+
+const ADULT_AREAS: { area: AshaArea; title: string }[] = [
+  { area: 'Fluency', title: 'Fluency' },
+  { area: 'Voice & Resonance', title: 'Voice & Resonance' },
+  { area: 'Language', title: 'Language' },
+  { area: 'Swallowing', title: 'Swallowing' },
+  { area: 'Cognitive-Communication', title: 'Cognitive-Comm' },
+  { area: 'AAC', title: 'AAC' },
+  { area: 'Motor Speech', title: 'Motor Speech' },
+  { area: 'General Practice', title: 'General Practice' },
+  { area: 'Social Communication' as AshaArea, title: 'Social Communication' },
+];
 
 const KEY_PROFILE    = 'ebp_slp_profile_v1';
 const KEY_DAYS       = 'ebp_slp_days_active_v1';
@@ -329,7 +333,25 @@ export const HomeScreen = () => {
   const router = useRouter();
   const { articles } = useArticles();
   const areaCount = (area: AshaArea) => articles.filter((a) => a.areas.includes(area)).length;
+  const adultAreaRows = (() => {
+    const list = ADULT_AREAS.filter((m) => m.area !== 'Social Communication' || areaCount(m.area) > 0);
+    const rows: typeof list[] = [];
+    for (let i = 0; i < list.length; i += 2) rows.push(list.slice(i, i + 2));
+    return rows;
+  })();
   const practiceMode = usePracticeMode(); // always 'adult' unless the pediatric build flag is on
+
+  // Both mode: which grid "Browse by area" shows. Remembered between launches.
+  const [areaAudience, setAreaAudience] = useState<'adult' | 'pediatric'>('adult');
+  useEffect(() => {
+    AsyncStorage.getItem(AREA_AUDIENCE_KEY)
+      .then((v) => { if (v === 'adult' || v === 'pediatric') setAreaAudience(v); })
+      .catch(() => {});
+  }, []);
+  const chooseAreaAudience = (v: 'adult' | 'pediatric') => {
+    setAreaAudience(v);
+    AsyncStorage.setItem(AREA_AUDIENCE_KEY, v).catch(() => {});
+  };
   const [lastArticle, setLastArticle]       = useState<Article | null>(null);
   const [lastOpenedAt, setLastOpenedAt]     = useState<number | undefined>(undefined);
   const [recentIds, setRecentIds]           = useState<string[]>([]);
@@ -638,110 +660,66 @@ export const HomeScreen = () => {
         {/* Monthly → annual nudge (only for long-time monthly subscribers) */}
         <AnnualUpgradeCard />
 
-        {/* Pediatric Big Nine (renders nothing in the adult App Store build) */}
-        <PedsHomeSection />
-
-        {/* Browse by area */}
-        {showsAdult(practiceMode) && (<>
-        <View style={styles.sectionLabel}>
-          <Text allowFontScaling={false} style={styles.sectionLabelText}>Browse by area</Text>
-          <Pressable onPress={() => goToBrowse()}>
-            <Text allowFontScaling={false} style={styles.sectionLink}>See all</Text>
-          </Pressable>
-        </View>
-        <View style={styles.areaGrid}>
-          <View style={styles.areaRow}>
-            <AreaCard
-              title="Fluency"
-              subtitle={`${areaCount('Fluency')} articles`}
-              iconBg={colors.pastelPink}
-              iconColor={colors.pastelPinkDeep}
-              Icon={FluencyIcon}
-              onPress={() => goToBrowse('Fluency')}
-            />
-            <View style={{ width: 10 }} />
-            <AreaCard
-              title="Voice & Resonance"
-              subtitle={`${areaCount('Voice & Resonance')} articles`}
-              iconBg={colors.pastelPeach}
-              iconColor={colors.pastelPeachDeep}
-              Icon={VoiceResonanceIcon}
-              onPress={() => goToBrowse('Voice & Resonance')}
-            />
-          </View>
-          <View style={styles.areaRow}>
-            <AreaCard
-              title="Language"
-              subtitle={`${areaCount('Language')} articles`}
-              iconBg={colors.pastelLavender}
-              iconColor={colors.pastelLavenderDeep}
-              Icon={LanguageIcon}
-              onPress={() => goToBrowse('Language')}
-            />
-            <View style={{ width: 10 }} />
-            <AreaCard
-              title="Swallowing"
-              subtitle={`${areaCount('Swallowing')} articles`}
-              iconBg={colors.pastelBlue}
-              iconColor={colors.pastelBlueDeep}
-              Icon={SwallowingIcon}
-              onPress={() => goToBrowse('Swallowing')}
-            />
-          </View>
-          <View style={styles.areaRow}>
-            <AreaCard
-              title="Cognitive-Comm"
-              subtitle={`${areaCount('Cognitive-Communication')} articles`}
-              iconBg={colors.pastelYellow}
-              iconColor={colors.pastelYellowDeep}
-              Icon={CogCommIcon}
-              onPress={() => goToBrowse('Cognitive-Communication')}
-            />
-            <View style={{ width: 10 }} />
-            <AreaCard
-              title="AAC"
-              subtitle={`${areaCount('AAC')} articles`}
-              iconBg={colors.pastelMint}
-              iconColor={colors.pastelMintDeep}
-              Icon={AacIcon}
-              onPress={() => goToBrowse('AAC')}
-            />
-          </View>
-          <View style={styles.areaRow}>
-            <AreaCard
-              title="Motor Speech"
-              subtitle={`${areaCount('Motor Speech')} articles`}
-              iconBg={colors.pastelTeal}
-              iconColor={colors.pastelTealDeep}
-              Icon={MotorSpeechIcon}
-              onPress={() => goToBrowse('Motor Speech')}
-            />
-            <View style={{ width: 10 }} />
-            <AreaCard
-              title="General Practice"
-              subtitle={`${areaCount('General Practice')} articles`}
-              iconBg={colors.pastelIndigo}
-              iconColor={colors.pastelIndigoDeep}
-              Icon={GeneralPracticeIcon}
-              onPress={() => goToBrowse('General Practice')}
-            />
-          </View>
-          {areaCount('Social Communication') > 0 && (
-          <View style={styles.areaRow}>
-            <AreaCard
-              title="Social Communication"
-              subtitle={`${areaCount('Social Communication')} articles`}
-              iconBg={colors.pastelSky}
-              iconColor={colors.pastelSkyDeep}
-              Icon={SocialCommIcon}
-              onPress={() => goToBrowse('Social Communication')}
-            />
-            <View style={{ width: 10 }} />
-            <View style={{ flex: 1 }} />
-          </View>
-          )}
-        </View>
-        </>)}
+        {/* Browse by area — one section. In Both mode an Adult/Pediatric switch
+            swaps the grid in place, so the two sets never stack. Icons and
+            colors come from the shared area visuals, so an area looks the same
+            in either grid. */}
+        {(showsAdult(practiceMode) || showsPeds(practiceMode)) && (() => {
+          const both = showsAdult(practiceMode) && showsPeds(practiceMode);
+          const showPedsGrid = showsPeds(practiceMode) && (!both || areaAudience === 'pediatric');
+          return (
+            <>
+              <View style={styles.sectionLabel}>
+                <Text allowFontScaling={false} style={styles.sectionLabelText}>Browse by area</Text>
+                <Pressable onPress={() => (showPedsGrid ? router.push('/peds/browse') : goToBrowse())}>
+                  <Text allowFontScaling={false} style={styles.sectionLink}>See all</Text>
+                </Pressable>
+              </View>
+              {both && (
+                <View style={styles.audienceSwitch}>
+                  {(['adult', 'pediatric'] as const).map((opt) => (
+                    <Pressable
+                      key={opt}
+                      style={[styles.audienceOption, areaAudience === opt && styles.audienceOptionOn]}
+                      onPress={() => chooseAreaAudience(opt)}
+                    >
+                      <Text allowFontScaling={false} style={[styles.audienceText, areaAudience === opt && styles.audienceTextOn]}>
+                        {opt === 'adult' ? 'Adult' : 'Pediatric'}
+                      </Text>
+                    </Pressable>
+                  ))}
+                </View>
+              )}
+              {showPedsGrid ? (
+                <PedsHomeSection embedded />
+              ) : (
+                <View style={styles.areaGrid}>
+                  {adultAreaRows.map((row) => (
+                    <View key={row[0].area} style={styles.areaRow}>
+                      {row.map((m, i) => {
+                        const v = areaVisual(m.area);
+                        return (
+                          <React.Fragment key={m.area}>
+                            {i > 0 && <View style={{ width: 10 }} />}
+                            <AreaCard
+                              title={m.title}
+                              subtitle={`${areaCount(m.area)} articles`}
+                              iconBg={v.bg}
+                              iconColor={v.fg}
+                              Icon={v.Icon}
+                              onPress={() => goToBrowse(m.area)}
+                            />
+                          </React.Fragment>
+                        );
+                      })}
+                      {row.length === 1 && (<><View style={{ width: 10 }} /><View style={{ flex: 1 }} /></>)}
+                    </View>
+                  ))}
+                </View>
+              )}
+            </>
+          );
+        })()}
 
         {/* My notes summary */}
         {notedArticles.length > 0 && (
@@ -993,6 +971,17 @@ const styles = StyleSheet.create({
     fontSize: 12,
   },
   areaGrid: { gap: 10 },
+  audienceSwitch: {
+    flexDirection: 'row',
+    backgroundColor: colors.border,
+    borderRadius: 12,
+    padding: 3,
+    marginBottom: 12,
+  },
+  audienceOption: { flex: 1, paddingVertical: 8, borderRadius: 10, alignItems: 'center' },
+  audienceOptionOn: { backgroundColor: '#FFFFFF', shadowColor: '#000', shadowOpacity: 0.08, shadowRadius: 4, shadowOffset: { width: 0, height: 1 }, elevation: 1 },
+  audienceText: { ...text.bodySmall, color: colors.textMuted, fontFamily: 'Quicksand_600SemiBold' },
+  audienceTextOn: { color: colors.text },
   areaRow: { flexDirection: 'row' },
 
   // ── Recently viewed ──

@@ -13,10 +13,12 @@ import { usePracticeMode, showsPeds } from '../practiceMode';
 import { usePedsArticles } from '../pedsArticles';
 import { PEDS_AREAS, type PedsAreaMeta } from '../options';
 
-const emojiIcon = (emoji: string): React.FC<{ color?: string; size?: number }> =>
-  ({ size = 24 }) => <Text allowFontScaling={false} style={{ fontSize: size * 0.85 }}>{emoji}</Text>;
+interface Props {
+  /** Inside the shared "Browse by area" section (Both mode): grid only, no header. */
+  embedded?: boolean;
+}
 
-export const PedsHomeSection: React.FC = () => {
+export const PedsHomeSection: React.FC<Props> = ({ embedded = false }) => {
   const router = useRouter();
   const mode = usePracticeMode();
   const articles = usePedsArticles();
@@ -30,12 +32,14 @@ export const PedsHomeSection: React.FC = () => {
 
   return (
     <View style={{ marginBottom: 8 }}>
+      {!embedded && (
       <View style={styles.header}>
-        <Text allowFontScaling={false} style={styles.headerText}>Pediatrics · browse by area</Text>
+        <Text allowFontScaling={false} style={styles.headerText}>Browse by area</Text>
         <Pressable onPress={() => go()}>
           <Text allowFontScaling={false} style={styles.link}>See all</Text>
         </Pressable>
       </View>
+      )}
       <View style={{ gap: 10 }}>
         {rows.map((row) => (
           <View key={row[0].area} style={{ flexDirection: 'row' }}>
@@ -47,7 +51,7 @@ export const PedsHomeSection: React.FC = () => {
                   subtitle={`${count(m)} articles`}
                   iconBg={m.bg}
                   iconColor={m.fg}
-                  Icon={emojiIcon(m.emoji)}
+                  Icon={m.Icon}
                   onPress={() => go(m)}
                 />
               </React.Fragment>
