@@ -12,6 +12,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { colors } from '@/theme/colors';
 import {
   PillGroup, MultiPillGroup, DropdownSelect, CheckList, GeneratingBar, builderStyles as styles,
+  SmartGoalBox, DropdownWithOther, CueTypePicker, resolveCueingApproach,
 } from '@/screens/SessionBuilderScreen';
 import { getPedsArticleById } from '../pedsArticles';
 import { generatePedsSessionPlan } from '../pedsSessionPlan';
@@ -48,6 +49,9 @@ export const PedsSessionBuilderScreen: React.FC = () => {
   const [diagnosisContext, setDiagnosisContext] = useState(DIAGNOSIS_CONTEXTS[0]);
   const [activityStyle, setActivityStyle] = useState('Play-based');
   const [cueingApproach, setCueingApproach] = useState(CUEING_APPROACHES[0]);
+  const [otherApproach, setOtherApproach] = useState('');
+  const [customCues, setCustomCues] = useState<string[]>([]);
+  const [clinicianGoal, setClinicianGoal] = useState('');
   const [cueTypes, setCueTypes] = useState<string[]>(DEFAULT_CUES_BY_AREA[primaryArea] ?? []);
   const [materials, setMaterials] = useState<string[]>(['Toys', 'Picture cards']);
   const [customMaterials, setCustomMaterials] = useState<string[]>([]);
@@ -131,13 +135,20 @@ export const PedsSessionBuilderScreen: React.FC = () => {
       Alert.alert('Select a goal', 'Please select at least one functional goal target.');
       return;
     }
+    const approach = resolveCueingApproach(cueingApproach, otherApproach);
+    if (!approach) {
+      Alert.alert('Cueing approach', 'Type your cueing approach under "Other", or pick one from the list.');
+      return;
+    }
     setLoading(true);
     try {
-      const plan = await generatePedsSessionPlan(article, {
+      const generated = await generatePedsSessionPlan(article, {
         sessionLength, ageRange: ageLabelSel, severity, setting, serviceDelivery,
-        diagnosisContext, activityStyle, cueingApproach, cueTypes,
+        diagnosisContext, activityStyle, cueingApproach: approach, cueTypes,
         functionalGoal: selectedGoals.join(', '), materials,
       });
+      // Clinician-only extras ride along with the plan (never sent to the AI).
+      const plan = { ...generated, clinicianGoal: clinicianGoal.trim() || undefined, sessionCues: cueTypes };
       router.push({ pathname: '/session/plan', params: { planJson: JSON.stringify(plan), articleId: article.id } });
     } catch (err: unknown) {
       const message = err instanceof Error ? err.message : '';
@@ -232,16 +243,21 @@ export const PedsSessionBuilderScreen: React.FC = () => {
 
         {/* Functional goal — multi-select, filtered by age */}
         <View style={styles.formGroup}>
+          <Text allowFontScaling={false} style={styles.label}>Your goal</Text>
+          <SmartGoalBox
+            value={clinicianGoal}
+            onChange={setClinicianGoal}
+            placeholder="e.g. Student will produce /s/ in initial position of words with 80% accuracy given min cues across 3 consecutive sessions by the end of the IEP period."
+          />
           <Text allowFontScaling={false} style={styles.label}>Functional goal targets</Text>
           <Text allowFontScaling={false} style={[styles.helperText, { marginBottom: 10 }]}>
-            Select one or more goal areas for this session. Goals update for the age range you pick.
+            Select one or more goal areas for this session. These shape the plan, and update for the age range you pick.
           </Text>
           {goals.length === 0 ? (
             <Text allowFontScaling={false} style={styles.helperText}>No suggested goals for this age in this area — try another age range.</Text>
           ) : (
             <CheckList options={goals.map((g) => ({ label: g }))} selected={selectedGoals} onToggle={(g) => setSelectedGoals((p) => toggle(p, g))} />
           )}
-          <Text allowFontScaling={false} style={styles.helperText}>EBP-SLP never stores free-text patient details.</Text>
         </View>
 
         {/* Clinical context (the pediatric counterpart of time post-onset) */}
@@ -259,16 +275,30 @@ export const PedsSessionBuilderScreen: React.FC = () => {
         {/* Cueing approach */}
         <View style={styles.formGroup}>
           <Text allowFontScaling={false} style={styles.label}>Cueing approach</Text>
-          <DropdownSelect options={CUEING_APPROACHES} selected={cueingApproach} onSelect={setCueingApproach} />
+          <DropdownWithOther
+            options={CUEING_APPROACHES}
+            selected={cueingApproach}
+            onSelect={setCueingApproach}
+            otherText={otherApproach}
+            onOtherText={setOtherApproach}
+            otherPlaceholder="Describe your cueing approach"
+          />
         </View>
 
         {/* Cue types */}
         <View style={styles.formGroup}>
           <Text allowFontScaling={false} style={styles.label}>Cue types to use</Text>
           <Text allowFontScaling={false} style={[styles.helperText, { marginBottom: 10 }]}>
-            Pick the cues you want to use. The plan orders them into a cueing hierarchy and shows when to fade them.
+            Pick the cues you want to use, or add your own. The plan orders them into a cueing hierarchy and shows when to fade them.
           </Text>
-          <CheckList options={PEDS_CUE_TYPES} selected={cueTypes} onToggle={(c) => setCueTypes((p) => toggle(p, c))} />
+          <CueTypePicker
+            options={PEDS_CUE_TYPES}
+            selected={cueTypes}
+            onChange={setCueTypes}
+            custom={customCues}
+            onCustomChange={setCustomCues}
+            placeholder="Add your own cue (e.g. visual timer)"
+          />
         </View>
 
         {/* Materials */}

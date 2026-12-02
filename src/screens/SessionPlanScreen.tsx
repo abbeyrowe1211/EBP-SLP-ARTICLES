@@ -520,6 +520,8 @@ export const SessionPlanScreen: React.FC = () => {
     <span class="chip">${plan.protocolFidelityNote}</span>
   </div>
 
+  ${plan.clinicianGoal ? `<div class="info-panel"><strong>Goal:</strong> ${plan.clinicianGoal.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}</div>` : ''}
+
   <div class="section-heading">Session Steps</div>
 
   ${stepsHTML}
@@ -639,7 +641,7 @@ export const SessionPlanScreen: React.FC = () => {
   };
 
   const updatePlanField = (
-    field: 'cueingHierarchy' | 'homeProgram' | 'clinicianNotes',
+    field: 'cueingHierarchy' | 'homeProgram' | 'clinicianNotes' | 'clinicianGoal',
     value: string
   ) => {
     setPlan((prev) => (prev ? { ...prev, [field]: value } : prev));
@@ -716,6 +718,26 @@ export const SessionPlanScreen: React.FC = () => {
             <Text allowFontScaling={false} style={styles.summaryChipText}>📋 {plan.steps.length} steps</Text>
           </View>
         </View>
+
+        {/* Clinician's own SMART goal (from the builder; never sent to the AI) */}
+        {(!!plan.clinicianGoal || editMode) && (
+          <View style={styles.goalCard}>
+            <Text allowFontScaling={false} style={styles.goalLabel}>🎯  YOUR GOAL</Text>
+            {editMode ? (
+              <TextInput allowFontScaling={false}
+                style={styles.goalInput}
+                value={plan.clinicianGoal ?? ''}
+                onChangeText={(v) => updatePlanField('clinicianGoal', v)}
+                placeholder="Write your SMART goal (optional)"
+                placeholderTextColor={colors.textMuted}
+                multiline
+                textAlignVertical="top"
+              />
+            ) : (
+              <Text allowFontScaling={false} style={styles.goalText}>{plan.clinicianGoal}</Text>
+            )}
+          </View>
+        )}
 
         {/* Steps */}
         {plan.steps.map((step, idx) => (
@@ -901,6 +923,26 @@ const styles = StyleSheet.create({
     padding: 0,
   },
 
+  goalCard: {
+    backgroundColor: colors.surface,
+    borderWidth: 1.5,
+    borderColor: colors.border,
+    borderRadius: 14,
+    padding: 14,
+    marginBottom: 12,
+  },
+  goalLabel: { ...text.label, color: colors.primaryDark },
+  goalText: { ...text.body, color: colors.text, marginTop: 6, lineHeight: 21 },
+  goalInput: {
+    ...text.body,
+    color: colors.text,
+    marginTop: 6,
+    minHeight: 70,
+    borderWidth: 1.5,
+    borderColor: colors.border,
+    borderRadius: 10,
+    padding: 10,
+  },
   citationBanner: {
     backgroundColor: colors.primaryLighter,
     borderRadius: 12,

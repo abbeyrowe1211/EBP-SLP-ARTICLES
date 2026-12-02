@@ -141,6 +141,14 @@ export function getGoalsForAreas(areas: AshaArea[]): string[] {
 // ─── Cue types (adult) ────────────────────────────────────────────────────────
 // Clinician picks which cues the plan may use; the plan orders them into a
 // hierarchy for the patient's severity.
+// ─── Cueing approach (adult + pediatric) ──────────────────────────────────────
+export const CUEING_APPROACHES = [
+  'Least-to-most (build independence)',
+  'Most-to-least (errorless, new skill)',
+  'Let the plan decide',
+];
+export const OTHER_OPTION = 'Other';
+
 export const CUE_TYPES: { label: string; hint: string }[] = [
   { label: 'Wait time / pause', hint: 'Give processing time before helping' },
   { label: 'Written / orthographic cue', hint: 'Printed word, first letter, written choices' },

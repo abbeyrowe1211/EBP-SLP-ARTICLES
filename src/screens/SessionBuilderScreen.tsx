@@ -11,6 +11,7 @@ import {
   TextInput,
   KeyboardAvoidingView,
   Platform,
+  Linking,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter, useLocalSearchParams } from 'expo-router';
@@ -25,6 +26,7 @@ import {
   TIME_POST_ONSET,
   MATERIALS,
   CUE_TYPES,
+  CUEING_APPROACHES,
   getDefaultCuesForAreas,
   getGoalsForAreas,
   profileSettingToBuilderSetting,
@@ -132,6 +134,166 @@ export const CheckList: React.FC<{
   </View>
 );
 
+// ─── Your own SMART goal (kept with the plan, never sent to the AI) ──────────
+export const ASHA_SMART_GOALS_URL =
+  'https://www.asha.org/practice/reimbursement/medicaid/medicaid-toolkit/preparing-for-potential-audits/writing-smart-goals/';
+
+const SMART_LETTERS: [string, string][] = [
+  ['S', 'Specific'],
+  ['M', 'Measurable'],
+  ['A', 'Achievable'],
+  ['R', 'Relevant to documented deficit'],
+  ['T', 'Timely'],
+];
+
+export const SmartGoalBox: React.FC<{
+  value: string;
+  onChange: (v: string) => void;
+  placeholder: string;
+}> = ({ value, onChange, placeholder }) => (
+  <View style={styles.smartBox}>
+    <Text allowFontScaling={false} style={styles.smartTitle}>Write it as a SMART goal</Text>
+    <View style={styles.smartRow}>
+      {SMART_LETTERS.map(([l, w]) => (
+        <View key={l} style={styles.smartItem}>
+          <Text allowFontScaling={false} style={styles.smartLetter}>{l}</Text>
+          <Text allowFontScaling={false} style={styles.smartWord}>{w}</Text>
+        </View>
+      ))}
+    </View>
+    <Pressable onPress={() => Linking.openURL(ASHA_SMART_GOALS_URL)} hitSlop={6}>
+      <Text allowFontScaling={false} style={styles.smartLink}>ASHA: Writing SMART goals ↗</Text>
+    </Pressable>
+    <TextInput allowFontScaling={false}
+      style={styles.smartInput}
+      value={value}
+      onChangeText={onChange}
+      placeholder={placeholder}
+      placeholderTextColor={colors.textMuted}
+      multiline
+      textAlignVertical="top"
+    />
+    <Text allowFontScaling={false} style={styles.helperText}>
+      Optional. Saved with this plan for your reference only. It isn't used to generate the plan. Don't include names or other identifiers.
+    </Text>
+  </View>
+);
+
+// ─── Single-select list with an "Other" that takes typed text ────────────────
+export const DropdownWithOther: React.FC<{
+  options: string[];
+  selected: string;              // one of options, or 'Other'
+  onSelect: (v: string) => void;
+  otherText: string;
+  onOtherText: (v: string) => void;
+  otherPlaceholder: string;
+}> = ({ options, selected, onSelect, otherText, onOtherText, otherPlaceholder }) => (
+  <>
+    <DropdownSelect options={[...options, 'Other']} selected={selected} onSelect={onSelect} />
+    {selected === 'Other' && (
+      <TextInput allowFontScaling={false}
+        style={[styles.customMaterialInput, { flex: 0, marginTop: 10 }]}
+        value={otherText}
+        onChangeText={onOtherText}
+        placeholder={otherPlaceholder}
+        placeholderTextColor={colors.textMuted}
+        returnKeyType="done"
+      />
+    )}
+  </>
+);
+
+// ─── Cue checklist + "add your own cue" ──────────────────────────────────────
+export const CueTypePicker: React.FC<{
+  options: { label: string; hint?: string }[];
+  selected: string[];
+  onChange: (next: string[]) => void;
+  custom: string[];
+  onCustomChange: (next: string[]) => void;
+  placeholder: string;
+}> = ({ options, selected, onChange, custom, onCustomChange, placeholder }) => {
+  const [input, setInput] = useState('');
+  const all = [...options, ...custom.map((c) => ({ label: c, hint: 'Your cue · press and hold to remove' }))];
+  const add = () => {
+    const t = input.trim();
+    setInput('');
+    if (!t) return;
+    const existing = all.find((o) => o.label.toLowerCase() === t.toLowerCase());
+    if (existing) {
+      if (!selected.includes(existing.label)) onChange([...selected, existing.label]);
+      return;
+    }
+    onCustomChange([...custom, t]);
+    onChange([...selected, t]);
+  };
+  const remove = (c: string) => {
+    Alert.alert('Remove cue?', `Remove "${c}"?`, [
+      { text: 'Cancel', style: 'cancel' },
+      {
+        text: 'Remove',
+        style: 'destructive',
+        onPress: () => {
+          onCustomChange(custom.filter((x) => x !== c));
+          onChange(selected.filter((x) => x !== c));
+        },
+      },
+    ]);
+  };
+  return (
+    <>
+      <View style={styles.dropdownWrap}>
+        {all.map((o, i) => {
+          const active = selected.includes(o.label);
+          const isCustom = custom.includes(o.label);
+          return (
+            <Pressable
+              key={o.label}
+              style={[styles.dropdownRow, active && styles.dropdownRowActive, i === all.length - 1 && { borderBottomWidth: 0 }]}
+              onPress={() => onChange(active ? selected.filter((x) => x !== o.label) : [...selected, o.label])}
+              onLongPress={isCustom ? () => remove(o.label) : undefined}
+              delayLongPress={400}
+            >
+              <View style={[styles.checkBox, active && styles.checkBoxActive]}>
+                {active && <Text allowFontScaling={false} style={styles.checkMark}>✓</Text>}
+              </View>
+              <View style={{ flex: 1 }}>
+                <Text allowFontScaling={false} style={[styles.dropdownText, active && styles.dropdownTextActive]}>{o.label}</Text>
+                {!!o.hint && <Text allowFontScaling={false} style={styles.checkHint}>{o.hint}</Text>}
+              </View>
+            </Pressable>
+          );
+        })}
+      </View>
+      <View style={styles.customMaterialRow}>
+        <TextInput allowFontScaling={false}
+          style={styles.customMaterialInput}
+          placeholder={placeholder}
+          placeholderTextColor={colors.textMuted}
+          value={input}
+          onChangeText={setInput}
+          onSubmitEditing={add}
+          returnKeyType="done"
+        />
+        <Pressable
+          style={[styles.addMaterialButton, !input.trim() && styles.addMaterialButtonDisabled]}
+          onPress={add}
+          disabled={!input.trim()}
+        >
+          <Text allowFontScaling={false} style={styles.addMaterialButtonText}>+ Add</Text>
+        </Pressable>
+      </View>
+      <Text allowFontScaling={false} style={styles.helperText}>
+        The cues you check here become your cue buttons in data collection, along with Independent and Dependent.
+      </Text>
+    </>
+  );
+};
+
+/** The cueing approach to send to the plan generator ('' when Other is blank). */
+export function resolveCueingApproach(selected: string, otherText: string): string {
+  return selected === 'Other' ? otherText.trim() : selected;
+}
+
 // ─── Progress bar (fake animated) ────────────────────────────────────────────
 
 const LOADING_MESSAGES = [
@@ -206,6 +368,10 @@ export const SessionBuilderScreen: React.FC = () => {
   const [customMaterials, setCustomMaterials] = useState<string[]>([]);
   const [customMaterialInput, setCustomMaterialInput] = useState('');
   const [customSetting, setCustomSetting] = useState<string | null>(null);
+  const [clinicianGoal, setClinicianGoal] = useState('');
+  const [cueingApproach, setCueingApproach] = useState('Let the plan decide');
+  const [otherApproach, setOtherApproach] = useState('');
+  const [customCues, setCustomCues] = useState<string[]>([]);
   const [loading, setLoading] = useState(false);
 
   // Pull default session length + clinical setting from stored preferences / profile
@@ -290,6 +456,11 @@ export const SessionBuilderScreen: React.FC = () => {
       Alert.alert('Select a goal', 'Please select at least one functional goal target.');
       return;
     }
+    const approach = resolveCueingApproach(cueingApproach, otherApproach);
+    if (!approach) {
+      Alert.alert('Cueing approach', 'Type your cueing approach under "Other", or pick one from the list.');
+      return;
+    }
 
     const params: SessionParams = {
       sessionLength,
@@ -299,11 +470,14 @@ export const SessionBuilderScreen: React.FC = () => {
       timePostOnset,
       materials,
       cueTypes,
+      cueingApproach: approach,
     };
 
     setLoading(true);
     try {
-      const plan = await generateSessionPlan(article, params);
+      const generated = await generateSessionPlan(article, params);
+      // Clinician-only extras ride along with the plan (never sent to the AI).
+      const plan = { ...generated, clinicianGoal: clinicianGoal.trim() || undefined, sessionCues: cueTypes };
       router.push({
         pathname: '/session/plan',
         params: {
@@ -400,9 +574,15 @@ export const SessionBuilderScreen: React.FC = () => {
 
         {/* Functional goal — multi-select */}
         <View style={styles.formGroup}>
+          <Text allowFontScaling={false} style={styles.label}>Your goal</Text>
+          <SmartGoalBox
+            value={clinicianGoal}
+            onChange={setClinicianGoal}
+            placeholder="e.g. Patient will name 8/10 functional items with min verbal cues across 3 consecutive sessions within 8 weeks."
+          />
           <Text allowFontScaling={false} style={styles.label}>Functional goal targets</Text>
           <Text allowFontScaling={false} style={[styles.helperText, { marginBottom: 10 }]}>
-            Select one or more goal areas for this session.
+            Select one or more goal areas for this session. These shape the plan.
           </Text>
           <View style={styles.dropdownWrap}>
             {goals.map((g, i) => {
@@ -427,9 +607,6 @@ export const SessionBuilderScreen: React.FC = () => {
               );
             })}
           </View>
-          <Text allowFontScaling={false} style={styles.helperText}>
-            EBP-SLP never stores free-text patient details.
-          </Text>
         </View>
 
         {/* Time post-onset */}
@@ -442,16 +619,32 @@ export const SessionBuilderScreen: React.FC = () => {
           />
         </View>
 
+        {/* Cueing approach */}
+        <View style={styles.formGroup}>
+          <Text allowFontScaling={false} style={styles.label}>Cueing approach</Text>
+          <DropdownWithOther
+            options={CUEING_APPROACHES}
+            selected={cueingApproach}
+            onSelect={setCueingApproach}
+            otherText={otherApproach}
+            onOtherText={setOtherApproach}
+            otherPlaceholder="Describe your cueing approach"
+          />
+        </View>
+
         {/* Cue types */}
         <View style={styles.formGroup}>
           <Text allowFontScaling={false} style={styles.label}>Cue types to use</Text>
           <Text allowFontScaling={false} style={[styles.helperText, { marginBottom: 10 }]}>
-            Pick the cues you want to use. The plan orders them into a cueing hierarchy and shows when to fade them.
+            Pick the cues you want to use, or add your own. The plan orders them into a cueing hierarchy and shows when to fade them.
           </Text>
-          <CheckList
+          <CueTypePicker
             options={CUE_TYPES}
             selected={cueTypes}
-            onToggle={(c) => setCueTypes((prev) => (prev.includes(c) ? prev.filter((x) => x !== c) : [...prev, c]))}
+            onChange={setCueTypes}
+            custom={customCues}
+            onCustomChange={setCustomCues}
+            placeholder="Add your own cue (e.g. mirror feedback)"
           />
         </View>
 
@@ -641,6 +834,35 @@ const styles = StyleSheet.create({
   dropdownText: { ...text.body, color: colors.textMuted, flex: 1 },
   dropdownTextActive: { color: colors.primaryDeep, fontFamily: 'Quicksand_600SemiBold' },
   helperText: { ...text.caption, color: colors.textMuted, marginTop: 8, lineHeight: 16 },
+  smartBox: {
+    backgroundColor: colors.surface,
+    borderWidth: 1.5,
+    borderColor: colors.border,
+    borderRadius: 14,
+    padding: 14,
+    marginBottom: 14,
+  },
+  smartTitle: { ...text.bodySmall, color: colors.text, fontFamily: 'Quicksand_700Bold' },
+  smartRow: { flexDirection: 'row', flexWrap: 'wrap', gap: 6, marginTop: 10 },
+  smartItem: {
+    flexDirection: 'row', alignItems: 'center', gap: 5,
+    backgroundColor: colors.primaryLighter, borderRadius: 999, paddingHorizontal: 10, paddingVertical: 4,
+  },
+  smartLetter: { fontFamily: 'Quicksand_700Bold', fontSize: 13, color: colors.primaryDeep },
+  smartWord: { ...text.caption, color: colors.primaryDeep },
+  smartLink: { ...text.caption, color: colors.primary, fontFamily: 'Quicksand_700Bold', marginTop: 10 },
+  smartInput: {
+    minHeight: 84,
+    marginTop: 10,
+    borderWidth: 1.5,
+    borderColor: colors.border,
+    borderRadius: 12,
+    paddingHorizontal: 12,
+    paddingTop: 10,
+    paddingBottom: 10,
+    color: colors.text,
+    ...text.body,
+  },
   generateBtn: {
     backgroundColor: colors.primaryDark,
     borderRadius: 16,

@@ -255,6 +255,12 @@ export const DataCollectionScreen: React.FC = () => {
     setPendingDraft(null);
   }, []);
 
+  // Cues the clinician picked in the session builder. When a plan carries
+  // them, they replace the built-in verbal/additional rows (Independent and
+  // Dependent always stay). Older plans without them keep the built-in rows.
+  const planCues = (plan?.sessionCues ?? []).filter((c) => typeof c === 'string' && c.trim());
+  const usePlanCues = planCues.length > 0;
+
   // Helper — is a cue enabled? Defaults to true if not set
   const isCueEnabled = (level: string) => enabledCues[level] !== false;
 
@@ -479,6 +485,13 @@ export const DataCollectionScreen: React.FC = () => {
             ) : null}
           </View>
 
+          {/* ── Clinician's goal (from the builder) ── */}
+          {!!plan.clinicianGoal && (
+            <View style={styles.goalStrip}>
+              <Text allowFontScaling={false} style={styles.goalStripText} numberOfLines={3}>🎯  {plan.clinicianGoal}</Text>
+            </View>
+          )}
+
           {/* ── Accuracy ── */}
           <AccuracyDisplay correct={stepCorrect} total={stepTrials.length} />
 
@@ -514,8 +527,28 @@ export const DataCollectionScreen: React.FC = () => {
               </View>
             )}
 
+            {/* Cues chosen in the session builder */}
+            {usePlanCues && (
+              <>
+                <Text allowFontScaling={false} style={styles.cueGroupLabel}>Cues in this plan</Text>
+                <View style={styles.cueRowWrapped}>
+                  {planCues.map((label) => (
+                    <Pressable
+                      key={label}
+                      style={[styles.cueChip, selectedCustomCues.has(label) && styles.cueChipActive, styles.cueChipCustom]}
+                      onPress={() => toggleCustomCue(label)}
+                    >
+                      <Text allowFontScaling={false} style={[styles.cueChipLabel, selectedCustomCues.has(label) && styles.cueChipLabelActive]}>
+                        {label}
+                      </Text>
+                    </Pressable>
+                  ))}
+                </View>
+              </>
+            )}
+
             {/* Verbal cue group */}
-            {VERBAL_LEVELS.filter(isCueEnabled).length > 0 && (
+            {!usePlanCues && VERBAL_LEVELS.filter(isCueEnabled).length > 0 && (
               <>
                 <Text allowFontScaling={false} style={styles.cueGroupLabel}>Verbal Cue</Text>
                 <View style={styles.cueRow}>
@@ -533,7 +566,7 @@ export const DataCollectionScreen: React.FC = () => {
             )}
 
             {/* Additional cues */}
-            {ADDITIONAL_LEVELS.filter(isCueEnabled).length > 0 && (
+            {!usePlanCues && ADDITIONAL_LEVELS.filter(isCueEnabled).length > 0 && (
               <>
                 <Text allowFontScaling={false} style={styles.cueGroupLabel}>Additional</Text>
                 <View style={styles.cueRow}>
@@ -551,11 +584,11 @@ export const DataCollectionScreen: React.FC = () => {
             )}
 
             {/* Custom cues — wraps to new lines; respects visibility toggle from Profile */}
-            {customCues.filter(isCueEnabled).length > 0 && (
+            {customCues.filter((c) => isCueEnabled(c) && !planCues.includes(c)).length > 0 && (
               <>
                 <Text allowFontScaling={false} style={styles.cueGroupLabel}>My Cues</Text>
                 <View style={styles.cueRowWrapped}>
-                  {customCues.filter(isCueEnabled).map((label) => (
+                  {customCues.filter((c) => isCueEnabled(c) && !planCues.includes(c)).map((label) => (
                     <Pressable
                       key={label}
                       style={[styles.cueChip, selectedCustomCues.has(label) && styles.cueChipActive, styles.cueChipCustom]}
@@ -966,6 +999,15 @@ const mStyles = StyleSheet.create({
 
 // ─── Styles ───────────────────────────────────────────────────────────────────
 const styles = StyleSheet.create({
+  goalStrip: {
+    marginHorizontal: 0,
+    marginBottom: 12,
+    paddingHorizontal: 12,
+    paddingVertical: 8,
+    borderRadius: 12,
+    backgroundColor: colors.primaryLighter,
+  },
+  goalStripText: { ...text.caption, color: colors.primaryDeep, lineHeight: 17 },
   container: { flex: 1, backgroundColor: colors.bg },
   topBar: {
     flexDirection: 'row',

@@ -97,11 +97,7 @@ export const ACTIVITY_STYLES = [
   'Routine-based (home)',
 ];
 
-export const CUEING_APPROACHES = [
-  'Least-to-most (build independence)',
-  'Most-to-least (errorless, new skill)',
-  'Let the plan decide',
-];
+export { CUEING_APPROACHES } from '@/data/sessionOptions';
 
 // ─── Pediatric cue types ──────────────────────────────────────────────────────
 export const PEDS_CUE_TYPES: { label: string; hint: string }[] = [

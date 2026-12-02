@@ -12,6 +12,7 @@ export interface SessionParams {
   timePostOnset: string;       // "Acute (<1 mo)" | "Subacute (1–6 mo)" | "Chronic (>6 mo)"
   materials: string[];         // e.g. ["Whiteboard", "Picture cards"]
   cueTypes?: string[];         // clinician-selected cue types for the hierarchy
+  cueingApproach?: string;     // e.g. least-to-most, most-to-least, or the clinician's own
 }
 
 export interface SessionStep {
@@ -30,6 +31,9 @@ export interface GeneratedPlan {
   cueingHierarchy: string;
   homeProgram: string;
   clinicianNotes: string;
+  // Clinician-entered extras attached after generation (never sent to the AI):
+  clinicianGoal?: string;    // their own SMART goal, for reference
+  sessionCues?: string[];    // cue types chosen in the builder → data collection chips
 }
 
 // ⚠️  After deploying to Netlify, replace this with your actual Netlify URL.
@@ -103,6 +107,7 @@ PATIENT PARAMETERS:
 - Functional goal target: ${params.functionalGoal}
 - Materials available: ${materialsStr}
 - Cue types to use: ${params.cueTypes && params.cueTypes.length ? params.cueTypes.join('; ') : 'clinician did not specify — choose cues appropriate to the protocol'}
+- Cueing approach: ${params.cueingApproach || 'Let the plan decide'}
 
 INSTRUCTIONS:
 1. Stay faithful to the protocol — only use clinical techniques described in the evidence above
@@ -112,7 +117,7 @@ INSTRUCTIONS:
 5. Use ONLY the listed materials
 6. Final step must be a functional carryover activity tied to the goal
 7. Every drill step must specify trial count and feedback schedule (motor learning principles)
-8. Build the cueing hierarchy from ONLY the listed cue types (when given), ordered least-to-most supportive for ${params.severity} severity, and say when to fade cues${socialCommNote}
+8. Build the cueing hierarchy from ONLY the listed cue types (when given), following the cueing approach above (if it says to let the plan decide, order cues least-to-most supportive for ${params.severity} severity), and say when to fade cues${socialCommNote}
 
 CRITICAL: Your entire response must be ONLY the JSON object below — no other text, no markdown, no code fences.
 
