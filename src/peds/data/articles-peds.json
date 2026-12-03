@@ -5054,5 +5054,219 @@
     "isTreatmentFocused": false,
     "aowWeek": "2028-10-09",
     "addedMonth": "2026-12"
+  },
+  {
+    "id": "corti-2019-remote-training-pediatric-abi-meta",
+    "title": "Remote Technology-Based Training Programs for Children with Acquired Brain Injury: A Systematic Review and a Meta-Analytic Exploration",
+    "shortTitle": "Remote tech-based cognitive training after pediatric ABI",
+    "authors": "Corti, C., Oldrati, V., Oprandi, M. C., Ferrari, E., Poggi, G., Borgatti, R., Urgesi, C., & Bardoni, A.",
+    "authorShort": "Corti et al.",
+    "journal": "Behavioural Neurology",
+    "year": 2019,
+    "pmid": "31467613",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6701292/",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review with meta-analysis (32 studies; 14 meta-analyzed)",
+    "areas": [
+      "Cognitive-Communication"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "acquired brain injury",
+      "TBI",
+      "remote training",
+      "computerized",
+      "executive function",
+      "behavior",
+      "telerehabilitation"
+    ],
+    "summary": "Review of 32 studies (14 meta-analyzed) of remote, technology-based training programs for cognitive and behavioral problems in children and adolescents with acquired brain injury. Most programs were reported effective, but pooled effects were nonsignificant for cognitive training and low-moderate for behavioral training, with high heterogeneity.",
+    "researchFindings": [
+      "32 studies of remote technology-based training for children and adolescents (under 21; most aged 8\u201318) with ABI were reviewed; 14 were meta-analyzed.",
+      "Most cognitive programs and all behavioral programs were reported as effective in the review.",
+      "Using mean outcomes, the pooled effect was nonsignificant for cognitive training and low-moderate for behavioral training.",
+      "Using the most beneficial outcomes, both types showed moderate effects.",
+      "A subgroup analysis of visuospatial outcomes showed a smaller but significant effect for cognitive training with low heterogeneity.",
+      "High methodological heterogeneity limited firm conclusions."
+    ],
+    "clinicalApplication": "Remote, computer- or app-based training can be an engaging add-on for school-age children and teens after brain injury, but don't expect large or general cognitive gains. Pick programs targeting specific skills and monitor carry-over to daily life.",
+    "sessionStats": {
+      "bestFit": "Children and adolescents with acquired brain injury"
+    },
+    "bestFitCriteria": [
+      "Child or teen with acquired brain injury",
+      "Cognitive or behavioral goals",
+      "Access to remote technology"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2028-10-16",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "purtzki-2022-pediatric-concussion-service-delivery-sr",
+    "title": "Service Delivery Models for the Management of Pediatric and Adolescent Concussion: A Systematic Review",
+    "shortTitle": "Pediatric concussion service delivery models (systematic review)",
+    "authors": "Purtzki, J., Chizuk, H. M., Jain, A., Bogdanowicz, I., McPherson, J. I., Zafron, M. L., Haider, M. N., Leddy, J. J., & Willer, B. S.",
+    "authorShort": "Purtzki et al.",
+    "journal": "Archives of Rehabilitation Research and Clinical Translation",
+    "year": 2022,
+    "pmid": "36545517",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9761252/",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review (28 articles)",
+    "areas": [
+      "Cognitive-Communication",
+      "General Practice"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "concussion",
+      "mild TBI",
+      "service delivery",
+      "telemedicine",
+      "specialist care",
+      "costs"
+    ],
+    "summary": "Systematic review of 28 articles on how concussion care for children and adolescents is delivered: generalist-based, specialist-based and web/telemedicine services. Specialists were more proactive in treating concussion than generalists, research on generalists emphasized the need for training, and cost data were sparse.",
+    "researchFindings": [
+      "1,668 articles were screened and 28 included, focusing on mild TBI, concussion or post-concussion symptoms in children and adolescents.",
+      "Articles were grouped as generalist-based (7), specialist-based (12) and web/telemedicine (6) services; one covered both generalists and specialists.",
+      "Specialists were more proactive in treating concussion than generalists.",
+      "Most research on generalists emphasized the need for education and training.",
+      "Only four studies addressed costs."
+    ],
+    "clinicalApplication": "Children and teens with concussion may get very different care depending on whether they see a generalist or specialist. Advocate for proactive, coordinated concussion management and education for providers and schools.",
+    "sessionStats": {
+      "bestFit": "Children and adolescents after concussion or mild TBI"
+    },
+    "bestFitCriteria": [
+      "Child or teen with concussion",
+      "Coordinating care across providers",
+      "School return planning"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": false,
+    "aowWeek": "2028-10-23",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "papadopoulos-2024-lsvt-loud-children-scoping",
+    "title": "The Effectiveness of Lee Silverman Voice Treatment (LSVT LOUD) on Children's Speech and Voice: A Scoping Review",
+    "shortTitle": "LSVT LOUD for children: scoping review",
+    "authors": "Papadopoulos, A., Voniati, L., Ziavra, N., & Tafiadis, D.",
+    "authorShort": "Papadopoulos et al.",
+    "journal": "Brain Sciences",
+    "year": 2024,
+    "pmid": "39335431",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11429989/",
+    "evidenceLevel": "2",
+    "evidenceType": "Scoping review (11 studies)",
+    "areas": [
+      "Voice & Resonance",
+      "Speech Sound Disorders"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "LSVT LOUD",
+      "cerebral palsy",
+      "Down syndrome",
+      "loudness",
+      "dysarthria",
+      "intensive voice treatment"
+    ],
+    "summary": "Scoping review of 11 studies of LSVT LOUD with children (aged 3.3\u201316), mostly with cerebral palsy or Down syndrome. All children completed the full treatment dose, and studies reported improved speech function, loudness and perceived voice and speech, though small samples make conclusions uncertain.",
+    "researchFindings": [
+      "11 studies were found; children ranged from 3.3 to 16 years, and half the studies included children under 8.",
+      "Most participants had cerebral palsy or Down syndrome.",
+      "All studies reported that children completed the full LSVT LOUD dose.",
+      "Significant post-treatment findings included increased speech function and sound pressure level.",
+      "Parents' and expert listeners' ratings of voice, loudness, speech and communication often improved.",
+      "Small samples and study limitations made conclusions uncertain."
+    ],
+    "clinicalApplication": "LSVT LOUD is feasible for children with CP or Down syndrome, who generally complete the intensive dose, and may improve loudness and speech. Evidence comes from small studies.",
+    "sessionStats": {
+      "bestFit": "Children with cerebral palsy or Down syndrome and reduced loudness or intelligibility"
+    },
+    "bestFitCriteria": [
+      "Child with CP or Down syndrome",
+      "Reduced loudness or intelligibility",
+      "Family able to support intensive treatment"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2028-10-30",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "hancock-1998-stuttering-long-term-outcomes",
+    "title": "Two- to six-year controlled-trial stuttering outcomes for children and adolescents",
+    "shortTitle": "Long-term stuttering outcomes for ages 11\u201318 (controlled trial)",
+    "authors": "Hancock, K., Craig, A., McCready, C., McCaul, A., Costello, D., Campbell, K., & Gilmore, G.",
+    "authorShort": "Hancock et al.",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 1998,
+    "pmid": "9859881",
+    "url": "https://pubs.asha.org/doi/10.1044/jslhr.4106.1242",
+    "evidenceLevel": "1b",
+    "evidenceType": "Long-term follow-up of a controlled trial",
+    "areas": [
+      "Fluency"
+    ],
+    "ageRanges": [
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "stuttering",
+      "adolescents",
+      "smooth speech",
+      "EMG feedback",
+      "long-term outcomes",
+      "parent-home treatment"
+    ],
+    "summary": "Long-term follow-up (average 4 years) of a controlled trial of intensive smooth speech, parent-home smooth speech and intensive EMG feedback for children and adolescents aged 11\u201318 who stutter. Gains were maintained long term, with no differences between the three treatments.",
+    "researchFindings": [
+      "The original controlled trial compared intensive smooth speech, parent-home smooth speech and intensive electromyography feedback for children and adolescents aged 11\u201318 who stutter.",
+      "All three treatments were effective compared with no treatment at 12 months.",
+      "This follow-up assessed outcomes an average of 4 years after treatment.",
+      "Treatment gains were maintained, with stuttering rates similar to 1-year outcomes.",
+      "There were no significant differences among the three treatments long term."
+    ],
+    "clinicalApplication": "For older children and teens who stutter, fluency treatments such as smooth speech (intensive or parent-supported at home) can produce gains that last for years. Choose the format that fits the family.",
+    "sessionStats": {
+      "bestFit": "Children and teens aged 11\u201318 who stutter"
+    },
+    "bestFitCriteria": [
+      "Child or teen aged 11\u201318 who stutters",
+      "Interested in fluency techniques",
+      "Intensive or home-based format possible"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2028-11-06",
+    "addedMonth": "2026-12"
   }
 ]
