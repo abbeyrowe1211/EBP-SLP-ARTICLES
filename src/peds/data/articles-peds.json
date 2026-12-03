@@ -4430,5 +4430,262 @@
     "isTreatmentFocused": true,
     "aowWeek": "2028-07-17",
     "addedMonth": "2026-12"
+  },
+  {
+    "id": "roberts-kaiser-2011-parent-implemented-language-meta",
+    "title": "The effectiveness of parent-implemented language interventions: a meta-analysis",
+    "shortTitle": "Parent-implemented language intervention: meta-analysis (18\u201360 months)",
+    "authors": "Roberts, M. Y., & Kaiser, A. P.",
+    "authorShort": "Roberts & Kaiser",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2011,
+    "pmid": "21478280",
+    "url": "https://pubs.asha.org/doi/10.1044/1058-0360(2011/10-0055)",
+    "evidenceLevel": "2",
+    "evidenceType": "Meta-analysis (18 studies)",
+    "areas": [
+      "Language",
+      "General Practice"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool"
+    ],
+    "tags": [
+      "parent-implemented",
+      "early language",
+      "language impairment",
+      "intellectual disability",
+      "caregiver coaching"
+    ],
+    "summary": "Meta-analysis of 18 studies of parent-implemented language interventions for children 18\u201360 months with primary or secondary language impairments. These interventions had a significant positive impact on receptive and expressive language for children with and without intellectual disabilities.",
+    "researchFindings": [
+      "18 studies of parent-implemented language interventions for children aged 18\u201360 months with primary and secondary language impairments were included.",
+      "Effect sizes were calculated for 7 language outcomes and analyzed separately by outcome and comparison group.",
+      "Parent-implemented interventions had a significant positive impact on receptive and expressive language.",
+      "Benefits were found for children with and without intellectual disabilities.",
+      "Effect sizes ranged from -0.15 to 0.82 depending on outcome and comparison group."
+    ],
+    "clinicalApplication": "Training parents to use language-support strategies is an effective approach to early language intervention for toddlers and preschoolers with language impairments, including those with intellectual disabilities.",
+    "sessionStats": {
+      "bestFit": "Children 18\u201360 months with language impairment and their parents"
+    },
+    "bestFitCriteria": [
+      "Toddler or preschooler with language impairment",
+      "Parent available for coaching",
+      "Early intervention setting"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2028-07-24",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "kasari-2025-adaptive-intervention-school-age-autism",
+    "title": "Adaptive Intervention for School-Age, Minimally Verbal Children With Autism Spectrum Disorder in the Community: Primary Aim Results",
+    "shortTitle": "DTT vs JASP-EMT for minimally verbal autistic children (SMART)",
+    "authors": "Kasari, C., Shire, S., Shih, W., Kaiser, A., Lord, C., Levato, L., Smith, T., & Almirall, D.",
+    "authorShort": "Kasari et al.",
+    "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
+    "year": 2025,
+    "pmid": "39864797",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12587618/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Sequential multiple-assignment randomized trial (n = 194)",
+    "areas": [
+      "Social Communication",
+      "Language"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "autism",
+      "minimally verbal",
+      "discrete trial training",
+      "JASPER",
+      "enhanced milieu teaching",
+      "adaptive intervention",
+      "parent training"
+    ],
+    "summary": "SMART trial of 194 minimally verbal autistic children aged 5\u20138 comparing starting with discrete trial training (DTT) or a naturalistic JASP-EMT approach, then adapting by response. Starting point made no difference; the best of 8 sequences (start with DTT, add parent training for early responders, add JASP-EMT for slower responders) was only modestly better.",
+    "researchFindings": [
+      "194 minimally verbal (under 20 functional words) autistic children aged 5\u20138 were randomized to start with DTT or JASP-EMT for 6 weeks.",
+      "At week 6, early responders were re-randomized to continue or add parent training; slower responders to continue or combine DTT and JASP-EMT, through week 16.",
+      "Intervention was delivered at school (DTT, JASP-EMT) and at home (parent training).",
+      "There was no difference between starting with DTT or JASP-EMT on socially communicative utterances (p = .41).",
+      "The most favorable sequence started with DTT, added parent training for early responders and JASP-EMT for slower responders (average gain 7.68 utterances).",
+      "Differences among the 8 adaptive sequences were modest."
+    ],
+    "clinicalApplication": "For school-age minimally verbal autistic children, starting with structured (DTT) or naturalistic (JASP-EMT) intervention led to similar gains. Monitor early response and adjust, adding parent training or combining approaches as needed.",
+    "sessionStats": {
+      "dose": "16 weeks in 2 stages",
+      "bestFit": "Minimally verbal autistic children aged 5\u20138"
+    },
+    "bestFitCriteria": [
+      "Autistic child aged 5\u20138",
+      "Fewer than 20 functional words",
+      "School and home intervention possible"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2028-07-31",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "guthrie-2023-esi-treatment-timing-toddlers-rct",
+    "title": "The earlier the better: An RCT of treatment timing effects for toddlers on the autism spectrum",
+    "shortTitle": "Earlier is better: Early Social Interaction timing (RCT)",
+    "authors": "Guthrie, W., Wetherby, A. M., Woods, J., Schatschneider, C., Holland, R. D., Morgan, L., & Lord, C. E.",
+    "authorShort": "Guthrie et al.",
+    "journal": "Autism",
+    "year": 2023,
+    "pmid": "36922406",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10502186/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized controlled trial (n = 82)",
+    "areas": [
+      "Social Communication",
+      "Language"
+    ],
+    "ageRanges": [
+      "birth-2"
+    ],
+    "tags": [
+      "autism",
+      "toddlers",
+      "Early Social Interaction",
+      "ESI",
+      "parent coaching",
+      "early intervention",
+      "timing"
+    ],
+    "summary": "RCT of 82 autistic toddlers testing when to start intensive, individualized parent coaching (Early Social Interaction). Toddlers who got Individual-ESI at 18 months made greater gains in language, social communication and self-help than those who got it at 27 months.",
+    "researchFindings": [
+      "82 autistic toddlers and their caregivers received 9 months of Individual-ESI (intensive parent coaching) and 9 months of Group-ESI, in randomized order.",
+      "Families received Individual-ESI at either 18 or 27 months of age.",
+      "Children who received Individual-ESI earlier showed greater gains than those who received it later.",
+      "Gains included use and understanding of language, social communication and self-help skills.",
+      "The timing effect was specific to the individualized coaching model, ruling out simple age effects."
+    ],
+    "clinicalApplication": "Start intensive, individualized parent coaching for autistic toddlers as early as possible; even a few months earlier made a difference. Support early screening and referral.",
+    "sessionStats": {
+      "dose": "9 months individual plus 9 months group parent coaching",
+      "bestFit": "Autistic toddlers around 18 months and their caregivers"
+    },
+    "bestFitCriteria": [
+      "Toddler on the autism spectrum",
+      "Under 2\u20133 years old",
+      "Caregiver available for coaching"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2028-08-07",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "sawyer-2025-parents-plus-dld-rct",
+    "title": "Parents Plus: A Parent-Implemented Intervention for Preschool Children With Developmental Language Disorders",
+    "shortTitle": "Parents Plus online coaching for preschool DLD (RCT)",
+    "authors": "Sawyer, B., Hindman, A., Smith, J., Hammer, C. S., & Santoro, J.",
+    "authorShort": "Sawyer et al.",
+    "journal": "Language, Speech, and Hearing Services in Schools",
+    "year": 2025,
+    "pmid": "39589287",
+    "url": "https://pubs.asha.org/doi/10.1044/2024_LSHSS-24-00042",
+    "evidenceLevel": "1b",
+    "evidenceType": "Small-scale randomized controlled trial (31 parent-child dyads)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "preschool"
+    ],
+    "tags": [
+      "DLD",
+      "parent-implemented",
+      "focused stimulation",
+      "online coaching",
+      "vocabulary",
+      "morphosyntax"
+    ],
+    "summary": "Small RCT of Parents Plus, online training and coaching for parents of preschoolers with DLD in using focused stimulation. The intervention showed promise for improving children's vocabulary and morphosyntax, and parents found it acceptable.",
+    "researchFindings": [
+      "31 parents and their preschool children with DLD took part; 16 dyads completed Parents Plus and 15 were controls.",
+      "Parents Plus used online training and coaching to teach focused stimulation.",
+      "Findings indicated promise for improving children's vocabulary and morphosyntactic skills.",
+      "Parents rated the goals, content, procedures and outcomes as acceptable."
+    ],
+    "clinicalApplication": "Online training and coaching can help parents of preschoolers with DLD use focused stimulation at home. This was a small, preliminary trial.",
+    "sessionStats": {
+      "bestFit": "Parents of preschoolers with DLD"
+    },
+    "bestFitCriteria": [
+      "Preschooler with DLD",
+      "Parent able to do online training",
+      "Vocabulary or grammar goals"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2028-08-14",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "siemons-luhring-2021-phonosens-ssd-rct",
+    "title": "The Effectiveness of an Integrated Treatment for Functional Speech Sound Disorders-A Randomized Controlled Trial",
+    "shortTitle": "PhonoSens integrated speech sound treatment (RCT)",
+    "authors": "Siemons-L\u00fchring, D. I., Euler, H. A., Mathmann, P., Suchan, B., & Neumann, K.",
+    "authorShort": "Siemons-L\u00fchring et al.",
+    "journal": "Children",
+    "year": 2021,
+    "pmid": "34943386",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8700312/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized controlled trial with wait-list (n = 32)",
+    "areas": [
+      "Speech Sound Disorders"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2"
+    ],
+    "tags": [
+      "speech sound disorder",
+      "phonology",
+      "phonetic",
+      "integrated treatment",
+      "PhonoSens",
+      "German"
+    ],
+    "summary": "RCT of 32 German-speaking children aged 3.5\u20135.5 with functional speech sound disorder comparing PhonoSens, which integrates phonological and phonetic processing, with a wait-list. After 15 sessions the treatment group had more consonants correct and fewer phonological processes, and all 28 treated children eventually reached normal phonology.",
+    "researchFindings": [
+      "32 German-speaking children aged 3.5\u20135.5 (median 4.6) with functional SSD were randomized to PhonoSens or a wait-list (16 each).",
+      "After 15 sessions, the treatment group had higher percent consonants correct (d = 0.89) and a greater reduction in phonological processes (d = 1.04) than the wait-list.",
+      "All 28 children who received treatment achieved normal phonological abilities: 21 before school entry and 7 during first grade.",
+      "Treatment averaged 28 sessions over 11.5 months.",
+      "The authors suggest the approach can be adapted to languages other than German."
+    ],
+    "clinicalApplication": "For preschoolers with functional speech sound disorder, a treatment that integrates phonological and phonetic (articulatory) work can produce large gains. Expect a course of roughly 28 sessions over about a year.",
+    "sessionStats": {
+      "dose": "Average 28 sessions over 11.5 months",
+      "bestFit": "Preschoolers with functional speech sound disorder"
+    },
+    "bestFitCriteria": [
+      "Child aged about 3\u20135",
+      "Functional speech sound disorder",
+      "Can attend regular sessions over several months"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2028-08-21",
+    "addedMonth": "2026-12"
   }
 ]
