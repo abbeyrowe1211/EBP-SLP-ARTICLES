@@ -4176,7 +4176,6 @@
     "population": "pediatric",
     "isFoundation": false,
     "isTreatmentFocused": true,
-    "access": "asha",
     "aowWeek": "2028-06-12",
     "addedMonth": "2026-12"
   },
@@ -4330,7 +4329,6 @@
     "population": "pediatric",
     "isFoundation": false,
     "isTreatmentFocused": true,
-    "access": "asha",
     "aowWeek": "2028-07-03",
     "addedMonth": "2026-12"
   },
