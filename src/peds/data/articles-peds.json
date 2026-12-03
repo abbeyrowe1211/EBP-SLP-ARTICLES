@@ -47,7 +47,9 @@
     ],
     "population": "pediatric",
     "isFoundation": false,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-02-08",
+    "addedMonth": "2026-12"
   },
   {
     "id": "joffe-2019-secondary-narrative-vocabulary-rct",
@@ -101,7 +103,9 @@
     ],
     "population": "pediatric",
     "isFoundation": false,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-04-05",
+    "addedMonth": "2026-12"
   },
   {
     "id": "jones-2005-lidcombe-rct",
@@ -147,7 +151,9 @@
     ],
     "population": "pediatric",
     "isFoundation": false,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-07-12",
+    "addedMonth": "2026-12"
   },
   {
     "id": "desonneville-koedoot-2015-restart-rct",
@@ -193,7 +199,9 @@
     ],
     "population": "pediatric",
     "isFoundation": false,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-05-31",
+    "addedMonth": "2026-12"
   },
   {
     "id": "hartnick-2018-voice-therapy-nodules-rct",
@@ -242,7 +250,9 @@
     ],
     "population": "pediatric",
     "isFoundation": false,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2026-12-21",
+    "addedMonth": "2026-12"
   },
   {
     "id": "ching-2017-hearing-loss-age-intervention",
@@ -290,7 +300,9 @@
       "Counseling families about timing"
     ],
     "population": "pediatric",
-    "isFoundation": false
+    "isFoundation": false,
+    "aowWeek": "2027-09-06",
+    "addedMonth": "2026-12"
   },
   {
     "population": "pediatric",
@@ -343,7 +355,9 @@
       "Explaining the DLD label to families and teams"
     ],
     "isFoundation": true,
-    "isTreatmentFocused": false
+    "isTreatmentFocused": false,
+    "aowWeek": "2026-12-07",
+    "addedMonth": "2026-12"
   },
   {
     "population": "pediatric",
@@ -397,7 +411,9 @@
       "Families able to attend intensive blocks of therapy"
     ],
     "isFoundation": true,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2026-12-28",
+    "addedMonth": "2026-12"
   },
   {
     "population": "pediatric",
@@ -446,7 +462,9 @@
       "Explaining treatment choices to families or teams"
     ],
     "isFoundation": true,
-    "isTreatmentFocused": false
+    "isTreatmentFocused": false,
+    "aowWeek": "2027-03-01",
+    "addedMonth": "2026-12"
   },
   {
     "population": "pediatric",
@@ -496,7 +514,9 @@
       "Goals for parent\u2013child interaction and child initiations"
     ],
     "isFoundation": true,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-01-04",
+    "addedMonth": "2026-12"
   },
   {
     "population": "pediatric",
@@ -548,7 +568,9 @@
       "Families and teams considering AAC"
     ],
     "isFoundation": false,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-07-26",
+    "addedMonth": "2026-12"
   },
   {
     "population": "pediatric",
@@ -599,7 +621,9 @@
       "Explaining the limits of current evidence to families"
     ],
     "isFoundation": true,
-    "isTreatmentFocused": false
+    "isTreatmentFocused": false,
+    "aowWeek": "2027-01-18",
+    "addedMonth": "2026-12"
   },
   {
     "population": "pediatric",
@@ -646,7 +670,9 @@
       "Early phase after injury"
     ],
     "isFoundation": false,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-03-29",
+    "addedMonth": "2026-12"
   },
   {
     "id": "goday-2019-pediatric-feeding-disorder-definition",
@@ -699,7 +725,9 @@
     ],
     "population": "pediatric",
     "isFoundation": true,
-    "isTreatmentFocused": false
+    "isTreatmentFocused": false,
+    "aowWeek": "2027-06-28",
+    "addedMonth": "2026-12"
   },
   {
     "id": "johnson-2019-parent-training-feeding-autism-rct",
@@ -750,7 +778,9 @@
     ],
     "population": "pediatric",
     "isFoundation": false,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-08-30",
+    "addedMonth": "2026-12"
   },
   {
     "id": "sjostrand-2021-cochrane-stuttering-under-6",
@@ -799,7 +829,9 @@
     ],
     "population": "pediatric",
     "isFoundation": true,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2026-12-14",
+    "addedMonth": "2026-12"
   },
   {
     "id": "millard-2025-palin-school-age-feasibility-rct",
@@ -849,7 +881,9 @@
     ],
     "population": "pediatric",
     "isFoundation": false,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-08-16",
+    "addedMonth": "2026-12"
   },
   {
     "id": "kasari-2014-sgd-minimally-verbal-autism-smart",
@@ -901,7 +935,9 @@
     ],
     "population": "pediatric",
     "isFoundation": true,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-01-11",
+    "addedMonth": "2026-12"
   },
   {
     "id": "crowe-2022-aac-idd-mega-review",
@@ -953,7 +989,9 @@
     ],
     "population": "pediatric",
     "isFoundation": true,
-    "isTreatmentFocused": false
+    "isTreatmentFocused": false,
+    "aowWeek": "2027-03-15",
+    "addedMonth": "2026-12"
   },
   {
     "id": "lindsay-2015-abi-school-reintegration-sr",
@@ -1005,7 +1043,9 @@
     ],
     "population": "pediatric",
     "isFoundation": false,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-05-17",
+    "addedMonth": "2026-12"
   },
   {
     "id": "lonigan-2013-emergent-literacy-components-rct",
@@ -1052,7 +1092,9 @@
     ],
     "population": "pediatric",
     "isFoundation": false,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-07-05",
+    "addedMonth": "2026-12"
   },
   {
     "id": "burgoyne-2012-down-syndrome-reading-language-rct",
@@ -1105,7 +1147,9 @@
     ],
     "population": "pediatric",
     "isFoundation": false,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-08-09",
+    "addedMonth": "2026-12"
   },
   {
     "id": "fujiki-2023-pediatric-voice-therapy-outcomes",
@@ -1157,7 +1201,9 @@
     ],
     "population": "pediatric",
     "isFoundation": false,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-02-22",
+    "addedMonth": "2026-12"
   },
   {
     "id": "fujiki-2022-pediatric-voice-therapy-sessions",
@@ -1209,7 +1255,9 @@
     ],
     "population": "pediatric",
     "isFoundation": false,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-04-19",
+    "addedMonth": "2026-12"
   },
   {
     "id": "kaiser-2017-emt-pe-cleft-palate-pilot-rct",
@@ -1262,7 +1310,9 @@
     ],
     "population": "pediatric",
     "isFoundation": false,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-06-14",
+    "addedMonth": "2026-12"
   },
   {
     "id": "gioia-2016-mtbi-return-to-school",
@@ -1313,7 +1363,9 @@
     ],
     "population": "pediatric",
     "isFoundation": true,
-    "isTreatmentFocused": false
+    "isTreatmentFocused": false,
+    "aowWeek": "2027-01-25",
+    "addedMonth": "2026-12"
   },
   {
     "id": "scherer-2020-emt-pe-cleft-speech-rct",
@@ -1365,7 +1417,9 @@
     ],
     "population": "pediatric",
     "isFoundation": false,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-04-26",
+    "addedMonth": "2026-12"
   },
   {
     "id": "maggu-2021-complexity-ssd-meta",
@@ -1412,7 +1466,9 @@
     ],
     "population": "pediatric",
     "isFoundation": false,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-07-19",
+    "addedMonth": "2026-12"
   },
   {
     "id": "preston-2017-ultrasound-residual-rhotics",
@@ -1463,7 +1519,9 @@
     ],
     "population": "pediatric",
     "isFoundation": false,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-08-23",
+    "addedMonth": "2026-12"
   },
   {
     "id": "kent-walsh-2025-aac-gli-down-syndrome-rct",
@@ -1514,7 +1572,9 @@
     ],
     "population": "pediatric",
     "isFoundation": false,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-05-03",
+    "addedMonth": "2026-12"
   },
   {
     "id": "thiemann-bourque-2018-peer-mediated-sgd-autism-rct",
@@ -1564,7 +1624,9 @@
     ],
     "population": "pediatric",
     "isFoundation": false,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-06-21",
+    "addedMonth": "2026-12"
   },
   {
     "id": "storkel-2019-dose-frequency-book-reading-dld",
@@ -1613,7 +1675,9 @@
     ],
     "population": "pediatric",
     "isFoundation": false,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-05-24",
+    "addedMonth": "2026-12"
   },
   {
     "id": "jensen-de-lopez-2022-pragmatic-interventions-dld-sr",
@@ -1666,7 +1730,9 @@
     ],
     "population": "pediatric",
     "isFoundation": false,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-03-08",
+    "addedMonth": "2026-12"
   },
   {
     "id": "arvedson-2010-oral-motor-preterm-ebsr",
@@ -1714,7 +1780,9 @@
     "population": "pediatric",
     "isFoundation": true,
     "isTreatmentFocused": true,
-    "access": "asha"
+    "access": "asha",
+    "aowWeek": "2027-03-22",
+    "addedMonth": "2026-12"
   },
   {
     "id": "chen-2021-oral-motor-preterm-meta",
@@ -1762,7 +1830,9 @@
     "population": "pediatric",
     "isFoundation": false,
     "isTreatmentFocused": true,
-    "access": "asha"
+    "access": "asha",
+    "aowWeek": "2027-08-02",
+    "addedMonth": "2026-12"
   },
   {
     "id": "gosa-2020-pfd-slp-psychologist-roles",
@@ -1815,7 +1885,9 @@
     "population": "pediatric",
     "isFoundation": true,
     "isTreatmentFocused": false,
-    "access": "asha"
+    "access": "asha",
+    "aowWeek": "2027-05-10",
+    "addedMonth": "2026-12"
   },
   {
     "id": "nye-2013-stuttering-interventions-meta",
@@ -1867,7 +1939,9 @@
     "population": "pediatric",
     "isFoundation": true,
     "isTreatmentFocused": true,
-    "access": "asha"
+    "access": "asha",
+    "aowWeek": "2027-02-15",
+    "addedMonth": "2026-12"
   },
   {
     "id": "kohmascher-2023-kids-stuttering-modification-rct",
@@ -1916,7 +1990,9 @@
     ],
     "population": "pediatric",
     "isFoundation": false,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-04-12",
+    "addedMonth": "2026-12"
   },
   {
     "id": "cirrin-2010-school-service-delivery-ebsr",
@@ -1966,7 +2042,9 @@
     "population": "pediatric",
     "isFoundation": true,
     "isTreatmentFocused": false,
-    "access": "asha"
+    "access": "asha",
+    "aowWeek": "2027-02-01",
+    "addedMonth": "2026-12"
   },
   {
     "id": "fox-2012-lsvt-loud-cerebral-palsy",
@@ -2018,6 +2096,8 @@
     ],
     "population": "pediatric",
     "isFoundation": false,
-    "isTreatmentFocused": true
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-06-07",
+    "addedMonth": "2026-12"
   }
 ]

@@ -5,10 +5,24 @@ import { colors } from '@/theme/colors';
 import { text } from '@/theme/typography';
 import { PillarsIcon } from './icons/AreaIcons';
 import { useArticles } from '@/context/ArticlesContext';
+import { usePedsArticles } from '@/peds/pedsArticles';
 
 interface Props {
   onPressArticle: (id: string) => void;
+  /** Which library's pillars to show (default adult). */
+  audience?: 'adult' | 'pediatric';
+  /** Add "· Adults" / "· Pediatrics" to the title (used when both cards stack). */
+  labelAudience?: boolean;
 }
+
+// Pediatric pillars: core frameworks across the main pediatric areas
+const PEDS_PILLAR_IDS = [
+  'bishop-2017-catalise-dld-terminology',
+  'goday-2019-pediatric-feeding-disorder-definition',
+  'morgan-2018-cochrane-cas-interventions',
+  'nye-2013-stuttering-interventions-meta',
+  'cirrin-2010-school-service-delivery-ebsr',
+];
 
 // Always show exactly these 5 pillar articles in this order
 const PILLAR_IDS = [
@@ -19,11 +33,15 @@ const PILLAR_IDS = [
   'threats-2006',
 ];
 
-export const FoundationsCard: React.FC<Props> = ({ onPressArticle }) => {
+export const FoundationsCard: React.FC<Props> = ({ onPressArticle, audience = 'adult', labelAudience = false }) => {
   const { articles } = useArticles();
-  const foundationArticles = PILLAR_IDS
-    .map((id) => articles.find((a) => a.id === id))
+  const pedsArticles = usePedsArticles();
+  const source: { id: string; authorShort: string; year: number; shortTitle: string }[] =
+    audience === 'pediatric' ? pedsArticles : articles;
+  const foundationArticles = (audience === 'pediatric' ? PEDS_PILLAR_IDS : PILLAR_IDS)
+    .map((id) => source.find((a) => a.id === id))
     .filter((a): a is NonNullable<typeof a> => !!a);
+  if (foundationArticles.length === 0) return null;
   return (
   <LinearGradient
     colors={[colors.pastelLavender, colors.primaryLight, colors.pastelPeach]}
@@ -36,7 +54,9 @@ export const FoundationsCard: React.FC<Props> = ({ onPressArticle }) => {
         <PillarsIcon color={colors.primaryDeep} size={22} />
       </View>
       <View style={{ flex: 1 }}>
-        <Text allowFontScaling={false} style={styles.title}>The pillars behind every protocol</Text>
+        <Text allowFontScaling={false} style={styles.title}>
+          The pillars behind every protocol{labelAudience ? (audience === 'pediatric' ? ' · Pediatrics' : ' · Adults') : ''}
+        </Text>
         <Text allowFontScaling={false} style={styles.sub}>Tap any article to read more</Text>
       </View>
     </View>

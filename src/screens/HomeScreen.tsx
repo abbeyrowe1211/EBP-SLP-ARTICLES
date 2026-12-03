@@ -39,6 +39,7 @@ import { TopicRequestCard } from '@/components/TopicRequestCard';
 import { scheduleNextRecapNotification, getLastMonthRecap, isRecapUnseen, markRecapSeen, type MonthlyRecap } from '@/services/monthlyRecap';
 import { PedsHomeSection } from '@/peds/components/PedsHomeSection';
 import { usePracticeMode, showsAdult, showsPeds } from '@/peds/practiceMode';
+import { usePedsArticles } from '@/peds/pedsArticles';
 import { areaVisual } from '@/components/icons/areaVisuals';
 
 const AREA_AUDIENCE_KEY = 'ebp_slp_home_area_audience_v1';
@@ -340,6 +341,8 @@ export const HomeScreen = () => {
     return rows;
   })();
   const practiceMode = usePracticeMode(); // always 'adult' unless the pediatric build flag is on
+  const pedsArticles = usePedsArticles(); // [] when the peds flag is off
+  const weekPedsArticle = React.useMemo(() => getArticleOfWeek(pedsArticles), [pedsArticles]);
 
   // Both mode: which grid "Browse by area" shows. Remembered between launches.
   const [areaAudience, setAreaAudience] = useState<'adult' | 'pediatric'>('adult');
@@ -586,40 +589,53 @@ export const HomeScreen = () => {
           </Pressable>
         )}
 
-        {/* Article of the week */}
-        {showsAdult(practiceMode) && weekArticle && (() => {
-          const evColor = EVIDENCE_COLORS[weekArticle.evidenceLevel];
-          return (
-            <Pressable
-              onPress={() => router.push({ pathname: '/article/[id]', params: { id: weekArticle.id } })}
-              style={styles.weekCard}
-            >
-              <LinearGradient
-                colors={[colors.primaryLighter, '#ede9fe']}
-                start={{ x: 0, y: 0 }}
-                end={{ x: 1, y: 1 }}
-                style={styles.weekGradient}
-              >
-                <Text allowFontScaling={false} style={styles.weekLabel}>⭐  ARTICLE OF THE WEEK</Text>
-                <View style={[styles.weekEvBadge, { backgroundColor: evColor.bg }]}>
-                  <Text allowFontScaling={false} style={[styles.weekEvText, { color: evColor.text }]}>
-                    {EVIDENCE_LABELS[weekArticle.evidenceLevel]}
+        {/* Article of the week — one card per library. Adult mode shows the
+            adult card, Pediatric mode the pediatric card, Both stacks the two. */}
+        {([
+          showsAdult(practiceMode) && weekArticle
+            ? { key: 'adult', label: 'ARTICLE OF THE WEEK · ADULTS', a: weekArticle,
+                go: () => router.push({ pathname: '/article/[id]', params: { id: weekArticle.id } }) }
+            : null,
+          showsPeds(practiceMode) && weekPedsArticle
+            ? { key: 'peds', label: 'ARTICLE OF THE WEEK · PEDIATRICS', a: weekPedsArticle,
+                go: () => router.push({ pathname: '/peds/article/[id]', params: { id: weekPedsArticle.id } }) }
+            : null,
+        ].filter(Boolean) as { key: string; label: string; a: { id: string; evidenceLevel: Article['evidenceLevel']; shortTitle: string; authorShort: string; year: number; areas: readonly string[] }; go: () => void }[])
+          .map(({ key, label, a, go }) => {
+            const evColor = EVIDENCE_COLORS[a.evidenceLevel];
+            return (
+              <Pressable key={key} onPress={go} style={styles.weekCard}>
+                <LinearGradient
+                  colors={key === 'peds' ? [colors.pastelMint, '#e0f7ef'] : [colors.primaryLighter, '#ede9fe']}
+                  start={{ x: 0, y: 0 }}
+                  end={{ x: 1, y: 1 }}
+                  style={styles.weekGradient}
+                >
+                  <Text allowFontScaling={false} style={styles.weekLabel}>⭐  {label}</Text>
+                  <View style={[styles.weekEvBadge, { backgroundColor: evColor.bg }]}>
+                    <Text allowFontScaling={false} style={[styles.weekEvText, { color: evColor.text }]}>
+                      {EVIDENCE_LABELS[a.evidenceLevel]}
+                    </Text>
+                  </View>
+                  <Text allowFontScaling={false} style={styles.weekTitle} numberOfLines={2}>{a.shortTitle}</Text>
+                  <Text allowFontScaling={false} style={styles.weekMeta}>
+                    {a.authorShort} · {a.year} · {a.areas[0]}
                   </Text>
-                </View>
-                <Text allowFontScaling={false} style={styles.weekTitle} numberOfLines={2}>{weekArticle.shortTitle}</Text>
-                <Text allowFontScaling={false} style={styles.weekMeta}>
-                  {weekArticle.authorShort} · {weekArticle.year} · {weekArticle.areas[0]}
-                </Text>
-                <View style={styles.weekReadBtn}>
-                  <Text allowFontScaling={false} style={styles.weekReadText}>Read article →</Text>
-                </View>
-              </LinearGradient>
-            </Pressable>
-          );
-        })()}
+                  <View style={styles.weekReadBtn}>
+                    <Text allowFontScaling={false} style={styles.weekReadText}>Read article →</Text>
+                  </View>
+                </LinearGradient>
+              </Pressable>
+            );
+          })}
 
         {/* Latest monthly research drop */}
-        {showsAdult(practiceMode) && <NewThisMonthSection articles={articles} />}
+        <NewThisMonthSection
+          articles={articles}
+          pedsArticles={pedsArticles}
+          showAdult={showsAdult(practiceMode)}
+          showPeds={showsPeds(practiceMode)}
+        />
 
         {/* Continue reading */}
         {lastArticle && (
@@ -770,12 +786,24 @@ export const HomeScreen = () => {
         {/* Ask for research on a topic */}
         <TopicRequestCard />
 
-        {showsAdult(practiceMode) && (<>
         <View style={styles.sectionLabel}>
           <Text allowFontScaling={false} style={styles.sectionLabelText}>Foundations of practice</Text>
         </View>
-        <FoundationsCard onPressArticle={(id) => router.push({ pathname: '/article/[id]', params: { id } })} />
-        </>)}
+        {showsAdult(practiceMode) && (
+          <FoundationsCard
+            labelAudience={showsPeds(practiceMode)}
+            onPressArticle={(id) => router.push({ pathname: '/article/[id]', params: { id } })}
+          />
+        )}
+        {showsPeds(practiceMode) && (
+          <View style={showsAdult(practiceMode) ? { marginTop: 12 } : undefined}>
+            <FoundationsCard
+              audience="pediatric"
+              labelAudience={showsAdult(practiceMode)}
+              onPressArticle={(id) => router.push({ pathname: '/peds/article/[id]', params: { id } })}
+            />
+          </View>
+        )}
 
         <View style={{ height: 24 }} />
       </ScrollView>

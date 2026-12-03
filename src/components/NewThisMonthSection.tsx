@@ -4,42 +4,88 @@
 // article data rather than what this device has seen before.
 
 import React, { useMemo } from 'react';
-import { View, Text, Pressable, ScrollView, StyleSheet } from 'react-native';
+import { View, Text, Pressable, ScrollView, Alert, StyleSheet } from 'react-native';
 import { useRouter } from 'expo-router';
 import { colors } from '@/theme/colors';
 import { text } from '@/theme/typography';
 import { type Article, EVIDENCE_LABELS, EVIDENCE_COLORS } from '@/data/articles';
 import { getLatestDrop } from '@/data/latestDrop';
+import { isPremium } from '@/config/premium';
+import { SavedIcon } from '@/components/icons/NavIcons';
+import { toggleSavedArticle } from '@/store/savedArticlesStore';
+import { hapticLight } from '@/utils/haptics';
+import { useSavedIds } from '@/peds/useSavedIds';
+import type { PedsArticle } from '@/peds/types';
 
-export const NewThisMonthSection: React.FC<{ articles: Article[] }> = ({ articles }) => {
+type Item = { a: Article | PedsArticle; peds: boolean };
+
+/**
+ * Adult mode: adult drop only. Pediatric mode: pediatric drop only. Both mode:
+ * everything, with a small Adult / Pediatric label on each card.
+ */
+export const NewThisMonthSection: React.FC<{
+  articles: Article[];
+  pedsArticles?: PedsArticle[];
+  showAdult?: boolean;
+  showPeds?: boolean;
+}> = ({ articles, pedsArticles = [], showAdult = true, showPeds = false }) => {
   const router = useRouter();
+  const savedIds = useSavedIds();
+  const both = showAdult && showPeds;
 
   const { items, heading } = useMemo(() => {
-    const drop = getLatestDrop(articles);
-    return { items: drop?.articles ?? [], heading: drop?.heading ?? '' };
-  }, [articles]);
+    const adultDrop = showAdult ? getLatestDrop(articles) : null;
+    // getLatestDrop only reads addedMonth, so it works for the pediatric list too.
+    const pedsDrop = showPeds ? getLatestDrop(pedsArticles as unknown as Article[]) : null;
+    const list: Item[] = [
+      ...(adultDrop?.articles ?? []).map((a) => ({ a, peds: false })),
+      ...((pedsDrop?.articles ?? []) as unknown as PedsArticle[]).map((a) => ({ a, peds: true })),
+    ];
+    return { items: list, heading: adultDrop?.heading ?? pedsDrop?.heading ?? '' };
+  }, [articles, pedsArticles, showAdult, showPeds]);
 
   if (items.length === 0) return null;
+
+  const open = ({ a, peds }: Item) =>
+    router.push({ pathname: peds ? '/peds/article/[id]' : '/article/[id]', params: { id: a.id } });
+
+  const generate = ({ a, peds }: Item) => {
+    Alert.alert('⚡ Generate session plan', `Create an evidence-based plan from:\n"${a.shortTitle}"`, [
+      { text: 'Cancel', style: 'cancel' },
+      {
+        text: 'Generate',
+        onPress: () => {
+          if (!isPremium()) { router.push('/paywall'); return; }
+          router.push({ pathname: peds ? '/peds/builder' : '/session/builder', params: { articleId: a.id } });
+        },
+      },
+    ]);
+  };
+
+  // "See all": the adult New research screen in Adult mode, pediatric Browse in Pediatric mode.
+  const seeAll = !both
+    ? () => router.push(showPeds ? '/peds/browse' : '/new-research')
+    : null;
 
   return (
     <>
       <View style={styles.sectionLabel}>
         <Text allowFontScaling={false} style={styles.sectionLabelText}>✨ {heading}</Text>
-        <Pressable hitSlop={8} onPress={() => router.push('/new-research')}>
-          <Text allowFontScaling={false} style={styles.count}>
-            See all {items.length} ›
-          </Text>
-        </Pressable>
+        {seeAll ? (
+          <Pressable hitSlop={8} onPress={seeAll}>
+            <Text allowFontScaling={false} style={styles.count}>See all {items.length} ›</Text>
+          </Pressable>
+        ) : (
+          <Text allowFontScaling={false} style={styles.countMuted}>{items.length} new</Text>
+        )}
       </View>
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.scroll}>
-        {items.map((a) => {
+        {items.map((item) => {
+          const { a, peds } = item;
           const ev = EVIDENCE_COLORS[a.evidenceLevel];
+          const saved = savedIds.has(a.id);
           return (
-            <Pressable
-              key={a.id}
-              style={styles.card}
-              onPress={() => router.push({ pathname: '/article/[id]', params: { id: a.id } })}
-            >
+            <Pressable key={(peds ? 'p:' : 'a:') + a.id} style={styles.card} onPress={() => open(item)}>
               <View style={styles.badgeRow}>
                 <View style={[styles.badge, { backgroundColor: ev.bg }]}>
                   <Text allowFontScaling={false} style={[styles.badgeText, { color: ev.text }]}>
@@ -49,10 +95,31 @@ export const NewThisMonthSection: React.FC<{ articles: Article[] }> = ({ article
                 <View style={styles.newPill}>
                   <Text allowFontScaling={false} style={styles.newPillText}>NEW</Text>
                 </View>
+                <View style={{ flex: 1 }} />
+                {a.isTreatmentFocused !== false && (
+                  <Pressable
+                    onPress={(e) => { e.stopPropagation(); generate(item); }}
+                    hitSlop={8}
+                    style={styles.boltBtn}
+                    accessibilityLabel="Generate session plan"
+                    accessibilityRole="button"
+                  >
+                    <Text allowFontScaling={false} style={styles.boltIcon}>⚡</Text>
+                  </Pressable>
+                )}
+                <Pressable
+                  onPress={(e) => { e.stopPropagation(); hapticLight(); toggleSavedArticle(a.id); }}
+                  hitSlop={8}
+                  style={[styles.saveBtn, saved && styles.saveBtnOn]}
+                  accessibilityLabel={saved ? 'Remove from saved' : 'Save article'}
+                  accessibilityRole="button"
+                >
+                  <SavedIcon color={saved ? colors.surface : colors.primaryDeep} size={12} filled={saved} />
+                </Pressable>
               </View>
               <Text allowFontScaling={false} style={styles.title} numberOfLines={2}>{a.shortTitle}</Text>
               <Text allowFontScaling={false} style={styles.meta} numberOfLines={1}>
-                {a.areas[0]} · {a.authorShort} {a.year}
+                {both ? (peds ? 'Pediatric · ' : 'Adult · ') : ''}{a.areas[0]} · {a.authorShort} {a.year}
               </Text>
             </Pressable>
           );
@@ -72,6 +139,14 @@ const styles = StyleSheet.create({
   },
   sectionLabelText: { ...text.label, color: colors.textMuted },
   count: { ...text.caption, color: colors.primaryDark },
+  countMuted: { ...text.caption, color: colors.textMuted },
+  boltBtn: {
+    width: 26, height: 26, borderRadius: 8, backgroundColor: '#FFF9C4',
+    alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: '#F9C700',
+  },
+  boltIcon: { fontSize: 12 },
+  saveBtn: { width: 26, height: 26, borderRadius: 8, backgroundColor: colors.primaryLighter, alignItems: 'center', justifyContent: 'center' },
+  saveBtnOn: { backgroundColor: colors.primary },
   scroll: { gap: 10, paddingRight: 20 },
   card: {
     width: 210,

@@ -23,7 +23,9 @@ const AOW_REFILL_AT   = 3;  // refill when fewer than this remain queued
 // given week always matches whatever the card will show that same week.
 // weekOffset: 0 = this week, 1 = next week, etc.
 
-export function getArticleOfWeek(articles: Article[], weekOffset: number = 0): Article | null {
+// Generic so the pediatric library can use the same weekly pick.
+type AowCandidate = { aowWeek?: string; isTreatmentFocused?: boolean; evidenceLevel: string; year: number };
+export function getArticleOfWeek<T extends AowCandidate = Article>(articles: T[], weekOffset: number = 0): T | null {
   if (!articles.length) return null;
   // Anchor week boundaries to Monday 00:00 UTC. Jan 1 1970 was a Thursday,
   // so a flat epoch-ms/week division rotates on Thursdays instead -- this
