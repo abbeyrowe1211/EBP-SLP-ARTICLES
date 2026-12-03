@@ -3447,5 +3447,582 @@
     "isTreatmentFocused": true,
     "aowWeek": "2028-03-06",
     "addedMonth": "2026-12"
+  },
+  {
+    "id": "chee-williams-2025-vpi-surgery-compensatory-errors",
+    "title": "Does Successful Surgical Treatment of Velopharyngeal Insufficiency Aid in the Remediation of Compensatory Misarticulation Errors?",
+    "shortTitle": "VPI surgery and compensatory misarticulations",
+    "authors": "Chee-Williams, J. L., Bunton, K., Alvarez-Montoya, E., Cordero, K. N., Perry, J. L., Philp, J., Singh, D. J., & Sitzman, T. J.",
+    "authorShort": "Chee-Williams et al.",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2025,
+    "pmid": "39898817",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11902990/",
+    "evidenceLevel": "2",
+    "evidenceType": "Retrospective cohort (n = 14)",
+    "areas": [
+      "Voice & Resonance",
+      "Speech Sound Disorders"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "velopharyngeal insufficiency",
+      "VPI",
+      "hypernasality",
+      "compensatory misarticulations",
+      "cleft",
+      "surgery"
+    ],
+    "summary": "Retrospective study of 14 children (mean age about 9) with velopharyngeal insufficiency and compensatory misarticulations. In children whose hypernasality resolved after surgery, compensatory errors dropped from 14.6% to 1.1%; in those with persistent hypernasality, the decrease was not significant.",
+    "researchFindings": [
+      "14 children with VPI and compensatory misarticulation errors (CMAs) were studied; mean age at preoperative evaluation was 8.9 years.",
+      "Blinded raters judged hypernasality, transcribed speech and measured anatomy on MRI.",
+      "71% of participants received speech therapy during the study period.",
+      "Nine children had resolved hypernasality after surgery; five had persistent hypernasality.",
+      "With resolved hypernasality, CMAs significantly decreased from 14.6% to 1.1% (p = .028).",
+      "With persistent hypernasality, CMAs went from 27.6% to 22%, which was not significant."
+    ],
+    "clinicalApplication": "For children with VPI and compensatory misarticulations, successful surgical correction may make those errors much easier to eliminate. Coordinate timing of therapy with the craniofacial team and expect slower progress if hypernasality persists.",
+    "sessionStats": {
+      "bestFit": "Children with VPI and compensatory misarticulations"
+    },
+    "bestFitCriteria": [
+      "Child with velopharyngeal insufficiency",
+      "Compensatory misarticulation errors",
+      "Under care of a cleft or craniofacial team"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": false,
+    "aowWeek": "2028-03-13",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "propp-2022-nmes-pediatric-dysphagia-sr",
+    "title": "Neuromuscular electrical stimulation for children with dysphagia: a systematic review",
+    "shortTitle": "NMES for pediatric dysphagia: systematic review",
+    "authors": "Propp, R., Gill, P. J., Marcus, S., Ren, L., Cohen, E., Friedman, J., & Mahant, S.",
+    "authorShort": "Propp et al.",
+    "journal": "BMJ Open",
+    "year": 2022,
+    "pmid": "35338059",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8961156/",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review (10 studies, 393 children)",
+    "areas": [
+      "Feeding & Swallowing"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "dysphagia",
+      "NMES",
+      "electrical stimulation",
+      "neurological impairment",
+      "cerebral palsy"
+    ],
+    "summary": "Systematic review of 10 studies (393 children, mostly under 7, many with neurological impairment) of neuromuscular electrical stimulation for oropharyngeal dysphagia. Swallowing improved after NMES in all studies, but study quality was moderate to high risk of bias, follow-up was short, and the authors say uncertainty remains.",
+    "researchFindings": [
+      "10 studies were included (5 RCTs, 4 case series, 1 cohort), with 393 children aged 18 or under; mean or median age was below 7.",
+      "Swallowing function improved after NMES in all studies.",
+      "In the RCTs, standardized mean differences versus control ranged from 0.18 to 1.49.",
+      "Eight studies reported feeding ability, which improved in all but one.",
+      "Few studies reported health status, caregiver impact, harms or quality of life, and most followed up for under 6 months.",
+      "Studies had moderate to high risk of bias; a meta-analysis was not done because of clinical heterogeneity."
+    ],
+    "clinicalApplication": "NMES may help swallowing in children with dysphagia, but the evidence is low quality with short follow-up. The authors say well-designed RCTs are needed before it is adopted routinely; discuss the uncertainty with families.",
+    "sessionStats": {
+      "bestFit": "Children with oropharyngeal dysphagia, often with neurological impairment"
+    },
+    "bestFitCriteria": [
+      "Child with oropharyngeal dysphagia",
+      "Considering NMES",
+      "Neurological impairment"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2028-03-20",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "khamis-2023-babieat-cp-infant-feeding-pilot-rct",
+    "title": "Baby Intensive Early Active Treatment (babiEAT): A Pilot Randomised Controlled Trial of Feeding Therapy for Infants with Cerebral Palsy and Oropharyngeal Dysphagia",
+    "shortTitle": "babiEAT feeding therapy for infants with CP (pilot RCT)",
+    "authors": "Khamis, A., Badawi, N., Morgan, C., & Novak, I.",
+    "authorShort": "Khamis et al.",
+    "journal": "Journal of Clinical Medicine",
+    "year": 2023,
+    "pmid": "37048760",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10095351/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Pilot randomised controlled trial (n = 14)",
+    "areas": [
+      "Feeding & Swallowing"
+    ],
+    "ageRanges": [
+      "birth-2"
+    ],
+    "tags": [
+      "cerebral palsy",
+      "infants",
+      "oropharyngeal dysphagia",
+      "motor learning",
+      "neuroplasticity",
+      "early intervention"
+    ],
+    "summary": "Pilot RCT of 14 infants with cerebral palsy and oropharyngeal dysphagia comparing 12 weeks of babiEAT, a neuroplasticity and motor-learning feeding program, with standard care. babiEAT infants drank more efficiently, needed fewer compensatory strategies with cup drinking, ate more advanced textures and had shorter mealtimes, without harming intake, aspiration risk or weight.",
+    "researchFindings": [
+      "14 infants with both CP and oropharyngeal dysphagia were randomized to 12 weeks of babiEAT or standard care.",
+      "babiEAT and standard care were equally feasible and acceptable.",
+      "babiEAT parents rated recommendations as more effective, were more likely to recommend the program and reported higher quality of life.",
+      "babiEAT infants showed greater efficiency in fluid intake and fewer compensatory strategies with cup drinking.",
+      "They consumed more advanced food textures and had shorter mealtimes, without affecting intake, aspiration risk or weight.",
+      "The authors call for further research to determine the strength of effects."
+    ],
+    "clinicalApplication": "Early, intensive, motor-learning-based feeding therapy for infants with CP and dysphagia looks promising for advancing textures and efficiency safely. Evidence is from a small pilot trial.",
+    "sessionStats": {
+      "dose": "12 weeks",
+      "bestFit": "Infants with cerebral palsy and oropharyngeal dysphagia"
+    },
+    "bestFitCriteria": [
+      "Infant with cerebral palsy",
+      "Oropharyngeal dysphagia",
+      "Family able to participate in an intensive program"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2028-03-27",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "marcus-2019-nmes-infant-dysphagia-pilot",
+    "title": "Neuromuscular electrical stimulation for treatment of dysphagia in infants and young children with neurological impairment: a prospective pilot study",
+    "shortTitle": "NMES for infants with severe dysphagia (pilot)",
+    "authors": "Marcus, S., Friedman, J. N., Lacombe-Duncan, A., & Mahant, S.",
+    "authorShort": "Marcus et al.",
+    "journal": "BMJ Paediatrics Open",
+    "year": 2019,
+    "pmid": "30740545",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6347906/",
+    "evidenceLevel": "2",
+    "evidenceType": "Prospective before-and-after pilot (n = 10 enrolled, 7 completed)",
+    "areas": [
+      "Feeding & Swallowing"
+    ],
+    "ageRanges": [
+      "birth-2"
+    ],
+    "tags": [
+      "NMES",
+      "infants",
+      "neurological impairment",
+      "severe dysphagia",
+      "tube feeding",
+      "VFSS"
+    ],
+    "summary": "Pilot study of NMES during feeding therapy for infants and young children (0\u201324 months) with neurological impairment and severe dysphagia. All 7 children who completed treatment improved on videofluoroscopy, and none were fully tube fed at the end (versus 5 of 7 at baseline). No adverse events beyond mild skin irritation occurred.",
+    "researchFindings": [
+      "Ten infants and young children aged 0\u201324 months with neurological impairment and severe dysphagia on VFSS were enrolled; 7 completed treatment (median age 8.9 months).",
+      "NMES sessions lasted 20\u201345 minutes, twice weekly for 2\u20134 months, given during feeding therapy by a trained OT (median 18 treatments).",
+      "All 7 who completed treatment showed improved swallow function on VFSS.",
+      "Of 5 children not safe to feed orally at baseline, 3 reached full and 2 partial oral feeding.",
+      "5 of 7 were fully tube fed at baseline versus 0 of 7 at the end.",
+      "No adverse events occurred other than mild skin irritation; 5 of 7 caregivers felt feeding improved."
+    ],
+    "clinicalApplication": "NMES added to feeding therapy appeared safe and acceptable for infants with neurological impairment and severe dysphagia in this small pilot. Without a control group, trials are needed before drawing conclusions about effectiveness.",
+    "sessionStats": {
+      "frequency": "Twice weekly for 2\u20134 months",
+      "sessionLength": "20\u201345 minutes",
+      "bestFit": "Infants with neurological impairment and severe dysphagia"
+    },
+    "bestFitCriteria": [
+      "Infant under 2 with neurological impairment",
+      "Severe dysphagia on VFSS",
+      "Trained NMES provider available"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2028-04-03",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "crook-2023-tbi-cognitive-communication-scoping",
+    "title": "Speech-Language Pathology Treatment of Cognitive-Communication Deficits in School-Aged Children With Traumatic Brain Injury: A Scoping Review",
+    "shortTitle": "Treating cognitive-communication after TBI in school-age children",
+    "authors": "Crook, L., Riccardi, J. S., Ruddock, H. S., & Ciccia, A.",
+    "authorShort": "Crook et al.",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2023,
+    "pmid": "37116307",
+    "url": "https://pubs.asha.org/doi/10.1044/2023_JSLHR-22-00417",
+    "evidenceLevel": "2",
+    "evidenceType": "Scoping review (27 articles, 16 approaches)",
+    "areas": [
+      "Cognitive-Communication"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "traumatic brain injury",
+      "TBI",
+      "executive function",
+      "social competence",
+      "concussion",
+      "school-age",
+      "family involvement"
+    ],
+    "summary": "Scoping review of 27 articles covering 16 treatment approaches for school-aged children with TBI. Most studies involved adolescents with moderate-severe TBI and targeted executive functioning, social competence or post-concussive symptoms, usually with multidisciplinary teams and family education.",
+    "researchFindings": [
+      "27 articles covering 16 treatment approaches met inclusion criteria.",
+      "Most studies included adolescents with moderate to severe TBI.",
+      "Treatment targets were executive functioning (15), social competence (6), post-concussive symptoms (5), behavior (3), family functioning (1) and health-related quality of life (1).",
+      "Most interventions used a multidisciplinary approach with family involvement and education.",
+      "The authors call for more research on SLP-implemented interventions and more varied samples."
+    ],
+    "clinicalApplication": "For school-age children after TBI, most supported interventions target executive function and social competence and involve the family and a multidisciplinary team. Individualize goals to the child's needs; SLP-specific protocols still need research.",
+    "sessionStats": {
+      "bestFit": "School-aged children and teens after traumatic brain injury"
+    },
+    "bestFitCriteria": [
+      "School-aged child or teen with TBI",
+      "Executive function or social communication difficulties",
+      "Family and school team involved"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": false,
+    "access": "asha",
+    "aowWeek": "2028-04-10",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "edgar-2024-aac-aided-modeling-peer-interaction",
+    "title": "Effects of an Augmentative and Alternative Communication Intervention Package on Socio-Communicative Behaviors Between Minimally Speaking Autistic Children and Their Peers",
+    "shortTitle": "Aided modeling for peer social communication in minimally speaking autistic children",
+    "authors": "Edgar, T. C., Schlosser, R., & Koul, R.",
+    "authorShort": "Edgar et al.",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2024,
+    "pmid": "38771825",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11253647/",
+    "evidenceLevel": "2",
+    "evidenceType": "Multiple-probe single-case design (n = 4)",
+    "areas": [
+      "AAC",
+      "Social Communication"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "autism",
+      "minimally speaking",
+      "aided modeling",
+      "speech-generating device",
+      "commenting",
+      "peer interaction"
+    ],
+    "summary": "Single-case study of an AAC package (systematic instruction plus aided modeling with speech-output technology) for 4 minimally speaking autistic children aged 6\u20139. Effects were medium to strong for requesting a turn, answering questions and commenting, though generalization to peers and maintenance varied.",
+    "researchFindings": [
+      "Four minimally speaking autistic children aged 6\u20139 were taught to initiate requests for a turn, answer questions and comment using speech-output technology.",
+      "The intervention combined systematic instruction with aided modeling, in a multiple-probe design across behaviors.",
+      "A functional relationship was shown for two participants across all behaviors; one did not reach criterion for commenting and one changed schools.",
+      "Effect sizes were medium to strong for requesting a turn, strong for answering questions and medium to strong for commenting.",
+      "Generalization from the researcher to a typically developing peer varied, and maintenance 3 weeks later varied."
+    ],
+    "clinicalApplication": "For minimally speaking autistic children, combine aided modeling with systematic instruction on a speech-output device to teach social functions like commenting and answering, not just requesting. Plan specifically for generalization to peers.",
+    "sessionStats": {
+      "bestFit": "Minimally speaking autistic children aged 6\u20139"
+    },
+    "bestFitCriteria": [
+      "Minimally speaking autistic child",
+      "Uses a speech-output AAC device",
+      "Goals beyond requesting"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2028-04-17",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "pak-2023-sgd-vs-other-aac-meta",
+    "title": "Comparing Interventions With Speech-Generating Devices and Other Augmentative and Alternative Communication Modes: A Meta-Analysis",
+    "shortTitle": "Speech-generating devices vs picture exchange vs sign: meta-analysis",
+    "authors": "Pak, N. S., Bailey, K. M., Ledford, J. R., & Kaiser, A. P.",
+    "authorShort": "Pak et al.",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2023,
+    "pmid": "36812483",
+    "url": "https://pubs.asha.org/doi/10.1044/2022_AJSLP-22-00220",
+    "evidenceLevel": "2",
+    "evidenceType": "Meta-analysis of single-case studies (19 studies, 66 children)",
+    "areas": [
+      "AAC"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2"
+    ],
+    "tags": [
+      "AAC",
+      "speech-generating device",
+      "picture exchange",
+      "manual sign",
+      "requesting",
+      "child preference"
+    ],
+    "summary": "Meta-analysis of 19 single-case studies (66 children, mean age 4.9) comparing speech-generating devices with other AAC modes. Children learned to request equally well with SGDs and picture exchange, learned better with SGDs than manual sign, and learned more easily with whichever mode they preferred.",
+    "researchFindings": [
+      "19 single-case experimental studies with 66 participants (mean age 4.9 years) were included.",
+      "All but one study used requesting as the primary outcome.",
+      "There were no differences between SGDs and picture exchange for learning to request.",
+      "Children preferred SGDs over manual sign and learned to request more successfully with SGDs than with sign.",
+      "Children who preferred picture exchange learned to request more easily with picture exchange than with SGDs."
+    ],
+    "clinicalApplication": "When choosing an AAC mode for a young child, SGDs and picture exchange work about equally well for requesting, so let the child's preference guide you. SGDs outperformed manual sign in these studies.",
+    "sessionStats": {
+      "bestFit": "Young children with complex communication needs choosing an AAC mode"
+    },
+    "bestFitCriteria": [
+      "Young child with complex communication needs",
+      "Choosing between AAC modes",
+      "Requesting goals"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2028-04-24",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "soto-2018-conversation-aac-adolescents-cp",
+    "title": "Conversation-based intervention for adolescents using augmentative and alternative communication",
+    "shortTitle": "Conversation-based grammar intervention for teens who use AAC",
+    "authors": "Soto, G., & Clarke, M. T.",
+    "authorShort": "Soto & Clarke",
+    "journal": "Augmentative and Alternative Communication",
+    "year": 2018,
+    "pmid": "30043650",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6330700/",
+    "evidenceLevel": "2",
+    "evidenceType": "Single-case design (n = 4)",
+    "areas": [
+      "AAC",
+      "Language"
+    ],
+    "ageRanges": [
+      "high"
+    ],
+    "tags": [
+      "AAC",
+      "adolescents",
+      "cerebral palsy",
+      "grammar",
+      "conversation",
+      "verbs",
+      "morphology"
+    ],
+    "summary": "Single-case study of a conversation-based intervention, built around a personal collage activity, for 4 teenage girls (14\u201318) with cerebral palsy who use AAC. Results were mixed, but every participant increased at least one grammatical target, such as verbs or correct spontaneous clauses.",
+    "researchFindings": [
+      "Four teenage girls aged 14\u201318 with cerebral palsy who use AAC took part.",
+      "After baseline, each received a conversation-based intervention during a personal collage-building activity.",
+      "Conversations were transcribed and analyzed with SALT.",
+      "All four increased at least one linguistic target.",
+      "Three increased verbs and grammatically correct spontaneous clauses, two increased personal pronouns, and one used more bound morphemes."
+    ],
+    "clinicalApplication": "Teens who use AAC can build grammar (verbs, pronouns, full clauses) through meaningful conversation about personal topics, not just drills. Results varied, so track each student's targets.",
+    "sessionStats": {
+      "bestFit": "Adolescents with cerebral palsy who use AAC"
+    },
+    "bestFitCriteria": [
+      "Teen who uses AAC",
+      "Grammar or sentence-building goals",
+      "Motivated by personal topics"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2028-05-01",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "holyfield-2023-triadic-gaze-low-tech-aac",
+    "title": "Effect of Low-Tech Augmentative and Alternative Communication Intervention on Intentional Triadic Gaze as Alternative Access by School-Age Children With Multiple Disabilities",
+    "shortTitle": "Teaching eye-gaze access to low-tech AAC (multiple disabilities)",
+    "authors": "Holyfield, C., Caron, J., Lorah, E., & Norton, B.",
+    "authorShort": "Holyfield et al.",
+    "journal": "Language, Speech, and Hearing Services in Schools",
+    "year": 2023,
+    "pmid": "37068465",
+    "url": "https://pubs.asha.org/doi/10.1044/2023_LSHSS-22-00109",
+    "evidenceLevel": "2",
+    "evidenceType": "Multiple-baseline single-case design (n = 3)",
+    "areas": [
+      "AAC"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "AAC",
+      "eye gaze",
+      "triadic gaze",
+      "multiple disabilities",
+      "low-tech",
+      "alternative access",
+      "beginning communicators"
+    ],
+    "summary": "Single-case study teaching 3 school-age students with multiple disabilities, who were beginning communicators, to use triadic gaze to make selections on a low-tech eye-gaze board. All three learned the skill and generalized it to familiar communication partners.",
+    "researchFindings": [
+      "Three school-age students with multiple disabilities who were beginning communicators took part in a multiple-baseline design.",
+      "Instruction taught triadic gaze to make selections on an eye-gaze board.",
+      "All three participants acquired triadic gaze as an access method in response to instruction.",
+      "Effect size estimates suggested instruction was effective.",
+      "The skill generalized to interactions with familiar communication partners after instruction ended."
+    ],
+    "clinicalApplication": "For students with multiple disabilities and limited mobility, you can directly teach triadic gaze (looking at the symbol, then the partner) as a low-tech AAC access method, and it can carry over to familiar partners.",
+    "sessionStats": {
+      "bestFit": "School-age beginning communicators with multiple disabilities"
+    },
+    "bestFitCriteria": [
+      "Student with multiple disabilities",
+      "Limited motor access",
+      "Beginning communicator"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2028-05-08",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "arnott-2014-group-lidcombe-rct",
+    "title": "Group lidcombe program treatment for early stuttering: a randomized controlled trial",
+    "shortTitle": "Group vs individual Lidcombe Program (RCT)",
+    "authors": "Arnott, S., Onslow, M., O'Brian, S., Packman, A., Jones, M., & Block, S.",
+    "authorShort": "Arnott et al.",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2014,
+    "pmid": "24824991",
+    "url": "https://pubs.asha.org/doi/10.1044/2014_JSLHR-S-13-0090",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized controlled trial (n = 54)",
+    "areas": [
+      "Fluency",
+      "General Practice"
+    ],
+    "ageRanges": [
+      "preschool"
+    ],
+    "tags": [
+      "stuttering",
+      "Lidcombe Program",
+      "group therapy",
+      "service delivery",
+      "preschool",
+      "efficiency"
+    ],
+    "summary": "RCT of 54 preschoolers who stutter comparing group (rolling groups) and individual delivery of the Lidcombe Program. Outcomes did not differ, but group children used about half the SLP hours.",
+    "researchFindings": [
+      "54 preschoolers who stutter were randomized to group or individual Lidcombe Program delivery.",
+      "The group arm used a rolling model, with a new member joining whenever a place became free.",
+      "Assessments were before randomization and at 9 and 18 months after.",
+      "There was no evidence of a difference in weeks or clinic visits needed, percent syllables stuttered or parent severity ratings.",
+      "Children in groups used about half the SLP hours of those treated individually.",
+      "Parents responded favorably to groups; SLPs found them more taxing but clinically gratifying."
+    ],
+    "clinicalApplication": "Running the Lidcombe Program in rolling groups works as well as individual sessions for preschoolers who stutter and roughly halves clinician time, which can help with waitlists.",
+    "sessionStats": {
+      "bestFit": "Preschoolers who stutter, in services with high demand"
+    },
+    "bestFitCriteria": [
+      "Preschooler who stutters",
+      "Lidcombe Program candidate",
+      "Clinic able to run rolling groups"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2028-05-15",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "dahan-2024-dysphonia-after-airway-reconstruction",
+    "title": "Characterizing Dysphonia After Pediatric Open Airway Reconstruction: Systematic Review and Meta-Analysis",
+    "shortTitle": "Voice after pediatric airway reconstruction: meta-analysis",
+    "authors": "Dahan, Z., Pincivy, A., Nhan, C., & Bergeron, M.",
+    "authorShort": "Dahan et al.",
+    "journal": "Journal of Otolaryngology - Head & Neck Surgery",
+    "year": 2024,
+    "pmid": "39138869",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11325326/",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review and meta-analysis (21 studies, 497 patients)",
+    "areas": [
+      "Voice & Resonance"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "dysphonia",
+      "airway reconstruction",
+      "laryngotracheal stenosis",
+      "CAPE-V",
+      "pVHI",
+      "voice-related quality of life"
+    ],
+    "summary": "Meta-analysis of 21 studies (497 pediatric patients) on voice after open airway reconstruction for laryngotracheal stenosis. Patients had moderately reduced voice quality (mean CAPE-V 55.6) and reduced voice-related quality of life, with supraglottic phonation and abnormal vocal fold mobility among common findings.",
+    "researchFindings": [
+      "21 studies involving 497 pediatric patients who had open airway reconstruction were included.",
+      "Laryngotracheoplasty was the most common procedure, followed by cricotracheal resection.",
+      "Mean CAPE-V score was 55.6 (95% CI 47.9\u201363.3).",
+      "Mean pediatric Voice Handicap Index was 35.6 and mean Pediatric Voice-Related Quality of Life score was 83.7.",
+      "Common findings included supraglottic phonation, anterior commissure blunting, posterior glottic diastasis and abnormal vocal fold mobility.",
+      "Study protocols and outcome measures were inconsistent."
+    ],
+    "clinicalApplication": "Children who have had open airway reconstruction often have moderately reduced voice quality and voice-related quality of life. Include voice assessment (e.g., CAPE-V, pVHI) in their follow-up and consider voice intervention.",
+    "sessionStats": {
+      "bestFit": "Children after open airway reconstruction"
+    },
+    "bestFitCriteria": [
+      "Child after laryngotracheal reconstruction",
+      "Dysphonia concerns",
+      "ENT and SLP follow-up"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": false,
+    "aowWeek": "2028-05-22",
+    "addedMonth": "2026-12"
   }
 ]
