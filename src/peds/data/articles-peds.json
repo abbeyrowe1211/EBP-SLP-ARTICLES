@@ -4687,5 +4687,372 @@
     "isTreatmentFocused": true,
     "aowWeek": "2028-08-21",
     "addedMonth": "2026-12"
+  },
+  {
+    "id": "dekker-2019-social-skills-group-training-rct",
+    "title": "Social skills group training in children with autism spectrum disorder: a randomized controlled trial",
+    "shortTitle": "Social skills groups for autistic 9\u201313-year-olds (RCT)",
+    "authors": "Dekker, V., Nauta, M. H., Timmerman, M. E., Mulder, E. J., van der Veen-Mulders, L., van den Hoofdakker, B. J., van Warners, S., Vet, L. J. J., Hoekstra, P. J., & de Bildt, A.",
+    "authorShort": "Dekker et al.",
+    "journal": "European Child & Adolescent Psychiatry",
+    "year": 2019,
+    "pmid": "30032394",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6407743/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized controlled trial (n = 122)",
+    "areas": [
+      "Social Communication"
+    ],
+    "ageRanges": [
+      "grades-3-5",
+      "middle"
+    ],
+    "tags": [
+      "autism",
+      "social skills group",
+      "parent involvement",
+      "teacher involvement",
+      "pre-adolescents"
+    ],
+    "summary": "RCT of 122 autistic children aged 9\u201313 comparing a 15-session social skills group, the same group with parent and teacher involvement, and care as usual. Both group versions improved socialization more than care as usual (small effects), and adding parents and teachers improved teacher-rated skills but not parent-rated outcomes.",
+    "researchFindings": [
+      "122 children with autism aged 9\u201313 were randomized to social skills training (SST, n = 47), SST with parent and teacher involvement (n = 51) or care as usual (n = 24).",
+      "Training was 15 group sessions.",
+      "Both SST groups improved significantly more than care as usual on Vineland Socialization (d = 0.39 and 0.43) and parent-rated cooperation.",
+      "SST with parent and teacher involvement improved more on teacher-rated cooperation, assertion and self-control.",
+      "Effects were maintained, without further change, 6 months later.",
+      "Parent and teacher involvement did not add benefit on parent-reported outcomes."
+    ],
+    "clinicalApplication": "Social skills groups produce small but real improvements for autistic pre-teens. Involving teachers may help skills show up at school.",
+    "sessionStats": {
+      "dose": "15 group sessions",
+      "bestFit": "Autistic children aged 9\u201313"
+    },
+    "bestFitCriteria": [
+      "Autistic child aged 9\u201313",
+      "Social interaction goals",
+      "Group setting available"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2028-08-28",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "parsons-2019-peer-mediated-pragmatic-autism-rct",
+    "title": "A Randomized Controlled Trial of a Play-Based, Peer-Mediated Pragmatic Language Intervention for Children With Autism",
+    "shortTitle": "Play-based, peer-mediated pragmatics for autistic children (RCT)",
+    "authors": "Parsons, L., Cordier, R., Munro, N., & Joosten, A.",
+    "authorShort": "Parsons et al.",
+    "journal": "Frontiers in Psychology",
+    "year": 2019,
+    "pmid": "31611828",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6776827/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized controlled trial with waitlist (n = 71)",
+    "areas": [
+      "Social Communication"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "autism",
+      "pragmatics",
+      "peer-mediated",
+      "play-based",
+      "video feedback",
+      "parent training"
+    ],
+    "summary": "RCT of a play-based pragmatic language intervention for 71 autistic children aged 6\u201311, who attended 10 weekly clinic play sessions with a typically developing peer while parents supported practice at home. Pragmatic language improved most in the intervention-first group, and gains held 3 months later at clinic and home.",
+    "researchFindings": [
+      "71 autistic children aged 6\u201311 were randomized to intervention-first or waitlist-first.",
+      "Children attended 10 weekly clinic play sessions with a typically developing peer; parents mediated practice components at home.",
+      "Pragmatics were measured with the Pragmatics Observational Measure (POM-2) and Social Emotional Evaluation before, after and 3 months later.",
+      "POM-2 gains were greatest for the intervention-first group (d = 0.57).",
+      "Treatment effects were maintained at 3-month follow-up (d = 0.49\u20130.64).",
+      "POM-2 scores did not differ between clinic and home at follow-up."
+    ],
+    "clinicalApplication": "For school-age autistic children, combine play with a typically developing peer, video feedback and parent-supported home practice to improve pragmatic language that carries over to home.",
+    "sessionStats": {
+      "frequency": "Weekly for 10 weeks",
+      "bestFit": "Autistic children aged 6\u201311 with pragmatic language goals"
+    },
+    "bestFitCriteria": [
+      "Autistic child aged 6\u201311",
+      "Pragmatic or play-based social goals",
+      "Typically developing peer and parent available"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2028-09-04",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "platos-2023-peers-adolescents-rct",
+    "title": "Effects of Social Skills Training for Adolescents on the Autism Spectrum: a Randomized Controlled Trial of the Polish Adaptation of the PEERS\u00ae Intervention via Hybrid and In-Person Delivery",
+    "shortTitle": "PEERS social skills for autistic teens (RCT, hybrid delivery)",
+    "authors": "P\u0142atos, M., Wojaczek, K., & Laugeson, E. A.",
+    "authorShort": "P\u0142atos et al.",
+    "journal": "Journal of Autism and Developmental Disorders",
+    "year": 2023,
+    "pmid": "36001196",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9399988/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized controlled trial with waitlist (n = 29)",
+    "areas": [
+      "Social Communication"
+    ],
+    "ageRanges": [
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "autism",
+      "adolescents",
+      "PEERS",
+      "social skills",
+      "friendship",
+      "telehealth",
+      "hybrid"
+    ],
+    "summary": "RCT of a Polish adaptation of PEERS for 29 autistic adolescents aged 11\u201316, delivered partly online because of COVID-19. PEERS produced large gains in social skills, social skills knowledge and get-togethers with peers, mostly maintained at 6 months, with no difference by delivery mode.",
+    "researchFindings": [
+      "29 autistic adolescents aged 11\u201316 were randomized to treatment or a waitlist control.",
+      "Due to COVID-19 restrictions, the treatment group received part of the intervention online (hybrid).",
+      "PEERS produced large effects on teens' social skills, knowledge about social skills and number of get-togethers with peers.",
+      "Most effects were maintained at 6-month follow-up.",
+      "Delivery mode (hybrid vs in-person) did not affect treatment effects."
+    ],
+    "clinicalApplication": "PEERS can help autistic teens build social skills and friendships, and can work when part of it is delivered online.",
+    "sessionStats": {
+      "bestFit": "Autistic adolescents aged 11\u201316"
+    },
+    "bestFitCriteria": [
+      "Autistic teen aged 11\u201316",
+      "Friendship or social skills goals",
+      "Parent able to take part"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2028-09-11",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "sharp-2019-meal-plan-autism-food-selectivity-rct",
+    "title": "The Autism Managing Eating Aversions and Limited Variety Plan vs Parent Education: A Randomized Clinical Trial",
+    "shortTitle": "MEAL Plan for autism and food selectivity (RCT)",
+    "authors": "Sharp, W. G., Burrell, T. L., Berry, R. C., Stubbs, K. H., McCracken, C. E., Gillespie, S. E., & Scahill, L.",
+    "authorShort": "Sharp et al.",
+    "journal": "The Journal of Pediatrics",
+    "year": 2019,
+    "pmid": "31056202",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6661002/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized clinical trial (n = 38)",
+    "areas": [
+      "Feeding & Swallowing"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2"
+    ],
+    "tags": [
+      "autism",
+      "food selectivity",
+      "picky eating",
+      "parent training",
+      "mealtime structure",
+      "nutrition"
+    ],
+    "summary": "16-week RCT of the MEAL Plan, a structured parent training program for autistic children aged 3\u20138 with moderate food selectivity, compared with general autism parent education. 47% of MEAL Plan children were rated responders versus 5% in parent education, with better mealtime behavior and more food eaten.",
+    "researchFindings": [
+      "38 autistic children aged 3\u20138 with moderate food selectivity were randomized to the MEAL Plan or parent education (19 each).",
+      "The MEAL Plan (10 core and 3 booster sessions) taught nutrition, meal structure and strategies to expand the child's diet; parent education covered autism without feeding guidance.",
+      "Attrition was under 10%, attendance over 80% and therapist fidelity over 90%.",
+      "At week 16, 47.4% of MEAL Plan children were positive responders on the Clinical Global Impression scale versus 5.3% with parent education.",
+      "MEAL Plan children improved more on the Brief Autism Mealtime Behaviors Inventory and ate more grams during a meal observation."
+    ],
+    "clinicalApplication": "For young autistic children with moderate picky eating, a structured parent program focused on meal routines, nutrition and gradual diet expansion can help. Results are preliminary and need replication.",
+    "sessionStats": {
+      "dose": "10 core plus 3 booster sessions over 16 weeks",
+      "bestFit": "Autistic children aged 3\u20138 with moderate food selectivity"
+    },
+    "bestFitCriteria": [
+      "Autistic child aged 3\u20138",
+      "Moderate food selectivity",
+      "Parent able to attend sessions"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2028-09-18",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "baraskewich-2021-feeding-eating-autism-scoping",
+    "title": "Feeding and eating problems in children and adolescents with autism: A scoping review",
+    "shortTitle": "Feeding vs eating problems in autistic youth (scoping review)",
+    "authors": "Baraskewich, J., von Ranson, K. M., McCrimmon, A., & McMorris, C. A.",
+    "authorShort": "Baraskewich et al.",
+    "journal": "Autism",
+    "year": 2021,
+    "pmid": "33653157",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8323334/",
+    "evidenceLevel": "2",
+    "evidenceType": "Scoping review",
+    "areas": [
+      "Feeding & Swallowing"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "autism",
+      "picky eating",
+      "food selectivity",
+      "eating disorders",
+      "terminology",
+      "caregivers"
+    ],
+    "summary": "Scoping review of feeding and eating problems in autistic children and adolescents. Most studies focused on feeding problems like selective eating, with few on eating disorder symptoms. The authors recommend using \"feeding problems\" when there is no preoccupation with food, weight or body image, and \"eating problems\" when there is.",
+    "researchFindings": [
+      "No common characteristics (such as autism symptom severity) best described autistic youth with feeding or eating problems.",
+      "Almost all studies focused on feeding problems (selective or picky eating); few examined eating disorder symptoms.",
+      "Some researchers reported eating disorder symptoms may occur more often in autistic individuals than peers.",
+      "Many studies used \"feeding\" and \"eating\" problems interchangeably.",
+      "The authors propose \"eating problems\" for behaviors involving preoccupation with food, eating or body image, and \"feeding problems\" when that preoccupation is absent."
+    ],
+    "clinicalApplication": "When an autistic child or teen has difficulty with food, consider whether it is a feeding problem (selective eating without body-image concerns) or an eating problem (with them), since that shapes referrals and treatment. Involve caregivers.",
+    "sessionStats": {
+      "bestFit": "Autistic children and teens with feeding or eating concerns"
+    },
+    "bestFitCriteria": [
+      "Autistic child or adolescent",
+      "Selective eating or food avoidance",
+      "Clarifying the type of problem"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": false,
+    "aowWeek": "2028-09-25",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "yiu-2026-ultrasound-biofeedback-ssd-meta",
+    "title": "The Effectiveness of Ultrasound Visual Biofeedback in Articulation Therapy for Children and Adolescents With Speech Sound Disorders: A Systematic Review and Meta-Analysis",
+    "shortTitle": "Ultrasound biofeedback for speech sound disorders: meta-analysis",
+    "authors": "Yiu, O. Y., Wong, W. H. S., Pokta, F., Fong, A. Y. T., Tso, W. W. Y., & Ip, P.",
+    "authorShort": "Yiu et al.",
+    "journal": "International Journal of Language & Communication Disorders",
+    "year": 2026,
+    "pmid": "41705595",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12914769/",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review and meta-analysis (35 studies, 192 participants)",
+    "areas": [
+      "Speech Sound Disorders"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "ultrasound biofeedback",
+      "articulation",
+      "speech sound disorder",
+      "residual errors",
+      "motor learning"
+    ],
+    "summary": "Meta-analysis of 35 studies (192 participants aged 4\u201318) of ultrasound visual biofeedback in articulation therapy. The pooled effect on accuracy was large (d2 = 1.32), but results varied widely and there were signs of publication bias, so the authors call it promising rather than proven.",
+    "researchFindings": [
+      "35 studies with 192 participants aged 4\u201318 with speech sound disorders were included; 16 were meta-analyzed.",
+      "The pooled effect on articulation accuracy was d2 = 1.32 (95% CI 0.54\u20132.10).",
+      "Heterogeneity was very high (I2 = 97%), with effects ranging from -0.26 to 4.78.",
+      "Funnel plot asymmetry suggested possible publication bias.",
+      "Patterns by SSD subtype and treatment intensity emerged, but small samples limited subgroup analysis.",
+      "Most participants were English speakers."
+    ],
+    "clinicalApplication": "Ultrasound visual biofeedback can substantially improve articulation accuracy for many children and teens with speech sound disorders, especially persistent errors, but results vary a lot. Use it judiciously and track each child's response.",
+    "sessionStats": {
+      "bestFit": "Children and teens aged 4\u201318 with speech sound disorders"
+    },
+    "bestFitCriteria": [
+      "Child or teen with persistent speech sound errors",
+      "Access to ultrasound",
+      "Not progressing with traditional therapy"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2028-10-02",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "gosling-2022-autism-psychosocial-umbrella-review",
+    "title": "Efficacy of psychosocial interventions for Autism spectrum disorder: an umbrella review",
+    "shortTitle": "Autism psychosocial interventions: umbrella review",
+    "authors": "Gosling, C. J., Cartigny, A., Mellier, B. C., Solanes, A., Radua, J., & Delorme, R.",
+    "authorShort": "Gosling et al.",
+    "journal": "Molecular Psychiatry",
+    "year": 2022,
+    "pmid": "35790873",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9708596/",
+    "evidenceLevel": "1a",
+    "evidenceType": "Umbrella review (128 meta-analyses)",
+    "areas": [
+      "Social Communication",
+      "General Practice"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "autism",
+      "umbrella review",
+      "NDBI",
+      "parent-mediated",
+      "social skills groups",
+      "early intervention",
+      "evidence credibility"
+    ],
+    "summary": "Umbrella review of 128 meta-analyses of psychosocial interventions for autism. Early intensive behavioral, developmental, NDBI and parent-mediated interventions had suggestive evidence in preschoolers; social skills groups had suggestive evidence for school-age children and teens. Only four meta-analyses held up when restricted to low-bias RCTs.",
+    "researchFindings": [
+      "128 meta-analyses from 44 reports were re-estimated and their evidence credibility assessed.",
+      "More than half of non-overlapping meta-analyses favored the interventions.",
+      "Early intensive behavioral, developmental, NDBI and parent-mediated interventions had suggestive evidence on at least one outcome in preschool children (e.g., social communication, cognition, adaptive behavior).",
+      "Parent-mediated interventions had highly suggestive evidence for reducing disruptive behavior in early school-aged children.",
+      "Social skills groups had suggestive evidence for improving social communication and overall autism symptoms in school-aged children and adolescents.",
+      "Only four meta-analyses remained significant when limited to RCTs at low risk of detection bias."
+    ],
+    "clinicalApplication": "Use this as a map of autism intervention evidence by age: NDBI and parent-mediated approaches for preschoolers, social skills groups for school-age children and teens. Keep in mind that much of the evidence is only suggestive.",
+    "sessionStats": {
+      "bestFit": "Choosing evidence-based approaches for autistic children and teens"
+    },
+    "bestFitCriteria": [
+      "Autistic child or adolescent",
+      "Choosing an intervention approach",
+      "Explaining evidence to families or teams"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": false,
+    "aowWeek": "2028-10-09",
+    "addedMonth": "2026-12"
   }
 ]
