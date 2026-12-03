@@ -5600,5 +5600,720 @@
     "isTreatmentFocused": true,
     "aowWeek": "2028-12-18",
     "addedMonth": "2026-12"
+  },
+  {
+    "id": "sargenius-2023-pgmt-pediatric-abi-2yr",
+    "title": "Cognitive rehabilitation in paediatric acquired brain injury - A 2-year follow-up of a randomised controlled trial",
+    "shortTitle": "Goal Management Training for kids with brain injury: 2-year follow-up",
+    "authors": "Sarg\u00e9nius, H. L., Andersson, S., Haugen, I., Hypher, R., Brandt, A. E., Finnanger, T. G., R\u00f8, T. B., Risnes, K., & Stubberud, J.",
+    "authorShort": "Sarg\u00e9nius et al.",
+    "journal": "Frontiers in Neurology",
+    "year": 2023,
+    "pmid": "37325227",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10267836/",
+    "evidenceLevel": "1b",
+    "evidenceType": "2-year follow-up of a randomized controlled trial (n = 38)",
+    "areas": [
+      "Cognitive-Communication"
+    ],
+    "ageRanges": [
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "acquired brain injury",
+      "executive function",
+      "Goal Management Training",
+      "metacognition",
+      "BRIEF",
+      "long-term outcomes"
+    ],
+    "summary": "Two years after a pediatric adaptation of Goal Management Training (pGMT) or a psychoeducational Brain Health Workshop (pBHW), 38 children and adolescents with acquired brain injury still showed parent-reported gains in daily executive function from baseline. pGMT was not more effective than the control workshop.",
+    "researchFindings": [
+      "38 children and adolescents with chronic acquired brain injury (aged 10\u201317 at intervention) and their parents completed questionnaires at 2-year follow-up (pGMT n = 21; pBHW n = 17).",
+      "Both programs had seven 2-hour modules led by clinical neuropsychologists, with in-session practice and between-session exercises.",
+      "Primary outcomes were the BRIEF parent-report Behavioural Regulation Index and Metacognition Index.",
+      "There was no difference between groups and no time-by-group interaction at 2 years.",
+      "Both groups improved in daily executive function from baseline to 2 years (p = 0.034).",
+      "Children who returned at 2 years had baseline characteristics similar to those who did not."
+    ],
+    "clinicalApplication": "Structured metacognitive or psychoeducational group programs were followed by lasting parent-reported executive function gains in children with chronic brain injury, but this trial did not show that Goal Management Training adds benefit beyond a well-designed education workshop.",
+    "sessionStats": {
+      "frequency": "7 modules",
+      "sessionLength": "2 hours",
+      "dose": "7 modules plus between-session exercises",
+      "bestFit": "Children and teens aged 10\u201317 in the chronic phase after acquired brain injury"
+    },
+    "bestFitCriteria": [
+      "Acquired brain injury in the chronic phase",
+      "Daily-life executive function difficulties",
+      "Aged roughly 10\u201317"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "aowWeek": "2028-12-25",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "wade-2018-online-family-problem-solving-tbi",
+    "title": "Online Family Problem-solving Treatment for Pediatric Traumatic Brain Injury",
+    "shortTitle": "Online family problem-solving after pediatric TBI",
+    "authors": "Wade, S. L., Kaizar, E. E., Narad, M., Zang, H., Kurowski, B. G., Yeates, K. O., Taylor, H. G., & Zhang, N.",
+    "authorShort": "Wade et al.",
+    "journal": "Pediatrics",
+    "year": 2018,
+    "pmid": "30413559",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6317641/",
+    "evidenceLevel": "1a",
+    "evidenceType": "Individual participant data meta-analysis of 5 RCTs (n = 359)",
+    "areas": [
+      "Cognitive-Communication"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "traumatic brain injury",
+      "family intervention",
+      "problem-solving",
+      "telehealth",
+      "executive function",
+      "behavior"
+    ],
+    "summary": "Pooled data from 5 RCTs (359 children aged 5\u201318 with moderate-to-severe TBI) showed online family problem-solving treatment worked better for older children and when started later after injury, improving executive function and externalizing behavior in those groups.",
+    "researchFindings": [
+      "Included 359 children aged 5\u201318 hospitalized for moderate-to-severe TBI 1\u201324 months earlier, from 5 RCTs conducted 2003\u20132016.",
+      "OFPST involved 7\u201310 core sessions training families in cognitive reframing, problem-solving, communication skills and behavior management, with up to 4 supplemental sessions.",
+      "Treatment combined self-guided online modules with live videoconference sessions with a trained therapist.",
+      "Age at injury and time since injury moderated benefit.",
+      "At older ages and longer time since injury, OFPST led to better externalizing behavior scores (d = -0.60).",
+      "OFPST improved parent-rated executive function at later ages at injury, with greater effects at longer time since injury (d = -0.66).",
+      "For younger children soon after injury, controls had better externalizing scores than OFPST."
+    ],
+    "clinicalApplication": "Family-centered online problem-solving training may help older children and teens with TBI, especially once the first months after injury have passed. For younger children early after injury, other approaches may fit better.",
+    "sessionStats": {
+      "dose": "7\u201310 core sessions, plus up to 4 supplemental sessions",
+      "bestFit": "Older children and adolescents with moderate-to-severe TBI, beyond the first months post-injury"
+    },
+    "bestFitCriteria": [
+      "Moderate-to-severe traumatic brain injury",
+      "Executive function or behavior concerns",
+      "Family available to take part, with internet access"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "aowWeek": "2029-01-01",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "riccardi-2022-slp-assessment-school-age-tbi",
+    "title": "Speech-Language Pathology Assessment of School-Age Children With Traumatic Brain Injury: A Scoping Review",
+    "shortTitle": "SLP assessment of school-age children with TBI",
+    "authors": "Riccardi, J. S., Crook, L., Oskowski, M., & Ciccia, A.",
+    "authorShort": "Riccardi et al.",
+    "journal": "Language, Speech, and Hearing Services in Schools",
+    "year": 2022,
+    "pmid": "35947821",
+    "url": "https://pubs.asha.org/doi/10.1044/2022_LSHSS-22-00049",
+    "evidenceLevel": "3",
+    "evidenceType": "Scoping review (30 studies)",
+    "areas": [
+      "Cognitive-Communication"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "traumatic brain injury",
+      "concussion",
+      "assessment",
+      "ICF",
+      "school-based",
+      "functional assessment"
+    ],
+    "summary": "Scoping review of 30 studies on assessing school-age children with TBI. Most studied adolescents with mild TBI in the acute stage, and nearly all assessments targeted body structure and function, with very few functional or participation-level tools in the SLP scope of practice.",
+    "researchFindings": [
+      "30 articles met inclusion criteria and were mapped to the ICF framework.",
+      "Most studies included adolescents with mild TBI in the acute stages of recovery.",
+      "22 different assessments were reported: 19 addressed body structure/function, 1 addressed activities and participation and 3 addressed contextual factors.",
+      "Few functional assessments related directly to the SLP scope of practice."
+    ],
+    "clinicalApplication": "Standard TBI assessments mostly measure impairment. When evaluating a school-age child after TBI, supplement them with functional, participation-focused and context-based information, since validated tools for these are limited.",
+    "sessionStats": {
+      "bestFit": "School-age children and adolescents after traumatic brain injury"
+    },
+    "bestFitCriteria": [
+      "School-age child or teen after TBI or concussion",
+      "Planning a cognitive-communication evaluation"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": false,
+    "access": "asha",
+    "aowWeek": "2029-01-08",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "lumba-brown-2018-pediatric-mtbi-systematic-review",
+    "title": "Diagnosis and Management of Mild Traumatic Brain Injury in Children: A Systematic Review",
+    "shortTitle": "CDC systematic review: pediatric concussion diagnosis and management",
+    "authors": "Lumba-Brown, A., Yeates, K. O., Sarmiento, K., Breiding, M. J., Haegerich, T. M., Gioia, G. A., et al.",
+    "authorShort": "Lumba-Brown et al.",
+    "journal": "JAMA Pediatrics",
+    "year": 2018,
+    "pmid": "30193325",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11811836/",
+    "evidenceLevel": "1a",
+    "evidenceType": "Systematic review (basis for the CDC pediatric mTBI guideline)",
+    "areas": [
+      "Cognitive-Communication",
+      "General Practice"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "concussion",
+      "mild traumatic brain injury",
+      "CDC guideline",
+      "diagnosis",
+      "prognosis",
+      "management"
+    ],
+    "summary": "The CDC workgroup's systematic review of 25 years of pediatric mild TBI (concussion) research in children 18 and younger. Validated tools exist for diagnosis and for spotting risk of serious injury and delayed recovery, but high-quality studies of treatments to improve outcomes are lacking.",
+    "researchFindings": [
+      "Covered children 18 years and younger with suspected mild TBI.",
+      "Six clinical questions on diagnosis, prognosis and management were chosen through a modified Delphi process.",
+      "Literature from 1990 to July 2015 was searched across PubMed, Embase, ERIC, CINAHL and SportDiscus.",
+      "Validated tools are available to help diagnose and manage pediatric mild TBI.",
+      "A significant body of research identifies features linked to serious intracranial injury, delayed recovery and long-term sequelae.",
+      "High-quality studies of treatments meant to improve mild TBI outcomes are currently lacking.",
+      "The review was used to develop the CDC evidence-based clinical guideline."
+    ],
+    "clinicalApplication": "Use this review and the CDC guideline it supports as the evidence base for pediatric concussion care on your team. Note that intervention evidence was limited, so monitor recovery and individualize support.",
+    "sessionStats": {
+      "bestFit": "Children 18 and younger with suspected or diagnosed concussion"
+    },
+    "bestFitCriteria": [
+      "Child or adolescent with suspected or diagnosed concussion",
+      "Team planning diagnosis, monitoring or return to activities"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": false,
+    "aowWeek": "2029-01-15",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "johnson-2026-lidcombe-school-age-2yr-followup",
+    "title": "Two-year follow-up of school-age children after Lidcombe Program treatment for stuttering",
+    "shortTitle": "Lidcombe Program for school-age kids: 2-year follow-up",
+    "authors": "Johnson, G., Onslow, M., Carey, B., & Kefalianos, E.",
+    "authorShort": "Johnson et al.",
+    "journal": "Journal of Fluency Disorders",
+    "year": 2026,
+    "pmid": "43019803",
+    "url": "https://doi.org/10.1016/j.jfludis.2026.106269",
+    "evidenceLevel": "2",
+    "evidenceType": "Follow-up of a Phase II trial (n = 22)",
+    "areas": [
+      "Fluency"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5",
+      "middle"
+    ],
+    "tags": [
+      "Lidcombe Program",
+      "stuttering",
+      "school-age",
+      "anxiety",
+      "communication attitude",
+      "long-term outcomes"
+    ],
+    "summary": "Two years after Lidcombe Program treatment, 22 of 37 school-age children from a Phase II trial (now aged 8\u201314) were reassessed. Full responders kept their gains in stuttering and psychosocial measures, partial responders kept reduced severity, and non-responders' short-term psychosocial gains were not consistently sustained.",
+    "researchFindings": [
+      "The Lidcombe Program was developed for children under 6, but evidence suggests it can help children aged 6\u201312.",
+      "22 of 37 children (59%) from the original Phase II trial took part, now aged 8\u201314.",
+      "Outcomes included clinician-rated severity and child-reported stuttering impact, communication attitudes and anxiety; parents also rated severity.",
+      "Full responders improved significantly on all outcomes and maintained gains at 2 years.",
+      "Partial responders maintained reduced stuttering severity; reductions in anxiety, communication attitude and impact stayed below pre-treatment levels but were not significant.",
+      "Non-responders showed short-term psychosocial improvements that were not consistently sustained after 2 years."
+    ],
+    "clinicalApplication": "The Lidcombe Program can be an option for school-age children who stutter, with lasting gains for those who respond well. Monitor progress over time and individualize treatment for children who respond partially or not at all.",
+    "sessionStats": {
+      "bestFit": "School-age children (about 6\u201312) who stutter"
+    },
+    "bestFitCriteria": [
+      "Child aged about 6\u201312 who stutters",
+      "Parent able to deliver the Lidcombe Program",
+      "Plan for long-term monitoring"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "aowWeek": "2029-01-22",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "jones-2021-psychological-impact-measures-stuttering-sr",
+    "title": "Measures of Psychological Impacts of Stuttering in Young School-Age Children: A Systematic Review",
+    "shortTitle": "Measuring the psychological impact of stuttering in kids aged 7\u201312",
+    "authors": "Jones, M. L., Menzies, R. G., Onslow, M., Lowe, R., O'Brian, S., & Packman, A.",
+    "authorShort": "Jones et al.",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2021,
+    "pmid": "34019770",
+    "url": "https://pubs.asha.org/doi/10.1044/2021_JSLHR-20-00455",
+    "evidenceLevel": "1a",
+    "evidenceType": "Systematic review of measurement properties (6 measures)",
+    "areas": [
+      "Fluency"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5",
+      "middle"
+    ],
+    "tags": [
+      "stuttering",
+      "anxiety",
+      "assessment",
+      "CAT",
+      "OASES-S",
+      "psychometrics"
+    ],
+    "summary": "Systematic review of tools for measuring the psychological impact of stuttering in children aged 7\u201312. Only six measures were found, none had adequate measurement properties across all domains and none showed clear responsiveness to change; the CAT and OASES-S had the most support.",
+    "researchFindings": [
+      "Targeted measures for children who stutter aged 7\u201312; the protocol was registered with PROSPERO.",
+      "Only six measures were identified for quality appraisal using the Terwee et al. (2007) tool.",
+      "No tool had adequate properties across all eight domains assessed.",
+      "No measure had clear evidence of responsiveness to clinical change.",
+      "The Communication Attitude Test (CAT) and OASES for School-Age Children received the most ratings supporting their measurement properties."
+    ],
+    "clinicalApplication": "When assessing how stuttering affects a school-age child emotionally, the CAT and OASES-S are the best-supported options, but interpret change scores cautiously because no tool has proven responsiveness to treatment.",
+    "sessionStats": {
+      "bestFit": "Children aged 7\u201312 who stutter"
+    },
+    "bestFitCriteria": [
+      "School-age child who stutters",
+      "Concern about anxiety or the emotional impact of stuttering"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": false,
+    "access": "asha",
+    "aowWeek": "2029-01-29",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "baxter-2016-stuttering-treatments-hta-review",
+    "title": "Non-pharmacological treatments for stuttering in children and adults: a systematic review and evaluation of clinical effectiveness, and exploration of barriers to successful outcomes",
+    "shortTitle": "Stuttering treatments for children and adults: HTA systematic review",
+    "authors": "Baxter, S., Johnson, M., Blank, L., Cantrell, A., Brumfitt, S., Enderby, P., & Goyder, E.",
+    "authorShort": "Baxter et al.",
+    "journal": "Health Technology Assessment",
+    "year": 2016,
+    "pmid": "26767317",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4781644/",
+    "evidenceLevel": "1a",
+    "evidenceType": "Systematic review with qualitative metasynthesis (111 effectiveness studies, 26 qualitative/mixed-methods papers)",
+    "areas": [
+      "Fluency"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "stuttering",
+      "systematic review",
+      "treatment effectiveness",
+      "qualitative",
+      "individual variation",
+      "outcomes"
+    ],
+    "summary": "Large UK systematic review of stuttering interventions across preschool children, school-age children, adolescents and adults. Virtually all types of intervention showed some positive effect for some participants, but outcomes varied widely between individuals and most studies were at higher risk of bias.",
+    "researchFindings": [
+      "Included 111 effectiveness studies, 25 qualitative papers and 1 mixed-methods paper.",
+      "Populations covered preschool children, school-aged children, adolescents and adults.",
+      "There was evidence of positive outcomes across all types of interventions, with considerable individual variation.",
+      "About two-thirds of the studies were at higher risk of bias, and heterogeneity prevented meta-analysis.",
+      "Qualitative studies highlighted the need to tailor programs to the individual, including interpersonal and social elements."
+    ],
+    "clinicalApplication": "Most stuttering interventions can benefit some people, so choose and adapt the approach to the individual child and family, and track outcomes that matter to them beyond fluency alone.",
+    "sessionStats": {
+      "bestFit": "Children and adolescents who stutter"
+    },
+    "bestFitCriteria": [
+      "Child or teen who stutters",
+      "Choosing among treatment approaches"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": false,
+    "aowWeek": "2029-02-05",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "berquez-2018-desensitizing-parents-cws",
+    "title": "Methods in Stuttering Therapy for Desensitizing Parents of Children Who Stutter",
+    "shortTitle": "Desensitizing parents of children who stutter",
+    "authors": "Berquez, A., & Kelman, E.",
+    "authorShort": "Berquez & Kelman",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2018,
+    "pmid": "30347058",
+    "url": "https://pubs.asha.org/doi/10.1044/2018_AJSLP-ODC11-17-0183",
+    "evidenceLevel": "3",
+    "evidenceType": "Clinical tutorial",
+    "areas": [
+      "Fluency"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "stuttering",
+      "parents",
+      "desensitization",
+      "Michael Palin Centre",
+      "family-centered",
+      "group therapy"
+    ],
+    "summary": "Clinical tutorial from the Michael Palin Centre on desensitization activities for parents of children who stutter of all ages, helping parents recognize and manage their emotional reactions and feel confident supporting their child.",
+    "researchFindings": [
+      "Describes the rationale and benefit of including parents of children who stutter of all ages in therapy.",
+      "Defines desensitization and how it has traditionally been used with adults and children who stutter.",
+      "Presents research on the impact of a child's stuttering on parents.",
+      "Gives examples of group and individual parent activities used at the Michael Palin Centre, with desired outcomes, how to measure them and how to address pitfalls."
+    ],
+    "clinicalApplication": "Build parent desensitization into stuttering therapy so parents can recognize and manage their own emotional reactions, feel knowledgeable and confident, and better support their child's progress.",
+    "sessionStats": {
+      "bestFit": "Parents of children who stutter, any age"
+    },
+    "bestFitCriteria": [
+      "Child who stutters with involved parents",
+      "Parent anxiety or strong reactions to stuttering"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2029-02-12",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "byrd-2024-care-model-stuttering",
+    "title": "CARE Model of Treatment for stuttering: Theory, assumptions, and preliminary findings",
+    "shortTitle": "The CARE Model of stuttering treatment",
+    "authors": "Byrd, C. T., Coalson, G. A., & Conture, E. G.",
+    "authorShort": "Byrd et al.",
+    "journal": "Frontiers in Psychology",
+    "year": 2024,
+    "pmid": "39720681",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11667897/",
+    "evidenceLevel": "3",
+    "evidenceType": "Theory paper with summary of preliminary non-clinical and clinical studies",
+    "areas": [
+      "Fluency"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "stuttering",
+      "CARE model",
+      "communication competence",
+      "resiliency",
+      "advocacy",
+      "quality of life"
+    ],
+    "summary": "Presents the Blank Center CARE Model (Communication, Advocacy, Resiliency, Education), a whole-person approach that does not target fluency. Preliminary clinical studies with children reported pre-to-post gains in communication competencies and caregiver- or self-reported peer relationships.",
+    "researchFindings": [
+      "CARE has four components: Communication, Advocacy, Resiliency and Education.",
+      "It moves away from fluency shaping and stuttering modification toward whole-person wellness, including stuttering openly.",
+      "In children (n = 37, then a larger cohort of n = 61), an independent SLP rated significant pre-to-post gains in most core communication competencies (e.g., speaking rate, vocal loudness, language organization, eye contact).",
+      "Three studies (n = 23, 37 and 61) found significant pre-to-post gains in self- or caregiver-reported ability to form peer relationships (PROMIS Pediatric Peer Relationships).",
+      "No clinical studies of the Advocacy or Education components in children had been published yet.",
+      "Non-clinical studies described include preschoolers aged 2.5\u20136.9 and child listeners aged 6\u201312."
+    ],
+    "clinicalApplication": "For children who stutter, consider goals that build communication competence, self-advocacy, resiliency and knowledge about stuttering rather than fluency alone. Evidence is preliminary and pre-post, so track outcomes closely.",
+    "sessionStats": {
+      "bestFit": "Children who stutter, where communication confidence and quality of life are priorities"
+    },
+    "bestFitCriteria": [
+      "Child who stutters",
+      "Goals focused on communication effectiveness and quality of life rather than fluency"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "aowWeek": "2029-02-19",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "greene-2023-cochrane-oral-stimulation-preterm",
+    "title": "Oral stimulation for promoting oral feeding in preterm infants",
+    "shortTitle": "Cochrane: oral stimulation for preterm infant feeding",
+    "authors": "Greene, Z., O'Donnell, C. P., & Walshe, M.",
+    "authorShort": "Greene et al.",
+    "journal": "Cochrane Database of Systematic Reviews",
+    "year": 2023,
+    "pmid": "37338236",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281084/",
+    "evidenceLevel": "1a",
+    "evidenceType": "Cochrane systematic review and meta-analysis (28 RCTs, 1,831 infants)",
+    "areas": [
+      "Feeding & Swallowing"
+    ],
+    "ageRanges": [
+      "birth-2"
+    ],
+    "tags": [
+      "preterm infants",
+      "NICU",
+      "oral stimulation",
+      "oral feeding",
+      "transition to oral feeding",
+      "Cochrane"
+    ],
+    "summary": "Cochrane review of 28 RCTs (1,831 preterm infants). Oral stimulation may shorten hospital stay compared with non-oral interventions (about 6 days, low certainty), but effects on time to full oral feeding remain uncertain because of very low-certainty evidence.",
+    "researchFindings": [
+      "Included 28 RCTs with 1,831 infants born before 37 weeks; 18 provided data for meta-analysis.",
+      "Versus standard care, it is uncertain whether oral stimulation shortens transition to oral feeding (MD -4.07 days, very low certainty) or hospital stay (MD -4.33 days, very low certainty).",
+      "Versus a non-oral intervention, it is uncertain whether oral stimulation shortens transition to exclusive oral feeding (MD -7.17 days, very low certainty).",
+      "Versus a non-oral intervention, oral stimulation may reduce hospital stay (MD -6.15 days, low certainty).",
+      "Oral stimulation may have little or no effect on days of parenteral nutrition.",
+      "Most trials had weaknesses in allocation concealment and masking; 32 trials were ongoing."
+    ],
+    "clinicalApplication": "Oral stimulation is widely used in the NICU and may shorten hospital stay, but the evidence is low to very low certainty. Use it within a broader feeding plan and monitor each infant's response.",
+    "sessionStats": {
+      "bestFit": "Preterm infants (born before 37 weeks) working toward oral feeding"
+    },
+    "bestFitCriteria": [
+      "Preterm infant in the NICU",
+      "Not yet on full oral feeds"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2029-02-26",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "vetter-2026-neonatal-therapy-oral-feeding-sr",
+    "title": "Neonatal Therapy Interventions Supporting Oral Feeding Skills in Preterm Infants: A Systematic Review",
+    "shortTitle": "Neonatal therapy for preterm oral feeding: systematic review",
+    "authors": "Vetter, K., Fernandes, C., & Nguyen, T. T.",
+    "authorShort": "Vetter et al.",
+    "journal": "Physical & Occupational Therapy in Pediatrics",
+    "year": 2026,
+    "pmid": "41020568",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12573778/",
+    "evidenceLevel": "1a",
+    "evidenceType": "Systematic review of clinical trials (14 studies)",
+    "areas": [
+      "Feeding & Swallowing"
+    ],
+    "ageRanges": [
+      "birth-2"
+    ],
+    "tags": [
+      "preterm infants",
+      "NICU",
+      "oral motor stimulation",
+      "swallowing exercises",
+      "sensory-based intervention",
+      "full oral feeding"
+    ],
+    "summary": "Review of 14 clinical trials (2014\u20132023) of neonatal therapy for preterm infants. Oral motor stimulation, swallowing exercises and sensory-based interventions generally led to faster full oral feeding and better feeding quality, and multidomain approaches did best.",
+    "researchFindings": [
+      "Included clinical trials of neonatal therapy delivered by neonatal therapists or therapist-trained caregivers for infants born before 37 weeks.",
+      "14 studies were included, covering oral motor stimulation, swallowing exercises and sensory-based interventions.",
+      "Most interventions began between 27 and 33 weeks postmenstrual age.",
+      "Interventions generally improved oral feeding, notably faster full oral feeding and better feeding quality.",
+      "Results for length of stay and weight gain varied.",
+      "Multidomain interventions had better outcomes than single-domain approaches."
+    ],
+    "clinicalApplication": "In the NICU, consider starting therapist-led feeding support early and combining oral motor, swallowing and sensory components rather than relying on one approach.",
+    "sessionStats": {
+      "bestFit": "Preterm infants from about 27\u201333 weeks postmenstrual age"
+    },
+    "bestFitCriteria": [
+      "Preterm infant in the NICU",
+      "Working toward full oral feeding"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "aowWeek": "2029-03-05",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "embarek-hernandez-2022-multisensory-stimulation-preterm",
+    "title": "Multisensory stimulation to promote feeding and psychomotor development in preterm infants: A systematic review",
+    "shortTitle": "Multisensory stimulation for preterm feeding",
+    "authors": "Embarek-Hern\u00e1ndez, M., G\u00fceita-Rodr\u00edguez, J., & Molina-Rueda, F.",
+    "authorShort": "Embarek-Hern\u00e1ndez et al.",
+    "journal": "Pediatrics and Neonatology",
+    "year": 2022,
+    "pmid": "35934665",
+    "url": "https://doi.org/10.1016/j.pedneo.2022.07.001",
+    "evidenceLevel": "1a",
+    "evidenceType": "Systematic review of RCTs (9 trials, 545 infants)",
+    "areas": [
+      "Feeding & Swallowing"
+    ],
+    "ageRanges": [
+      "birth-2"
+    ],
+    "tags": [
+      "preterm infants",
+      "multisensory stimulation",
+      "NICU",
+      "full oral feeding",
+      "psychomotor development",
+      "human milk"
+    ],
+    "summary": "Review of 9 RCTs (2015\u20132021, 545 preterm infants). Multisensory stimulation was linked to faster full oral feeding, more human milk intake at discharge, and better psychomotor development and visual function.",
+    "researchFindings": [
+      "Included 9 RCTs with 545 preterm infants born between 25 and 37 weeks.",
+      "Studies used different combinations of sensory stimulation.",
+      "Interventions were associated with faster full oral feeding and higher human milk consumption at discharge.",
+      "They were also associated with better psychomotor development and visual function.",
+      "All studies scored 6 or higher on the PEDro scale."
+    ],
+    "clinicalApplication": "Multisensory stimulation programs may support feeding and development in preterm infants and can be considered as part of NICU feeding care.",
+    "sessionStats": {
+      "bestFit": "Preterm infants born at 25\u201337 weeks"
+    },
+    "bestFitCriteria": [
+      "Preterm infant in the NICU",
+      "Feeding and developmental support goals"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "aowWeek": "2029-03-12",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "abd-elmonem-2021-oral-sensorimotor-cp-dysphagia",
+    "title": "Effect of oral sensorimotor stimulation on oropharyngeal dysphagia in children with spastic cerebral palsy: a randomized controlled trial",
+    "shortTitle": "Oral sensorimotor stimulation for dysphagia in young children with CP",
+    "authors": "Abd-Elmonem, A. M., Saad-Eldien, S. S., & Abd El-Nabie, W. A.",
+    "authorShort": "Abd-Elmonem et al.",
+    "journal": "European Journal of Physical and Rehabilitation Medicine",
+    "year": 2021,
+    "pmid": "33960181",
+    "url": "https://doi.org/10.23736/S1973-9087.21.06802-7",
+    "evidenceLevel": "1b",
+    "evidenceType": "Double-masked randomized controlled trial (n = 71)",
+    "areas": [
+      "Feeding & Swallowing"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool"
+    ],
+    "tags": [
+      "cerebral palsy",
+      "spastic quadriplegia",
+      "oropharyngeal dysphagia",
+      "oral sensorimotor stimulation",
+      "oral motor",
+      "growth"
+    ],
+    "summary": "RCT of 71 children aged 12\u201348 months with spastic quadriplegic cerebral palsy and oropharyngeal dysphagia. Adding 20 minutes of oral sensorimotor stimulation before physical therapy, 5 times a week for 4 months, improved oral motor function and physical growth more than physical therapy alone.",
+    "researchFindings": [
+      "71 children aged 12\u201348 months with spastic quadriplegia were randomized; 64 completed treatment.",
+      "Controls received 90 minutes of conventional physical therapy 5 times a week for 4 months.",
+      "The experimental group received 20 minutes of oral sensorimotor stimulation before the same program.",
+      "Both groups improved, but post-treatment oral motor function and physical growth were significantly better in the experimental group (p < 0.05).",
+      "There were no significant group differences in segmental trunk control or gross motor function."
+    ],
+    "clinicalApplication": "For young children with spastic CP and oropharyngeal dysphagia, a short daily oral sensorimotor stimulation routine added to therapy may improve oral motor skills and growth.",
+    "sessionStats": {
+      "frequency": "5 times a week for 4 months",
+      "sessionLength": "20 minutes",
+      "bestFit": "Children aged 1\u20134 with spastic quadriplegic CP and oropharyngeal dysphagia"
+    },
+    "bestFitCriteria": [
+      "Spastic cerebral palsy",
+      "Oropharyngeal dysphagia",
+      "Aged roughly 1\u20134"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "aowWeek": "2029-03-19",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "printza-2022-pediatric-fees-review",
+    "title": "Dysphagia Management in Children: Implementation and Perspectives of Flexible Endoscopic Evaluation of Swallowing (FEES)",
+    "shortTitle": "Pediatric FEES: how and when to use it",
+    "authors": "Printza, A., Sdravou, K., & Triaridis, S.",
+    "authorShort": "Printza et al.",
+    "journal": "Children (Basel)",
+    "year": 2022,
+    "pmid": "36553301",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9776403/",
+    "evidenceLevel": "3",
+    "evidenceType": "Narrative review",
+    "areas": [
+      "Feeding & Swallowing"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "FEES",
+      "instrumental assessment",
+      "pediatric dysphagia",
+      "aspiration",
+      "breastfeeding",
+      "team management"
+    ],
+    "summary": "Review of flexible endoscopic evaluation of swallowing (FEES) in children. Because clinical evaluation cannot reliably predict mostly silent aspiration, instrumental assessment is advocated, and FEES is safe, valid and usable at all ages, including during breastfeeding and with real foods in the child's preferred position.",
+    "researchFindings": [
+      "Clinical evaluation cannot validly predict aspiration, which is mostly silent in children.",
+      "A team approach that includes instrumental swallowing assessment is advocated.",
+      "FEES has been shown to be safe and valid and is increasingly used in children of all ages.",
+      "It allows testing with real-life foods and liquids in the child's optimal or preferred position, including during breastfeeding, and assessment of fatigue and treatment strategies.",
+      "The protocol covers anatomy and physiology, trials of different consistencies and evaluation of treatment methods.",
+      "Infant FEES needs adaptations, including readiness for nutritive trials.",
+      "The authors call for standardized training and validated protocols for pediatric FEES."
+    ],
+    "clinicalApplication": "When a child's aspiration risk is unclear from a clinical exam, consider FEES. It lets you test real foods, positioning, fatigue and strategies, including during breastfeeding.",
+    "sessionStats": {
+      "bestFit": "Infants and children with suspected oropharyngeal dysphagia"
+    },
+    "bestFitCriteria": [
+      "Suspected aspiration or unsafe swallow",
+      "Need for instrumental assessment"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": false,
+    "aowWeek": "2029-03-26",
+    "addedMonth": "2026-12"
   }
 ]
