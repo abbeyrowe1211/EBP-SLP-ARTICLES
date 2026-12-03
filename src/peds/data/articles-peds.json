@@ -5266,5 +5266,339 @@
     "access": "asha",
     "aowWeek": "2028-11-06",
     "addedMonth": "2026-12"
+  },
+  {
+    "id": "murray-2014-cas-treatment-sr",
+    "title": "A systematic review of treatment outcomes for children with childhood apraxia of speech",
+    "shortTitle": "Childhood apraxia of speech treatments: systematic review",
+    "authors": "Murray, E., McCabe, P., & Ballard, K. J.",
+    "authorShort": "Murray et al.",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2014,
+    "pmid": "24686844",
+    "url": "https://pubs.asha.org/doi/10.1044/2014_AJSLP-13-0035",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review (42 articles; single-case and case series)",
+    "areas": [
+      "Speech Sound Disorders"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "childhood apraxia of speech",
+      "CAS",
+      "DTTC",
+      "integral stimulation",
+      "ReST",
+      "integrated phonological awareness",
+      "AAC"
+    ],
+    "summary": "Systematic review of 42 treatment articles (1970\u20132012) for childhood apraxia of speech in children and adolescents under 18. Most participants responded positively, but only 7 of 13 approaches in single-case studies showed maintenance or generalization. Three approaches had enough evidence for interim clinical use: Integral Stimulation/DTTC, Rapid Syllable Transition Treatment and Integrated Phonological Awareness Intervention.",
+    "researchFindings": [
+      "Included studies treated at least one child or adolescent under 18 with CAS or suspected CAS.",
+      "42 articles were analyzed: 23 Phase I/II single-case experimental designs and 19 case series or descriptive studies.",
+      "Only 6 articles showed high confidence in the CAS diagnosis.",
+      "The 13 approaches in single-case studies targeted speech motor skills (6), linguistic skills (5) or AAC (2).",
+      "Most participants responded positively, but only 7 of 13 approaches reported maintenance and/or generalization.",
+      "Three approaches had preponderant evidence: Integral Stimulation/Dynamic Temporal and Tactile Cueing, Rapid Syllable Transition Treatment and Integrated Phonological Awareness Intervention."
+    ],
+    "clinicalApplication": "For children with CAS, DTTC/integral stimulation, ReST and Integrated Phonological Awareness Intervention have the most support for interim clinical use. Build maintenance and generalization checks into your plan, since many studies didn't measure them.",
+    "sessionStats": {
+      "bestFit": "Children and adolescents with childhood apraxia of speech"
+    },
+    "bestFitCriteria": [
+      "Child with CAS or suspected CAS",
+      "Choosing a treatment approach",
+      "Motor planning or linguistic goals"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2028-11-13",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "schlosser-2008-aac-speech-production-autism-sr",
+    "title": "Effects of augmentative and alternative communication intervention on speech production in children with autism: a systematic review",
+    "shortTitle": "Does AAC affect speech in autistic children? Systematic review",
+    "authors": "Schlosser, R. W., & Wendt, O.",
+    "authorShort": "Schlosser & Wendt",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2008,
+    "pmid": "18663107",
+    "url": "https://pubs.asha.org/doi/10.1044/1058-0360(2008/021)",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review (9 single-subject and 2 group studies)",
+    "areas": [
+      "AAC",
+      "Social Communication"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool",
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "autism",
+      "AAC",
+      "speech production",
+      "PECS",
+      "speech-generating device",
+      "sign"
+    ],
+    "summary": "Systematic review of AAC intervention and speech production in children with autism (9 single-subject studies with 27 participants aged about 3\u201312, and 2 group studies with 98 participants). AAC did not impede speech, and most studies reported increases, but the gains were modest.",
+    "researchFindings": [
+      "Studies from 1975 to May 2007 were searched using stringent inclusion criteria.",
+      "9 single-subject experimental designs (27 participants; mean age 81 months, range 37\u2013144 months) and 2 group studies (98 participants; mean ages 60 and 33 months) were included.",
+      "AAC interventions did not impede speech production.",
+      "Most studies reported increased speech production.",
+      "In-depth analyses showed the speech gains were rather modest.",
+      "The authors call for research identifying child characteristics that predict speech gains, such as prior speech imitation."
+    ],
+    "clinicalApplication": "Reassure families that AAC won't stop their autistic child from talking, and may help a little, but set realistic expectations about how much speech will increase.",
+    "sessionStats": {
+      "bestFit": "Autistic children with little or no functional speech"
+    },
+    "bestFitCriteria": [
+      "Autistic child",
+      "Little or no functional speech",
+      "Family concerned AAC will delay speech"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": false,
+    "access": "asha",
+    "aowWeek": "2028-11-20",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "kent-walsh-2010-parent-instruction-aac-storybook",
+    "title": "Effects of parent instruction on the symbolic communication of children using augmentative and alternative communication during storybook reading",
+    "shortTitle": "Teaching parents AAC partner strategies during storybook reading",
+    "authors": "Kent-Walsh, J., Binger, C., & Hasham, Z.",
+    "authorShort": "Kent-Walsh et al.",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2010,
+    "pmid": "20181850",
+    "url": "https://pubs.asha.org/doi/10.1044/1058-0360(2010/09-0014)",
+    "evidenceLevel": "2",
+    "evidenceType": "Single-subject multiple-probe designs (6 parent-child dyads)",
+    "areas": [
+      "AAC",
+      "Language"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "AAC",
+      "communication partner training",
+      "parent instruction",
+      "storybook reading",
+      "cerebral palsy",
+      "Down syndrome",
+      "turn-taking"
+    ],
+    "summary": "Two single-subject studies teaching 6 parents (3 European American, 3 African American) a communication partner strategy during storybook reading with their children who use AAC (aged about 4\u00bd to 8, with cerebral palsy or Down syndrome). All parents learned the strategy, and all children increased communicative turns and expressed more varied semantic concepts.",
+    "researchFindings": [
+      "Two single-subject multiple-probe designs included 3 European American and 3 African American parents.",
+      "Their children (aged 4;7 to 8;3) had cerebral palsy or Down syndrome and used AAC.",
+      "Parents were taught a communication partner interaction strategy within storybook reading.",
+      "All 6 parents learned to use the strategy accurately.",
+      "All 6 children increased communicative turn-taking.",
+      "All 6 children expressed more varied semantic concepts."
+    ],
+    "clinicalApplication": "Teach parents specific partner strategies (such as pausing and prompting) during shared book reading so their child who uses AAC takes more turns and uses more varied language.",
+    "sessionStats": {
+      "bestFit": "Children who use AAC and their parents"
+    },
+    "bestFitCriteria": [
+      "Child who uses AAC",
+      "Parent available for training",
+      "Shared reading routine at home"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2028-11-27",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "gevarter-2018-naturalistic-sgd-interventions-sr",
+    "title": "Naturalistic Speech-Generating Device Interventions for Children With Complex Communication Needs: A Systematic Review of Single-Subject Studies",
+    "shortTitle": "Naturalistic speech-generating device teaching strategies (review)",
+    "authors": "Gevarter, C., & Zamora, C.",
+    "authorShort": "Gevarter & Zamora",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2018,
+    "pmid": "29971336",
+    "url": "https://pubs.asha.org/doi/10.1044/2018_AJSLP-17-0128",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review of single-subject studies (32 studies)",
+    "areas": [
+      "AAC"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "speech-generating device",
+      "naturalistic intervention",
+      "milieu teaching",
+      "time delay",
+      "modeling",
+      "partner training"
+    ],
+    "summary": "Systematic review of 32 single-subject studies of naturalistic interventions teaching children (birth to 21) with complex communication needs to use speech-generating devices. 19 studies had consistent positive results and adequate rigor, and they shared common strategies: creating communication opportunities, feedback, prompting, modeling and training communication partners.",
+    "researchFindings": [
+      "Studies included at least one participant aged birth to 21 with a developmental disability, delay or childhood speech-language disorder.",
+      "32 studies met inclusion criteria; 19 had consistent positive results and met minimum certainty-of-evidence requirements.",
+      "Common strategies across effective studies included creating and capturing communication opportunities (e.g., time delay, questioning).",
+      "Others were feedback (reinforcing requests, praise, expansions), prompting (verbal, physical, gestural) and modeling.",
+      "Training communication partners was also common.",
+      "The authors call for more home-based studies and studies with intermediate to advanced SGDs."
+    ],
+    "clinicalApplication": "When teaching a child to use a speech-generating device in natural routines, build in communication opportunities (time delay, questions), prompt and model on the device, reinforce and expand their messages, and train the people around them.",
+    "sessionStats": {
+      "bestFit": "Children with complex communication needs learning a speech-generating device"
+    },
+    "bestFitCriteria": [
+      "Child with complex communication needs",
+      "Learning a speech-generating device",
+      "Naturalistic or routine-based teaching"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2028-12-04",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "feinstein-2021-pediatric-vocal-fold-lesions-sr",
+    "title": "Behavioral Treatment for Benign Vocal Fold Lesions in Children: A Systematic Review",
+    "shortTitle": "Voice therapy for children with vocal nodules: systematic review",
+    "authors": "Feinstein, H., & Abbott, K. V.",
+    "authorShort": "Feinstein & Abbott",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2021,
+    "pmid": "33751899",
+    "url": "https://pubs.asha.org/doi/10.1044/2020_AJSLP-20-00304",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review (21 studies)",
+    "areas": [
+      "Voice & Resonance"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "vocal fold nodules",
+      "pediatric dysphonia",
+      "direct voice therapy",
+      "vocal hygiene",
+      "treatment duration"
+    ],
+    "summary": "Systematic review of 21 studies of behavioral treatment for children (aged 2\u201318) with benign vocal fold lesions such as nodules. All studies reported improvement; findings generally favored direct voice training over indirect approaches (vocal hygiene or counseling) and longer over short-term treatment, but study quality varied.",
+    "researchFindings": [
+      "21 studies of behavioral treatment for children with presumed phonotraumatic lesions (vocal fold nodules and edema) were included; participants were 2 to 18 years old.",
+      "Eight research designs and three intervention types were found: direct voice training, indirect treatment (vocal hygiene or counseling) and comparisons of methods.",
+      "The most common method was eclectic direct intervention focusing on vocal exercises or voicing patterns.",
+      "All studies reported improvement after intervention.",
+      "Findings generally suggested an advantage of direct over indirect intervention and of longer over short-term treatment.",
+      "Limitations included heterogeneous methods, missing outcome information and inappropriate statistics."
+    ],
+    "clinicalApplication": "For children with vocal nodules, include direct voice exercises, not just vocal hygiene education, and plan for an adequate length of treatment. Better-controlled studies are still needed.",
+    "sessionStats": {
+      "bestFit": "Children and teens with vocal fold nodules or edema"
+    },
+    "bestFitCriteria": [
+      "Child or teen with vocal nodules",
+      "Dysphonia affecting daily life",
+      "Able to participate in voice exercises"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2028-12-11",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "boliek-2022-lsvt-loud-down-syndrome",
+    "title": "Intensive Voice Treatment (Lee Silverman Voice Treatment [LSVT LOUD]) for Children With Down Syndrome: Phase I Outcomes",
+    "shortTitle": "LSVT LOUD for children with Down syndrome (Phase I)",
+    "authors": "Boliek, C. A., Halpern, A., Hernandez, K., Fox, C. M., & Ramig, L.",
+    "authorShort": "Boliek et al.",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2022,
+    "pmid": "35230877",
+    "url": "https://pubs.asha.org/doi/10.1044/2021_JSLHR-21-00228",
+    "evidenceLevel": "2",
+    "evidenceType": "Multiple-baseline single-subject design (n = 9)",
+    "areas": [
+      "Voice & Resonance",
+      "Speech Sound Disorders"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "Down syndrome",
+      "LSVT LOUD",
+      "motor speech",
+      "intelligibility",
+      "loudness",
+      "intensive treatment"
+    ],
+    "summary": "Phase I single-subject study of LSVT LOUD with 9 children with Down syndrome and motor speech disorders (aged 4;6\u20138;10). All completed the full dose (16 one-hour sessions in 4 weeks) and gained on at least one measure, though responses varied; parents liked the protocol and would recommend it.",
+    "researchFindings": [
+      "Nine children with Down syndrome and motor speech disorders, aged 4;6 to 8;10, took part in a multiple-baseline single-subject design.",
+      "Treatment was 16 one-hour sessions within 4 weeks targeting healthy vocal loudness.",
+      "All participants completed the full dose of LSVT LOUD with no adverse effects.",
+      "All showed gains on one or more outcomes (single-word intelligibility, acoustic voice measures or parent perceptions).",
+      "Improvements were more often on trained maximum performance tasks than on generalization tasks; some children responded strongly and others less.",
+      "Parents liked the protocol and said they would strongly recommend it."
+    ],
+    "clinicalApplication": "Young children with Down syndrome can tolerate intensive LSVT LOUD and some make meaningful gains in loudness and intelligibility. Expect variable responses and check carry-over beyond trained tasks.",
+    "sessionStats": {
+      "frequency": "4 times a week for 4 weeks",
+      "sessionLength": "60 minutes",
+      "dose": "16 sessions",
+      "bestFit": "Children aged about 4\u20139 with Down syndrome and motor speech disorders"
+    },
+    "bestFitCriteria": [
+      "Child with Down syndrome",
+      "Reduced loudness or intelligibility",
+      "Family able to manage an intensive schedule"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2028-12-18",
+    "addedMonth": "2026-12"
   }
 ]
