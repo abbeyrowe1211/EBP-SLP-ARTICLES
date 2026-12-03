@@ -105,7 +105,7 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
         />
       </View>
 
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chips} style={{ flexGrow: 0 }}>
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chips} style={styles.chipScroll}>
         {[null, ...PEDS_AREAS.map((a) => a.area)].map((a) => (
           <Pressable key={a ?? 'all'} style={[styles.chip, area === a && styles.chipOn]} onPress={() => setArea(a)}>
             <Text allowFontScaling={false} style={[styles.chipText, area === a && styles.chipTextOn]}>
@@ -114,7 +114,7 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
           </Pressable>
         ))}
       </ScrollView>
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chips} style={{ flexGrow: 0 }}>
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chips} style={styles.chipScroll}>
         {[null, ...AGE_RANGES].map((r) => {
           const id = r?.id ?? null;
           return (
@@ -207,7 +207,8 @@ const styles = StyleSheet.create({
   },
   searchInput: { flex: 1, ...text.body, color: colors.text, paddingVertical: 2 },
   chips: { paddingHorizontal: 20, gap: 8, paddingVertical: 6 },
-  chip: { paddingHorizontal: 14, paddingVertical: 7, borderRadius: 999, backgroundColor: colors.surface, borderWidth: 1.5, borderColor: colors.border },
+  chipScroll: { flexGrow: 0, flexShrink: 0 },
+  chip: { paddingHorizontal: 14, paddingVertical: 7, flexShrink: 0, borderRadius: 999, backgroundColor: colors.surface, borderWidth: 1.5, borderColor: colors.border },
   chipOn: { backgroundColor: colors.primary, borderColor: colors.primary },
   chipText: { ...text.bodySmall, color: colors.textMuted, fontFamily: 'Quicksand_600SemiBold' },
   chipTextOn: { color: colors.surface },
