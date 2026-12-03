@@ -2099,5 +2099,994 @@
     "isTreatmentFocused": true,
     "aowWeek": "2027-06-07",
     "addedMonth": "2026-12"
+  },
+  {
+    "id": "law-2003-cochrane-slt-primary-language-delay",
+    "title": "Speech and language therapy interventions for children with primary speech and language delay or disorder",
+    "shortTitle": "Cochrane: speech-language therapy for primary speech and language delay",
+    "authors": "Law, J., Garrett, Z., & Nye, C.",
+    "authorShort": "Law et al.",
+    "journal": "Cochrane Database of Systematic Reviews",
+    "year": 2003,
+    "pmid": "12918003",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8407295/",
+    "evidenceLevel": "1a",
+    "evidenceType": "Cochrane systematic review and meta-analysis (25 RCTs)",
+    "areas": [
+      "Language",
+      "Speech Sound Disorders"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "language delay",
+      "DLD",
+      "phonology",
+      "vocabulary",
+      "expressive syntax",
+      "receptive language",
+      "parent-delivered",
+      "group therapy"
+    ],
+    "summary": "Cochrane review of 25 RCTs of speech and language therapy for children and adolescents with primary speech and language delay or disorder. Therapy was effective for expressive phonology and expressive vocabulary, evidence for expressive syntax was mixed, and there was little evidence of benefit for receptive difficulties.",
+    "researchFindings": [
+      "RCTs of speech and language therapy for children or adolescents with primary speech and language delay/disorder were reviewed; 25 studies were used in the meta-analysis.",
+      "Therapy was effective for phonological difficulties (SMD 0.44) and vocabulary difficulties (SMD 0.89).",
+      "There was less evidence of effectiveness for receptive difficulties (SMD -0.04).",
+      "Findings for expressive syntax interventions were mixed (SMD 1.02, 95% CI 0.04\u20132.01).",
+      "No significant differences were found between clinician-delivered therapy and therapy delivered by trained parents, or between group and individual therapy.",
+      "Using typically developing language peers in therapy had a positive effect (SMD 2.29).",
+      "The authors note a large degree of heterogeneity across results."
+    ],
+    "clinicalApplication": "Speech-language therapy works for children with expressive phonology and vocabulary difficulties. Trained parents and group formats can be as effective as individual clinician-delivered therapy, and including typical peers can help. Receptive language intervention needs more research.",
+    "sessionStats": {
+      "bestFit": "Children with primary speech and language delay or disorder"
+    },
+    "bestFitCriteria": [
+      "Child with primary speech and/or language delay",
+      "Expressive phonology or vocabulary goals",
+      "Considering parent-delivered or group therapy"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-09-13",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "gillam-2008-fast-forword-rct",
+    "title": "The efficacy of Fast ForWord Language intervention in school-age children with language impairment: a randomized controlled trial",
+    "shortTitle": "Fast ForWord vs other language interventions (RCT)",
+    "authors": "Gillam, R. B., Loeb, D. F., Hoffman, L. M., Bohman, T., Champlin, C. A., Thibodeau, L., Widen, J., Brandel, J., & Friel-Patti, S.",
+    "authorShort": "Gillam et al.",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2008,
+    "pmid": "18230858",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2361096/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized controlled trial (n = 216)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "language impairment",
+      "Fast ForWord",
+      "auditory processing",
+      "computer-assisted intervention",
+      "school-age"
+    ],
+    "summary": "RCT of 216 children aged 6\u20139 with language impairment comparing Fast ForWord Language with academic enrichment, computer-assisted language intervention and individualized SLP intervention. All four groups improved significantly, and Fast ForWord was not more effective than the other approaches.",
+    "researchFindings": [
+      "216 children aged 6\u20139 with language impairment were randomized to Fast ForWord Language, academic enrichment, computer-assisted language intervention, or individualized language intervention from an SLP.",
+      "All children received 1 hour 40 minutes of treatment, 5 days a week, for 6 weeks.",
+      "Children in all four conditions improved significantly on a global language test and a backward masking test.",
+      "Children with poor backward masking did not improve more on language measures with Fast ForWord than with the other conditions.",
+      "Fast ForWord and computer-assisted language intervention groups had higher phonological awareness scores at 6-month follow-up than the SLP-individualized and academic enrichment groups.",
+      "The authors conclude the findings question the temporal processing hypothesis and the benefit of acoustically modified speech."
+    ],
+    "clinicalApplication": "Fast ForWord was not more effective than other intensive language activities for school-age children with language impairment, so there is no strong reason to prefer it. Intensive, varied language activities can all produce meaningful gains.",
+    "sessionStats": {
+      "frequency": "5 days a week for 6 weeks",
+      "sessionLength": "1 hour 40 minutes",
+      "bestFit": "Children aged 6\u20139 with language impairment"
+    },
+    "bestFitCriteria": [
+      "School-age child (6\u20139) with language impairment",
+      "Considering computer-based programs",
+      "Intensive schedule possible"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-09-20",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "buschmann-2009-heidelberg-parent-late-talkers-rct",
+    "title": "Parent based language intervention for 2-year-old children with specific expressive language delay: a randomised controlled trial",
+    "shortTitle": "Heidelberg parent-based intervention for late talkers (RCT)",
+    "authors": "Buschmann, A., Jooss, B., Rupp, A., Feldhusen, F., Pietz, J., & Philippi, H.",
+    "authorShort": "Buschmann et al.",
+    "journal": "Archives of Disease in Childhood",
+    "year": 2009,
+    "pmid": "18703544",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2614563/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomised controlled trial (n = 58)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "birth-2"
+    ],
+    "tags": [
+      "late talkers",
+      "expressive language delay",
+      "parent training",
+      "group parent program",
+      "early intervention"
+    ],
+    "summary": "RCT of the Heidelberg Parent-based Language Intervention, a short, structured parent group program, for 2-year-olds with specific expressive language delay. At age 3, 75% of the intervention group had normal expressive language versus 44% of the waiting group.",
+    "researchFindings": [
+      "58 children aged about 2 (mean 24.7 months) with specific expressive language delay and no receptive deficits were randomized to intervention or a 12-month waiting group.",
+      "Mothers in the intervention group took part in the 3-month Heidelberg Parent-based Language Intervention.",
+      "Children were reassessed 6 and 12 months after pretest by blinded assessors; 47 were analyzed.",
+      "At age 3, 75% of the intervention group had normal expressive language, compared with 44% of the waiting group.",
+      "8% of the intervention group versus 26% of the waiting group met criteria for specific language impairment at age 3."
+    ],
+    "clinicalApplication": "For 2-year-old late talkers with good comprehension, a short, structured group program that trains parents can substantially increase the number who catch up by age 3.",
+    "sessionStats": {
+      "dose": "3-month parent group program",
+      "bestFit": "2-year-olds with expressive-only language delay"
+    },
+    "bestFitCriteria": [
+      "Toddler around 24 months",
+      "Expressive language delay with typical comprehension",
+      "Parent able to attend a group program"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-09-27",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "meyers-denman-2016-recast-dose-schedule",
+    "title": "Dose Schedule and Enhanced Conversational Recast Treatment for Children With Specific Language Impairment",
+    "shortTitle": "Massed vs spaced recast treatment for grammar",
+    "authors": "Meyers-Denman, C. N., & Plante, E.",
+    "authorShort": "Meyers-Denman & Plante",
+    "journal": "Language, Speech, and Hearing Services in Schools",
+    "year": 2016,
+    "pmid": "27701629",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5345548/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized comparison of dose schedules (n = 16)",
+    "areas": [
+      "Language",
+      "General Practice"
+    ],
+    "ageRanges": [
+      "preschool"
+    ],
+    "tags": [
+      "DLD",
+      "grammatical morphology",
+      "enhanced conversational recast",
+      "dose schedule",
+      "massed vs spaced"
+    ],
+    "summary": "Sixteen 4\u20135-year-olds with specific language impairment received 5 weeks of daily Enhanced Conversational Recast treatment for grammatical morphology, either in one 30-minute session or three 10-minute sessions a day. Both schedules improved use of the treated morpheme equally.",
+    "researchFindings": [
+      "Sixteen children aged 4\u20135 with specific language impairment received 5 weeks of daily Enhanced Conversational Recast treatment targeting grammatical morphology.",
+      "Half received one 30-minute session a day (massed); half received three 10-minute sessions within a 4-hour period (spaced).",
+      "Use of the treated morpheme improved significantly in both conditions, while an untreated control morpheme did not change.",
+      "There were no differences in treatment effects between massed and spaced schedules."
+    ],
+    "clinicalApplication": "Enhanced Conversational Recast can improve grammatical morphemes in preschoolers with DLD within a few weeks, and you can deliver it as one 30-minute session or several short sessions, whichever fits your schedule.",
+    "sessionStats": {
+      "frequency": "Daily for 5 weeks",
+      "sessionLength": "30 minutes total (one session or three 10-minute sessions)",
+      "bestFit": "Preschoolers with DLD and grammatical morpheme goals"
+    },
+    "bestFitCriteria": [
+      "Child aged 4\u20135 with DLD",
+      "Grammatical morpheme target",
+      "Daily contact possible"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-10-04",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "finestack-2018-explicit-grammar-instruction",
+    "title": "Evaluation of an Explicit Intervention to Teach Novel Grammatical Forms to Children With Developmental Language Disorder",
+    "shortTitle": "Explicit vs implicit grammar teaching for DLD",
+    "authors": "Finestack, L. H.",
+    "authorShort": "Finestack",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2018,
+    "pmid": "30046804",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6198921/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized comparison (n = 25)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "k-2"
+    ],
+    "tags": [
+      "DLD",
+      "grammar",
+      "explicit instruction",
+      "implicit instruction",
+      "generalization"
+    ],
+    "summary": "25 children aged 5\u20138 with developmental language disorder were randomized to implicit-only or combined explicit-implicit teaching of three novel grammatical forms. Children taught explicitly were more likely to learn, maintain and generalize the forms.",
+    "researchFindings": [
+      "25 children aged 5\u20138 with DLD were randomized: 13 to implicit-only and 12 to combined explicit-implicit instruction of 3 novel grammatical forms.",
+      "Participants averaged 4.5 teaching sessions per form across 9 days.",
+      "Collapsed across targets, the explicit-implicit group had a significant learning advantage on acquisition, maintenance and generalization (p < .02).",
+      "Significant group differences emerged for only 1 of the 3 forms individually, but effect sizes were medium to large.",
+      "The author notes further research is needed with true grammatical forms."
+    ],
+    "clinicalApplication": "When teaching grammar to children with DLD, add explicit instruction (telling the child the rule) to implicit models and recasts. In this study, children were more likely to learn, keep and generalize forms taught explicitly.",
+    "sessionStats": {
+      "bestFit": "Children aged 5\u20138 with DLD working on grammar"
+    },
+    "bestFitCriteria": [
+      "Child aged 5\u20138 with DLD",
+      "Grammatical form goals",
+      "Able to attend to rule explanations"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-10-11",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "walters-2021-aac-toddlers-spoken-vocabulary",
+    "title": "Spoken Vocabulary Outcomes of Toddlers With Developmental Delay After Parent-Implemented Augmented Language Intervention",
+    "shortTitle": "Does AAC delay speech? Toddler vocabulary outcomes",
+    "authors": "Walters, C., Sevcik, R. A., & Romski, M.",
+    "authorShort": "Walters et al.",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2021,
+    "pmid": "33789437",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8702839/",
+    "evidenceLevel": "2",
+    "evidenceType": "Secondary analysis of two RCTs (109 children)",
+    "areas": [
+      "AAC",
+      "Language"
+    ],
+    "ageRanges": [
+      "birth-2"
+    ],
+    "tags": [
+      "AAC",
+      "toddlers",
+      "developmental delay",
+      "speech-generating device",
+      "parent-implemented",
+      "speech development"
+    ],
+    "summary": "Analysis of data from two RCTs of parent-implemented language intervention for toddlers with developmental delay, with or without speech-generating devices. AAC intervention led to more spoken target words and no significant difference in speech sound errors compared with spoken-language intervention.",
+    "researchFindings": [
+      "Data came from two RCTs of parent-implemented language intervention using AAC (speech-generating devices) or spoken language only.",
+      "Of 109 children who completed intervention, 45 produced spoken target vocabulary words by the end.",
+      "Speech sound accuracy did not differ significantly between intervention groups.",
+      "Intervention group and baseline receptive and expressive language skills significantly predicted the number of spoken target words.",
+      "AAC intervention resulted in significantly more spoken target vocabulary words than spoken-language intervention."
+    ],
+    "clinicalApplication": "Use this when families worry that AAC will stop their toddler from talking: in these trials, parent-implemented AAC intervention produced more spoken words, with no difference in speech sound errors.",
+    "sessionStats": {
+      "bestFit": "Toddlers with developmental delay and limited spoken language"
+    },
+    "bestFitCriteria": [
+      "Toddler with developmental delay",
+      "Limited spoken vocabulary",
+      "Parent able to implement intervention"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-10-18",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "smith-lock-2015-cueing-vs-recasting-grammar-rct",
+    "title": "The Effectiveness of Two Grammar Treatment Procedures for Children With SLI: A Randomized Clinical Trial",
+    "shortTitle": "Cueing vs recasting for grammar in DLD (RCT)",
+    "authors": "Smith-Lock, K. M., Leit\u00e3o, S., Prior, P., & Nickels, L.",
+    "authorShort": "Smith-Lock et al.",
+    "journal": "Language, Speech, and Hearing Services in Schools",
+    "year": 2015,
+    "pmid": "26110982",
+    "url": "https://pubs.asha.org/doi/10.1044/2015_LSHSS-14-0041",
+    "evidenceLevel": "1b",
+    "evidenceType": "Cluster-randomized double-blind trial (n = 31)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2"
+    ],
+    "tags": [
+      "DLD",
+      "grammar",
+      "cueing hierarchy",
+      "recasting",
+      "classroom-based",
+      "small group"
+    ],
+    "summary": "Cluster-randomized trial of 31 five-year-olds with specific language impairment receiving 8 classroom-based small-group grammar sessions. A cueing hierarchy that elicited a correct production after an error led to significantly more progress than recasting.",
+    "researchFindings": [
+      "31 five-year-old children with specific language impairment had 8 small-group, classroom-based treatment sessions.",
+      "14 received a cueing procedure designed to elicit a correct production after an error; 17 received recasting with no further production required.",
+      "The cueing group made significantly more progress over the 8-week treatment period, with a medium-large effect; the recasting effect was negligible.",
+      "Groups did not differ in maintenance 8 weeks after treatment.",
+      "In single-subject analyses, 50% of the cueing group and 12% of the recasting group showed a significant treatment effect."
+    ],
+    "clinicalApplication": "For young children with DLD working on grammar, use a structured cueing hierarchy that gets the child to produce the correct form after an error, rather than only recasting it back to them.",
+    "sessionStats": {
+      "dose": "8 sessions over 8 weeks",
+      "bestFit": "5-year-olds with DLD in small classroom groups"
+    },
+    "bestFitCriteria": [
+      "Child around 5 with DLD",
+      "Expressive grammar goal",
+      "Small-group or classroom delivery"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2027-10-25",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "frizelle-2021-dosage-dld-sr",
+    "title": "The Influence of Quantitative Intervention Dosage on Oral Language Outcomes for Children With Developmental Language Disorder: A Systematic Review and Narrative Synthesis",
+    "shortTitle": "How much therapy? Dosage for DLD (systematic review)",
+    "authors": "Frizelle, P., Tolonen, A. K., Tulip, J., Murphy, C. A., Saldana, D., & McKean, C.",
+    "authorShort": "Frizelle et al.",
+    "journal": "Language, Speech, and Hearing Services in Schools",
+    "year": 2021,
+    "pmid": "33465314",
+    "url": "https://pubs.asha.org/doi/10.1044/2020_LSHSS-20-00058",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review and narrative synthesis (13 studies)",
+    "areas": [
+      "General Practice",
+      "Language"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "DLD",
+      "dosage",
+      "dose frequency",
+      "intensity",
+      "vocabulary",
+      "morphosyntax"
+    ],
+    "summary": "Systematic review of how dose, dose frequency and total duration affect oral language outcomes in children with DLD. Only 13 of 244 intervention studies manipulated dosage. Findings so far suggest diminishing returns beyond a point, and that a high number of learning opportunities per session allows fewer sessions.",
+    "researchFindings": [
+      "244 articles reported oral language interventions for children with DLD (mean ages 3\u201318); 13 experimentally or statistically manipulated quantitative aspects of dosage.",
+      "No article reported phonological outcomes; 3 reported vocabulary and 8 morphosyntax.",
+      "Dose frequency was the aspect most often manipulated.",
+      "Findings suggest a point in vocabulary and morphosyntax intervention after which more dosage gives diminishing returns.",
+      "If dose (learning opportunities per session) is high, session frequency can be reduced.",
+      "Frequent short sessions (2\u20133 times a week) and less frequent longer sessions (once a week) gave the best results on composite measures, but the authors call for replication."
+    ],
+    "clinicalApplication": "Pack many learning opportunities into each session; when the number of targets per session is high, you may be able to see a child less often. The research on dosage is still early, so monitor each child's progress.",
+    "sessionStats": {
+      "bestFit": "Planning treatment intensity for children with DLD"
+    },
+    "bestFitCriteria": [
+      "Child or teen with DLD",
+      "Planning session frequency and length",
+      "Vocabulary or morphosyntax goals"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": false,
+    "access": "asha",
+    "aowWeek": "2027-11-01",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "murray-2015-rest-vs-ndp3-cas-rct",
+    "title": "A Randomized Controlled Trial for Children With Childhood Apraxia of Speech Comparing Rapid Syllable Transition Treatment and the Nuffield Dyspraxia Programme-Third Edition",
+    "shortTitle": "ReST vs Nuffield (NDP3) for childhood apraxia of speech (RCT)",
+    "authors": "Murray, E., McCabe, P., & Ballard, K. J.",
+    "authorShort": "Murray et al.",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2015,
+    "pmid": "25807891",
+    "url": "https://pubs.asha.org/doi/10.1044/2015_JSLHR-S-13-0179",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized controlled trial (n = 26)",
+    "areas": [
+      "Speech Sound Disorders"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "childhood apraxia of speech",
+      "CAS",
+      "ReST",
+      "Nuffield Dyspraxia Programme",
+      "motor learning",
+      "intensive"
+    ],
+    "summary": "RCT of 26 children aged 4\u201312 with CAS comparing Rapid Syllable Transition Treatment (ReST) and the Nuffield Dyspraxia Programme (NDP3), each delivered in 1-hour sessions 4 days a week for 3 weeks. Both produced large treatment effects and generalization; ReST maintained gains better at 4 months.",
+    "researchFindings": [
+      "26 children aged 4\u201312 with mild to severe CAS were randomized to ReST or NDP3.",
+      "Treatment was 1-hour sessions, 4 days a week for 3 weeks, delivered by trained, supervised SLP students at a university clinic.",
+      "Blinded assessors measured articulation and prosodic accuracy before treatment and at 1 week, 1 month and 4 months after.",
+      "Both treatments showed large treatment effects and significant generalization to untreated stimuli.",
+      "ReST maintained gains from 1 week to 4 months post-treatment more effectively than NDP3."
+    ],
+    "clinicalApplication": "For children with CAS, both ReST and Nuffield (NDP3) are supported when delivered intensively (about 4 times a week). ReST showed better maintenance at 4 months.",
+    "sessionStats": {
+      "frequency": "4 days a week for 3 weeks",
+      "sessionLength": "60 minutes",
+      "dose": "12 sessions",
+      "bestFit": "Children aged 4\u201312 with childhood apraxia of speech"
+    },
+    "bestFitCriteria": [
+      "Child aged 4\u201312 with CAS",
+      "Intensive schedule possible",
+      "Motor planning goals"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2027-11-08",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "allen-2013-multiple-oppositions-intensity-rct",
+    "title": "Intervention efficacy and intensity for children with speech sound disorder",
+    "shortTitle": "Multiple oppositions: 3x a week vs weekly (RCT)",
+    "authors": "Allen, M. M.",
+    "authorShort": "Allen",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2013,
+    "pmid": "23275415",
+    "url": "https://pubs.asha.org/doi/10.1044/1092-4388(2012/11-0076)",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized controlled trial (n = 54)",
+    "areas": [
+      "Speech Sound Disorders",
+      "General Practice"
+    ],
+    "ageRanges": [
+      "preschool"
+    ],
+    "tags": [
+      "speech sound disorder",
+      "multiple oppositions",
+      "dose frequency",
+      "intensity",
+      "phonology",
+      "preschool"
+    ],
+    "summary": "RCT of 54 preschoolers with speech sound disorder comparing multiple oppositions therapy 3 times a week for 8 weeks, once a week for 24 weeks, or a storybook control. The 3-times-a-week schedule produced significantly better phonological gains, even with the same total number of sessions.",
+    "researchFindings": [
+      "54 preschool children with speech sound disorder were randomized to multiple oppositions 3 times a week for 8 weeks, multiple oppositions once a week for 24 weeks, or a storybook control.",
+      "Percentage of consonants correct (PCC) was evaluated at 8 weeks and after 24 sessions, and gains were checked after a 6-week maintenance period.",
+      "The 3-times-a-week group had significantly better outcomes than the weekly and control groups at 8 weeks, and than the weekly group after 24 sessions.",
+      "The weekly group did not differ significantly from the control group.",
+      "Gains during the maintenance period did not differ between the two multiple oppositions schedules."
+    ],
+    "clinicalApplication": "For preschoolers with speech sound disorder, schedule multiple oppositions therapy more frequently (about 3 times a week) rather than spreading the same number of sessions out weekly.",
+    "sessionStats": {
+      "frequency": "3 times a week for 8 weeks",
+      "dose": "24 sessions",
+      "bestFit": "Preschoolers with speech sound disorder"
+    },
+    "bestFitCriteria": [
+      "Preschool child with speech sound disorder",
+      "Candidate for multiple oppositions",
+      "Able to attend 3 times a week"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2027-11-15",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "preston-2017-variable-practice-ultrasound-cas",
+    "title": "Variable Practice to Enhance Speech Learning in Ultrasound Biofeedback Treatment for Childhood Apraxia of Speech: A Single Case Experimental Study",
+    "shortTitle": "Prosodic variation with ultrasound biofeedback for CAS",
+    "authors": "Preston, J. L., Leece, M. C., McNamara, K., & Maas, E.",
+    "authorShort": "Preston et al.",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2017,
+    "pmid": "28715554",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5829796/",
+    "evidenceLevel": "2",
+    "evidenceType": "Single-case experimental design (n = 6)",
+    "areas": [
+      "Speech Sound Disorders"
+    ],
+    "ageRanges": [
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "childhood apraxia of speech",
+      "ultrasound biofeedback",
+      "variable practice",
+      "prosody",
+      "motor learning",
+      "residual errors"
+    ],
+    "summary": "Single-case study of 6 children aged 8\u201316 with persisting speech sound errors from CAS. Each had one target treated with ultrasound feedback plus prosodic variation and one without. All children generalized more on the target practiced with prosodic variation (average 38% vs 31% gain).",
+    "researchFindings": [
+      "Six children aged 8\u201316 with persisting speech sound errors due to CAS took part in a single-subject experimental design.",
+      "Each child had 2 targets treated with ultrasound visual feedback: one practiced with prosodic variation (fast, slow, loud, as a question, command or statement) and one without.",
+      "Each target was treated for half of a 1-hour session across 14 sessions.",
+      "All participants showed greater generalization for targets treated with prosodic variation (mean effect size 14.5 vs 8.3).",
+      "Average generalization gains were 38% with prosodic variation and 31% without."
+    ],
+    "clinicalApplication": "When practicing speech targets with older children who have CAS, vary the prosody (speed, loudness and sentence type). It improved generalization in this small study using ultrasound feedback.",
+    "sessionStats": {
+      "sessionLength": "60 minutes (30 minutes per target)",
+      "dose": "14 sessions",
+      "bestFit": "Children aged 8\u201316 with persisting errors from CAS"
+    },
+    "bestFitCriteria": [
+      "Child or teen aged 8\u201316 with CAS",
+      "Persisting speech sound errors",
+      "Access to ultrasound or motor-based practice"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-11-22",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "rvachew-2015-phonological-home-program-rct",
+    "title": "A Randomized Trial of 12-Week Interventions for the Treatment of Developmental Phonological Disorder in Francophone Children",
+    "shortTitle": "Matching home programs to direct phonology therapy (RCT)",
+    "authors": "Rvachew, S., & Brosseau-Lapr\u00e9, F.",
+    "authorShort": "Rvachew & Brosseau-Lapr\u00e9",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2015,
+    "pmid": "26381229",
+    "url": "https://pubs.asha.org/doi/10.1044/2015_AJSLP-14-0056",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized trial (n = 65)",
+    "areas": [
+      "Speech Sound Disorders"
+    ],
+    "ageRanges": [
+      "preschool"
+    ],
+    "tags": [
+      "phonological disorder",
+      "home program",
+      "parent training",
+      "phonological awareness",
+      "dialogic reading",
+      "input-oriented",
+      "output-oriented"
+    ],
+    "summary": "Randomized trial of 65 French-speaking 4-year-olds with phonological disorder who all received individual therapy, a home program and small-group phonological awareness work over 12 weeks, in different combinations. Outcomes were best when the parent home program matched the type of direct therapy.",
+    "researchFindings": [
+      "65 four-year-olds with developmental phonological disorder received individual speech therapy, a home program and small-group phonological awareness intervention over 12 weeks.",
+      "Children were randomized to 4 combinations: output- or input-oriented individual therapy, paired with an articulation practice or dialogic reading home program.",
+      "There was a significant interaction between the type of individual therapy and the type of home program for targeted speech accuracy and explicit phonological awareness.",
+      "The authors conclude that teaching parents home procedures congruent with the direct therapy was the most effective strategy."
+    ],
+    "clinicalApplication": "When you give parents a home program for a preschooler with phonological disorder, make it match what you are doing in therapy, so the home practice reinforces the same approach.",
+    "sessionStats": {
+      "dose": "12 weeks",
+      "bestFit": "4-year-olds with phonological disorder"
+    },
+    "bestFitCriteria": [
+      "Preschooler with phonological disorder",
+      "Parent able to do a home program",
+      "Direct therapy plus home practice"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2027-11-29",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "mccabe-2023-rest-vs-ultrasound-cas-pilot-rct",
+    "title": "A Pilot Randomized Control Trial of Motor-Based Treatments for Childhood Apraxia of Speech: Rapid Syllable Transition Treatment and Ultrasound Biofeedback",
+    "shortTitle": "ReST vs ultrasound biofeedback for school-age CAS (pilot RCT)",
+    "authors": "McCabe, P., Preston, J. L., Evans, P., & Heard, R.",
+    "authorShort": "McCabe et al.",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2023,
+    "pmid": "36848673",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10171856/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Pilot randomized controlled trial (n = 14)",
+    "areas": [
+      "Speech Sound Disorders"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5",
+      "middle"
+    ],
+    "tags": [
+      "childhood apraxia of speech",
+      "ReST",
+      "ultrasound biofeedback",
+      "motor chaining",
+      "school-age"
+    ],
+    "summary": "Pilot RCT of 14 children aged 6\u201313 with CAS receiving 12 sessions over 6 weeks of either ReST or ultrasound biofeedback with motor chaining. Both groups improved speech sound accuracy on untreated words and sentences and kept the gains at 1 month; there was no difference between the two.",
+    "researchFindings": [
+      "14 children aged 6\u201313 with CAS were randomized to ReST or ultrasound biofeedback with a speech motor chaining structure.",
+      "Each group received 12 sessions over 6 weeks from trained, supervised students.",
+      "Both groups improved significantly on treated items.",
+      "Both improved speech sound accuracy on untreated words and sentences, retained at 1-month follow-up.",
+      "Prosody did not improve pre to post in either group, but significant prosodic improvement was found at 1-month follow-up.",
+      "There was no difference between groups at any time point."
+    ],
+    "clinicalApplication": "For school-age children with CAS, ReST and ultrasound biofeedback were equally effective in this small trial, so choose based on the child, your equipment and your training.",
+    "sessionStats": {
+      "frequency": "Twice a week for 6 weeks",
+      "dose": "12 sessions",
+      "bestFit": "Children aged 6\u201313 with childhood apraxia of speech"
+    },
+    "bestFitCriteria": [
+      "School-age child with CAS",
+      "Motor planning goals",
+      "ReST training or ultrasound access"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-12-06",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "kenworthy-2014-unstuck-on-target-ef-autism",
+    "title": "Randomized controlled effectiveness trial of executive function intervention for children on the autism spectrum",
+    "shortTitle": "Unstuck and On Target: executive function for autistic students",
+    "authors": "Kenworthy, L., Anthony, L. G., Naiman, D. Q., Cannon, L., Wills, M. C., Luong-Tran, C., Werner, M. A., Alexander, K. C., Strang, J., Bal, E., Sokoloff, J. L., & Wallace, G. L.",
+    "authorShort": "Kenworthy et al.",
+    "journal": "Journal of Child Psychology and Psychiatry",
+    "year": 2014,
+    "pmid": "24256459",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4532389/",
+    "evidenceLevel": "1b",
+    "evidenceType": "School-randomized effectiveness trial (n = 67)",
+    "areas": [
+      "Cognitive-Communication",
+      "Social Communication"
+    ],
+    "ageRanges": [
+      "grades-3-5"
+    ],
+    "tags": [
+      "autism",
+      "executive function",
+      "flexibility",
+      "problem solving",
+      "school-based",
+      "small group",
+      "Unstuck and On Target"
+    ],
+    "summary": "School-randomized trial of Unstuck and On Target, a school-and-home executive function program for 3rd\u20135th graders with autism, compared with a social skills program. Both groups improved, but Unstuck and On Target produced greater gains in problem-solving, flexibility and planning, and better classroom rule-following and transitions.",
+    "researchFindings": [
+      "3rd\u20135th graders with autism (Unstuck and On Target n = 47; social skills n = 20) received small-group interventions delivered by school staff.",
+      "Unstuck and On Target targets flexibility, goal-setting and planning through self-regulatory scripts, guided and faded practice, and visual/verbal cueing, at school and at home.",
+      "Schools were randomized and evaluators were blinded; interventions were matched for dose and training.",
+      "Both groups improved, but Unstuck and On Target showed significantly greater gains in problem-solving, flexibility and planning/organizing.",
+      "Classroom observations showed greater improvements in following rules, making transitions and flexibility.",
+      "Both groups improved equally in social skills."
+    ],
+    "clinicalApplication": "For elementary students with autism who struggle with flexibility and planning, a structured executive function program using scripts and visual/verbal cues, carried over at school and home, can improve classroom behavior and problem-solving. School staff without specialist autism training delivered it successfully.",
+    "sessionStats": {
+      "bestFit": "3rd\u20135th graders with autism and executive function difficulties"
+    },
+    "bestFitCriteria": [
+      "Autistic student in grades 3\u20135",
+      "Difficulty with flexibility, transitions or planning",
+      "School team able to run small groups"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-12-13",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "dawson-2010-esdm-toddlers-rct",
+    "title": "Randomized, controlled trial of an intervention for toddlers with autism: the Early Start Denver Model",
+    "shortTitle": "Early Start Denver Model for toddlers with autism (RCT)",
+    "authors": "Dawson, G., Rogers, S., Munson, J., Smith, M., Winter, J., Greenson, J., Donaldson, A., & Varley, J.",
+    "authorShort": "Dawson et al.",
+    "journal": "Pediatrics",
+    "year": 2010,
+    "pmid": "19948568",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4951085/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized controlled trial (n = 48)",
+    "areas": [
+      "Social Communication"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool"
+    ],
+    "tags": [
+      "autism",
+      "Early Start Denver Model",
+      "ESDM",
+      "toddlers",
+      "early intervention",
+      "NDBI",
+      "parent involvement"
+    ],
+    "summary": "RCT of 48 toddlers with autism (18\u201330 months) comparing 2 years of Early Start Denver Model, delivered by trained therapists and parents, with community intervention. ESDM led to significant gains in IQ, adaptive behavior and autism diagnosis.",
+    "researchFindings": [
+      "48 children diagnosed with autism between 18 and 30 months were randomized to ESDM for 2 years or referral to community providers.",
+      "ESDM is based on developmental and applied behavior analytic principles and was delivered by trained therapists and parents.",
+      "ESDM children showed significant improvements in IQ, adaptive behavior and autism diagnosis compared with the community group.",
+      "After 2 years, the ESDM group improved 17.6 standard score points on average versus 7.0 in the comparison group.",
+      "The ESDM group kept pace with typical development in adaptive behavior, while the comparison group fell further behind.",
+      "ESDM children were more likely to have their diagnosis change from autism to PDD-NOS."
+    ],
+    "clinicalApplication": "Early, comprehensive developmental-behavioral intervention for toddlers with autism, with parents trained to carry it into daily life, can improve cognitive and adaptive outcomes. Support early identification and referral.",
+    "sessionStats": {
+      "dose": "2 years of intervention",
+      "bestFit": "Toddlers with autism (18\u201330 months)"
+    },
+    "bestFitCriteria": [
+      "Toddler with autism diagnosis",
+      "Under about 30 months",
+      "Family able to participate in intensive intervention"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": true,
+    "aowWeek": "2027-12-20",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "sandbank-2020-project-aim-autism-meta",
+    "title": "Project AIM: Autism intervention meta-analysis for studies of young children",
+    "shortTitle": "Project AIM: early autism interventions meta-analysis",
+    "authors": "Sandbank, M., Bottema-Beutel, K., Crowley, S., Cassidy, M., Dunham, K., Feldman, J. I., Crank, J., Albarran, S. A., Raj, S., Mahbub, P., & Woynaroski, T. G.",
+    "authorShort": "Sandbank et al.",
+    "journal": "Psychological Bulletin",
+    "year": 2020,
+    "pmid": "31763860",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783568/",
+    "evidenceLevel": "1a",
+    "evidenceType": "Systematic review and meta-analysis (130 samples, 6,240 children)",
+    "areas": [
+      "Social Communication",
+      "General Practice"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool",
+      "k-2"
+    ],
+    "tags": [
+      "autism",
+      "early intervention",
+      "NDBI",
+      "developmental",
+      "behavioral",
+      "study quality",
+      "meta-analysis"
+    ],
+    "summary": "Meta-analysis of group-design studies of early autism interventions (130 samples, 6,240 children aged 0\u20138) across 7 intervention types. Behavioral, developmental and NDBI approaches showed positive effects overall, but when limited to RCTs, only developmental and NDBI approaches did, and none did once detection bias was also excluded.",
+    "researchFindings": [
+      "1,615 effect sizes from 130 independent samples (6,240 children aged 0\u20138) were synthesized across 7 intervention types and 15 outcome categories.",
+      "Without accounting for study quality, behavioral, developmental and naturalistic developmental behavioral interventions (NDBI) showed significant positive effects.",
+      "Limited to RCTs, positive summary effects remained only for developmental and NDBI approaches; the same held when parent-report outcomes were excluded.",
+      "When limited to RCTs and to outcomes with no risk of detection bias, no intervention type showed significant effects on any outcome.",
+      "The authors also examined whether effects were larger for proximal and context-bound outcomes."
+    ],
+    "clinicalApplication": "Developmental and naturalistic developmental behavioral interventions (NDBIs) have the most consistent support for young autistic children, but the evidence base has quality limitations. Be cautious about strong claims for any one approach and look at how outcomes were measured.",
+    "sessionStats": {
+      "bestFit": "Choosing early intervention approaches for young autistic children"
+    },
+    "bestFitCriteria": [
+      "Autistic child aged 0\u20138",
+      "Choosing an early intervention approach",
+      "Appraising intervention claims"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": false,
+    "aowWeek": "2027-12-27",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "kasari-2010-caregiver-joint-engagement-toddlers-rct",
+    "title": "Randomized controlled caregiver mediated joint engagement intervention for toddlers with autism",
+    "shortTitle": "Caregiver-mediated joint engagement for toddlers with autism (RCT)",
+    "authors": "Kasari, C., Gulsrud, A. C., Wong, C., Kwon, S., & Locke, J.",
+    "authorShort": "Kasari et al.",
+    "journal": "Journal of Autism and Developmental Disorders",
+    "year": 2010,
+    "pmid": "20145986",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2922697/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized controlled trial with waitlist",
+    "areas": [
+      "Social Communication"
+    ],
+    "ageRanges": [
+      "birth-2"
+    ],
+    "tags": [
+      "autism",
+      "joint attention",
+      "joint engagement",
+      "parent-mediated",
+      "toddlers",
+      "play"
+    ],
+    "summary": "RCT of a 24-session caregiver-mediated joint attention intervention for toddlers with autism. Compared with a waitlist, toddlers improved in joint engagement, responsiveness to joint attention and variety of functional play, with skills maintained 1 year later.",
+    "researchFindings": [
+      "Caregivers and toddlers with autism were randomized to immediate treatment or a waitlist.",
+      "The intervention consisted of 24 caregiver-mediated sessions, with follow-up 1 year later.",
+      "The immediate treatment group made significant improvements in targeted areas of joint engagement.",
+      "Medium to large effects were found for responsiveness to joint attention and diversity of functional play.",
+      "These skills were maintained 1 year after intervention."
+    ],
+    "clinicalApplication": "Coaching caregivers to build joint engagement and play with their toddler with autism, even in a short program, can improve core social communication skills that last.",
+    "sessionStats": {
+      "dose": "24 caregiver-mediated sessions",
+      "bestFit": "Toddlers with autism and their caregivers"
+    },
+    "bestFitCriteria": [
+      "Toddler with autism",
+      "Limited joint attention or engagement",
+      "Caregiver available for coaching"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2028-01-03",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "fuller-2020-early-intervention-social-communication-meta",
+    "title": "The Effects of Early Intervention on Social Communication Outcomes for Children with Autism Spectrum Disorder: A Meta-analysis",
+    "shortTitle": "Early intervention and social communication in autism: meta-analysis",
+    "authors": "Fuller, E. A., & Kaiser, A. P.",
+    "authorShort": "Fuller & Kaiser",
+    "journal": "Journal of Autism and Developmental Disorders",
+    "year": 2020,
+    "pmid": "30805766",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7350882/",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review and meta-analysis (29 studies, 1,442 children)",
+    "areas": [
+      "Social Communication"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool"
+    ],
+    "tags": [
+      "autism",
+      "early intervention",
+      "social communication",
+      "meta-analysis",
+      "age at intervention"
+    ],
+    "summary": "Meta-analysis of 29 studies (1,442 children, mean age about 3\u00bd) of early intervention for young autistic children. Intervention had a significant overall effect on social communication (g = 0.36), with the largest benefits around age 3.8, and no difference by who delivered it.",
+    "researchFindings": [
+      "29 studies including 1,442 children with autism (mean age 3.55 years) were included.",
+      "The overall effect of intervention on social communication outcomes was significant (g = 0.36).",
+      "Child age was related to effect size, with maximum benefit at about 3.81 years.",
+      "Results did not differ significantly by who implemented the intervention.",
+      "Larger effects were found for context-bound outcome measures than for more generalized ones."
+    ],
+    "clinicalApplication": "Early intervention improves social communication in young autistic children, and parents, teachers or clinicians can all deliver it. Measure generalized outcomes too, since gains on context-bound measures can look larger.",
+    "sessionStats": {
+      "bestFit": "Young children with autism (around age 3\u20134)"
+    },
+    "bestFitCriteria": [
+      "Young autistic child",
+      "Social communication goals",
+      "Choosing who delivers intervention"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2028-01-10",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "oono-2013-cochrane-parent-mediated-autism",
+    "title": "Parent-mediated early intervention for young children with autism spectrum disorders (ASD)",
+    "shortTitle": "Cochrane: parent-mediated early intervention for autism",
+    "authors": "Oono, I. P., Honey, E. J., & McConachie, H.",
+    "authorShort": "Oono et al.",
+    "journal": "Cochrane Database of Systematic Reviews",
+    "year": 2013,
+    "pmid": "23633377",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11831248/",
+    "evidenceLevel": "1a",
+    "evidenceType": "Cochrane systematic review (17 RCTs, 919 children)",
+    "areas": [
+      "Social Communication",
+      "Language"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool"
+    ],
+    "tags": [
+      "autism",
+      "parent-mediated",
+      "early intervention",
+      "parent-child interaction",
+      "shared attention",
+      "Cochrane"
+    ],
+    "summary": "Cochrane review of 17 RCTs (919 children) of parent-mediated early intervention for young children with autism. There was strong evidence for improved parent-child interaction (shared attention and parent synchrony) and some evidence for better language comprehension and reduced autism severity, but most other outcomes were inconclusive.",
+    "researchFindings": [
+      "17 RCTs from six countries recruited 919 children with autism; data from subsets of 10 studies were meta-analyzed.",
+      "Most primary outcomes (most aspects of language and communication, child initiations, adaptive behavior, parent stress) showed no clear statistical gains.",
+      "Evidence for positive change in parent-child interaction was strong: shared attention (SMD 0.41) and parent synchrony (SMD 0.90).",
+      "There was some evidence of improved parent-reported vocabulary comprehension.",
+      "There was evidence suggesting reduced severity of autism characteristics (SMD -0.30).",
+      "The authors rate the evidence quality as low and note high risk of bias in allocation concealment and incomplete outcome data."
+    ],
+    "clinicalApplication": "Coaching parents of young autistic children reliably improves parent-child interaction and may help language comprehension and autism severity. Watch for parent stress, which this review could not show was reduced.",
+    "sessionStats": {
+      "bestFit": "Young children with autism and their parents"
+    },
+    "bestFitCriteria": [
+      "Young child with autism",
+      "Parent available for coaching",
+      "Goals around interaction and communication"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": true,
+    "aowWeek": "2028-01-17",
+    "addedMonth": "2026-12"
   }
 ]
