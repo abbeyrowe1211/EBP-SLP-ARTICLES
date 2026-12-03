@@ -3088,5 +3088,364 @@
     "isTreatmentFocused": true,
     "aowWeek": "2028-01-17",
     "addedMonth": "2026-12"
+  },
+  {
+    "id": "flippin-2010-pecs-autism-meta",
+    "title": "Effectiveness of the Picture Exchange Communication System (PECS) on communication and speech for children with autism spectrum disorders: a meta-analysis",
+    "shortTitle": "PECS for children with autism: meta-analysis",
+    "authors": "Flippin, M., Reszka, S., & Watson, L. R.",
+    "authorShort": "Flippin et al.",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2010,
+    "pmid": "20181849",
+    "url": "https://pubs.asha.org/doi/10.1044/1058-0360(2010/09-0022)",
+    "evidenceLevel": "2",
+    "evidenceType": "Meta-analysis (8 single-subject and 3 group studies)",
+    "areas": [
+      "AAC",
+      "Social Communication"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool",
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "autism",
+      "PECS",
+      "picture exchange",
+      "AAC",
+      "communication",
+      "speech outcomes"
+    ],
+    "summary": "Meta-analysis of PECS for children with autism aged 1\u201311 (8 single-subject experiments and 3 group studies). PECS produced small to moderate gains in communication, but gains in speech were small to negative; the authors call it promising but not yet established.",
+    "researchFindings": [
+      "PECS literature from 1994 to June 2009 was reviewed, using scientific rigor as an inclusion criterion.",
+      "8 single-subject experiments (18 participants) and 3 group studies (95 PECS participants, 65 comparison) were included.",
+      "PECS was judged a promising but not yet established evidence-based intervention for children with autism aged 1\u201311.",
+      "Training produced small to moderate gains in communication.",
+      "Gains in speech were small to negative.",
+      "Concerns about maintenance and generalization were identified; Phase IV was noted as possibly influential for speech outcomes."
+    ],
+    "clinicalApplication": "PECS can improve communication for young autistic children, but don't expect it to increase speech much. Plan for maintenance and generalization from the start.",
+    "sessionStats": {
+      "bestFit": "Children with autism aged 1\u201311 with limited functional communication"
+    },
+    "bestFitCriteria": [
+      "Child with autism",
+      "Limited functional communication",
+      "Considering picture-based AAC"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2028-01-24",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "drager-2006-aided-language-modeling-autism",
+    "title": "The effect of aided language modeling on symbol comprehension and production in 2 preschoolers with autism",
+    "shortTitle": "Aided language modeling for preschoolers with autism",
+    "authors": "Drager, K. D., Postal, V. J., Carrolus, L., Castellano, M., Gagliano, C., & Glynn, J.",
+    "authorShort": "Drager et al.",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2006,
+    "pmid": "16782684",
+    "url": "https://pubs.asha.org/doi/10.1044/1058-0360(2006/012)",
+    "evidenceLevel": "2",
+    "evidenceType": "Multiple-baseline single-case design (n = 2)",
+    "areas": [
+      "AAC"
+    ],
+    "ageRanges": [
+      "preschool"
+    ],
+    "tags": [
+      "autism",
+      "aided language modeling",
+      "AAC",
+      "symbol comprehension",
+      "play-based",
+      "modeling"
+    ],
+    "summary": "Single-case study of aided language modeling (modeling AAC symbols during interactive play) with 2 preschoolers with autism who used few words. Both children increased symbol comprehension and elicited symbol production and maintained the gains; production lagged behind comprehension.",
+    "researchFindings": [
+      "Two preschool children with autism who used few words functionally took part in a multiple-baseline design across vocabulary sets.",
+      "Aided language modeling engaged the child in interactive play while the adult modeled AAC symbol use.",
+      "Four vocabulary items were taught in each of 3 legs of the design for each child.",
+      "Both children increased symbol comprehension and elicited symbol production, and maintained these gains.",
+      "For both children, symbol production lagged behind symbol comprehension."
+    ],
+    "clinicalApplication": "Model AAC symbols yourself during play, without demanding the child use them, to build symbol comprehension and use in preschoolers with autism. Expect understanding to come before production. Evidence is preliminary (2 children).",
+    "sessionStats": {
+      "bestFit": "Preschoolers with autism who use few words"
+    },
+    "bestFitCriteria": [
+      "Preschooler with autism",
+      "Few functional words",
+      "Introducing aided AAC symbols"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2028-01-31",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "millard-2008-palin-pcit-preschool-stuttering",
+    "title": "Is parent-child interaction therapy effective in reducing stuttering?",
+    "shortTitle": "Palin Parent-Child Interaction therapy for preschool stuttering",
+    "authors": "Millard, S. K., Nicholas, A., & Cook, F. M.",
+    "authorShort": "Millard et al.",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2008,
+    "pmid": "18506041",
+    "url": "https://pubs.asha.org/doi/10.1044/1092-4388(2008/046)",
+    "evidenceLevel": "2",
+    "evidenceType": "Multiple single-subject longitudinal study (n = 6)",
+    "areas": [
+      "Fluency"
+    ],
+    "ageRanges": [
+      "preschool"
+    ],
+    "tags": [
+      "stuttering",
+      "parent-child interaction therapy",
+      "Palin PCI",
+      "preschool",
+      "home program"
+    ],
+    "summary": "Single-subject study of parent-child interaction therapy with 6 preschoolers (3;3\u20134;10) who had stuttered for over a year. After 6 clinic sessions and 6 weeks of home consolidation, 4 of the 6 children significantly reduced stuttering with both parents.",
+    "researchFindings": [
+      "Six children aged 3;3\u20134;10 who had stuttered for more than 12 months took part.",
+      "Therapy was 6 clinic sessions followed by 6 weeks of parent-led home consolidation.",
+      "Stuttering was measured from home play with parents before, during and up to 12 months after therapy.",
+      "Four of the 6 children significantly reduced stuttering with both parents by the end of therapy.",
+      "The authors highlight individual variation in response."
+    ],
+    "clinicalApplication": "Parent-child interaction therapy is an option for preschoolers who stutter, with a short clinic phase and parent-led home practice. Response varies by child, so track stuttering data closely.",
+    "sessionStats": {
+      "dose": "6 clinic sessions plus 6 weeks of home consolidation",
+      "bestFit": "Preschoolers who have stuttered for over a year"
+    },
+    "bestFitCriteria": [
+      "Child aged about 3\u20135 who stutters",
+      "Stuttering for more than 12 months",
+      "Parents able to do home practice"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2028-02-07",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "andrews-2012-syllable-timed-speech-school-age",
+    "title": "Syllable-timed speech treatment for school-age children who stutter: a phase I trial",
+    "shortTitle": "Syllable-timed speech for school-age stuttering (phase I)",
+    "authors": "Andrews, C., O'Brian, S., Harrison, E., Onslow, M., Packman, A., & Menzies, R.",
+    "authorShort": "Andrews et al.",
+    "journal": "Language, Speech, and Hearing Services in Schools",
+    "year": 2012,
+    "pmid": "22562864",
+    "url": "https://pubs.asha.org/doi/10.1044/0161-1461(2012/11-0038)",
+    "evidenceLevel": "2",
+    "evidenceType": "Phase I clinical trial (n = 10)",
+    "areas": [
+      "Fluency"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "stuttering",
+      "syllable-timed speech",
+      "school-age",
+      "fluency technique",
+      "parent involvement"
+    ],
+    "summary": "Phase I trial of syllable-timed speech for 10 children aged 6\u201311 who stutter, practiced in clinic and at home with parents. Nine months in, half the children had reduced stuttering by more than 50%, with improved avoidance and quality-of-life scores, though responses varied.",
+    "researchFindings": [
+      "10 children aged 6\u201311 who stutter were trained, with their parents, to use syllable-timed speech at near-normal rates.",
+      "The technique was practiced in the clinic and at home in everyday conversations.",
+      "Nine months after starting, stuttering had decreased by more than 50% for half the children; 2 children reached 81% and 87% reductions.",
+      "Intention-to-treat analysis showed a clinically and statistically significant group reduction in stuttering.",
+      "Self-reported severity, situation avoidance and quality-of-life scores mostly supported the results.",
+      "Response to treatment varied considerably between children."
+    ],
+    "clinicalApplication": "Syllable-timed speech is a simple fluency technique that school-age children can learn and seem to enjoy, and it reduced stuttering for some children. Involve parents in daily practice and expect varied responses.",
+    "sessionStats": {
+      "bestFit": "Children aged 6\u201311 who stutter"
+    },
+    "bestFitCriteria": [
+      "School-age child who stutters",
+      "Parent available for home practice",
+      "Interested in a fluency-shaping technique"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2028-02-14",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "hall-2023-reading-intervention-dyslexia-meta",
+    "title": "Forty Years of Reading Intervention Research for Elementary Students with or At Risk for Dyslexia: A Systematic Review and Meta-Analysis",
+    "shortTitle": "Reading intervention for K\u20135 dyslexia risk: 40-year meta-analysis",
+    "authors": "Hall, C., Dahl-Leonard, K., Cho, E., Solari, E. J., Capin, P., Conner, C. L., Henry, A. R., Cook, L., Hayes, L., Vargas, I., Richmond, C. L., & Kehoe, K. F.",
+    "authorShort": "Hall et al.",
+    "journal": "Reading Research Quarterly",
+    "year": 2023,
+    "pmid": "42609867",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13480413/",
+    "evidenceLevel": "1a",
+    "evidenceType": "Systematic review and meta-analysis (53 studies, 6,053 students)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "dyslexia",
+      "reading intervention",
+      "word reading",
+      "phonological awareness",
+      "dosage",
+      "literacy"
+    ],
+    "summary": "Meta-analysis of 53 experimental and quasi-experimental studies (6,053 students) of reading intervention for K\u20135 students with or at risk for dyslexia. Intervention had a significant effect on norm-referenced reading outcomes (g = 0.33); higher dosage was linked to larger effects, and comprehension effects were smaller than word reading/spelling effects.",
+    "researchFindings": [
+      "53 studies from 1980\u20132020 (6,053 students in grades K\u20135 with or at risk for word reading difficulties) were included.",
+      "Instruction had a significant main effect on norm-referenced reading outcomes (g = 0.33).",
+      "Effects varied significantly across studies.",
+      "Dosage and outcome domain were the only significant moderators.",
+      "Higher-dosage studies were associated with larger effects.",
+      "Reading comprehension outcomes showed smaller effects than word reading and spelling outcomes."
+    ],
+    "clinicalApplication": "Reading intervention helps elementary students with or at risk for dyslexia, and more intervention time is linked to bigger gains. Expect faster progress in word reading and spelling than in comprehension.",
+    "sessionStats": {
+      "bestFit": "K\u20135 students with or at risk for word reading difficulties"
+    },
+    "bestFitCriteria": [
+      "Elementary student",
+      "Word reading difficulty or dyslexia risk",
+      "Planning literacy intervention intensity"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": true,
+    "aowWeek": "2028-02-21",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "vaughn-2012-intensive-reading-8th-grade",
+    "title": "Effects of intensive reading intervention for eighth-grade students with persistently inadequate response to intervention",
+    "shortTitle": "Intensive reading intervention for 8th graders (RTI)",
+    "authors": "Vaughn, S., Wexler, J., Leroux, A., Roberts, G., Denton, C., Barth, A., & Fletcher, J.",
+    "authorShort": "Vaughn et al.",
+    "journal": "Journal of Learning Disabilities",
+    "year": 2012,
+    "pmid": "21512102",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3570055/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized trial follow-on (n = 41)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "middle"
+    ],
+    "tags": [
+      "reading",
+      "adolescents",
+      "response to intervention",
+      "comprehension",
+      "small group",
+      "middle school"
+    ],
+    "summary": "8th graders with serious reading difficulties who had responded poorly to intervention in grades 6 and 7 received a year of daily, 50-minute intervention in groups of 2\u20134. They scored significantly higher than comparison students in comprehension and word identification, though most still did not reach grade level.",
+    "researchFindings": [
+      "Students with reading difficulties were randomized to treatment or comparison at the start of grade 6.",
+      "The grade 8 study included original treatment (n = 28) and comparison (n = 13) students who failed the state reading comprehension test in grades 6 and 7.",
+      "In grade 8, the treatment group received a 50-minute, daily, individualized intensive reading intervention in groups of 2\u20134 students.",
+      "Treatment students scored significantly higher on comprehension (effect size 1.20) and word identification (effect size 0.49).",
+      "Most students still lacked grade-level reading proficiency after 3 years of intervention."
+    ],
+    "clinicalApplication": "Middle schoolers with severe, persistent reading difficulties still benefit from intensive, very small-group daily intervention, even after poor response in earlier years. Plan for long-term support.",
+    "sessionStats": {
+      "frequency": "Daily for a school year",
+      "sessionLength": "50 minutes",
+      "bestFit": "Middle schoolers with persistent reading difficulties"
+    },
+    "bestFitCriteria": [
+      "Middle school student",
+      "Persistent reading difficulty despite intervention",
+      "Very small group (2\u20134) available"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2028-02-28",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "pickles-2016-pact-long-term-follow-up",
+    "title": "Parent-mediated social communication therapy for young children with autism (PACT): long-term follow-up of a randomised controlled trial",
+    "shortTitle": "PACT long-term follow-up: parent-mediated autism therapy",
+    "authors": "Pickles, A., Le Couteur, A., Leadbitter, K., Salomone, E., Cole-Fletcher, R., Tobin, H., Gammer, I., Lowry, J., Vamvakas, G., Byford, S., Aldred, C., Slonims, V., McConachie, H., Howlin, P., Parr, J. R., Charman, T., & Green, J.",
+    "authorShort": "Pickles et al.",
+    "journal": "The Lancet",
+    "year": 2016,
+    "pmid": "27793431",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5121131/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Long-term follow-up of a randomised controlled trial (n = 121)",
+    "areas": [
+      "Social Communication"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool"
+    ],
+    "tags": [
+      "autism",
+      "PACT",
+      "parent-mediated",
+      "social communication",
+      "long-term outcomes",
+      "child initiations"
+    ],
+    "summary": "Follow-up of the PACT trial about 6 years after a parent-mediated social communication intervention for 2\u20134-year-olds with autism. Children in the PACT group showed an overall reduction in autism symptom severity and more initiations with parents across the trial and follow-up, but no group difference in language at follow-up.",
+    "researchFindings": [
+      "PACT was an RCT of a parent-mediated social communication intervention for children aged 2\u20134 with core autism.",
+      "121 of 152 original participants were assessed at a median of 5.75 years after the trial ended (mean age 10.5).",
+      "Across the whole trial and follow-up, the PACT group showed reduced autism symptom severity (ADOS effect size 0.55, p = .004).",
+      "Child initiations with parents were significantly greater across the study period (effect size 0.33, p = .004).",
+      "There were no group differences in the language composite at follow-up.",
+      "The authors describe these as the first results showing long-term symptom reduction after an RCT of early autism intervention."
+    ],
+    "clinicalApplication": "Coaching parents to respond to and build on their young autistic child's communication can have lasting effects on social communication and symptom severity, years after therapy ends.",
+    "sessionStats": {
+      "bestFit": "Children aged 2\u20134 with autism and their parents"
+    },
+    "bestFitCriteria": [
+      "Young child (2\u20134) with autism",
+      "Parent available for coaching",
+      "Social communication goals"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2028-03-06",
+    "addedMonth": "2026-12"
   }
 ]
