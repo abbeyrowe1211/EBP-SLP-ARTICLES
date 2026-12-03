@@ -30,6 +30,7 @@ import {
 } from '@/store/articleGroupsStore';
 import { useArticles } from '@/context/ArticlesContext';
 import { usePedsArticles } from '@/peds/pedsArticles';
+import { usePracticeMode, showsPeds } from '@/peds/practiceMode';
 import { pedsAreaMeta } from '@/peds/options';
 import { isPremium } from '@/config/premium';
 
@@ -679,6 +680,7 @@ export const SavedArticlesScreen: React.FC = () => {
   const router = useRouter();
   const { articles } = useArticles();
   const pedsArticles = usePedsArticles(); // always [] when the peds flag is off
+  const practiceMode = usePracticeMode();
 
   const [savedArticles, setSavedArticles] = useState<Article[]>([]);
   const [notedIds, setNotedIds] = useState<Set<string>>(new Set());
@@ -882,6 +884,13 @@ export const SavedArticlesScreen: React.FC = () => {
       ) : (
         <ScrollView contentContainerStyle={styles.scroll} showsVerticalScrollIndicator={false}>
 
+          {/* Adult header — shown whenever the pediatric side is on, matching the PEDIATRIC header below */}
+          {(showsPeds(practiceMode) || savedPeds.length > 0) && savedArticles.length > 0 && (
+            <Text allowFontScaling={false} style={[styles.ungroupedLabel, styles.audienceHeader]}>
+              ADULT · {savedArticles.length}
+            </Text>
+          )}
+
           {/* Named groups */}
           {groups.map((group) => {
             const groupArticles = savedArticles.filter((a) => group.articleIds.includes(a.id));
@@ -979,7 +988,7 @@ export const SavedArticlesScreen: React.FC = () => {
           {/* Saved pediatric articles */}
           {savedPeds.length > 0 && (
             <View style={styles.ungroupedSection}>
-              <Text allowFontScaling={false} style={styles.ungroupedLabel}>
+              <Text allowFontScaling={false} style={[styles.ungroupedLabel, { color: colors.primaryDark }]}>
                 PEDIATRIC · {savedPeds.length}
               </Text>
               {savedPeds.map((article) => {
@@ -1380,6 +1389,7 @@ const styles = StyleSheet.create({
     marginBottom: 12,
     overflow: 'hidden',
   },
+  audienceHeader: { marginTop: 4, marginBottom: 10, color: colors.primaryDark },
   ungroupedLabel: {
     ...text.label,
     color: colors.textMuted,

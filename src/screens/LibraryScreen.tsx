@@ -34,6 +34,8 @@ import {
   formatSessionDate,
 } from '@/services/sessionDataStorage';
 import { type SessionDataRecord } from '@/types/sessionData';
+import { usePedsArticles } from '@/peds/pedsArticles';
+import { usePracticeMode, showsPeds } from '@/peds/practiceMode';
 
 // ─── Accuracy trend chart ─────────────────────────────────────────────────────
 
@@ -225,13 +227,13 @@ const PlanCard: React.FC<{
       {/* Action buttons */}
       <View style={styles.planActionRow}>
         <Pressable style={styles.viewPlanBtn} onPress={onOpen}>
-          <Text allowFontScaling={false} style={styles.viewPlanBtnText}>📋  View plan</Text>
+          <Text allowFontScaling={false} style={styles.viewPlanBtnText} numberOfLines={1}>📋 View plan</Text>
         </Pressable>
         <Pressable style={styles.newSessionBtnCard} onPress={onStartSession}>
-          <Text allowFontScaling={false} style={styles.newSessionBtnCardText}>＋ New session</Text>
+          <Text allowFontScaling={false} style={styles.newSessionBtnCardText} numberOfLines={1}>＋ New session</Text>
         </Pressable>
-        <Pressable style={styles.shareBtnCard} onPress={handleShare}>
-          <Text allowFontScaling={false} style={styles.shareBtnCardText}>📤 Share</Text>
+        <Pressable style={styles.shareBtnCard} onPress={handleShare} accessibilityLabel="Share plan" accessibilityRole="button">
+          <Text allowFontScaling={false} style={styles.shareBtnCardText}>📤</Text>
         </Pressable>
       </View>
 
@@ -381,6 +383,19 @@ export const LibraryScreen: React.FC = () => {
   const [sessionsByPlan, setSessionsByPlan] = useState<Record<string, SessionDataRecord[]>>({});
   const [expandedLabels, setExpandedLabels] = useState<Set<string>>(new Set());
   const [searchText, setSearchText] = useState('');
+
+  // Adult / Pediatric / All filter — shown whenever the pediatric side is on.
+  // A plan is pediatric when its article is in the pediatric library.
+  const practiceMode = usePracticeMode();
+  const pedsArticles = usePedsArticles(); // [] when the peds flag is off
+  const pedsIds = React.useMemo(() => new Set(pedsArticles.map((a) => a.id)), [pedsArticles]);
+  const showAudienceFilter = showsPeds(practiceMode);
+  const [planAudience, setPlanAudience] = useState<'all' | 'adult' | 'pediatric'>(
+    practiceMode === 'pediatric' ? 'pediatric' : 'all',
+  );
+  React.useEffect(() => {
+    setPlanAudience(practiceMode === 'pediatric' ? 'pediatric' : 'all');
+  }, [practiceMode]);
 
   // Rename group modal
   const [renameModalGroup, setRenameModalGroup] = useState<string | null>(null);
@@ -551,8 +566,16 @@ export const LibraryScreen: React.FC = () => {
 
   // Filter groups by search text
   const q = searchText.trim().toLowerCase();
+  const audienceGroups = !showAudienceFilter || planAudience === 'all'
+    ? groups
+    : groups
+        .map((g) => ({
+          ...g,
+          plans: g.plans.filter((p) => (pedsIds.has(p.articleId) ? 'pediatric' : 'adult') === planAudience),
+        }))
+        .filter((g) => g.plans.length > 0);
   const filteredGroups = q
-    ? groups.filter((g) =>
+    ? audienceGroups.filter((g) =>
         g.label.toLowerCase().includes(q) ||
         g.plans.some(
           (p) =>
@@ -561,7 +584,7 @@ export const LibraryScreen: React.FC = () => {
             String(p.articleYear).includes(q)
         )
       )
-    : groups;
+    : audienceGroups;
 
   return (
     <SafeAreaView edges={['top']} style={styles.container}>
@@ -594,11 +617,30 @@ export const LibraryScreen: React.FC = () => {
         </View>
       )}
 
+      {/* Adult / Pediatric / All */}
+      {groups.length > 0 && showAudienceFilter && (
+        <View style={styles.audienceRow}>
+          {([['all', 'All plans'], ['adult', 'Adult'], ['pediatric', 'Pediatric']] as const).map(([v, label]) => (
+            <Pressable
+              key={v}
+              style={[styles.audienceOpt, planAudience === v && styles.audienceOptOn]}
+              onPress={() => setPlanAudience(v)}
+              accessibilityRole="button"
+              accessibilityState={{ selected: planAudience === v }}
+            >
+              <Text allowFontScaling={false} style={[styles.audienceText, planAudience === v && styles.audienceTextOn]}>{label}</Text>
+            </Pressable>
+          ))}
+        </View>
+      )}
+
       {groups.length === 0 ? (
         <EmptyState onBrowse={() => router.push('/(tabs)/browse')} />
       ) : filteredGroups.length === 0 ? (
         <View style={styles.noResults}>
-          <Text allowFontScaling={false} style={styles.noResultsText}>No plans match "{searchText}"</Text>
+          <Text allowFontScaling={false} style={styles.noResultsText}>
+            {q ? `No plans match "${searchText}"` : `No ${planAudience} plans yet`}
+          </Text>
         </View>
       ) : (
         <ScrollView
@@ -675,6 +717,14 @@ export const LibraryScreen: React.FC = () => {
 
 // ─── Styles ───────────────────────────────────────────────────────────────────
 const styles = StyleSheet.create({
+  audienceRow: {
+    flexDirection: 'row', backgroundColor: colors.border, borderRadius: 12, padding: 3,
+    marginHorizontal: 20, marginBottom: 10,
+  },
+  audienceOpt: { flex: 1, paddingVertical: 7, borderRadius: 10, alignItems: 'center' },
+  audienceOptOn: { backgroundColor: '#FFFFFF', shadowColor: '#000', shadowOpacity: 0.08, shadowRadius: 4, shadowOffset: { width: 0, height: 1 }, elevation: 1 },
+  audienceText: { ...text.bodySmall, color: colors.textMuted, fontFamily: 'Quicksand_600SemiBold' },
+  audienceTextOn: { color: colors.text },
   container: { flex: 1, backgroundColor: colors.bg },
   header: {
     flexDirection: 'row',
@@ -788,6 +838,7 @@ const styles = StyleSheet.create({
   },
   viewPlanBtn: {
     flex: 1,
+    paddingHorizontal: 6,
     backgroundColor: colors.primaryDark,
     borderRadius: 10,
     paddingVertical: 9,
@@ -800,6 +851,7 @@ const styles = StyleSheet.create({
   },
   newSessionBtnCard: {
     flex: 1,
+    paddingHorizontal: 6,
     backgroundColor: colors.primaryLighter,
     borderRadius: 10,
     paddingVertical: 9,
@@ -813,7 +865,7 @@ const styles = StyleSheet.create({
     fontFamily: 'Quicksand_700Bold',
   },
   shareBtnCard: {
-    flex: 1,
+    width: 44,
     backgroundColor: colors.surface,
     borderRadius: 10,
     paddingVertical: 9,
