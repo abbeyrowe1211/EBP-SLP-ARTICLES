@@ -4024,5 +4024,411 @@
     "isTreatmentFocused": false,
     "aowWeek": "2028-05-22",
     "addedMonth": "2026-12"
+  },
+  {
+    "id": "pico-2021-narrative-interventions-meta",
+    "title": "Interventions Designed to Improve Narrative Language in School-Age Children: A Systematic Review With Meta-Analyses",
+    "shortTitle": "Narrative language interventions: meta-analysis",
+    "authors": "Pico, D. L., Hessling Prahl, A., Biel, C. H., Peterson, A. K., Biel, E. J., Woods, C., & Contesse, V. A.",
+    "authorShort": "Pico et al.",
+    "journal": "Language, Speech, and Hearing Services in Schools",
+    "year": 2021,
+    "pmid": "34352185",
+    "url": "https://pubs.asha.org/doi/10.1044/2021_LSHSS-20-00160",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review with meta-analyses (40 studies)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "narrative",
+      "story grammar",
+      "storytelling",
+      "comprehension",
+      "school-age",
+      "manualized curricula"
+    ],
+    "summary": "Systematic review of 40 studies (24 group-design, 16 single-case) of interventions to improve narrative language in US preschool and elementary children. Interventions had positive effects (d = 0.51\u20130.54 in group studies, 1.24 in single-case studies). Effective programs shared manualized curricula, chances to tell stories, visual and verbal supports, direct story grammar teaching and real children's books.",
+    "researchFindings": [
+      "40 studies with narrative outcomes were included: 24 group-design (RCTs and quasi-experimental) and 16 single-case design studies.",
+      "Meta-analyses of 26 studies showed overall positive effects: d = 0.51 and 0.54 in group-design studies and d = 1.24 in single-case studies.",
+      "Interventions improved both narrative production and comprehension across diverse learners.",
+      "Common features included manualized curricula, opportunities to produce narratives, verbal and visual supports, direct instruction of story grammar, and authentic children's literature."
+    ],
+    "clinicalApplication": "Narrative intervention works for preschool and elementary children. Build sessions around real books, teach story grammar directly, use visual supports, and give children lots of chances to tell their own stories.",
+    "sessionStats": {
+      "bestFit": "Preschool and elementary children with narrative language goals"
+    },
+    "bestFitCriteria": [
+      "Preschool or elementary child",
+      "Weak storytelling or story comprehension",
+      "Language or literacy goals"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2028-05-29",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "peterson-2020-academic-discourse-interventions-sr",
+    "title": "A Systematic Review of Academic Discourse Interventions for School-Aged Children With Language-Related Learning Disabilities",
+    "shortTitle": "Expository and narrative discourse interventions for ages 9\u201314",
+    "authors": "Peterson, A. K., Fox, C. B., & Israelsen, M.",
+    "authorShort": "Peterson et al.",
+    "journal": "Language, Speech, and Hearing Services in Schools",
+    "year": 2020,
+    "pmid": "32525756",
+    "url": "https://pubs.asha.org/doi/10.1044/2020_LSHSS-19-00039",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review (7 group-design studies)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "grades-3-5",
+      "middle"
+    ],
+    "tags": [
+      "expository text",
+      "narrative",
+      "academic language",
+      "graphic organizers",
+      "learning disabilities",
+      "middle school"
+    ],
+    "summary": "Systematic review of 7 group-design studies of narrative and expository discourse interventions for students aged 9\u201314 with language-related learning disabilities. Effects were equivocal to moderate within the treatment setting but small for generalization. The strongest studies used explicit instruction of expository texts with visual supports and student-made notes or graphic organizers.",
+    "researchFindings": [
+      "Of 33 group-design studies of narrative or expository discourse interventions for students aged 9\u201314, 7 met inclusion criteria.",
+      "Effects were equivocal to moderate for near-transfer (within treatment) outcomes and equivocal to small for far-transfer (generalization) outcomes.",
+      "The most effective studies used explicit instruction of expository texts with visual supports and student-generated materials such as notes or graphic organizers.",
+      "These used moderate dosage (180\u2013300 minutes over 6\u20138 weeks) in one-on-one or paired settings.",
+      "Effects were larger for children with reading and/or language disorders than for those with general academic difficulties."
+    ],
+    "clinicalApplication": "For older elementary and middle school students with language-related learning disabilities, teach expository text structure explicitly with visual supports and have students create their own notes or graphic organizers. Plan specifically for generalization to the classroom.",
+    "sessionStats": {
+      "dose": "180\u2013300 minutes over 6\u20138 weeks",
+      "bestFit": "Students aged 9\u201314 with language-related learning disabilities"
+    },
+    "bestFitCriteria": [
+      "Student aged 9\u201314",
+      "Language or reading disorder",
+      "Academic discourse or expository text goals"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2028-06-05",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "gillam-2024-skill-narrative-rct",
+    "title": "Contextualized, Multicomponent Language Instruction: From Theory to Randomized Controlled Trial",
+    "shortTitle": "SKILL narrative program for grades 1\u20134 (RCT)",
+    "authors": "Gillam, S. L., Gillam, R. B., Magimairaj, B. M., Capin, P., Israelsen-Augenstein, M., Roberts, G., & Vaughn, S.",
+    "authorShort": "Gillam et al.",
+    "journal": "Language, Speech, and Hearing Services in Schools",
+    "year": 2024,
+    "pmid": "38640078",
+    "url": "https://pubs.asha.org/doi/10.1044/2024_LSHSS-23-00171",
+    "evidenceLevel": "1b",
+    "evidenceType": "Clinical focus article summarizing an RCT (n = 357)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "SKILL",
+      "narrative",
+      "language and literacy",
+      "small group",
+      "bilingual",
+      "school-based"
+    ],
+    "summary": "Describes the development and RCT of SKILL, a supplementary narrative program for elementary students with language and literacy difficulties. 357 students in grades 1\u20134 who received SKILL in small groups outperformed controls on oral and written storytelling and comprehension, with gains held at 5 months and similar for monolingual and bilingual students.",
+    "researchFindings": [
+      "357 students in grades 1\u20134 with language and literacy difficulties were randomized to SKILL or business-as-usual.",
+      "SKILL was delivered in small groups in 30-minute lessons by trained SLPs, teachers and special educators.",
+      "SKILL students significantly outperformed controls on oral and written storytelling and comprehension immediately after treatment.",
+      "Gains held at 5-month follow-up.",
+      "Gains were similar for at-risk and language-impaired students and for monolingual and bilingual students."
+    ],
+    "clinicalApplication": "A structured, manualized narrative program like SKILL, delivered in small groups, can improve storytelling and comprehension for early elementary students with language and literacy difficulties, including bilingual students.",
+    "sessionStats": {
+      "sessionLength": "30 minutes",
+      "bestFit": "Grades 1\u20134 students with language and literacy difficulties"
+    },
+    "bestFitCriteria": [
+      "Elementary student (grades 1\u20134)",
+      "Language and literacy difficulties",
+      "Small-group delivery possible"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2028-06-12",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "duran-2016-bilingual-home-language-interventions",
+    "title": "Bilingual and Home Language Interventions With Young Dual Language Learners: A Research Synthesis",
+    "shortTitle": "Bilingual and home-language intervention for young dual language learners",
+    "authors": "Dur\u00e1n, L. K., Hartzheim, D., Lund, E. M., Simonsmeier, V., & Kohlmeier, T. L.",
+    "authorShort": "Dur\u00e1n et al.",
+    "journal": "Language, Speech, and Hearing Services in Schools",
+    "year": 2016,
+    "pmid": "27679851",
+    "url": "https://pubs.asha.org/doi/10.1044/2016_LSHSS-15-0030",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review (26 studies)",
+    "areas": [
+      "Language",
+      "General Practice"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool",
+      "k-2"
+    ],
+    "tags": [
+      "bilingual",
+      "dual language learners",
+      "home language",
+      "language impairment",
+      "culturally responsive"
+    ],
+    "summary": "Systematic review of 26 studies of bilingual or home-language interventions for 2\u20136-year-old dual language learners with or at risk for language impairment. Emerging trends support bilingual and/or home-language intervention for both groups, though high-quality research is limited, especially for languages other than Spanish.",
+    "researchFindings": [
+      "26 experimental, quasi-experimental or single-subject studies of 2\u20136-year-old dual language learners with or at risk for language impairment were included.",
+      "Studies were coded for quality, frequency and duration, interventionist, language(s) of intervention and effect sizes.",
+      "Emerging trends supported bilingual and/or home-language interventions for children with language impairment and those at risk.",
+      "Average study quality was 6.8 out of 9.",
+      "The authors call for more high-quality research, especially in languages other than Spanish."
+    ],
+    "clinicalApplication": "For young dual language learners with or at risk for language impairment, include the home language in intervention rather than switching to English only. The evidence is still emerging.",
+    "sessionStats": {
+      "bestFit": "Dual language learners aged 2\u20136"
+    },
+    "bestFitCriteria": [
+      "Young dual language learner",
+      "Language impairment or risk",
+      "Family speaks a language other than English at home"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": false,
+    "access": "asha",
+    "aowWeek": "2028-06-19",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "pham-2015-bilingual-pli-treatment-follow-up",
+    "title": "Bilingual children with primary language impairment: 3 months after treatment",
+    "shortTitle": "Bilingual vs English-only treatment: 3-month follow-up",
+    "authors": "Pham, G., Ebert, K. D., & Kohnert, K.",
+    "authorShort": "Pham et al.",
+    "journal": "International Journal of Language & Communication Disorders",
+    "year": 2015,
+    "pmid": "25134887",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5897102/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Follow-up of a randomized treatment comparison (n = 48)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "bilingual",
+      "Spanish-English",
+      "language impairment",
+      "maintenance",
+      "cognitive processing"
+    ],
+    "summary": "Three-month follow-up of 48 Spanish-English bilingual children (5;6\u201311;3) with moderate to severe language impairment who had 6 weeks of English-only, bilingual, or nonlinguistic cognitive processing treatment. Children in all groups maintained or improved skills, English gains were comparable for English-only and bilingual treatment, and Spanish was maintained.",
+    "researchFindings": [
+      "48 Spanish-English bilingual children aged 5;6\u201311;3 with moderate to severe primary language impairment took part.",
+      "Children had received 6 weeks of English-only, bilingual (Spanish and English), or nonlinguistic cognitive processing treatment.",
+      "Measures were readministered 3 months after treatment ended.",
+      "Children in all three conditions maintained or improved skills after treatment stopped.",
+      "English outcomes changed at comparable positive rates for English-only and bilingual treatment, and Spanish skills were maintained.",
+      "Nonlinguistic cognitive processing showed modest improvements after treatment ended."
+    ],
+    "clinicalApplication": "Bilingual treatment does not take away from English outcomes for bilingual children with language impairment, and it helps maintain the home language. Focused, intensive practice can produce gains that hold after therapy.",
+    "sessionStats": {
+      "dose": "6 weeks",
+      "bestFit": "Spanish-English bilingual school-age children with language impairment"
+    },
+    "bestFitCriteria": [
+      "Bilingual school-age child",
+      "Language impairment",
+      "Family values the home language"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2028-06-26",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "sanabria-2022-embrace-reading-comprehension-dll",
+    "title": "A Reading Comprehension Intervention for Dual Language Learners With Weak Language and Reading Skills",
+    "shortTitle": "EMBRACE iPad reading comprehension for dual language learners",
+    "authors": "Sanabria, A. A., Restrepo, M. A., Walker, E., & Glenberg, A.",
+    "authorShort": "Sanabria et al.",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2022,
+    "pmid": "35050697",
+    "url": "https://pubs.asha.org/doi/10.1044/2021_JSLHR-21-00266",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized trial (n = 56)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "dual language learners",
+      "reading comprehension",
+      "DLD",
+      "iPad",
+      "narrative text",
+      "Spanish support"
+    ],
+    "summary": "RCT of EMBRACE, an iPad reading comprehension intervention where children move images to show understanding, for 56 dual language learners in grades 2\u20135 with reading comprehension difficulties (half with DLD). The overall effect was not significant, but it worked best with narrative and easier texts and for children with weaker initial reading skills.",
+    "researchFindings": [
+      "56 dual language learners in grades 2\u20135 with English reading comprehension difficulties, half with DLD, were randomized to Spanish-support intervention or control.",
+      "EMBRACE had children move images on an iPad to build and show understanding of multichapter stories.",
+      "The overall intervention effect was not statistically significant.",
+      "The intervention was most effective with narrative (vs expository) and easier (vs harder) texts.",
+      "Children with lower initial English decoding and comprehension benefited more."
+    ],
+    "clinicalApplication": "For dual language learners with weak reading, having children physically act out or manipulate story images may help comprehension, especially with narrative, easier texts and for weaker readers. Match text difficulty to the child.",
+    "sessionStats": {
+      "bestFit": "Dual language learners in grades 2\u20135 with weak reading comprehension"
+    },
+    "bestFitCriteria": [
+      "Dual language learner in grades 2\u20135",
+      "Weak decoding and comprehension",
+      "Access to a tablet"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2028-07-03",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "wales-2017-telehealth-school-age-slp-sr",
+    "title": "The Efficacy of Telehealth-Delivered Speech and Language Intervention for Primary School-Age Children: A Systematic Review",
+    "shortTitle": "Telehealth vs in-person therapy for school-age children",
+    "authors": "Wales, D., Skinner, L., & Hayman, M.",
+    "authorShort": "Wales et al.",
+    "journal": "International Journal of Telerehabilitation",
+    "year": 2017,
+    "pmid": "28814995",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5546562/",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review (7 studies)",
+    "areas": [
+      "General Practice"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "telehealth",
+      "telepractice",
+      "service delivery",
+      "rural",
+      "school-age"
+    ],
+    "summary": "Systematic review of 7 studies comparing telehealth and in-person speech-language intervention for primary school-age children. Both groups made significant and similar improvements on five of six outcome measures; the authors call the evidence limited but promising.",
+    "researchFindings": [
+      "132 articles were screened and 7 were included.",
+      "Telehealth and in-person participants made significant and similar improvements on five of six outcome measures.",
+      "The authors describe the evidence as limited but promising.",
+      "They note the potential value for rural children with limited in-person services, and call for more rigorous designs."
+    ],
+    "clinicalApplication": "Telehealth can be a reasonable way to deliver speech-language therapy to primary school-age children, especially when in-person services are hard to reach. Evidence is still limited.",
+    "sessionStats": {
+      "bestFit": "Primary school-age children with speech and/or language difficulties"
+    },
+    "bestFitCriteria": [
+      "Primary school-age child",
+      "Limited access to in-person services",
+      "Considering telepractice"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": false,
+    "aowWeek": "2028-07-10",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "peterson-2022-telepractice-app-biofeedback-rhotics",
+    "title": "Telepractice Treatment of Residual Rhotic Errors Using App-Based Biofeedback: A Pilot Study",
+    "shortTitle": "App-based /r/ biofeedback via telepractice (pilot)",
+    "authors": "Peterson, L., Savarese, C., Campbell, T., Ma, Z., Simpson, K. O., & McAllister, T.",
+    "authorShort": "Peterson et al.",
+    "journal": "Language, Speech, and Hearing Services in Schools",
+    "year": 2022,
+    "pmid": "35050705",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9549922/",
+    "evidenceLevel": "2",
+    "evidenceType": "Single-case randomization design (n = 4)",
+    "areas": [
+      "Speech Sound Disorders"
+    ],
+    "ageRanges": [
+      "grades-3-5"
+    ],
+    "tags": [
+      "residual speech errors",
+      "/r/",
+      "rhotics",
+      "visual-acoustic biofeedback",
+      "app",
+      "telepractice"
+    ],
+    "summary": "Single-case randomization study of 4 children aged 9\u201310 with residual /r/ errors treated entirely by telepractice with an app (Speech Therapist's App for /r/ Treatment), with sessions randomly assigned to biofeedback or no biofeedback. All four responded to the overall treatment with moderate to very large effects.",
+    "researchFindings": [
+      "Four children aged 9\u201310 with residual errors on American English /r/ took part.",
+      "Sessions were randomly assigned to practice with or without visual-acoustic biofeedback, all using the Speech Therapist's App for /r/ Treatment and all via telepractice.",
+      "Progress was measured with blinded listener ratings of word probes.",
+      "All participants showed a clinically significant response to the treatment package, with moderate to very large effects.",
+      "One participant showed a significant advantage for biofeedback, though treatment order may confound this."
+    ],
+    "clinicalApplication": "App-based treatment for residual /r/ errors can work over telepractice. Visual-acoustic biofeedback is a tool to try, though its specific added benefit needs larger studies.",
+    "sessionStats": {
+      "bestFit": "Children aged 9\u201310 with residual /r/ errors"
+    },
+    "bestFitCriteria": [
+      "Older child with residual /r/ errors",
+      "Telepractice or app access",
+      "Motivated by visual feedback"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2028-07-17",
+    "addedMonth": "2026-12"
   }
 ]
