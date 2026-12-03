@@ -126,6 +126,12 @@ export default function TabLayout() {
         name="sessions"
         options={{ href: null }}
       />
+      {/* My Patient lives inside the tabs (hidden from the bar) so the bottom
+          Home / Browse / My Articles / Plans / Profile bar stays visible. */}
+      <Tabs.Screen
+        name="patient-search"
+        options={{ href: null }}
+      />
       <Tabs.Screen
         name="saved"
         options={{

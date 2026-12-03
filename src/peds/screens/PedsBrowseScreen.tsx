@@ -63,7 +63,18 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
     <SafeAreaView edges={['top']} style={styles.container}>
       {asTab ? (
         <View style={styles.tabHeader}>
-          <Text allowFontScaling={false} style={styles.tabTitle}>Browse</Text>
+          <View style={styles.tabTitleRow}>
+            <Text allowFontScaling={false} style={styles.tabTitle}>Browse</Text>
+            <Pressable
+              style={styles.patientBtn}
+              onPress={() => {
+                if (!isPremium()) { router.push('/paywall'); return; }
+                router.push('/patient-search');
+              }}
+            >
+              <Text allowFontScaling={false} style={styles.patientBtnText}>🔍 My patient</Text>
+            </Pressable>
+          </View>
           <Text allowFontScaling={false} style={styles.meta}>
             Pediatric research · {shown.length} {shown.length === 1 ? 'article' : 'articles'}
           </Text>
@@ -183,6 +194,12 @@ const styles = StyleSheet.create({
   title: { ...text.h3, color: colors.text },
   tabHeader: { paddingHorizontal: 20, paddingTop: 10, paddingBottom: 4, gap: 2 },
   tabTitle: { ...text.h2, color: colors.text },
+  tabTitleRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+  patientBtn: {
+    paddingHorizontal: 12, paddingVertical: 7, borderRadius: 999,
+    backgroundColor: colors.primaryLighter, borderWidth: 1.5, borderColor: colors.primary,
+  },
+  patientBtnText: { ...text.caption, color: colors.primaryDeep, fontFamily: 'Quicksand_700Bold' },
   searchBar: {
     flexDirection: 'row', alignItems: 'center', gap: 8, marginHorizontal: 20, marginTop: 6, marginBottom: 2,
     backgroundColor: colors.surface, borderWidth: 1.5, borderColor: colors.border, borderRadius: 12,

@@ -3,7 +3,7 @@
 // relevant to that presentation. Keyword matching maps clinical terms → ASHA
 // areas, tags, and article content without requiring any network call.
 
-import React, { useState, useRef, useCallback } from 'react';
+import React, { useState, useRef, useCallback, useEffect } from 'react';
 import {
   View,
   Text,
@@ -27,6 +27,8 @@ import { EVIDENCE_LABELS, EVIDENCE_COLORS, type Article, type AshaArea } from '@
 import { setBrowseArea } from '@/store/browseStore';
 import { usePracticeMode, showsAdult, showsPeds } from '@/peds/practiceMode';
 import { usePedsArticles, getPedsArticleById } from '@/peds/pedsArticles';
+import { useBrowseAudience } from '@/peds/browseAudience';
+import { BrowseAudienceSwitch } from '@/peds/components/AudienceSwitch';
 import { PEDS_AREAS } from '@/peds/options';
 import { areaEmoji } from '@/components/icons/areaVisuals';
 
@@ -297,7 +299,11 @@ const ResultCard: React.FC<{
 export const PatientScenarioScreen: React.FC = () => {
   const router = useRouter();
   const { articles: adultArticles } = useArticles();
-  const practiceMode = usePracticeMode(); // always 'adult' in the App Store build
+  // In Both mode the clinician picks Adult or Pediatric (the same switch as
+  // Browse), so examples, results and areas are always for one population.
+  const rawMode = usePracticeMode(); // always 'adult' in the App Store build
+  const pickedAudience = useBrowseAudience();
+  const practiceMode = rawMode === 'both' ? pickedAudience : rawMode;
   const pedsArticles = usePedsArticles();
   const articles = React.useMemo<Article[]>(
     () => [
@@ -356,10 +362,7 @@ export const PatientScenarioScreen: React.FC = () => {
     'child with vocal nodules',
     'student who uses an AAC device',
   ];
-  const EXAMPLES =
-    practiceMode === 'pediatric' ? PEDS_EXAMPLES
-    : practiceMode === 'both' ? [...PEDS_EXAMPLES.slice(0, 4), ...ADULT_EXAMPLES.slice(0, 4)]
-    : ADULT_EXAMPLES;
+  const EXAMPLES = practiceMode === 'pediatric' ? PEDS_EXAMPLES : ADULT_EXAMPLES;
 
   const handleSearch = useCallback((q: string) => {
     if (!q.trim()) return;
@@ -413,6 +416,14 @@ export const PatientScenarioScreen: React.FC = () => {
     }, 80);
   }, [articles, practiceMode]);
 
+  // Switching Adult ↔ Pediatric re-runs the current search for that population.
+  const lastModeRef = useRef(practiceMode);
+  useEffect(() => {
+    if (lastModeRef.current === practiceMode) return;
+    lastModeRef.current = practiceMode;
+    if (hasSearched && query.trim()) handleSearch(query);
+  }, [practiceMode, handleSearch, hasSearched, query]);
+
   const handleSendFeedback = () => {
     const trimmed = feedbackText.trim();
     if (!trimmed) return;
@@ -452,7 +463,7 @@ export const PatientScenarioScreen: React.FC = () => {
     <SafeAreaView edges={['top']} style={styles.container}>
       {/* Header */}
       <View style={styles.topBar}>
-        <Pressable onPress={() => router.back()} style={styles.backBtn}>
+        <Pressable onPress={() => router.navigate('/(tabs)/browse')} style={styles.backBtn}>
           <Text allowFontScaling={false} style={styles.backText}>← Browse</Text>
         </Pressable>
         <Text allowFontScaling={false} style={[styles.screenTitle, { flex: 1, textAlign: 'center' }]}>
@@ -487,6 +498,8 @@ export const PatientScenarioScreen: React.FC = () => {
           )}
         </Pressable>
       </View>
+
+      {rawMode === 'both' && <BrowseAudienceSwitch />}
 
       <Text allowFontScaling={false} style={styles.hint}>
         Describe your patient's diagnosis, deficits, or goals. The more detail, the better the match.
