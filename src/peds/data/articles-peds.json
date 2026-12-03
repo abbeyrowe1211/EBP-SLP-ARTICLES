@@ -6315,5 +6315,213 @@
     "isTreatmentFocused": false,
     "aowWeek": "2029-03-26",
     "addedMonth": "2026-12"
+  },
+  {
+    "id": "kang-2025-enhanced-milieu-teaching-meta",
+    "title": "Systematic Review and Meta-Analysis of Enhanced Milieu Teaching",
+    "shortTitle": "Enhanced Milieu Teaching: systematic review and meta-analysis",
+    "authors": "Kang, V. Y., Kim, S., Gregori, E. V., Maggin, D. M., Chow, J. C., & Zhao, H.",
+    "authorShort": "Kang et al.",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2025,
+    "pmid": "39666897",
+    "url": "https://pubs.asha.org/doi/10.1044/2024_JSLHR-24-00260",
+    "evidenceLevel": "1a",
+    "evidenceType": "Systematic review and meta-analysis (29 single-case and 17 group design studies, 1,590 children)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool",
+      "k-2"
+    ],
+    "tags": [
+      "Enhanced Milieu Teaching",
+      "EMT",
+      "naturalistic intervention",
+      "caregiver-implemented",
+      "early language",
+      "autism"
+    ],
+    "summary": "Meta-analysis of 46 studies (1,590 children aged 12\u201396 months) on Enhanced Milieu Teaching. Study quality was high, effects were similar whether EMT was used alone or with other components, and EMT was more effective when caregivers delivered it than when therapists did.",
+    "researchFindings": [
+      "Reviewed 29 single-case and 17 group design studies with 1,590 children.",
+      "39 of 46 studies met What Works Clearinghouse standards without reservations (low risk of bias).",
+      "Children were 12\u201396 months old; the largest groups were 25\u201336 months (n = 578) and 49\u201360 months (n = 559).",
+      "Diagnoses included language delay (n = 663), autism (n = 411), no diagnosis (n = 274), cleft palate (n = 102), developmental delay (n = 51), at risk for language delay (n = 51) and Down syndrome (n = 37).",
+      "Effects were comparable when EMT was implemented alone or with another intervention component.",
+      "EMT was more effective when implemented by caregivers than by therapists.",
+      "Most studies did not report enough participant demographics."
+    ],
+    "clinicalApplication": "Enhanced Milieu Teaching is a well-supported naturalistic approach for young children with emerging language. Coaching caregivers to use it may give the biggest effect.",
+    "sessionStats": {
+      "bestFit": "Children about 1\u20138 years old with emerging language (language delay, autism, Down syndrome and others)"
+    },
+    "bestFitCriteria": [
+      "Young child with emerging language",
+      "Caregiver available to be coached",
+      "Naturalistic play or routine-based sessions"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2029-04-02",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "capin-2023-skill-narrative-bilingual",
+    "title": "Evaluating the Efficacy of a Narrative Language Intervention for Bilingual Students",
+    "shortTitle": "SKILL narrative intervention works for bilingual students too",
+    "authors": "Capin, P., Vaughn, S., Gillam, S. L., Fall, A. M., Roberts, G., Israelsen-Augenstein, M., Holbrook, S., Wada, R., Dille, J., Hall, C., & Gillam, R. B.",
+    "authorShort": "Capin et al.",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2023,
+    "pmid": "37856086",
+    "url": "https://pubs.asha.org/doi/10.1044/2023_AJSLP-21-00185",
+    "evidenceLevel": "1b",
+    "evidenceType": "Secondary analysis of a randomized controlled trial (n = 355)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "narrative intervention",
+      "SKILL",
+      "bilingual",
+      "English learners",
+      "reading comprehension",
+      "school-based"
+    ],
+    "summary": "Secondary analysis of an RCT of the SKILL narrative language program with 355 Grade 1\u20134 students at risk for English language and literacy difficulties. Effects on narrative language were similar for bilingual (n = 148) and monolingual (n = 207) students, and bilingual students did not need a set level of English proficiency to benefit.",
+    "researchFindings": [
+      "355 Grade 1\u20134 students at risk for English language and literacy difficulties were randomized to SKILL or business-as-usual instruction.",
+      "SKILL has 37 manualized lessons in three phases: story structure and causal language, creating a situation model, and integration into long-term memory.",
+      "Outcomes included oral and written narrative language and reading comprehension in English.",
+      "SKILL's effects did not differ between monolinguals and bilinguals on most narrative language measures.",
+      "Effects did not vary based on pre-intervention language performance for either group."
+    ],
+    "clinicalApplication": "A structured narrative language program like SKILL can be used with bilingual students without waiting for them to reach a certain level of English proficiency.",
+    "sessionStats": {
+      "dose": "37 manualized lessons",
+      "bestFit": "Grade 1\u20134 students at risk for language and literacy difficulties, bilingual or monolingual"
+    },
+    "bestFitCriteria": [
+      "Elementary student with narrative language or literacy difficulties",
+      "Bilingual or English-learning students included"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2029-04-09",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "hall-2021-nonstandardized-assessment-pediatric-tbi",
+    "title": "Nonstandardized Assessment of Cognitive-Communication Abilities Following Pediatric Traumatic Brain Injury: A Scoping Review",
+    "shortTitle": "Real-world assessment of cognitive-communication after pediatric TBI",
+    "authors": "Hall, A., Lundine, J. P., & McCauley, R. J.",
+    "authorShort": "Hall et al.",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2021,
+    "pmid": "34351823",
+    "url": "https://pubs.asha.org/doi/10.1044/2021_AJSLP-20-00231",
+    "evidenceLevel": "3",
+    "evidenceType": "Scoping review (14 studies)",
+    "areas": [
+      "Cognitive-Communication"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "traumatic brain injury",
+      "nonstandardized assessment",
+      "discourse analysis",
+      "IADL",
+      "virtual reality",
+      "executive function"
+    ],
+    "summary": "Scoping review of 14 studies on nonstandardized assessment of cognitive-communication after pediatric TBI (reported age ranges spanned 4\u201320 years, most within about 7\u201317). Discourse analysis, observation during daily-living tasks, virtual reality tasks, structured cognitive tasks and functional rating scales can capture real-world difficulties that standardized tests may miss.",
+    "researchFindings": [
+      "504 unique articles were screened (2000\u20132019); 14 met full inclusion criteria.",
+      "Five types of nonstandardized assessment were found: discourse analysis (3), observation during an instrumental activity of daily living (4), virtual reality tasks (3), structured cognitive tasks (2) and functional rating scales (2).",
+      "Participants in the included studies were children and adolescents, with reported age ranges spanning 4 to 20 years, most within about 7\u201317.",
+      "Skills targeted included attention, working memory, self-regulation, planning, multitasking, social problem-solving, inferencing and macrolevel discourse.",
+      "Even severely impaired survivors of pediatric TBI can score in the average range on standardized tests.",
+      "Most studies compared nonstandardized results with standardized subtests and checklists; more validation research is needed."
+    ],
+    "clinicalApplication": "After pediatric TBI, don't rely on standardized scores alone. Add discourse samples, observation of real-life tasks or functional rating scales to capture cognitive-communication difficulties in everyday contexts.",
+    "sessionStats": {
+      "bestFit": "School-age children and adolescents after TBI"
+    },
+    "bestFitCriteria": [
+      "Child or teen after TBI",
+      "Standardized scores don't match real-world difficulties"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": false,
+    "access": "asha",
+    "aowWeek": "2029-04-16",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "kefford-2024-feeding-food-allergies-scoping",
+    "title": "Feeding Characteristics in Children With Food Allergies: A Scoping Review",
+    "shortTitle": "Feeding difficulties in children with food allergies",
+    "authors": "Kefford, J., Marshall, J., Packer, R. L., & Ward, E. C.",
+    "authorShort": "Kefford et al.",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2024,
+    "pmid": "38040005",
+    "url": "https://pubs.asha.org/doi/10.1044/2023_JSLHR-23-00303",
+    "evidenceLevel": "3",
+    "evidenceType": "Scoping review (40 papers)",
+    "areas": [
+      "Feeding & Swallowing"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "food allergy",
+      "pediatric feeding disorder",
+      "food refusal",
+      "feeding aversion",
+      "IgE",
+      "psychosocial"
+    ],
+    "summary": "Scoping review of 40 papers on feeding in children aged 0\u201318 with current or past food allergies. Food refusal or aversion, anxiety with eating and poor intake were most often reported, along with slow eating, immature diet and delayed oral sensory-motor skills.",
+    "researchFindings": [
+      "Included papers (2001\u20132022) describing feeding skill and psychosocial characteristics in children aged 0\u201318 with current or past food allergy.",
+      "40 papers were included: 22 on non-IgE-mediated, 11 on IgE-mediated and 4 nonspecific.",
+      "In the psychosocial domain, food refusal/aversion, anxiety with eating and poor intake were the most frequently reported, regardless of allergy subtype.",
+      "Less was reported on feeding skills, but slowness in eating, immature diet and delays in oral sensory-motor skills were described.",
+      "Characteristics mapped across the feeding skill and psychosocial domains of pediatric feeding disorder."
+    ],
+    "clinicalApplication": "Ask about food allergy history when evaluating a child for feeding difficulties, and screen children with food allergies for food refusal, eating anxiety and oral-motor delays.",
+    "sessionStats": {
+      "bestFit": "Children with current or past food allergies and feeding concerns"
+    },
+    "bestFitCriteria": [
+      "Current or past food allergy",
+      "Food refusal, eating anxiety or limited diet"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": false,
+    "access": "asha",
+    "aowWeek": "2029-04-23",
+    "addedMonth": "2026-12"
   }
 ]
