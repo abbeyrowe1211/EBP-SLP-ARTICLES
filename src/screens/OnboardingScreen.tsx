@@ -22,10 +22,13 @@ import { useArticles } from '@/context/ArticlesContext';
 import { PEDS_ENABLED } from '@/peds/flags';
 import { PracticeModePicker } from '@/peds/components/PracticeModePicker';
 import {
-  type NotifFrequency,
-  getNotifFrequency,
-  setNotifFrequency,
+  getMotivationNotifEnabled,
+  setMotivationNotifEnabled,
+  getNewArticleAlertsEnabled,
+  setNewArticleAlertsEnabled,
 } from '@/services/notificationService';
+import { getFactNotifEnabled, setFactNotifEnabled } from '@/services/factNotifications';
+import { getAowEnabled, setAowEnabled } from '@/services/articleOfWeekService';
 
 // Rounded down to the nearest 10 so the onboarding copy stays accurate as
 // articles are added — computed from the live (remote-synced) article count
@@ -267,18 +270,19 @@ const MyPatientSlide: React.FC = () => (
   </ScrollView>
 );
 
-const NOTIF_OPTIONS: { value: NotifFrequency; icon: string; title: string; desc: string }[] = [
-  { value: 'off', icon: '🔕', title: "Don't send reminders", desc: "I'll check in on my own." },
-  { value: 'weekly', icon: '📅', title: 'Weekly', desc: 'A gentle nudge once a week.' },
-  { value: 'monthly', icon: '🗓️', title: 'Monthly', desc: 'Just a once-a-month check-in.' },
-  { value: 'on-update', icon: '📚', title: 'When new articles are added', desc: 'Only hear from us when there’s new research.' },
+type NotifKey = 'fact' | 'nudge' | 'aow' | 'newArticles';
+const NOTIF_OPTIONS: { value: NotifKey; icon: string; title: string; desc: string }[] = [
+  { value: 'fact', icon: '🧠', title: '1-minute research fact', desc: 'One finding a day from a study, linked to the article.' },
+  { value: 'nudge', icon: '💜', title: 'Daily nudge', desc: 'A quick daily reminder to check the evidence.' },
+  { value: 'aow', icon: '📖', title: 'Article of the Week', desc: "A heads-up when the week's featured article changes." },
+  { value: 'newArticles', icon: '📚', title: 'New articles added', desc: 'Only when new research lands in the app.' },
 ];
 
 const NotificationsSlide: React.FC<{
-  value: NotifFrequency;
-  saving: boolean;
-  onSelect: (freq: NotifFrequency) => void;
-}> = ({ value, saving, onSelect }) => (
+  value: Record<NotifKey, boolean>;
+  saving: NotifKey | null;
+  onToggle: (key: NotifKey) => void;
+}> = ({ value, saving, onToggle }) => (
   <ScrollView contentContainerStyle={styles.slideScroll} showsVerticalScrollIndicator={false}>
     <LinearGradient
       colors={[colors.pastelBlue, colors.pastelMint]}
@@ -287,28 +291,30 @@ const NotificationsSlide: React.FC<{
       <Text allowFontScaling={false} style={styles.iconEmoji}>🔔</Text>
     </LinearGradient>
     <Text allowFontScaling={false} style={styles.slideTitle}>Stay in the loop</Text>
-    <Text allowFontScaling={false} style={styles.slideSubtitle}>Choose how often you'd like a reminder — you can always change this later in Profile</Text>
+    <Text allowFontScaling={false} style={styles.slideSubtitle}>Pick any you'd like. You can set times and change these anytime in Profile</Text>
 
     <View style={styles.notifOptionList}>
       {NOTIF_OPTIONS.map((opt) => {
-        const active = value === opt.value;
+        const active = value[opt.value];
         return (
           <Pressable
             key={opt.value}
             style={[styles.notifOptionCard, active && styles.notifOptionCardActive]}
-            onPress={() => onSelect(opt.value)}
-            disabled={saving}
+            onPress={() => onToggle(opt.value)}
+            disabled={saving !== null}
+            accessibilityRole="checkbox"
+            accessibilityState={{ checked: active }}
           >
             <Text allowFontScaling={false} style={styles.notifOptionIcon}>{opt.icon}</Text>
             <View style={styles.notifOptionTextWrap}>
               <Text allowFontScaling={false} style={[styles.notifOptionTitle, active && styles.notifOptionTitleActive]}>{opt.title}</Text>
               <Text allowFontScaling={false} style={styles.notifOptionDesc}>{opt.desc}</Text>
             </View>
-            {saving && active ? (
+            {saving === opt.value ? (
               <ActivityIndicator size="small" color={colors.primaryDark} />
             ) : (
-              <View style={[styles.notifRadio, active && styles.notifRadioActive]}>
-                {active && <View style={styles.notifRadioDot} />}
+              <View style={[styles.notifRadio, { borderRadius: 6 }, active && styles.notifRadioActive, active && { backgroundColor: colors.primary }]}>
+                {active && <Text allowFontScaling={false} style={{ color: colors.surface, fontSize: 12, fontFamily: 'Quicksand_700Bold' }}>✓</Text>}
               </View>
             )}
           </Pressable>
@@ -413,18 +419,24 @@ export const OnboardingScreen: React.FC = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
   // In review mode PHI is already acknowledged; don't gate the button
   const [phiAcknowledged, setPhiAcknowledged] = useState(isReviewMode);
-  const [notifFreq, setNotifFreqState] = useState<NotifFrequency>('off');
-  const [notifSaving, setNotifSaving] = useState(false);
+  const [notifOn, setNotifOn] = useState<Record<NotifKey, boolean>>({ fact: false, nudge: false, aow: false, newArticles: false });
+  const [notifSaving, setNotifSaving] = useState<NotifKey | null>(null);
 
   useEffect(() => {
-    getNotifFrequency().then(setNotifFreqState).catch(() => {});
+    Promise.all([getFactNotifEnabled(), getMotivationNotifEnabled(), getAowEnabled(), getNewArticleAlertsEnabled()])
+      .then(([fact, nudge, aow, newArticles]) => setNotifOn({ fact, nudge, aow, newArticles }))
+      .catch(() => {});
   }, []);
 
-  const handleSelectNotifFreq = async (freq: NotifFrequency) => {
-    setNotifSaving(true);
+  const handleToggleNotif = async (key: NotifKey) => {
+    const next = !notifOn[key];
+    setNotifSaving(key);
     try {
-      await setNotifFrequency(freq);
-      setNotifFreqState(freq);
+      if (key === 'fact') await setFactNotifEnabled(next);
+      else if (key === 'nudge') await setMotivationNotifEnabled(next);
+      else if (key === 'aow') await setAowEnabled(next);
+      else await setNewArticleAlertsEnabled(next);
+      setNotifOn((prev) => ({ ...prev, [key]: next }));
     } catch (e: any) {
       if (e?.message === 'notification_permission_denied') {
         // iOS only shows the system permission prompt once per install — if
@@ -443,7 +455,7 @@ export const OnboardingScreen: React.FC = () => {
         Alert.alert('Error', 'Could not save your notification preference. You can set this later in Profile.');
       }
     } finally {
-      setNotifSaving(false);
+      setNotifSaving(null);
     }
   };
 
@@ -481,9 +493,9 @@ export const OnboardingScreen: React.FC = () => {
         case 'mypatient':  return <MyPatientSlide />;
         case 'notifications': return (
           <NotificationsSlide
-            value={notifFreq}
+            value={notifOn}
             saving={notifSaving}
-            onSelect={handleSelectNotifFreq}
+            onToggle={handleToggleNotif}
           />
         );
         case 'getstarted': return <GetStartedSlide />;

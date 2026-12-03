@@ -33,10 +33,13 @@ import { getArticleOfWeek } from '@/services/articleOfWeekService';
 import { getDraft, type SessionDraft } from '@/services/sessionDraftStorage';
 import { hapticMedium } from '@/utils/haptics';
 import { MonthlyRecapModal } from '@/components/MonthlyRecapCard';
+import { getTodaysFact, type ResearchFact, type FactArticle } from '@/services/researchFact';
+import { refreshFactNotifications } from '@/services/factNotifications';
+import { refreshAowNotifications } from '@/services/articleOfWeekService';
 import { NewThisMonthSection } from '@/components/NewThisMonthSection';
 import { AnnualUpgradeCard } from '@/components/AnnualUpgradeCard';
 import { TopicRequestCard } from '@/components/TopicRequestCard';
-import { scheduleNextRecapNotification, getLastMonthRecap, isRecapUnseen, markRecapSeen, type MonthlyRecap } from '@/services/monthlyRecap';
+import { getLastMonthRecap, isRecapUnseen, markRecapSeen, type MonthlyRecap } from '@/services/monthlyRecap';
 import { PedsHomeSection } from '@/peds/components/PedsHomeSection';
 import { usePracticeMode, showsAdult, showsPeds } from '@/peds/practiceMode';
 import { usePedsArticles } from '@/peds/pedsArticles';
@@ -434,8 +437,19 @@ export const HomeScreen = () => {
 
   useFocusEffect(useCallback(() => { load().catch(() => {}); }, [load]));
 
-  // Keep next month's recap notification queued (no-op without permission)
-  useEffect(() => { scheduleNextRecapNotification(); }, []);
+  // Today's 1-minute research fact (a verbatim finding from one article in
+  // the user's library), plus keeping the fact / Article of the Week
+  // notification queues in step with the current mode and library.
+  const [todaysFact, setTodaysFact] = useState<ResearchFact | null>(null);
+  useEffect(() => {
+    let cancelled = false;
+    getTodaysFact(practiceMode, articles as unknown as FactArticle[], pedsArticles as unknown as FactArticle[])
+      .then((f) => { if (!cancelled) setTodaysFact(f); })
+      .catch(() => {});
+    refreshFactNotifications();
+    refreshAowNotifications();
+    return () => { cancelled = true; };
+  }, [practiceMode, articles.length, pedsArticles.length]);
 
   // Recompute article of the week whenever articles load
   useEffect(() => {
@@ -628,6 +642,25 @@ export const HomeScreen = () => {
               </Pressable>
             );
           })}
+
+        {/* 1-minute research fact: one finding, word for word, from one article */}
+        {todaysFact && (
+          <Pressable
+            style={styles.factCard}
+            onPress={() => todaysFact.peds
+              ? router.push({ pathname: '/peds/article/[id]', params: { id: todaysFact.articleId } })
+              : router.push({ pathname: '/article/[id]', params: { id: todaysFact.articleId } })}
+            accessibilityRole="button"
+            accessibilityLabel={`1-minute research fact from ${todaysFact.shortTitle}. Opens the article.`}
+          >
+            <Text allowFontScaling={false} style={styles.factLabel}>🧠  1-MINUTE RESEARCH</Text>
+            <Text allowFontScaling={false} style={styles.factText}>{todaysFact.fact}</Text>
+            <Text allowFontScaling={false} style={styles.factSource} numberOfLines={2}>
+              From: {todaysFact.shortTitle} · {todaysFact.authorShort}, {todaysFact.year}
+            </Text>
+            <Text allowFontScaling={false} style={styles.factLink}>Read the article →</Text>
+          </Pressable>
+        )}
 
         {/* Latest monthly research drop */}
         <NewThisMonthSection
@@ -896,6 +929,38 @@ const styles = StyleSheet.create({
   draftBannerArrow: { ...text.h3, color: '#92400E', opacity: 0.6 },
 
   // ── Article of the week ──
+  factCard: {
+    marginTop: 14,
+    marginBottom: 4,
+    borderRadius: 18,
+    borderWidth: 1.5,
+    borderColor: colors.pastelBlue,
+    backgroundColor: colors.surface,
+    padding: 16,
+    gap: 8,
+  },
+  factLabel: {
+    fontFamily: 'Quicksand_700Bold',
+    fontSize: 11,
+    letterSpacing: 1,
+    color: colors.pastelBlueDeep,
+  },
+  factText: {
+    fontFamily: 'Quicksand_600SemiBold',
+    fontSize: 15,
+    lineHeight: 21,
+    color: colors.text,
+  },
+  factSource: {
+    fontFamily: 'Quicksand_500Medium',
+    fontSize: 12,
+    color: colors.textMuted,
+  },
+  factLink: {
+    fontFamily: 'Quicksand_700Bold',
+    fontSize: 13,
+    color: colors.primaryDark,
+  },
   weekCard: {
     marginTop: 14,
     marginBottom: 4,

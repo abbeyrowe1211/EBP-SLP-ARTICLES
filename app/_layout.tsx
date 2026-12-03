@@ -27,7 +27,8 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import Purchases from 'react-native-purchases';
 import { colors } from '@/theme/colors';
 import { ArticlesProvider } from '@/context/ArticlesContext';
-import { refillMotivationNotifications } from '@/services/notificationService';
+import { refillMotivationNotifications, migrateNotificationSettings } from '@/services/notificationService';
+import { refillAowNotifications } from '@/services/articleOfWeekService';
 import { REVENUECAT_API_KEY, setCustomerInfo } from '@/config/premium';
 
 SplashScreen.preventAutoHideAsync();
@@ -83,7 +84,9 @@ export default function RootLayout() {
 
     // Hide the native OS splash now that fonts are ready
     SplashScreen.hideAsync();
-    refillMotivationNotifications();
+    migrateNotificationSettings()
+      .then(() => Promise.all([refillMotivationNotifications(), refillAowNotifications()]))
+      .catch(() => {});
 
     // ── RevenueCat ────────────────────────────────────────────────────────────
     Purchases.configure({ apiKey: REVENUECAT_API_KEY });

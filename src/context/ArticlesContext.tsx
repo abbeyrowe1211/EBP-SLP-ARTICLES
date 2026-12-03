@@ -19,6 +19,7 @@ import {
   fetchAndCacheRemoteArticles,
 } from '@/services/remoteArticlesService';
 import { detectNewArticles } from '@/data/newArticles';
+import { getNewArticleAlertsEnabled } from '@/services/notificationService';
 
 // ─── Module-level cache so getArticleById always has access ──────────────────
 let _articleCache: Article[] = BUNDLED_ARTICLES;
@@ -49,9 +50,8 @@ export const useArticles = () => useContext(ArticlesContext);
 
 // ─── Local notification when new content lands ───────────────────────────────
 // Fires the moment the app detects new articles during a background refresh.
-// Only fires if notification permission was already granted elsewhere (Article
-// of the Week / motivational reminders) — this code path never prompts for
-// permission on its own, since that'd be a surprising place to ask.
+// Only fires if the user turned on "New articles added" (which is where
+// permission is asked) — this code path never prompts on its own.
 
 function describeNewArticles(newArticles: Article[]): string {
   const count = newArticles.length;
@@ -72,6 +72,8 @@ async function notifyNewArticles(newArticles: Article[]): Promise<void> {
   try {
     const { status } = await Notifications.getPermissionsAsync();
     if (status !== 'granted') return;
+    // Only when the user turned on "New articles added" in Profile.
+    if (!(await getNewArticleAlertsEnabled())) return;
     await Notifications.scheduleNotificationAsync({
       content: {
         title: '📚 New research added',

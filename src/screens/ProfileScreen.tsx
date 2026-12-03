@@ -40,6 +40,7 @@ import {
   DAY_LABELS,
   DAY_FULL_LABELS,
 } from '@/services/notificationService';
+import { getFactNotifEnabled, getFactHour, setFactNotifEnabled, setFactHour } from '@/services/factNotifications';
 import {
   getAowEnabled,
   setAowEnabled,
@@ -149,6 +150,8 @@ export const ProfileScreen: React.FC = () => {
   const [aowDay, setAowDayState] = useState<number>(2);  // default Monday
   const [aowHour, setAowHourState] = useState<number>(9);
   const [notifExpanded, setNotifExpanded] = useState(false);
+  const [factEnabled, setFactEnabledState] = useState(false);
+  const [factHour, setFactHourState] = useState<number>(8);
   const [customCues, setCustomCues] = useState<string[]>([]);
   const [stats, setStats]         = useState({ patients: 0, plans: 0, sessions: 0, trials: 0 });
   const [editingProfile, setEditingProfile] = useState(false);
@@ -193,14 +196,11 @@ export const ProfileScreen: React.FC = () => {
     try { if (settingsRaw) setSettings({ ...DEFAULT_SETTINGS, ...JSON.parse(settingsRaw) }); } catch {}
     try { if (cueVisRaw) setCueVisibility(JSON.parse(cueVisRaw)); } catch {}
     try { if (cuesRaw) setCustomCues(JSON.parse(cuesRaw)); } catch {}
-    // Weekly reminders were retired in favor of Monthly / On Update —
-    // migrate anyone still on 'weekly' so their schedule stays in sync.
-    if (freq === 'weekly') {
-      setNotifFrequency('monthly').catch(() => {});
-      setNotifFreq('monthly');
-    } else {
-      setNotifFreq(freq);
-    }
+    // Weekly/monthly reminders were retired; they now mean "new articles"
+    // (migrateNotificationSettings() updates the stored value on app open).
+    setNotifFreq(freq === 'weekly' || freq === 'monthly' ? 'on-update' : freq);
+    getFactNotifEnabled().then(setFactEnabledState).catch(() => {});
+    getFactHour().then(setFactHourState).catch(() => {});
     setNotifDayState(day);
     setNotifHourState(hour);
     setMotivHourState(motivHourVal);
@@ -268,19 +268,45 @@ export const ProfileScreen: React.FC = () => {
     }
   };
 
-  // Article Reminders uses a 3-way frequency (weekly/monthly/on-update) rather
-  // than a plain boolean, but the header switch just needs an on/off view of
-  // it — off turns it off, on restores whatever frequency was last chosen
-  // (defaulting to weekly the very first time).
-  const lastNotifFreqRef = React.useRef<NotifFrequency>('monthly');
+  // New-article alerts are a plain on/off switch now.
   const handleNotifToggle = async (value: boolean) => {
-    if (value) {
-      const restore = lastNotifFreqRef.current !== 'off' ? lastNotifFreqRef.current : 'monthly';
-      await handleNotifFreq(restore);
-    } else {
-      if (notifFreq !== 'off') lastNotifFreqRef.current = notifFreq;
-      await handleNotifFreq('off');
+    await handleNotifFreq(value ? 'on-update' : 'off');
+  };
+
+  const showBlockedAlert = (what: string) => Alert.alert(
+    'Notifications blocked',
+    `Notifications are turned off for EBP-SLP. Turn them on in Settings to receive ${what}.`,
+    [
+      { text: 'Not now', style: 'cancel' },
+      { text: 'Open Settings', onPress: () => Linking.openSettings().catch(() => {}) },
+    ],
+  );
+
+  const handleFactToggle = async (value: boolean) => {
+    try {
+      await setFactNotifEnabled(value);
+      setFactEnabledState(value);
+    } catch (e: any) {
+      if (e?.message === 'notification_permission_denied') showBlockedAlert('your daily research fact');
+      else Alert.alert('Error', 'Could not update notification settings. Try again.');
     }
+  };
+
+  const handlePickFactTime = () => {
+    const TIME_OPTIONS = [6, 7, 8, 9, 10, 12, 15, 17, 19, 20];
+    const buttons = TIME_OPTIONS.map((hour) => ({
+      text: (hour === factHour ? '✓ ' : '') + formatHour(hour),
+      onPress: async () => {
+        try {
+          await setFactHour(hour);
+          setFactHourState(hour);
+        } catch {}
+      },
+    }));
+    Alert.alert('Research fact time', 'What time should your daily research fact arrive?', [
+      ...buttons,
+      { text: 'Cancel', style: 'cancel' as const },
+    ]);
   };
 
   const handleMotivationToggle = async (value: boolean) => {
@@ -449,7 +475,7 @@ export const ProfileScreen: React.FC = () => {
         } catch {}
       },
     }));
-    Alert.alert('Nudge time', 'What time should motivation nudges send?', [
+    Alert.alert('Nudge time', 'What time should your daily nudge send?', [
       ...buttons,
       { text: 'Cancel', style: 'cancel' as const },
     ]);
@@ -806,55 +832,69 @@ export const ProfileScreen: React.FC = () => {
 
           {notifExpanded && (
             <>
-              {/* Card 1 — Article Reminders */}
+              {/* Card 1 — 1-minute research fact */}
               <View style={[styles.sectionCard, { marginBottom: 10 }]}>
                 <View style={styles.notifCardHeader}>
-                  <Text allowFontScaling={false} style={styles.notifCardTitle}>📅  Article Reminders</Text>
+                  <Text allowFontScaling={false} style={styles.notifCardTitle}>🧠  1-Minute Research Fact</Text>
                   <Switch
-                    value={notifFreq !== 'off'}
-                    onValueChange={handleNotifToggle}
+                    value={factEnabled}
+                    onValueChange={handleFactToggle}
                     trackColor={{ false: colors.border, true: colors.primary }}
                     thumbColor={colors.surface}
                   />
                 </View>
                 <Text allowFontScaling={false} style={styles.notifCardCaption}>
-                  Get notified when new research articles are added to EBP-SLP.
+                  One finding a day, straight from a study in the library. Tap it to open the article.
                 </Text>
-                {notifFreq !== 'off' && (
+                {factEnabled && (
                   <View style={[styles.notifCardBody, { borderTopWidth: 1, borderTopColor: colors.border }]}>
-                    <View style={styles.notifFreqRow}>
-                      {(['monthly', 'on-update'] as NotifFrequency[]).map((f) => (
-                        <Pressable
-                          key={f}
-                          style={[styles.segment, notifFreq === f && styles.segmentActive]}
-                          onPress={() => handleNotifFreq(f)}
-                        >
-                          <Text allowFontScaling={false} style={[styles.segmentText, notifFreq === f && styles.segmentTextActive]}>
-                            {f === 'monthly' ? 'Monthly' : 'On Update'}
-                          </Text>
+                    <View style={styles.notifPickerRow}>
+                      <View style={styles.notifPickerGroup}>
+                        <Text allowFontScaling={false} style={styles.notifPickerLabel}>Time</Text>
+                        <Pressable onPress={handlePickFactTime} style={styles.pickerChip}>
+                          <Text allowFontScaling={false} style={styles.pickerChipText}>{formatHour(factHour)} ▾</Text>
                         </Pressable>
-                      ))}
-                    </View>
-                    {notifFreq === 'monthly' && (
-                      <View style={styles.notifPickerRow}>
-                        <View style={styles.notifPickerGroup}>
-                          <Text allowFontScaling={false} style={styles.notifPickerLabel}>Time</Text>
-                          <Pressable onPress={handlePickTime} style={styles.pickerChip}>
-                            <Text allowFontScaling={false} style={styles.pickerChipText}>{formatHour(notifHour)} ▾</Text>
-                          </Pressable>
-                        </View>
                       </View>
-                    )}
+                    </View>
                     <Text allowFontScaling={false} style={styles.notifSummary}>
-                      🔔{'  '}{notifFreq === 'monthly'
-                        ? `1st of each month at ${formatHour(notifHour)}`
-                        : 'Fires when new articles are added to EBP-SLP'}
+                      🧠{'  '}Every day at {formatHour(factHour)}
                     </Text>
                   </View>
                 )}
               </View>
 
-              {/* Card 2 — Article of the Week */}
+              {/* Card 2 — Daily nudge */}
+              <View style={[styles.sectionCard, { marginBottom: 10 }]}>
+                <View style={styles.notifCardHeader}>
+                  <Text allowFontScaling={false} style={styles.notifCardTitle}>💜  Daily Nudge</Text>
+                  <Switch
+                    value={motivationEnabled}
+                    onValueChange={handleMotivationToggle}
+                    trackColor={{ false: colors.border, true: colors.primary }}
+                    thumbColor={colors.surface}
+                  />
+                </View>
+                <Text allowFontScaling={false} style={styles.notifCardCaption}>
+                  A quick reminder and a little encouragement to keep checking the evidence.
+                </Text>
+                {motivationEnabled && (
+                  <View style={[styles.notifCardBody, { borderTopWidth: 1, borderTopColor: colors.border }]}>
+                    <View style={styles.notifPickerRow}>
+                      <View style={styles.notifPickerGroup}>
+                        <Text allowFontScaling={false} style={styles.notifPickerLabel}>Time</Text>
+                        <Pressable onPress={handlePickMotivTime} style={styles.pickerChip}>
+                          <Text allowFontScaling={false} style={styles.pickerChipText}>{formatHour(motivHour)} ▾</Text>
+                        </Pressable>
+                      </View>
+                    </View>
+                    <Text allowFontScaling={false} style={styles.notifSummary}>
+                      🔔{'  '}Every day at {formatHour(motivHour)}
+                    </Text>
+                  </View>
+                )}
+              </View>
+
+              {/* Card 3 — Article of the Week */}
               <View style={[styles.sectionCard, { marginBottom: 10 }]}>
                 <View style={styles.notifCardHeader}>
                   <Text allowFontScaling={false} style={styles.notifCardTitle}>📖  Article of the Week</Text>
@@ -885,61 +925,26 @@ export const ProfileScreen: React.FC = () => {
                       </View>
                     </View>
                     <Text allowFontScaling={false} style={styles.notifSummary}>
-                      📖{'  '}Every {DAY_FULL_LABELS[aowDay - 1]} at {formatHour(aowHour)} — rotating EBP article
+                      📖{'  '}Every {DAY_FULL_LABELS[aowDay - 1]} at {formatHour(aowHour)}
                     </Text>
                   </View>
                 )}
               </View>
 
-              {/* Card 3 — Motivation Nudges */}
+              {/* Card 4 — New articles */}
               <View style={styles.sectionCard}>
                 <View style={styles.notifCardHeader}>
-                  <Text allowFontScaling={false} style={styles.notifCardTitle}>💜  Motivation Nudges</Text>
+                  <Text allowFontScaling={false} style={styles.notifCardTitle}>📚  New Articles Added</Text>
                   <Switch
-                    value={motivationEnabled}
-                    onValueChange={handleMotivationToggle}
+                    value={notifFreq !== 'off'}
+                    onValueChange={handleNotifToggle}
                     trackColor={{ false: colors.border, true: colors.primary }}
                     thumbColor={colors.surface}
                   />
                 </View>
                 <Text allowFontScaling={false} style={styles.notifCardCaption}>
-                  Quotes and encouragement to keep you checking the evidence.
+                  Get a heads-up as soon as new research articles are added to EBP-SLP.
                 </Text>
-                {motivationEnabled && (
-                  <View style={[styles.notifCardBody, { borderTopWidth: 1, borderTopColor: colors.border }]}>
-                    <View style={styles.notifPickerGroup}>
-                      <Text allowFontScaling={false} style={styles.notifPickerLabel}>Days</Text>
-                      <View style={styles.dayToggleRow}>
-                        {DAY_LABELS.map((label, idx) => {
-                          const dayNum = idx + 1;
-                          const active = motivDays.includes(dayNum);
-                          return (
-                            <Pressable
-                              key={dayNum}
-                              style={[styles.dayToggleChip, active && styles.dayToggleChipActive]}
-                              onPress={() => toggleMotivDay(dayNum)}
-                            >
-                              <Text allowFontScaling={false} style={[styles.dayToggleChipText, active && styles.dayToggleChipTextActive]}>
-                                {label}
-                              </Text>
-                            </Pressable>
-                          );
-                        })}
-                      </View>
-                    </View>
-                    <View style={[styles.notifPickerRow, { marginTop: 10 }]}>
-                      <View style={styles.notifPickerGroup}>
-                        <Text allowFontScaling={false} style={styles.notifPickerLabel}>Time</Text>
-                        <Pressable onPress={handlePickMotivTime} style={styles.pickerChip}>
-                          <Text allowFontScaling={false} style={styles.pickerChipText}>{formatHour(motivHour)} ▾</Text>
-                        </Pressable>
-                      </View>
-                    </View>
-                    <Text allowFontScaling={false} style={styles.notifSummary}>
-                      🔔{'  '}Every {motivDays.map((d) => DAY_FULL_LABELS[d - 1]).join(', ')} at {formatHour(motivHour)} — quotes &amp; tips
-                    </Text>
-                  </View>
-                )}
               </View>
             </>
           )}

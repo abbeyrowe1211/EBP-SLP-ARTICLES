@@ -27,13 +27,16 @@ const styles = StyleSheet.create({
   },
 });
 
-// Tapping a "new research" / article-reminder notification opens the New
-// research screen directly; the monthly recap opens Home (recap card + new
-// research row), instead of wherever the app happened to be.
+// Tapping a notification opens the matching screen instead of wherever the
+// app happened to be: new-article alerts open New research; Article of the
+// Week and the daily research fact open their article (Home if a notification
+// covers both libraries).
 const NOTIF_ROUTES: Record<string, string> = {
   newArticles: '/new-research',
   'article-reminder': '/new-research',
   'monthly-recap': '/(tabs)',
+  articleOfWeek: '/(tabs)',
+  researchFact: '/(tabs)',
 };
 const KEY_LAST_HANDLED_NOTIF = 'ebp_slp_last_handled_notif_v1';
 
@@ -44,14 +47,19 @@ function useOpenNewResearchFromNotifications() {
   useEffect(() => {
     if (!last) return;
     const req = last.notification.request;
-    const type = (req.content.data as any)?.type;
-    const route = NOTIF_ROUTES[type];
+    const data = (req.content.data as any) ?? {};
+    const route = NOTIF_ROUTES[data.type];
     if (!route) return;
     (async () => {
       try {
         // Only handle each tap once (the last response survives restarts).
         if ((await AsyncStorage.getItem(KEY_LAST_HANDLED_NOTIF)) === req.identifier) return;
         await AsyncStorage.setItem(KEY_LAST_HANDLED_NOTIF, req.identifier);
+        if (typeof data.articleId === 'string' && data.articleId) {
+          if (data.peds) router.push({ pathname: '/peds/article/[id]', params: { id: data.articleId } });
+          else router.push({ pathname: '/article/[id]', params: { id: data.articleId } });
+          return;
+        }
         router.navigate(route as any);
       } catch {}
     })();

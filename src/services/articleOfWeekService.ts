@@ -11,6 +11,8 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { type Article } from '@/data/articles';
 import { getArticles } from '@/context/ArticlesContext';
 import { requestNotifPermission } from '@/services/notificationService';
+import { getPedsArticles } from '@/peds/pedsArticles';
+import { getPracticeMode } from '@/peds/practiceMode';
 
 const KEY_AOW_ENABLED = 'ebp_slp_aow_enabled_v1';
 const KEY_AOW_DAY     = 'ebp_slp_aow_day_v1';  // 1=Sun, 2=Mon … 7=Sat (default 2 = Monday)
@@ -136,25 +138,36 @@ async function scheduleAowBatch(): Promise<void> {
   firstTarget.setDate(now.getDate() + daysUntilTarget);
   firstTarget.setHours(storedHour, 0, 0, 0);
 
-  // Use whatever article list the Home screen card is currently showing
-  // (bundled at first launch, then the live GitHub-synced list once it loads)
-  // so the notification and the card can never point at different pools.
-  const currentArticles = getArticles();
+  // Same pools the Home cards use, filtered by practice mode, so the
+  // notification and the card can never point at different articles.
+  const mode = getPracticeMode();
+  const adultPool = mode === 'pediatric' ? [] : getArticles();
+  const pedsPool = mode === 'adult' ? [] : getPedsArticles();
 
   for (let i = 0; i < AOW_BATCH; i++) {
-    const article = getArticleOfWeek(currentArticles, i);
-    if (!article) continue;
+    const adult = getArticleOfWeek(adultPool, i);
+    const peds = getArticleOfWeek(pedsPool, i);
+    if (!adult && !peds) continue;
+
+    let body: string;
+    let data: Record<string, unknown>;
+    if (adult && peds) {
+      body = `Adults: ${adult.shortTitle} · Pediatrics: ${peds.shortTitle}`;
+      data = { type: 'articleOfWeek' };
+    } else if (peds) {
+      body = `${peds.shortTitle} — ${peds.areas[0]} · Open EBP-SLP to explore.`;
+      data = { type: 'articleOfWeek', articleId: peds.id, peds: true };
+    } else {
+      body = `${adult!.shortTitle} — ${adult!.areas[0]} · Open EBP-SLP to explore.`;
+      data = { type: 'articleOfWeek', articleId: adult!.id };
+    }
 
     const fireMs = firstTarget.getTime() + i * 7 * 24 * 60 * 60 * 1000;
     const secondsFromNow = Math.floor((fireMs - Date.now()) / 1000);
     if (secondsFromNow <= 0) continue;
 
     await Notifications.scheduleNotificationAsync({
-      content: {
-        title: '📖 Article of the Week',
-        body: `${article.shortTitle} — ${article.areas[0]} · Open EBP-SLP to explore.`,
-        data: { type: 'articleOfWeek', articleId: article.id },
-      },
+      content: { title: '📖 Article of the Week', body, data },
       trigger: {
         type: Notifications.SchedulableTriggerInputTypes.TIME_INTERVAL,
         seconds: secondsFromNow,
@@ -162,6 +175,15 @@ async function scheduleAowBatch(): Promise<void> {
       },
     });
   }
+}
+
+/** Rebuild the queue (e.g. after the practice mode or library changes). */
+export async function refreshAowNotifications(): Promise<void> {
+  try {
+    if (!(await getAowEnabled())) return;
+    await cancelAowNotifications();
+    await scheduleAowBatch();
+  } catch {}
 }
 
 // ─── Refill ───────────────────────────────────────────────────────────────────

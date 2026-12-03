@@ -41,7 +41,9 @@ async function cancelArticleReminderNotifications(): Promise<void> {
     const scheduled = await Notifications.getAllScheduledNotificationsAsync();
     for (const n of scheduled) {
       const t = (n.content.data as any)?.type;
-      if (t !== 'motivation' && t !== 'monthly-recap') {
+      // Only the old scheduled "check for new articles" reminders. Never
+      // touch Article of the Week, research facts or daily nudges.
+      if (t === 'article-reminder') {
         await Notifications.cancelScheduledNotificationAsync(n.identifier);
       }
     }
@@ -82,8 +84,11 @@ const MOTIVATION_POOL: { title: string; body: string }[] = [
   { title: 'EBP-SLP', body: "You don't have to read every study. Just the right ones. We've curated them." },
 ];
 
-const MOTIVATION_WEEKS_AHEAD = 4; // weeks of notifications to schedule ahead, per selected day
-const MOTIVATION_REFILL_THRESHOLD = 3; // refill when fewer than this remain
+const MOTIVATION_WEEKS_AHEAD = 2; // daily nudges: 14 days queued ahead
+const MOTIVATION_REFILL_THRESHOLD = 5; // refill when fewer than this remain
+const ALL_DAYS = [1, 2, 3, 4, 5, 6, 7];
+const KEY_MOTIV_SCHEDULE_VERSION = 'ebp_slp_notif_motiv_sched_v';
+const MOTIV_SCHEDULE_VERSION = '2-daily';
 
 // Handle foreground notification display
 Notifications.setNotificationHandler({
@@ -137,41 +142,14 @@ export async function getNotifHour(): Promise<number> {
 // ─── Setters & schedule ───────────────────────────────────────────────────────
 
 export async function setNotifFrequency(freq: NotifFrequency): Promise<void> {
-  // Cancel this feature's own existing scheduled notification first —
-  // not cancelAllScheduledNotificationsAsync(), which would also wipe out
-  // any pending Motivation Nudges.
+  // Clear any old scheduled reminder (never touches other notification types).
   await cancelArticleReminderNotifications();
 
-  if (freq === 'weekly' || freq === 'monthly') {
-    const granted = await requestNotifPermission();
-    if (!granted) throw new Error('notification_permission_denied');
+  // The scheduled "weekly"/"monthly" reminders are retired: new-article alerts
+  // now fire only when new articles actually arrive.
+  if (freq === 'weekly' || freq === 'monthly') freq = 'on-update';
 
-    const [day, hour] = await Promise.all([getNotifDay(), getNotifHour()]);
-
-    if (freq === 'weekly') {
-      await Notifications.scheduleNotificationAsync({
-        content: CONTENT,
-        trigger: {
-          type: Notifications.SchedulableTriggerInputTypes.WEEKLY,
-          weekday: day, // 1 = Sunday, 2 = Monday, etc.
-          hour,
-          minute: 0,
-        },
-      });
-    } else {
-      // Monthly on the 1st
-      await Notifications.scheduleNotificationAsync({
-        content: CONTENT,
-        trigger: {
-          type: Notifications.SchedulableTriggerInputTypes.MONTHLY,
-          day: 1,
-          hour,
-          minute: 0,
-        },
-      });
-    }
-  } else if (freq === 'on-update') {
-    // "on-update" doesn't use a scheduled trigger — it fires via triggerOnUpdateNotification()
+  if (freq === 'on-update') {
     const granted = await requestNotifPermission();
     if (!granted) throw new Error('notification_permission_denied');
   }
@@ -217,19 +195,8 @@ export async function setMotivHour(hour: number): Promise<void> {
 }
 
 export async function getMotivDays(): Promise<number[]> {
-  try {
-    const raw = await AsyncStorage.getItem(KEY_MOTIV_DAYS);
-    if (raw) {
-      const parsed = JSON.parse(raw);
-      if (Array.isArray(parsed) && parsed.length > 0) return parsed;
-    }
-    // Migrate from the old single-day setting if present
-    const legacy = await AsyncStorage.getItem(KEY_MOTIV_DAY);
-    if (legacy) return [parseInt(legacy, 10)];
-    return [4]; // default Wednesday
-  } catch {
-    return [4];
-  }
+  // The nudge is now daily at the chosen time.
+  return ALL_DAYS;
 }
 
 export async function setMotivDays(days: number[]): Promise<void> {
@@ -322,7 +289,7 @@ async function nextMotivationContents(count: number): Promise<{ title: string; b
 
 async function scheduleMotivationBatch(): Promise<void> {
   const [hour, days] = await Promise.all([getMotivHour(), getMotivDays()]);
-  const activeDays = days.length > 0 ? days : [4];
+  const activeDays = days.length > 0 ? days : ALL_DAYS;
   const contents = await nextMotivationContents(MOTIVATION_WEEKS_AHEAD * activeDays.length);
 
   const now = new Date();
@@ -362,6 +329,14 @@ export async function refillMotivationNotifications(): Promise<void> {
   try {
     const enabled = await getMotivationNotifEnabled();
     if (!enabled) return;
+    // Users who set up weekly-day nudges before they became daily get
+    // rescheduled once onto the daily pattern.
+    if ((await AsyncStorage.getItem(KEY_MOTIV_SCHEDULE_VERSION)) !== MOTIV_SCHEDULE_VERSION) {
+      await cancelMotivationNotifications();
+      await scheduleMotivationBatch();
+      await AsyncStorage.setItem(KEY_MOTIV_SCHEDULE_VERSION, MOTIV_SCHEDULE_VERSION);
+      return;
+    }
     const scheduled = await Notifications.getAllScheduledNotificationsAsync();
     const remaining = scheduled.filter(n => (n.content.data as any)?.type === 'motivation').length;
     if (remaining < MOTIVATION_REFILL_THRESHOLD) {
@@ -370,4 +345,31 @@ export async function refillMotivationNotifications(): Promise<void> {
   } catch {
     // Silently fail — don't disrupt app launch
   }
+}
+
+// ─── One-time cleanup of retired notification types ──────────────────────────
+// Call on app open. Moves "weekly"/"monthly" article reminders to the
+// new-articles alert and clears the retired monthly-recap notification.
+export async function migrateNotificationSettings(): Promise<void> {
+  try {
+    const freq = await getNotifFrequency();
+    if (freq === 'weekly' || freq === 'monthly') {
+      await setNotifFrequency('on-update');
+    }
+    const scheduled = await Notifications.getAllScheduledNotificationsAsync();
+    for (const n of scheduled) {
+      const t = (n.content.data as any)?.type;
+      if (t === 'monthly-recap' || t === 'article-reminder') {
+        await Notifications.cancelScheduledNotificationAsync(n.identifier);
+      }
+    }
+  } catch {}
+}
+
+export async function getNewArticleAlertsEnabled(): Promise<boolean> {
+  return (await getNotifFrequency()) === 'on-update';
+}
+
+export async function setNewArticleAlertsEnabled(enabled: boolean): Promise<void> {
+  await setNotifFrequency(enabled ? 'on-update' : 'off');
 }
