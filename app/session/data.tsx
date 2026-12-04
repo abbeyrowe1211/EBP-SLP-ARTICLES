@@ -2,12 +2,17 @@ import React, { useEffect } from 'react';
 import { useRouter, useLocalSearchParams, usePathname } from 'expo-router';
 import { DataCollectionScreen } from '@/screens/DataCollectionScreen';
 import { useIsPremium } from '@/hooks/useIsPremium';
+import { usePlanAllowance, FREE_PLAN_LIMIT } from '@/config/freePlans';
 
 export default function DataCollection() {
   const router = useRouter();
   const pathname = usePathname();
   const params = useLocalSearchParams();
-  const premium = useIsPremium();
+  // Pro, or a free user who has made a free session plan (data collection
+  // comes with the free plans).
+  const isPro = useIsPremium();
+  const { remaining } = usePlanAllowance();
+  const premium = isPro || remaining < FREE_PLAN_LIMIT;
 
   useEffect(() => {
     if (!premium) {
