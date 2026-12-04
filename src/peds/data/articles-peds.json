@@ -626,55 +626,6 @@
     "addedMonth": "2026-12"
   },
   {
-    "population": "pediatric",
-    "id": "kurowski-2014-caps-tbi-adolescents-rct",
-    "title": "Long-Term Benefits of an Early Online Problem-Solving Intervention for Executive Dysfunction After Traumatic Brain Injury in Children: A Randomized Clinical Trial",
-    "shortTitle": "Online counselor-assisted problem solving after adolescent TBI",
-    "authors": "Kurowski, B. G., Wade, S. L., Kirkwood, M. W., Brown, T. M., Stancin, T., & Taylor, H. G.",
-    "authorShort": "Kurowski et al.",
-    "journal": "JAMA Pediatrics",
-    "year": 2014,
-    "pmid": "24781374",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4113596/",
-    "evidenceLevel": "1b",
-    "evidenceType": "RCT (multisite, assessor-blinded)",
-    "areas": [
-      "Cognitive-Communication"
-    ],
-    "ageRanges": [
-      "middle",
-      "high"
-    ],
-    "tags": [
-      "traumatic brain injury",
-      "executive function",
-      "problem solving",
-      "telehealth",
-      "adolescents"
-    ],
-    "summary": "Multisite RCT of 132 adolescents (12\u201317) within 7 months of moderate-to-severe TBI: web-based counselor-assisted problem solving (CAPS) vs an internet resource condition. In older adolescents (over 14), CAPS improved parent-rated executive function at 12 and 18 months; younger adolescents showed no difference.",
-    "researchFindings": [
-      "132 adolescents aged 12\u201317 with TBI 1\u20137 months earlier were randomized to web-based CAPS or an internet resource condition at five medical centers.",
-      "Primary outcome: parent-rated Global Executive Composite (BRIEF).",
-      "In older adolescents (over 14\u201317), CAPS was associated with better executive function at 12 months (\u03b2 = \u22120.46) and 18 months (\u03b2 = \u22120.52).",
-      "Older adolescents also showed better metacognition at 6, 12 and 18 months and behavior regulation at 18 months.",
-      "In younger adolescents (12\u201314), no group differences were found."
-    ],
-    "clinicalApplication": "For older adolescents after moderate-to-severe TBI, an early web-based problem-solving program with counselor support can improve executive function for at least 18 months. Younger adolescents didn't benefit in this trial, so consider other approaches for them.",
-    "sessionStats": {
-      "bestFit": "Adolescents (especially 15\u201317) within 7 months of moderate\u2013severe TBI"
-    },
-    "bestFitCriteria": [
-      "Adolescents with executive function difficulties after TBI",
-      "Families able to use web-based sessions",
-      "Early phase after injury"
-    ],
-    "isFoundation": false,
-    "isTreatmentFocused": true,
-    "aowWeek": "2027-03-29",
-    "addedMonth": "2026-12"
-  },
-  {
     "id": "goday-2019-pediatric-feeding-disorder-definition",
     "title": "Pediatric Feeding Disorder: Consensus Definition and Conceptual Framework",
     "shortTitle": "Pediatric feeding disorder: consensus definition",
@@ -3142,56 +3093,6 @@
     "isTreatmentFocused": true,
     "access": "asha",
     "aowWeek": "2028-01-24",
-    "addedMonth": "2026-12"
-  },
-  {
-    "id": "drager-2006-aided-language-modeling-autism",
-    "title": "The effect of aided language modeling on symbol comprehension and production in 2 preschoolers with autism",
-    "shortTitle": "Aided language modeling for preschoolers with autism",
-    "authors": "Drager, K. D., Postal, V. J., Carrolus, L., Castellano, M., Gagliano, C., & Glynn, J.",
-    "authorShort": "Drager et al.",
-    "journal": "American Journal of Speech-Language Pathology",
-    "year": 2006,
-    "pmid": "16782684",
-    "url": "https://pubs.asha.org/doi/10.1044/1058-0360(2006/012)",
-    "evidenceLevel": "2",
-    "evidenceType": "Multiple-baseline single-case design (n = 2)",
-    "areas": [
-      "AAC"
-    ],
-    "ageRanges": [
-      "preschool"
-    ],
-    "tags": [
-      "autism",
-      "aided language modeling",
-      "AAC",
-      "symbol comprehension",
-      "play-based",
-      "modeling"
-    ],
-    "summary": "Single-case study of aided language modeling (modeling AAC symbols during interactive play) with 2 preschoolers with autism who used few words. Both children increased symbol comprehension and elicited symbol production and maintained the gains; production lagged behind comprehension.",
-    "researchFindings": [
-      "Two preschool children with autism who used few words functionally took part in a multiple-baseline design across vocabulary sets.",
-      "Aided language modeling engaged the child in interactive play while the adult modeled AAC symbol use.",
-      "Four vocabulary items were taught in each of 3 legs of the design for each child.",
-      "Both children increased symbol comprehension and elicited symbol production, and maintained these gains.",
-      "For both children, symbol production lagged behind symbol comprehension."
-    ],
-    "clinicalApplication": "Model AAC symbols yourself during play, without demanding the child use them, to build symbol comprehension and use in preschoolers with autism. Expect understanding to come before production. Evidence is preliminary (2 children).",
-    "sessionStats": {
-      "bestFit": "Preschoolers with autism who use few words"
-    },
-    "bestFitCriteria": [
-      "Preschooler with autism",
-      "Few functional words",
-      "Introducing aided AAC symbols"
-    ],
-    "population": "pediatric",
-    "isFoundation": false,
-    "isTreatmentFocused": true,
-    "access": "asha",
-    "aowWeek": "2028-01-31",
     "addedMonth": "2026-12"
   },
   {
