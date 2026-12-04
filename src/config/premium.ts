@@ -75,12 +75,12 @@ export function isPremium(): boolean {
 export const PREMIUM_FEATURES = [
   {
     icon: '🔍',
-    title: 'My Patient search',
+    title: 'Unlimited My Patient search',
     body: 'Describe your patient and instantly surface the most relevant EBP articles for their profile.',
   },
   {
     icon: '⚡',
-    title: 'AI session plan generator',
+    title: 'Unlimited AI session plans',
     body: "Build evidence-based session plans in seconds, tailored to your patient's severity, setting, and goals.",
   },
   {
@@ -93,11 +93,6 @@ export const PREMIUM_FEATURES = [
     title: 'SOAP note builder',
     body: 'Auto-generate clinical documentation phrases from your session data.',
   },
-  {
-    icon: '📂',
-    title: 'Article groups',
-    body: 'Organize your saved articles into custom groups by diagnosis, caseload, or project.',
-  },
 ];
 
 // ─── Free features (shown on paywall for contrast) ────────────────────────────
@@ -108,5 +103,8 @@ export const FREE_FEATURES = [
   'Full, growing library of EBP articles',
   'Browse & search by area, evidence level, or keyword',
   'Save articles & take clinical notes',
+  'Organize saved articles into groups',
+  '2 free session plans with data collection',
+  '3 free My Patient searches',
   'Export article summaries',
 ];
