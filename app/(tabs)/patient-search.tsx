@@ -1,13 +1,15 @@
 import React, { useEffect } from 'react';
 import { useRouter, useLocalSearchParams, usePathname } from 'expo-router';
 import { PatientScenarioScreen } from '@/screens/PatientScenarioScreen';
-import { useIsPremium } from '@/hooks/useIsPremium';
+import { usePlanAllowance } from '@/config/freePlans';
 
 export default function PatientSearch() {
   const router = useRouter();
   const pathname = usePathname();
   const params = useLocalSearchParams();
-  const premium = useIsPremium();
+  // Pro, or free searches left. The screen itself sends users to the paywall
+  // when they run a search after their free ones are used.
+  const { canSearchPatient: premium } = usePlanAllowance();
 
   useEffect(() => {
     if (!premium) {

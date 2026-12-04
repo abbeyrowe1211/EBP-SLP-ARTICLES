@@ -20,6 +20,7 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
+import { canSearchPatient, recordPatientSearch } from '@/config/freePlans';
 import { colors } from '@/theme/colors';
 import { text } from '@/theme/typography';
 import { useArticles } from '@/context/ArticlesContext';
@@ -416,6 +417,15 @@ export const PatientScenarioScreen: React.FC = () => {
     }, 80);
   }, [articles, practiceMode]);
 
+  // A search the user runs (not the automatic re-run on mode change) counts
+  // toward the free My Patient searches; when none are left it opens the paywall.
+  const submitSearch = useCallback((q: string) => {
+    if (!q.trim()) return;
+    if (!canSearchPatient()) { router.push('/paywall'); return; }
+    recordPatientSearch();
+    handleSearch(q);
+  }, [handleSearch, router]);
+
   // Switching Adult ↔ Pediatric re-runs the current search for that population.
   const lastModeRef = useRef(practiceMode);
   useEffect(() => {
@@ -439,7 +449,7 @@ export const PatientScenarioScreen: React.FC = () => {
 
   const handleExample = (ex: string) => {
     setQuery(ex);
-    handleSearch(ex);
+    submitSearch(ex);
   };
 
   const handleArticlePress = (article: Article) => {
@@ -483,12 +493,12 @@ export const PatientScenarioScreen: React.FC = () => {
           multiline
           textAlignVertical="top"
           returnKeyType="search"
-          onSubmitEditing={() => handleSearch(query)}
+          onSubmitEditing={() => submitSearch(query)}
           blurOnSubmit
         />
         <Pressable
           style={[styles.searchBtn, !query.trim() && styles.searchBtnDisabled]}
-          onPress={() => handleSearch(query)}
+          onPress={() => submitSearch(query)}
           disabled={!query.trim() || isSearching}
         >
           {isSearching ? (

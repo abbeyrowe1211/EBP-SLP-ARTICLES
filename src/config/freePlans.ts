@@ -12,6 +12,11 @@ import { isPremium, subscribePremium } from '@/config/premium';
 export const FREE_PLAN_LIMIT = 2;
 const KEY = 'ebp_slp_free_plans_used_v1';
 
+// My Patient: a few free searches, then Pro.
+export const FREE_PATIENT_SEARCH_LIMIT = 3;
+const KEY_PATIENT = 'ebp_slp_free_patient_searches_used_v1';
+let _patientUsed = 0;
+
 let _used = 0;
 let _loaded = false;
 const listeners = new Set<() => void>();
@@ -21,6 +26,8 @@ export async function loadFreePlans(): Promise<void> {
   try {
     const raw = await AsyncStorage.getItem(KEY);
     _used = raw ? Math.max(0, parseInt(raw, 10) || 0) : 0;
+    const rawP = await AsyncStorage.getItem(KEY_PATIENT);
+    _patientUsed = rawP ? Math.max(0, parseInt(rawP, 10) || 0) : 0;
   } catch {}
   _loaded = true;
   notify();
@@ -43,9 +50,33 @@ export async function recordPlanGenerated(): Promise<void> {
   try { await AsyncStorage.setItem(KEY, String(_used)); } catch {}
 }
 
+export function freePatientSearchesRemaining(): number {
+  return Math.max(0, FREE_PATIENT_SEARCH_LIMIT - _patientUsed);
+}
+
+/** True for subscribers, or anyone with a free My Patient search left. */
+export function canSearchPatient(): boolean {
+  return isPremium() || freePatientSearchesRemaining() > 0;
+}
+
+/** Call when the user runs a My Patient search. No-op for subscribers. */
+export async function recordPatientSearch(): Promise<void> {
+  if (isPremium()) return;
+  _patientUsed += 1;
+  notify();
+  try { await AsyncStorage.setItem(KEY_PATIENT, String(_patientUsed)); } catch {}
+}
+
 /** Reactive { canBuild, remaining, premium } for screens. */
 export function usePlanAllowance() {
-  const read = () => ({ canBuild: canBuildPlan(), remaining: freePlansRemaining(), premium: isPremium(), loaded: _loaded });
+  const read = () => ({
+    canBuild: canBuildPlan(),
+    remaining: freePlansRemaining(),
+    canSearchPatient: canSearchPatient(),
+    patientSearchesRemaining: freePatientSearchesRemaining(),
+    premium: isPremium(),
+    loaded: _loaded,
+  });
   const [state, setState] = useState(read);
   useEffect(() => {
     const update = () => setState(read());

@@ -32,7 +32,6 @@ import { useArticles } from '@/context/ArticlesContext';
 import { usePedsArticles } from '@/peds/pedsArticles';
 import { usePracticeMode, showsPeds } from '@/peds/practiceMode';
 import { pedsAreaMeta } from '@/peds/options';
-import { isPremium } from '@/config/premium';
 
 // ─── Browse all articles modal ────────────────────────────────────────────────
 
@@ -744,11 +743,6 @@ export const SavedArticlesScreen: React.FC = () => {
     });
 
   const handleCreateGroup = async (name: string) => {
-    if (!isPremium()) {
-      setNewGroupVisible(false);
-      router.push('/paywall');
-      return;
-    }
     const grp = await createGroup(name);
     setNewGroupVisible(false);
     setExpandedIds((prev) => new Set([...prev, grp.id]));
@@ -812,11 +806,6 @@ export const SavedArticlesScreen: React.FC = () => {
   const [movePickerArticleId, setMovePickerArticleId] = useState<string | null>(null);
 
   const handleMoveToGroup = (groupId: string) => {
-    if (!isPremium()) {
-      setMovePickerArticleId(null);
-      router.push('/paywall');
-      return;
-    }
     const articleId = movePickerArticleId;
     if (!articleId) return;
     const grp = groups.find((g) => g.id === groupId);
@@ -847,7 +836,6 @@ export const SavedArticlesScreen: React.FC = () => {
           <Pressable
             style={styles.newGroupBtn}
             onPress={() => {
-              if (!isPremium()) { router.push('/paywall'); return; }
               setNewGroupVisible(true);
             }}
           >
@@ -907,7 +895,6 @@ export const SavedArticlesScreen: React.FC = () => {
                 onUnsaveArticle={handleUnsave}
                 onRemoveFromGroup={(articleId) => handleRemoveFromGroup(group.id, articleId)}
                 onAddArticles={() => {
-                  if (!isPremium()) { router.push('/paywall'); return; }
                   setBrowseTargetGroupId(group.id);
                   setAllBrowseVisible(true);
                 }}
@@ -933,7 +920,6 @@ export const SavedArticlesScreen: React.FC = () => {
                     onPress={() => router.push({ pathname: '/article/[id]', params: { id: article.id } })}
                     onLongPress={() => {
                       if (groups.length === 0) return;
-                      if (!isPremium()) { router.push('/paywall'); return; }
                       setMovePickerArticleId(article.id);
                     }}
                     delayLongPress={400}
@@ -961,7 +947,6 @@ export const SavedArticlesScreen: React.FC = () => {
                         <Pressable
                           style={styles.moveToGroupBtn}
                           onPress={() => {
-                            if (!isPremium()) { router.push('/paywall'); return; }
                             setMovePickerArticleId(article.id);
                           }}
                           hitSlop={8}
@@ -1045,14 +1030,6 @@ export const SavedArticlesScreen: React.FC = () => {
           // First make sure article is saved — saving itself is always free
           if (!allSavedIds.has(articleId)) await toggleSavedArticle(articleId);
           if (!groupId) return; // no group — just save
-          if (!isPremium()) {
-            // Grouping is a premium feature — article is saved above, just
-            // skip the group assignment rather than interrupting the save.
-            setAllBrowseVisible(false);
-            setBrowseTargetGroupId(null);
-            router.push('/paywall');
-            return;
-          }
           if (groupId.startsWith('__new__')) {
             // Create new group with this name
             const name = groupId.replace('__new__', '');
