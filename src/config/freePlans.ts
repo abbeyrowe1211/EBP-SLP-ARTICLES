@@ -17,6 +17,11 @@ export const FREE_PATIENT_SEARCH_LIMIT = 3;
 const KEY_PATIENT = 'ebp_slp_free_patient_searches_used_v1';
 let _patientUsed = 0;
 
+// Ask the Library: a few free questions, then Pro (each one is an AI call).
+export const FREE_ASK_LIMIT = 3;
+const KEY_ASK = 'ebp_slp_free_library_questions_used_v1';
+let _askUsed = 0;
+
 let _used = 0;
 let _loaded = false;
 const listeners = new Set<() => void>();
@@ -28,6 +33,8 @@ export async function loadFreePlans(): Promise<void> {
     _used = raw ? Math.max(0, parseInt(raw, 10) || 0) : 0;
     const rawP = await AsyncStorage.getItem(KEY_PATIENT);
     _patientUsed = rawP ? Math.max(0, parseInt(rawP, 10) || 0) : 0;
+    const rawA = await AsyncStorage.getItem(KEY_ASK);
+    _askUsed = rawA ? Math.max(0, parseInt(rawA, 10) || 0) : 0;
   } catch {}
   _loaded = true;
   notify();
@@ -67,6 +74,22 @@ export async function recordPatientSearch(): Promise<void> {
   try { await AsyncStorage.setItem(KEY_PATIENT, String(_patientUsed)); } catch {}
 }
 
+export function freeAsksRemaining(): number {
+  return Math.max(0, FREE_ASK_LIMIT - _askUsed);
+}
+
+export function canAskLibrary(): boolean {
+  return isPremium() || freeAsksRemaining() > 0;
+}
+
+/** Call after a question is answered. No-op for subscribers. */
+export async function recordLibraryQuestion(): Promise<void> {
+  if (isPremium()) return;
+  _askUsed += 1;
+  notify();
+  try { await AsyncStorage.setItem(KEY_ASK, String(_askUsed)); } catch {}
+}
+
 /** Reactive { canBuild, remaining, premium } for screens. */
 export function usePlanAllowance() {
   const read = () => ({
@@ -74,6 +97,8 @@ export function usePlanAllowance() {
     remaining: freePlansRemaining(),
     canSearchPatient: canSearchPatient(),
     patientSearchesRemaining: freePatientSearchesRemaining(),
+    canAsk: canAskLibrary(),
+    asksRemaining: freeAsksRemaining(),
     premium: isPremium(),
     loaded: _loaded,
   });

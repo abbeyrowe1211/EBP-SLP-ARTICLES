@@ -53,6 +53,13 @@ export async function savePlan(
   return newEntry;
 }
 
+/** Replace the plan content of a saved plan (e.g. after adding a handout). */
+export async function updateSavedPlanContent(id: string, plan: SavedPlan['plan']): Promise<void> {
+  const existing = await getSavedPlans();
+  const next = existing.map((p) => (p.id === id ? { ...p, plan } : p));
+  await AsyncStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+}
+
 export async function deleteSavedPlan(id: string): Promise<void> {
   const existing = await getSavedPlans();
   const updated = existing.filter((p) => p.id !== id);

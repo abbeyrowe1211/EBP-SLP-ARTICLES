@@ -34,6 +34,13 @@ export interface GeneratedPlan {
   // Clinician-entered extras attached after generation (never sent to the AI):
   clinicianGoal?: string;    // their own SMART goal, for reference
   sessionCues?: string[];    // cue types chosen in the builder → data collection chips
+  homeHandout?: HomeHandout; // caregiver handout, made on request after generation
+}
+
+export interface HomeHandout {
+  title: string;
+  body: string;       // plain text; "• " bullets; blank lines between sections
+  createdAt: string;
 }
 
 // ⚠️  After deploying to Netlify, replace this with your actual Netlify URL.
@@ -286,4 +293,165 @@ Rules:
 
   const data = await response.json();
   return (data?.content?.[0]?.text ?? '').trim();
+}
+
+// ─── Ask the Library ──────────────────────────────────────────────────────────
+// Answers a clinician's question using ONLY the articles passed in (picked on
+// the device by keyword match). The model must cite sources as [n]; any [n]
+// that doesn't match a provided source is stripped, and a reply that cites
+// nothing is shown as "not covered" rather than as an answer.
+
+export interface LibrarySource {
+  id: string;
+  peds: boolean;
+  title: string;
+  shortTitle: string;
+  authorShort: string;
+  year: number;
+  evidenceLevel: string;
+  summary: string;
+  researchFindings: string[];
+  clinicalApplication: string;
+}
+
+export interface LibraryAnswer {
+  covered: boolean;
+  answer: string;       // with [n] markers that refer to `cited`
+  cited: number[];      // 1-based indexes into the sources passed in
+}
+
+export async function askLibrary(question: string, sources: LibrarySource[]): Promise<LibraryAnswer> {
+  if (!sources.length) return { covered: false, answer: '', cited: [] };
+
+  const blocks = sources.map((s, i) => [
+    `[${i + 1}] ${s.title} (${s.authorShort}, ${s.year}; evidence level ${s.evidenceLevel}; ${s.peds ? 'pediatric' : 'adult'})`,
+    `Summary: ${s.summary}`,
+    `Findings:\n${(s.researchFindings ?? []).map((f) => `- ${f}`).join('\n')}`,
+    `Clinical application: ${s.clinicalApplication}`,
+  ].join('\n')).join('\n\n');
+
+  const prompt = `A speech-language pathologist asked:
+"${question.replace(/"/g, "'")}"
+
+Answer using ONLY the numbered articles below. They come from the app's research library.
+
+${blocks}
+
+Rules:
+- Use only what these articles say. Do not add facts, numbers, studies, or recommendations from anywhere else.
+- Put the source number in brackets after every claim, like [1] or [2][3].
+- Never invent statistics, sample sizes, doses, or findings. If a number isn't in the articles, don't give one.
+- If the articles don't answer the question, set "covered" to false and leave "answer" empty. Don't guess.
+- If they only partly answer it, answer that part and say plainly what the articles don't cover.
+- Mention the level of evidence when it matters (for example, a small pilot vs. a systematic review).
+- Plain, clinician-friendly language. 180 words or fewer. No headings.
+- This is research information, not advice about a specific patient. Don't tell the clinician what to do for an individual; describe what the evidence found.
+
+Return ONLY this JSON:
+{"covered": true or false, "answer": "text with [n] citations"}`;
+
+  const response = await fetch(PROXY_URL, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      model: MODEL,
+      max_tokens: 700,
+      system: 'You answer clinicians\' questions strictly from the research articles provided, with bracketed citations. You never use outside knowledge and never invent findings. You output only valid JSON.',
+      messages: [{ role: 'user', content: prompt }],
+    }),
+  });
+  if (!response.ok) throw new Error(`API_ERROR:${response.status}`);
+  const data = await response.json();
+  const raw = (data?.content?.[0]?.text ?? '').trim();
+
+  let parsed: { covered?: boolean; answer?: string } = {};
+  try { parsed = JSON.parse(extractJson(raw)); } catch { parsed = {}; }
+
+  let answer = typeof parsed.answer === 'string' ? parsed.answer.trim() : '';
+  // Drop any citation that doesn't point at a provided source.
+  answer = answer.replace(/\[(\d+)\]/g, (m, n) => {
+    const k = Number(n);
+    return k >= 1 && k <= sources.length ? m : '';
+  });
+  const cited = Array.from(new Set(Array.from(answer.matchAll(/\[(\d+)\]/g)).map((m) => Number(m[1])))).sort((a, b) => a - b);
+
+  if (parsed.covered === false || !answer || cited.length === 0) {
+    return { covered: false, answer: '', cited: [] };
+  }
+  return { covered: true, answer, cited };
+}
+
+// ─── Home practice handout ────────────────────────────────────────────────────
+// A plain-language sheet for a caregiver, family member or care staff, built
+// from the article the plan came from and the plan itself. It must not add
+// claims the article doesn't support, and it leaves how often to practice for
+// the SLP to fill in rather than inventing a dose.
+
+export async function generateHomeHandout(
+  article: Article,
+  plan: GeneratedPlan,
+  audience: 'adult' | 'pediatric',
+): Promise<HomeHandout> {
+  const steps = plan.steps.map((s, i) => `${i + 1}. ${s.title}: ${s.instructions}`).join('\n');
+  const who = audience === 'pediatric'
+    ? 'a parent or caregiver of a child'
+    : 'a family member, caregiver, or care staff member of an adult client';
+
+  const prompt = `Write a one-page home practice handout for ${who}, based on this speech-language therapy session plan and the research article it came from.
+
+ARTICLE: ${article.title} (${article.authorShort}, ${article.year})
+Summary: ${article.summary}
+Findings:
+${(article.researchFindings ?? []).map((f) => `- ${f}`).join('\n')}
+Clinical application: ${article.clinicalApplication}
+
+SESSION PLAN: ${plan.sessionTitle}
+Steps:
+${steps}
+Home program notes from the plan: ${plan.homeProgram || '(none)'}
+
+Rules:
+- Plain, warm language at about a 6th-grade reading level. No clinical jargon; if a term is needed, explain it in a few words.
+- Only suggest home activities that follow from the plan and the article. Do not add claims, numbers, or benefits that the article doesn't support.
+- Do NOT state how many minutes or how often to practice. Instead include the line "How often: ____________ (your SLP will fill this in)".
+- Never suggest changing food or drink textures, eating positions, or doing swallowing exercises unless the plan's home program explicitly includes them. If the plan involves eating, drinking, or swallowing, add: "Only practice eating or swallowing activities your SLP has shown you."
+- Don't use the client's name or any identifying details. Use "your child" / "your loved one".
+- Keep it short enough for one printed page.
+
+Body format (plain text, no markdown symbols except "• " for bullets):
+What we're working on
+(1–2 sentences)
+
+Try this at home
+• (3–5 short activities, each one sentence on what to do)
+
+Helpful tips
+• (2–3 tips)
+
+How often: ____________ (your SLP will fill this in)
+
+Questions? Talk with your SLP.
+
+Return ONLY this JSON:
+{"title": "short friendly title", "body": "the handout text"}`;
+
+  const response = await fetch(PROXY_URL, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      model: MODEL,
+      max_tokens: 900,
+      system: 'You write clear, warm, plain-language home practice handouts for families of speech therapy clients, staying strictly within the plan and research provided. You output only valid JSON.',
+      messages: [{ role: 'user', content: prompt }],
+    }),
+  });
+  if (!response.ok) throw new Error(`API_ERROR:${response.status}`);
+  const data = await response.json();
+  const raw = (data?.content?.[0]?.text ?? '').trim();
+  const parsed = JSON.parse(extractJson(raw)) as { title?: string; body?: string };
+  if (!parsed.body) throw new Error('EMPTY_HANDOUT');
+  let body = parsed.body.trim();
+  // Guarantee the SLP-fills-in frequency line, whatever the model wrote.
+  if (!/How often:/i.test(body)) body += '\n\nHow often: ____________ (your SLP will fill this in)';
+  return { title: (parsed.title || 'Practice at home').trim(), body, createdAt: new Date().toISOString() };
 }

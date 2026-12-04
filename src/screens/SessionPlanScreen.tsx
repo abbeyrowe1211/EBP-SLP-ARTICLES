@@ -20,7 +20,8 @@ import { useRouter, useLocalSearchParams } from 'expo-router';
 import { colors } from '@/theme/colors';
 import { text } from '@/theme/typography';
 import { getArticleById } from '@/data/articles';
-import { type GeneratedPlan } from '@/services/claude';
+import { type GeneratedPlan, generateHomeHandout } from '@/services/claude';
+import { updateSavedPlanContent } from '@/services/storage';
 import {
   savePlan,
   getSavedPlans,
@@ -647,6 +648,78 @@ export const SessionPlanScreen: React.FC = () => {
     setPlan((prev) => (prev ? { ...prev, [field]: value } : prev));
   };
 
+  // ── Home practice handout (caregiver-friendly, from this article + plan) ──
+  const [handoutLoading, setHandoutLoading] = useState(false);
+  const persistPlan = async (next: GeneratedPlan) => {
+    const id = savedPlanId ?? savedPlanIdParam;
+    if (id) { try { await updateSavedPlanContent(id, next); } catch {} }
+  };
+  const handleCreateHandout = async () => {
+    if (!article || !plan || handoutLoading) return;
+    setHandoutLoading(true);
+    try {
+      const isPeds = (article as unknown as { population?: string }).population === 'pediatric';
+      const handout = await generateHomeHandout(article, plan, isPeds ? 'pediatric' : 'adult');
+      const next = { ...plan, homeHandout: handout };
+      setPlan(next);
+      await persistPlan(next);
+    } catch (err: unknown) {
+      const message = err instanceof Error ? err.message : '';
+      Alert.alert(
+        message.startsWith('API_ERROR') ? 'Connection Error' : 'Error',
+        message.startsWith('API_ERROR')
+          ? 'Could not reach the server. Please check your network and try again.'
+          : 'Something went wrong making the handout. Please try again.',
+      );
+    } finally {
+      setHandoutLoading(false);
+    }
+  };
+  const updateHandoutBody = (body: string) => {
+    setPlan((prev) => (prev && prev.homeHandout ? { ...prev, homeHandout: { ...prev.homeHandout, body } } : prev));
+  };
+  const handlePrintHandout = async () => {
+    if (!plan?.homeHandout) return;
+    await persistPlan(plan);
+    const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    const HEADINGS = /^(What we're working on|Try this at home|Helpful tips)$/i;
+    const lines = plan.homeHandout.body.split('\n');
+    let html = ''; let inList = false;
+    for (const raw of lines) {
+      const line = raw.trim();
+      const isBullet = line.startsWith('•') || line.startsWith('- ');
+      if (inList && !isBullet) { html += '</ul>'; inList = false; }
+      if (!line) continue;
+      if (isBullet) {
+        if (!inList) { html += '<ul>'; inList = true; }
+        html += `<li>${esc(line.replace(/^(•|-)\s*/, ''))}</li>`;
+      } else if (HEADINGS.test(line)) {
+        html += `<h2>${esc(line)}</h2>`;
+      } else {
+        html += `<p>${esc(line)}</p>`;
+      }
+    }
+    if (inList) html += '</ul>';
+    const credit = article ? `Based on: ${esc(article.authorShort)} (${article.year}). ${esc(article.title)}` : '';
+    const page = `<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+      body { font-family: -apple-system, Helvetica, Arial, sans-serif; color: #1f1b2e; margin: 40px; font-size: 15px; line-height: 1.5; }
+      h1 { font-size: 24px; color: #5B21B6; margin: 0 0 16px; }
+      h2 { font-size: 17px; color: #5B21B6; margin: 20px 0 6px; }
+      ul { margin: 4px 0 8px 20px; padding: 0; } li { margin: 4px 0; }
+      p { margin: 6px 0; }
+      .credit { margin-top: 28px; padding-top: 10px; border-top: 1px solid #ddd; font-size: 11px; color: #666; }
+    </style></head><body>
+      <h1>${esc(plan.homeHandout.title)}</h1>
+      ${html}
+      <div class="credit">${credit}<br/>Made with EBP-SLP. Your speech-language pathologist will tailor these activities to you.</div>
+    </body></html>`;
+    try {
+      await Print.printAsync({ html: page });
+    } catch {
+      Alert.alert('Print failed', 'Could not open the print dialog. Try again.');
+    }
+  };
+
   // Keep the planJson we hand off to other screens (data collection, saved
   // plan) in sync with any edits the clinician has made here.
   const currentPlanJson = plan ? JSON.stringify(plan) : planJson;
@@ -794,6 +867,54 @@ export const SessionPlanScreen: React.FC = () => {
             editable={editMode}
             onChangeBody={(v) => updatePlanField('clinicianNotes', v)}
           />
+        )}
+
+        {/* Home practice handout — offered right after a plan is made */}
+        {article && (
+          <View style={styles.handoutCard}>
+            <Text allowFontScaling={false} style={styles.handoutLabel}>🏠  HOME PRACTICE HANDOUT</Text>
+            {plan.homeHandout ? (
+              <>
+                <Text allowFontScaling={false} style={styles.handoutTitle}>{plan.homeHandout.title}</Text>
+                {editMode ? (
+                  <TextInput allowFontScaling={false}
+                    style={[styles.infoPanelBody, styles.editableInput]}
+                    value={plan.homeHandout.body}
+                    onChangeText={updateHandoutBody}
+                    multiline
+                    textAlignVertical="top"
+                  />
+                ) : (
+                  <Text allowFontScaling={false} style={styles.infoPanelBody}>{plan.homeHandout.body}</Text>
+                )}
+                <Text allowFontScaling={false} style={styles.handoutHint}>
+                  Review it before sharing. Tap Edit at the top to change any wording and fill in how often.
+                </Text>
+                <Pressable style={styles.exportBtn} onPress={handlePrintHandout} accessibilityRole="button">
+                  <Text allowFontScaling={false} style={styles.exportBtnText}>🖨  Print / share handout</Text>
+                </Pressable>
+                <Pressable onPress={handleCreateHandout} disabled={handoutLoading} hitSlop={8} accessibilityRole="button" style={{ alignSelf: 'center', paddingVertical: 8 }}>
+                  <Text allowFontScaling={false} style={styles.handoutRedo}>{handoutLoading ? 'Making a new version…' : '↻ Make a new version'}</Text>
+                </Pressable>
+              </>
+            ) : (
+              <>
+                <Text allowFontScaling={false} style={styles.handoutDesc}>
+                  Turn this plan into a plain-language sheet a family member or caregiver can use at home, based on this article.
+                </Text>
+                <Pressable
+                  style={[styles.handoutBtn, handoutLoading && { opacity: 0.7 }]}
+                  onPress={handleCreateHandout}
+                  disabled={handoutLoading}
+                  accessibilityRole="button"
+                >
+                  {handoutLoading
+                    ? <ActivityIndicator color="#fff" />
+                    : <Text allowFontScaling={false} style={styles.handoutBtnText}>Create home handout</Text>}
+                </Pressable>
+              </>
+            )}
+          </View>
         )}
 
         {/* Article credit */}
@@ -1023,6 +1144,21 @@ const styles = StyleSheet.create({
   infoPanelTitle: { ...text.h4, color: colors.primaryDeep, marginBottom: 6 },
   infoPanelBody: { ...text.bodySmall, color: colors.text, lineHeight: 19 },
 
+  handoutCard: {
+    backgroundColor: colors.pastelMint,
+    borderRadius: 16,
+    padding: 16,
+    marginTop: 4,
+    marginBottom: 14,
+    gap: 10,
+  },
+  handoutLabel: { fontFamily: 'Quicksand_700Bold', fontSize: 11, letterSpacing: 1, color: '#065F46' },
+  handoutTitle: { ...text.h4, color: colors.primaryDeep },
+  handoutDesc: { ...text.bodySmall, color: colors.text, lineHeight: 19 },
+  handoutHint: { ...text.caption, color: colors.textMuted },
+  handoutBtn: { backgroundColor: colors.primaryDark, borderRadius: 14, paddingVertical: 14, alignItems: 'center', minHeight: 48, justifyContent: 'center' },
+  handoutBtnText: { fontFamily: 'Quicksand_700Bold', fontSize: 15, color: '#fff' },
+  handoutRedo: { fontFamily: 'Quicksand_700Bold', fontSize: 13, color: colors.primaryDark },
   articleCredit: { marginTop: 4, marginBottom: 16, alignItems: 'center' },
   articleCreditText: { ...text.caption, color: colors.textMuted },
 

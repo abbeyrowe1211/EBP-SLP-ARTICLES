@@ -107,7 +107,7 @@ const AREA_KEYWORDS: Record<string, string[]> = {
 
 // ─── Score an article against a query ────────────────────────────────────────
 
-interface ScoredArticle {
+export interface ScoredArticle {
   article: Article;
   score: number;
   matchedTerms: string[];
@@ -170,7 +170,7 @@ const STOP_WORDS = new Set([
   'child', 'children', 'kids', 'year', 'years', 'student',
 ]);
 
-function runSearch(query: string, articles: Article[]): ScoredArticle[] {
+export function runSearch(query: string, articles: Article[]): ScoredArticle[] {
   if (!query.trim()) return [];
 
   const lower = query.toLowerCase();
@@ -201,7 +201,7 @@ function runSearch(query: string, articles: Article[]): ScoredArticle[] {
 // Show only articles whose score is at least 35% of the top score,
 // capped at 8 and floored at 3.
 
-function getTopResults(results: ScoredArticle[], max = 8): ScoredArticle[] {
+export function getTopResults(results: ScoredArticle[], max = 8): ScoredArticle[] {
   if (results.length === 0) return [];
   const topScore = results[0].score;
   // Require a decent score both relative to the best match AND in absolute

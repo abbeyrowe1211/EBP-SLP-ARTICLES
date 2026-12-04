@@ -36,6 +36,7 @@ import { MonthlyRecapModal } from '@/components/MonthlyRecapCard';
 import { getTodaysFact, type ResearchFact, type FactArticle } from '@/services/researchFact';
 import { refreshFactNotifications } from '@/services/factNotifications';
 import { refreshAowNotifications } from '@/services/articleOfWeekService';
+import { canSearchPatient } from '@/config/freePlans';
 import { NewThisMonthSection } from '@/components/NewThisMonthSection';
 import { AnnualUpgradeCard } from '@/components/AnnualUpgradeCard';
 import { TopicRequestCard } from '@/components/TopicRequestCard';
@@ -603,6 +604,33 @@ export const HomeScreen = () => {
           </Pressable>
         )}
 
+        {/* Quick tools: find research for a patient, or ask the library */}
+        <View style={styles.toolRow}>
+          <Pressable
+            style={styles.toolCard}
+            onPress={() => {
+              if (!canSearchPatient()) { router.push('/paywall'); return; }
+              router.push('/patient-search');
+            }}
+            accessibilityRole="button"
+            accessibilityLabel="My Patient: find research for a patient"
+          >
+            <Text allowFontScaling={false} style={styles.toolEmoji}>🔍</Text>
+            <Text allowFontScaling={false} style={styles.toolTitle}>My Patient</Text>
+            <Text allowFontScaling={false} style={styles.toolDesc}>Describe a patient, get matching research</Text>
+          </Pressable>
+          <Pressable
+            style={styles.toolCard}
+            onPress={() => router.push('/ask-library')}
+            accessibilityRole="button"
+            accessibilityLabel="Ask the Library: ask a clinical question"
+          >
+            <Text allowFontScaling={false} style={styles.toolEmoji}>💬</Text>
+            <Text allowFontScaling={false} style={styles.toolTitle}>Ask the Library</Text>
+            <Text allowFontScaling={false} style={styles.toolDesc}>Ask a question, get answers with sources</Text>
+          </Pressable>
+        </View>
+
         {/* Article of the week — one card per library. Adult mode shows the
             adult card, Pediatric mode the pediatric card, Both stacks the two. */}
         {([
@@ -929,6 +957,20 @@ const styles = StyleSheet.create({
   draftBannerArrow: { ...text.h3, color: '#92400E', opacity: 0.6 },
 
   // ── Article of the week ──
+  toolRow: { flexDirection: 'row', gap: 10, marginTop: 14 },
+  toolCard: {
+    flex: 1,
+    backgroundColor: colors.surface,
+    borderRadius: 16,
+    borderWidth: 1.5,
+    borderColor: colors.primaryLight,
+    padding: 14,
+    gap: 4,
+    minHeight: 44,
+  },
+  toolEmoji: { fontSize: 22 },
+  toolTitle: { fontFamily: 'Quicksand_700Bold', fontSize: 15, color: colors.primaryDeep },
+  toolDesc: { fontFamily: 'Quicksand_500Medium', fontSize: 12, lineHeight: 16, color: colors.textMuted },
   factCard: {
     marginTop: 14,
     marginBottom: 4,
