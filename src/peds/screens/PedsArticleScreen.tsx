@@ -7,7 +7,7 @@ import { useRouter } from 'expo-router';
 import { colors } from '@/theme/colors';
 import { text } from '@/theme/typography';
 import { EVIDENCE_COLORS, EVIDENCE_LABELS } from '@/data/articles';
-import { useIsPremium } from '@/hooks/useIsPremium';
+import { usePlanAllowance } from '@/config/freePlans';
 import { SavedIcon } from '@/components/icons/NavIcons';
 import { toggleSavedArticle } from '@/store/savedArticlesStore';
 import { hapticLight } from '@/utils/haptics';
@@ -24,7 +24,7 @@ const Panel: React.FC<{ title: string; children: React.ReactNode }> = ({ title, 
 
 export const PedsArticleScreen: React.FC<{ article: PedsArticle }> = ({ article }) => {
   const router = useRouter();
-  const premium = useIsPremium();
+  const { canBuild: premium } = usePlanAllowance();
   const saved = useSavedIds().has(article.id);
   const ev = EVIDENCE_COLORS[article.evidenceLevel];
   const link = article.url || (article.pmid ? `https://pubmed.ncbi.nlm.nih.gov/${article.pmid}/` : null);

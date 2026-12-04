@@ -31,6 +31,7 @@ import { isArticleSaved, toggleSavedArticle } from '@/store/savedArticlesStore';
 import { hapticLight } from '@/utils/haptics';
 import { SavedIcon } from '@/components/icons/NavIcons';
 import { isPremium } from '@/config/premium';
+import { canBuildPlan } from '@/config/freePlans';
 import { NEW_ARTICLES_SEEN_KEY } from '@/data/newArticles';
 
 const NOTES_KEY = 'ebp_article_notes_v1';
@@ -539,7 +540,7 @@ export const ArticleDetailScreen: React.FC<Props> = ({ article }) => {
           <Pressable
             style={styles.ctaBtn}
             onPress={() => {
-              if (!isPremium()) {
+              if (!canBuildPlan()) {
                 router.push('/paywall');
                 return;
               }

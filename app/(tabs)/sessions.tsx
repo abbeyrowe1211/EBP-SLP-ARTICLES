@@ -6,6 +6,7 @@ import { colors } from '@/theme/colors';
 import { text } from '@/theme/typography';
 import { useArticles } from '@/context/ArticlesContext';
 import { isPremium } from '@/config/premium';
+import { canBuildPlan } from '@/config/freePlans';
 
 // Sessions tab — shows a prompt to pick an article and build a session.
 // Hidden from tab bar (href: null in _layout) — reached via router.push.
@@ -42,7 +43,7 @@ export default function Sessions() {
             key={article.id}
             style={styles.quickCard}
             onPress={() => {
-              if (!isPremium()) { router.push('/paywall'); return; }
+              if (!canBuildPlan()) { router.push('/paywall'); return; }
               router.push({
                 pathname: '/session/builder',
                 params: { articleId: article.id },

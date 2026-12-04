@@ -1,3 +1,5 @@
+import { recordPlanGenerated } from '@/config/freePlans';
+import { FreePlanBanner } from '@/components/FreePlanBanner';
 import React, { useState, useEffect, useRef } from 'react';
 import {
   View,
@@ -476,6 +478,7 @@ export const SessionBuilderScreen: React.FC = () => {
     setLoading(true);
     try {
       const generated = await generateSessionPlan(article, params);
+      await recordPlanGenerated(); // counts toward the free plans (no-op for subscribers)
       // Clinician-only extras ride along with the plan (never sent to the AI).
       const plan = { ...generated, clinicianGoal: clinicianGoal.trim() || undefined, sessionCues: cueTypes };
       router.push({
@@ -515,6 +518,7 @@ export const SessionBuilderScreen: React.FC = () => {
         <Text allowFontScaling={false} style={styles.screenTitle}>Build session</Text>
         <View style={{ width: 60 }} />
       </View>
+      <FreePlanBanner />
 
       <KeyboardAvoidingView
         style={{ flex: 1 }}

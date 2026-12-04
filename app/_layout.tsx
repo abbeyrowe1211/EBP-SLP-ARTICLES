@@ -29,6 +29,7 @@ import { colors } from '@/theme/colors';
 import { ArticlesProvider } from '@/context/ArticlesContext';
 import { refillMotivationNotifications, migrateNotificationSettings } from '@/services/notificationService';
 import { refillAowNotifications } from '@/services/articleOfWeekService';
+import { loadFreePlans } from '@/config/freePlans';
 import { REVENUECAT_API_KEY, setCustomerInfo } from '@/config/premium';
 
 SplashScreen.preventAutoHideAsync();
@@ -84,6 +85,7 @@ export default function RootLayout() {
 
     // Hide the native OS splash now that fonts are ready
     SplashScreen.hideAsync();
+    loadFreePlans();
     migrateNotificationSettings()
       .then(() => Promise.all([refillMotivationNotifications(), refillAowNotifications()]))
       .catch(() => {});

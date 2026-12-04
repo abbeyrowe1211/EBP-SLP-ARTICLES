@@ -11,6 +11,7 @@ import { useRouter } from 'expo-router';
 import { LibraryScreen } from '@/screens/LibraryScreen';
 import { PREMIUM_FEATURES } from '@/config/premium';
 import { useIsPremium } from '@/hooks/useIsPremium';
+import { usePlanAllowance, FREE_PLAN_LIMIT } from '@/config/freePlans';
 import { colors } from '@/theme/colors';
 import { text } from '@/theme/typography';
 
@@ -67,8 +68,11 @@ export default function Library() {
   // Reactive — updates the instant RevenueCat confirms entitlement status,
   // not just when this tab regains focus.
   const premium = useIsPremium();
+  // Free users who used their free session plans can still open them here.
+  const { remaining } = usePlanAllowance();
+  const usedFreePlan = remaining < FREE_PLAN_LIMIT;
 
-  if (!premium) return <PlansLocked />;
+  if (!premium && !usedFreePlan) return <PlansLocked />;
   return <LibraryScreen />;
 }
 

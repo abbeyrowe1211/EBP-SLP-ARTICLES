@@ -2,13 +2,14 @@ import React, { useEffect } from 'react';
 import { Redirect, useRouter, useLocalSearchParams, usePathname } from 'expo-router';
 import { PEDS_ENABLED } from '@/peds/flags';
 import { PedsSessionBuilderScreen } from '@/peds/screens/PedsSessionBuilderScreen';
-import { useIsPremium } from '@/hooks/useIsPremium';
+import { usePlanAllowance } from '@/config/freePlans';
 
 export default function PedsBuilderRoute() {
   const router = useRouter();
   const pathname = usePathname();
   const params = useLocalSearchParams();
-  const premium = useIsPremium();
+  // Subscribers, or free users with one of their free plans left.
+  const { canBuild: premium } = usePlanAllowance();
 
   useEffect(() => {
     if (PEDS_ENABLED && !premium) {

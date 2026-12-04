@@ -10,7 +10,7 @@ import { colors } from '@/theme/colors';
 import { text } from '@/theme/typography';
 import { type Article, EVIDENCE_LABELS, EVIDENCE_COLORS } from '@/data/articles';
 import { getLatestDrop } from '@/data/latestDrop';
-import { isPremium } from '@/config/premium';
+import { canBuildPlan } from '@/config/freePlans';
 import { SavedIcon } from '@/components/icons/NavIcons';
 import { toggleSavedArticle } from '@/store/savedArticlesStore';
 import { hapticLight } from '@/utils/haptics';
@@ -55,7 +55,7 @@ export const NewThisMonthSection: React.FC<{
       {
         text: 'Generate',
         onPress: () => {
-          if (!isPremium()) { router.push('/paywall'); return; }
+          if (!canBuildPlan()) { router.push('/paywall'); return; }
           router.push({ pathname: peds ? '/peds/builder' : '/session/builder', params: { articleId: a.id } });
         },
       },

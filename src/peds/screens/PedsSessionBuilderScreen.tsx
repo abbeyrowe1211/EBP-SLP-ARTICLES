@@ -4,6 +4,8 @@
 // list), service delivery, clinical context, activity style, cueing approach
 // and pediatric cue types. Output is the same plan format as the adult app.
 
+import { recordPlanGenerated } from '@/config/freePlans';
+import { FreePlanBanner } from '@/components/FreePlanBanner';
 import React, { useEffect, useMemo, useState } from 'react';
 import { View, Text, ScrollView, Pressable, ActivityIndicator, Alert, TextInput, KeyboardAvoidingView, Platform } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -147,6 +149,7 @@ export const PedsSessionBuilderScreen: React.FC = () => {
         diagnosisContext, activityStyle, cueingApproach: approach, cueTypes,
         functionalGoal: selectedGoals.join(', '), materials,
       });
+      await recordPlanGenerated(); // counts toward the free plans (no-op for subscribers)
       // Clinician-only extras ride along with the plan (never sent to the AI).
       const plan = { ...generated, clinicianGoal: clinicianGoal.trim() || undefined, sessionCues: cueTypes };
       router.push({ pathname: '/session/plan', params: { planJson: JSON.stringify(plan), articleId: article.id } });
@@ -181,6 +184,7 @@ export const PedsSessionBuilderScreen: React.FC = () => {
         <Text allowFontScaling={false} style={styles.screenTitle}>Build session</Text>
         <View style={{ width: 60 }} />
       </View>
+      <FreePlanBanner />
 
       <KeyboardAvoidingView
         style={{ flex: 1 }}

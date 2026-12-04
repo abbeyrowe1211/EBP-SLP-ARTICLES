@@ -15,6 +15,7 @@ import { toggleSavedArticle } from '@/store/savedArticlesStore';
 import { hapticLight } from '@/utils/haptics';
 import { useSavedIds } from '../useSavedIds';
 import { isPremium } from '@/config/premium';
+import { canBuildPlan } from '@/config/freePlans';
 import { BrowseAudienceSwitch } from '../components/AudienceSwitch';
 import { usePedsArticles } from '../pedsArticles';
 import { PEDS_AREAS, AGE_RANGES, pedsAreaMeta } from '../options';
@@ -51,7 +52,7 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
         {
           text: 'Generate',
           onPress: () => {
-            if (!isPremium()) { router.push('/paywall'); return; }
+            if (!canBuildPlan()) { router.push('/paywall'); return; }
             router.push({ pathname: '/peds/builder', params: { articleId: a.id } });
           },
         },
