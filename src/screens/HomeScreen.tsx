@@ -847,23 +847,17 @@ export const HomeScreen = () => {
         {/* Ask for research on a topic */}
         <TopicRequestCard />
 
-        <View style={styles.sectionLabel}>
-          <Text allowFontScaling={false} style={styles.sectionLabelText}>Foundations of practice</Text>
-        </View>
+        {/* Foundations: adult only for now. The pediatric pillars come back once
+            Abbey has user feedback on which articles belong there. */}
         {showsAdult(practiceMode) && (
-          <FoundationsCard
-            labelAudience={showsPeds(practiceMode)}
-            onPressArticle={(id) => router.push({ pathname: '/article/[id]', params: { id } })}
-          />
-        )}
-        {showsPeds(practiceMode) && (
-          <View style={showsAdult(practiceMode) ? { marginTop: 12 } : undefined}>
+          <>
+            <View style={styles.sectionLabel}>
+              <Text allowFontScaling={false} style={styles.sectionLabelText}>Foundations of practice</Text>
+            </View>
             <FoundationsCard
-              audience="pediatric"
-              labelAudience={showsAdult(practiceMode)}
-              onPressArticle={(id) => router.push({ pathname: '/peds/article/[id]', params: { id } })}
+              onPressArticle={(id) => router.push({ pathname: '/article/[id]', params: { id } })}
             />
-          </View>
+          </>
         )}
 
         <View style={{ height: 24 }} />

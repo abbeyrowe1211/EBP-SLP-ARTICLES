@@ -9,7 +9,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter, useLocalSearchParams } from 'expo-router';
 import { colors } from '@/theme/colors';
 import { text } from '@/theme/typography';
-import { EVIDENCE_COLORS } from '@/data/articles';
+import { EVIDENCE_COLORS, EVIDENCE_LABELS } from '@/data/articles';
 import { SearchIcon, SavedIcon } from '@/components/icons/NavIcons';
 import { toggleSavedArticle } from '@/store/savedArticlesStore';
 import { hapticLight } from '@/utils/haptics';
@@ -32,7 +32,6 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
 
   const shown = useMemo(() => {
     const rank: Record<string, number> = { '1a': 0, '1b': 1, '2': 2, '3': 3 };
-    return articles
     const q = query.trim().toLowerCase();
     const matches = (a: (typeof articles)[number]) =>
       !q || [a.title, a.shortTitle, a.authors, a.summary, ...(a.tags ?? []), ...a.areas]
@@ -144,41 +143,49 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
             const ev = EVIDENCE_COLORS[a.evidenceLevel];
             return (
               <Pressable key={a.id} style={styles.card} onPress={() => router.push({ pathname: '/peds/article/[id]', params: { id: a.id } })}>
-                <View style={styles.cardTop}>
-                  <View style={[styles.ev, { backgroundColor: ev.bg }]}>
-                    <Text allowFontScaling={false} style={[styles.evText, { color: ev.text }]}>{a.evidenceLevel.toUpperCase()}</Text>
+                {/* Same layout and type sizes as the adult Browse card */}
+                <View style={styles.cardTopRow}>
+                  <View style={styles.badgeRow}>
+                    <View style={[styles.badge, { backgroundColor: ev.bg }]}>
+                      <Text allowFontScaling={false} style={[styles.badgeText, { color: ev.text }]}>{EVIDENCE_LABELS[a.evidenceLevel]}</Text>
+                    </View>
+                    {a.access === 'asha' && (
+                      <View style={[styles.badge, { backgroundColor: colors.pastelBlue }]}>
+                        <Text allowFontScaling={false} style={[styles.badgeText, { color: colors.pastelBlueDeep }]}>Free with ASHA login</Text>
+                      </View>
+                    )}
                   </View>
-                  <Text allowFontScaling={false} style={[styles.meta, { flex: 1 }]}>
-                    {a.ageRanges.map((r) => AGE_RANGES.find((x) => x.id === r)?.short ?? r).join(' · ')}
-                  </Text>
-                  {a.isTreatmentFocused !== false && (
+                  <View style={styles.cardActions}>
+                    {a.isTreatmentFocused !== false && (
+                      <Pressable
+                        onPress={(e) => { e.stopPropagation(); handleGenerate(a); }}
+                        hitSlop={8}
+                        style={styles.boltBtn}
+                        accessibilityLabel="Generate session plan"
+                        accessibilityRole="button"
+                      >
+                        <Text allowFontScaling={false} style={styles.boltIcon}>⚡</Text>
+                      </Pressable>
+                    )}
                     <Pressable
-                      onPress={(e) => { e.stopPropagation(); handleGenerate(a); }}
+                      onPress={(e) => { e.stopPropagation(); hapticLight(); toggleSavedArticle(a.id); }}
                       hitSlop={8}
-                      style={styles.boltBtn}
-                      accessibilityLabel="Generate session plan"
+                      style={[styles.saveBtn, savedIds.has(a.id) && styles.saveBtnOn]}
+                      accessibilityLabel={savedIds.has(a.id) ? 'Remove from saved' : 'Save article'}
                       accessibilityRole="button"
                     >
-                      <Text allowFontScaling={false} style={styles.boltIcon}>⚡</Text>
+                      <SavedIcon color={savedIds.has(a.id) ? colors.surface : colors.primaryDeep} size={13} filled={savedIds.has(a.id)} />
                     </Pressable>
-                  )}
-                  <Pressable
-                    onPress={(e) => { e.stopPropagation(); hapticLight(); toggleSavedArticle(a.id); }}
-                    hitSlop={8}
-                    style={[styles.saveBtn, savedIds.has(a.id) && styles.saveBtnOn]}
-                    accessibilityLabel={savedIds.has(a.id) ? 'Remove from saved' : 'Save article'}
-                    accessibilityRole="button"
-                  >
-                    <SavedIcon color={savedIds.has(a.id) ? colors.surface : colors.primaryDeep} size={13} filled={savedIds.has(a.id)} />
-                  </Pressable>
-                </View>
-                <Text allowFontScaling={false} style={styles.cardTitle}>{a.shortTitle}</Text>
-                {a.access === 'asha' && (
-                  <View style={styles.ashaTag}>
-                    <Text allowFontScaling={false} style={styles.ashaTagText}>Free with ASHA login</Text>
                   </View>
-                )}
-                <Text allowFontScaling={false} style={styles.meta}>{a.authorShort} · {a.year} · {a.areas.map((x) => pedsAreaMeta(x).chip).join(', ')}</Text>
+                </View>
+                <Text allowFontScaling={false} style={styles.cardTitle} numberOfLines={2}>{a.shortTitle}</Text>
+                <Text allowFontScaling={false} style={styles.cardMeta}>
+                  {a.authorShort} · {a.journal.split(',')[0]} · {a.year}
+                </Text>
+                <Text allowFontScaling={false} style={styles.cardAges}>
+                  Ages {a.ageRanges.map((r) => AGE_RANGES.find((x) => x.id === r)?.short ?? r).join(' · ')} · {a.areas.map((x) => pedsAreaMeta(x).chip).join(', ')}
+                </Text>
+                <Text allowFontScaling={false} style={styles.cardSummary} numberOfLines={3}>{a.summary}</Text>
               </Pressable>
             );
           })
@@ -213,8 +220,16 @@ const styles = StyleSheet.create({
   chipOn: { backgroundColor: colors.primary, borderColor: colors.primary },
   chipText: { ...text.bodySmall, color: colors.textMuted, fontFamily: 'Quicksand_600SemiBold' },
   chipTextOn: { color: colors.surface },
-  list: { padding: 20, gap: 10 },
-  card: { backgroundColor: colors.surface, borderRadius: 16, borderWidth: 1.5, borderColor: colors.border, padding: 14, gap: 6 },
+  list: { padding: 20 },
+  card: { backgroundColor: colors.surface, borderWidth: 1.5, borderColor: colors.border, borderRadius: 16, padding: 16, marginBottom: 10 },
+  cardTopRow: { flexDirection: 'row', alignItems: 'flex-start', justifyContent: 'space-between', marginBottom: 10 },
+  badgeRow: { flexDirection: 'row', gap: 6, flexWrap: 'wrap', flex: 1 },
+  badge: { paddingHorizontal: 8, paddingVertical: 3, borderRadius: 6 },
+  badgeText: { ...text.badge },
+  cardActions: { flexDirection: 'row', alignItems: 'center', gap: 8, marginLeft: 8, flexShrink: 0 },
+  cardMeta: { ...text.caption, color: colors.textMuted, marginBottom: 4 },
+  cardAges: { ...text.caption, color: colors.textMuted, marginBottom: 8 },
+  cardSummary: { ...text.bodySmall, color: colors.text, lineHeight: 18 },
   cardTop: { flexDirection: 'row', alignItems: 'center', gap: 8 },
   boltBtn: {
     width: 28, height: 28, borderRadius: 8, backgroundColor: '#FFF9C4',
@@ -227,7 +242,7 @@ const styles = StyleSheet.create({
   saveBtnOn: { backgroundColor: colors.primary },
   ev: { paddingHorizontal: 8, paddingVertical: 2, borderRadius: 6 },
   evText: { ...text.badge },
-  cardTitle: { ...text.h4, color: colors.text },
+  cardTitle: { ...text.h3, color: colors.text, marginBottom: 4, lineHeight: 22 },
   meta: { ...text.caption, color: colors.textMuted },
   empty: { alignItems: 'center', paddingVertical: 60, paddingHorizontal: 24, gap: 8 },
   emptyIcon: { fontSize: 40 },

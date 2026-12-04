@@ -194,7 +194,9 @@ export const ProfileScreen: React.FC = () => {
 
     try { if (profileRaw) setProfile(JSON.parse(profileRaw)); } catch {}
     try { if (settingsRaw) setSettings({ ...DEFAULT_SETTINGS, ...JSON.parse(settingsRaw) }); } catch {}
-    try { if (cueVisRaw) setCueVisibility(JSON.parse(cueVisRaw)); } catch {}
+    // The cueing setting was removed from Profile while data collection is
+    // being reworked; clear any old hide/show choices so every cue shows.
+    if (cueVisRaw) AsyncStorage.removeItem(KEY_CUE_VIS).catch(() => {});
     try { if (cuesRaw) setCustomCues(JSON.parse(cuesRaw)); } catch {}
     // Weekly/monthly reminders were retired; they now mean "new articles"
     // (migrateNotificationSettings() updates the stored value on app open).
@@ -759,66 +761,6 @@ export const ProfileScreen: React.FC = () => {
           </Row>
         </Section>
 
-        {/* ── Cueing personalisation ── */}
-        <Section title="CUEING" collapsible defaultExpanded={false}>
-          <View style={styles.cueHint}>
-            <Text allowFontScaling={false} style={styles.cueHintText}>
-              Choose which cue types appear during data collection. Custom cues you add are always shown.
-            </Text>
-          </View>
-          {['General', 'Verbal', 'Additional'].map((group) => {
-            const cues = TOGGLEABLE_CUES.filter((c) => c.group === group);
-            return (
-              <View key={group}>
-                <Text allowFontScaling={false} style={styles.cueGroupHeader}>{group.toUpperCase()}</Text>
-                {cues.map((c, i) => (
-                  <Row key={c.level} label={c.label} last={i === cues.length - 1 && group === 'Additional' && customCues.length === 0}>
-                    <Switch
-                      value={isCueOn(c.level)}
-                      onValueChange={() => toggleCueVisibility(c.level)}
-                      trackColor={{ false: colors.border, true: colors.primary }}
-                      thumbColor={colors.surface}
-                    />
-                  </Row>
-                ))}
-              </View>
-            );
-          })}
-
-          {/* ── Custom cues management ── */}
-          {customCues.length > 0 && (
-            <View>
-              <Text allowFontScaling={false} style={styles.cueGroupHeader}>YOUR CUSTOM CUES</Text>
-              {customCues.map((cue, i) => (
-                <View
-                  key={cue}
-                  style={[styles.row, i < customCues.length - 1 && styles.rowBorder]}
-                >
-                  <Text allowFontScaling={false} style={[styles.rowLabel, { flex: 1 }]}>{cue}</Text>
-                  <View style={styles.rowValue}>
-                    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-                      <Switch
-                        value={isCueOn(cue)}
-                        onValueChange={() => toggleCueVisibility(cue)}
-                        trackColor={{ false: colors.border, true: colors.primary }}
-                        thumbColor={colors.surface}
-                      />
-                      <Pressable
-                        onPress={() => handleDeleteCustomCue(cue)}
-                        hitSlop={8}
-                        style={styles.cueDeleteBtn}
-                        accessibilityLabel={`Delete ${cue}`}
-                        accessibilityRole="button"
-                      >
-                        <Text allowFontScaling={false} style={styles.cueDeleteBtnText}>✕</Text>
-                      </Pressable>
-                    </View>
-                  </View>
-                </View>
-              ))}
-            </View>
-          )}
-        </Section>
 
         {/* ── Notification settings ── */}
         <View style={styles.section}>
