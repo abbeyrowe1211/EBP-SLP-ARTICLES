@@ -6,7 +6,7 @@
 import React, { useMemo, useRef, useState } from 'react';
 import {
   View, Text, TextInput, Pressable, ScrollView, StyleSheet, ActivityIndicator, Keyboard,
-  KeyboardAvoidingView, Platform,
+  KeyboardAvoidingView, Platform, Linking, Alert,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
@@ -20,6 +20,7 @@ import { BrowseAudienceSwitch } from '@/peds/components/AudienceSwitch';
 import { runSearch } from '@/screens/PatientScenarioScreen';
 import { askLibrary, type LibrarySource } from '@/services/claude';
 import { canAskLibrary, recordLibraryQuestion, usePlanAllowance } from '@/config/freePlans';
+import { submitTopicRequest } from '@/services/topicRequests';
 
 const MAX_SOURCES = 6;
 const isPeds = (a: Article) => (a as unknown as { population?: string }).population === 'pediatric';
@@ -59,11 +60,37 @@ export const AskLibraryScreen: React.FC = () => {
   const [error, setError] = useState<string | null>(null);
   const scrollRef = useRef<ScrollView>(null);
 
+  // "Didn't answer your question?" request, prefilled with the question.
+  const [requestText, setRequestText] = useState('');
+  const [requestState, setRequestState] = useState<'idle' | 'sending' | 'sent'>('idle');
+
+  const clearQuestion = () => {
+    setQuestion('');
+    setResult(null);
+    setError(null);
+  };
+
+  const sendRequest = async () => {
+    const topic = requestText.trim();
+    if (!topic || requestState === 'sending') return;
+    setRequestState('sending');
+    const ok = await submitTopicRequest({ topic: `[Ask the Library] ${topic}`, area: mode === 'pediatric' ? 'Pediatric' : 'Adult' });
+    if (ok) { setRequestState('sent'); return; }
+    setRequestState('idle');
+    const subject = encodeURIComponent('EBP-SLP: Article request');
+    const body = encodeURIComponent(`A clinician asked the library a question it couldn't answer:\n\n${topic}`);
+    Linking.openURL(`mailto:info@ebpslpapp.com?subject=${subject}&body=${body}`).catch(() => {
+      Alert.alert('Could not send', 'Please email info@ebpslpapp.com with your question.');
+    });
+  };
+
   const ask = async (q: string) => {
     const text = q.trim();
     if (!text || loading) return;
     Keyboard.dismiss();
     setError(null);
+    setRequestText(text);
+    setRequestState('idle');
 
     const matches = runSearch(text, pool).slice(0, MAX_SOURCES).map((r) => r.article);
     const sources: LibrarySource[] = matches.map((a) => ({
@@ -128,6 +155,7 @@ export const AskLibraryScreen: React.FC = () => {
           {rawMode === 'both' && <BrowseAudienceSwitch />}
 
           <View style={styles.inputRow}>
+            <View style={styles.inputWrap}>
             <TextInput
               style={styles.input}
               value={question}
@@ -141,6 +169,18 @@ export const AskLibraryScreen: React.FC = () => {
               onSubmitEditing={() => ask(question)}
               accessibilityLabel="Your question"
             />
+            {question.length > 0 && !loading && (
+              <Pressable
+                onPress={clearQuestion}
+                hitSlop={10}
+                style={styles.clearBtn}
+                accessibilityRole="button"
+                accessibilityLabel="Clear question"
+              >
+                <Text allowFontScaling={false} style={styles.clearBtnText}>✕</Text>
+              </Pressable>
+            )}
+            </View>
             <Pressable
               style={[styles.askBtn, (!question.trim() || loading) && { opacity: 0.5 }]}
               onPress={() => ask(question)}
@@ -183,6 +223,42 @@ export const AskLibraryScreen: React.FC = () => {
                     ? "The articles in the library don't directly answer this. These are the closest matches:"
                     : "Nothing in the library matches this yet. Try asking with different words."}
                 </Text>
+              )}
+            </View>
+          )}
+
+          {!loading && result && result.kind === 'notCovered' && (
+            <View style={styles.requestBox}>
+              {requestState === 'sent' ? (
+                <Text allowFontScaling={false} style={styles.requestSent}>
+                  ✓ Thanks! Your question was sent to EBP-SLP.
+                </Text>
+              ) : (
+                <>
+                  <Text allowFontScaling={false} style={styles.requestLabel}>
+                    Didn't answer your question? Send it to EBP-SLP and we'll try to add an article on it next month!
+                  </Text>
+                  <TextInput
+                    style={styles.requestInput}
+                    value={requestText}
+                    onChangeText={setRequestText}
+                    multiline
+                    maxLength={500}
+                    placeholderTextColor={colors.textMuted}
+                    accessibilityLabel="Question to send"
+                  />
+                  <Text allowFontScaling={false} style={styles.requestNote}>Please don't include names or other patient details.</Text>
+                  <Pressable
+                    style={[styles.requestBtn, (!requestText.trim() || requestState === 'sending') && { opacity: 0.5 }]}
+                    onPress={sendRequest}
+                    disabled={!requestText.trim() || requestState === 'sending'}
+                    accessibilityRole="button"
+                  >
+                    <Text allowFontScaling={false} style={styles.requestBtnText}>
+                      {requestState === 'sending' ? 'Sending…' : '✉️  Send to EBP-SLP'}
+                    </Text>
+                  </Pressable>
+                </>
               )}
             </View>
           )}
@@ -242,8 +318,25 @@ const styles = StyleSheet.create({
   scroll: { padding: 16, gap: 14, paddingBottom: 48 },
   intro: { fontFamily: 'Quicksand_500Medium', fontSize: 14, lineHeight: 20, color: colors.textMuted },
   inputRow: { flexDirection: 'row', gap: 8, alignItems: 'flex-end' },
+  inputWrap: { flex: 1, justifyContent: 'center' },
+  clearBtn: {
+    position: 'absolute', right: 8, top: 12, width: 24, height: 24, borderRadius: 12,
+    backgroundColor: colors.border, alignItems: 'center', justifyContent: 'center',
+  },
+  clearBtnText: { fontSize: 12, color: colors.text, fontFamily: 'Quicksand_700Bold' },
+  requestBox: { backgroundColor: colors.pastelBlue, borderRadius: 16, padding: 14, gap: 8 },
+  requestLabel: { fontFamily: 'Quicksand_700Bold', fontSize: 14, lineHeight: 19, color: colors.text },
+  requestInput: {
+    minHeight: 60, borderRadius: 12, backgroundColor: colors.surface, paddingHorizontal: 12, paddingVertical: 10,
+    fontFamily: 'Quicksand_500Medium', fontSize: 14, color: colors.text, textAlignVertical: 'top',
+  },
+  requestNote: { fontFamily: 'Quicksand_500Medium', fontSize: 11, color: colors.textMuted },
+  requestBtn: { backgroundColor: colors.primaryDark, borderRadius: 12, paddingVertical: 12, alignItems: 'center', minHeight: 44, justifyContent: 'center' },
+  requestBtnText: { fontFamily: 'Quicksand_700Bold', fontSize: 14, color: '#fff' },
+  requestSent: { fontFamily: 'Quicksand_700Bold', fontSize: 14, color: colors.text },
   input: {
-    flex: 1, minHeight: 48, maxHeight: 120, borderRadius: 14, borderWidth: 1.5, borderColor: colors.border,
+    paddingRight: 40,
+    minHeight: 48, maxHeight: 120, borderRadius: 14, borderWidth: 1.5, borderColor: colors.border,
     backgroundColor: colors.surface, paddingHorizontal: 14, paddingVertical: 12,
     fontFamily: 'Quicksand_500Medium', fontSize: 15, color: colors.text,
   },

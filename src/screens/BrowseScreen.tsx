@@ -34,7 +34,7 @@ import { getSavedArticleIds, subscribeSavedArticles, toggleSavedArticle } from '
 import { getGroups, createGroup, setGroupArticles, subscribeGroups, type ArticleGroup } from '@/store/articleGroupsStore';
 import { SavedIcon } from '@/components/icons/NavIcons';
 import { isPremium } from '@/config/premium';
-import { canBuildPlan, canSearchPatient } from '@/config/freePlans';
+import { canBuildPlan } from '@/config/freePlans';
 import { BrowseAudienceSwitch } from '@/peds/components/AudienceSwitch';
 
 // ─── Area definitions (in display order) ─────────────────────────────────────
@@ -430,15 +430,6 @@ export const BrowseScreen: React.FC<{ showAudienceSwitch?: boolean }> = ({ showA
           <>
             <Text allowFontScaling={false} style={styles.screenTitle}>Browse</Text>
             <View style={styles.headerRight}>
-              <Pressable
-                style={styles.patientSearchBtn}
-                onPress={() => {
-                  if (!canSearchPatient()) { router.push('/paywall'); return; }
-                  router.push('/patient-search');
-                }}
-              >
-                <Text allowFontScaling={false} style={styles.patientSearchBtnText}>🔍 My patient</Text>
-              </Pressable>
               <Pressable
                 style={styles.searchBtn}
                 onPress={openSearch}

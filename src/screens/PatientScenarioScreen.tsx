@@ -473,8 +473,8 @@ export const PatientScenarioScreen: React.FC = () => {
     <SafeAreaView edges={['top']} style={styles.container}>
       {/* Header */}
       <View style={styles.topBar}>
-        <Pressable onPress={() => router.navigate('/(tabs)/browse')} style={styles.backBtn}>
-          <Text allowFontScaling={false} style={styles.backText}>← Browse</Text>
+        <Pressable onPress={() => router.navigate('/(tabs)')} style={styles.backBtn}>
+          <Text allowFontScaling={false} style={styles.backText}>← Home</Text>
         </Pressable>
         <Text allowFontScaling={false} style={[styles.screenTitle, { flex: 1, textAlign: 'center' }]}>
           Evidence-Based Plans for My Patient

@@ -1,4 +1,7 @@
 import React, { useCallback, useState, useEffect, useRef } from 'react';
+import { Gesture, GestureDetector } from 'react-native-gesture-handler';
+import { GroupPickerSheet } from '@/components/GroupPickerSheet';
+import { hapticLight } from '@/utils/haptics';
 import {
   View,
   Text,
@@ -566,6 +569,28 @@ const NewGroupModal: React.FC<{
 
 // ─── Group card ───────────────────────────────────────────────────────────────
 
+// ─── Drag to a group ──────────────────────────────────────────────────────────
+// Press and hold an ungrouped article, then drag it onto a group card.
+// (Tapping still opens the article; the "→ Group" button still works.)
+type DragHandlers = {
+  onStart: (id: string, title: string, x: number, y: number) => void;
+  onMove: (x: number, y: number) => void;
+  onDrop: (x: number, y: number) => void;
+  onCancel: () => void;
+};
+
+const DraggableRow: React.FC<{ id: string; title: string; enabled: boolean; drag: DragHandlers; children: React.ReactNode }> = ({ id, title, enabled, drag, children }) => {
+  const pan = Gesture.Pan()
+    .enabled(enabled)
+    .activateAfterLongPress(350)
+    .runOnJS(true)
+    .onStart((e) => drag.onStart(id, title, e.absoluteX, e.absoluteY))
+    .onUpdate((e) => drag.onMove(e.absoluteX, e.absoluteY))
+    .onEnd((e) => drag.onDrop(e.absoluteX, e.absoluteY))
+    .onFinalize((_e, success) => { if (!success) drag.onCancel(); });
+  return <GestureDetector gesture={pan}>{children}</GestureDetector>;
+};
+
 const GroupCard: React.FC<{
   group: ArticleGroup;
   articles: Article[];
@@ -578,6 +603,7 @@ const GroupCard: React.FC<{
   onRename: () => void;
   onDelete: () => void;
   notedIds?: Set<string>;
+  dropHighlight?: boolean;
 }> = ({
   group,
   articles,
@@ -590,8 +616,9 @@ const GroupCard: React.FC<{
   onRename,
   onDelete,
   notedIds,
+  dropHighlight,
 }) => (
-  <View style={styles.groupCard}>
+  <View style={[styles.groupCard, dropHighlight && styles.groupCardDrop]}>
     {/* Group header */}
     <Pressable style={styles.groupHeader} onPress={onToggle}>
       <View style={styles.groupHeaderLeft}>
@@ -800,7 +827,67 @@ export const SavedArticlesScreen: React.FC = () => {
   const allGroupedIds = new Set(groups.flatMap((g) => g.articleIds));
   const ungrouped = savedArticles.filter((a) => !allGroupedIds.has(a.id));
   const savedPeds = pedsArticles.filter((a) => allSavedIds.has(a.id));
+  const pedsIdSet = new Set(savedPeds.map((a) => a.id));
+  const ungroupedPeds = savedPeds.filter((a) => !allGroupedIds.has(a.id));
   const totalSaved = savedArticles.length + savedPeds.length;
+
+  // ── Select mode (bulk organize) ──
+  const [selectMode, setSelectMode] = useState(false);
+  const [selectedIds, setSelectedIds] = useState<Set<string>>(new Set());
+  const [bulkSheet, setBulkSheet] = useState(false);
+  const allIds = [...savedArticles.map((a) => a.id), ...savedPeds.map((a) => a.id)];
+  const toggleSelected = (id: string) => setSelectedIds((prev) => {
+    const next = new Set(prev);
+    if (next.has(id)) next.delete(id); else next.add(id);
+    return next;
+  });
+  const exitSelect = () => { setSelectMode(false); setSelectedIds(new Set()); };
+
+  // ── Drag to group ──
+  const rootRef = useRef<View>(null);
+  const rootOffset = useRef({ x: 0, y: 0 });
+  const groupRefs = useRef<Record<string, View | null>>({});
+  const groupRects = useRef<Record<string, { x: number; y: number; w: number; h: number }>>({});
+  const [drag, setDrag] = useState<{ id: string; title: string; x: number; y: number } | null>(null);
+  const [hoverGroupId, setHoverGroupId] = useState<string | null>(null);
+  const dragIdRef = useRef<string | null>(null);
+
+  const groupAt = (x: number, y: number) => {
+    for (const [gid, rc] of Object.entries(groupRects.current)) {
+      if (x >= rc.x && x <= rc.x + rc.w && y >= rc.y && y <= rc.y + rc.h) return gid;
+    }
+    return null;
+  };
+  const dragHandlers: DragHandlers = {
+    onStart: (id, title, x, y) => {
+      hapticLight();
+      rootRef.current?.measureInWindow((rx, ry) => { rootOffset.current = { x: rx, y: ry }; });
+      groupRects.current = {};
+      for (const [gid, v] of Object.entries(groupRefs.current)) {
+        v?.measureInWindow((gx, gy, w, h) => { groupRects.current[gid] = { x: gx, y: gy, w, h }; });
+      }
+      dragIdRef.current = id;
+      setDrag({ id, title, x, y });
+    },
+    onMove: (x, y) => {
+      setDrag((d) => (d ? { ...d, x, y } : d));
+      setHoverGroupId(groupAt(x, y));
+    },
+    onDrop: async (x, y) => {
+      const gid = groupAt(x, y);
+      const id = dragIdRef.current;
+      dragIdRef.current = null;
+      setDrag(null);
+      setHoverGroupId(null);
+      if (!gid || !id) return;
+      const grp = groups.find((g) => g.id === gid);
+      if (grp && !grp.articleIds.includes(id)) {
+        hapticLight();
+        await setGroupArticles(gid, [...grp.articleIds, id]);
+      }
+    },
+    onCancel: () => { dragIdRef.current = null; setDrag(null); setHoverGroupId(null); },
+  };
 
   // Move ungrouped article to a group
   const [movePickerArticleId, setMovePickerArticleId] = useState<string | null>(null);
@@ -823,6 +910,7 @@ export const SavedArticlesScreen: React.FC = () => {
 
   return (
     <SafeAreaView edges={['top']} style={styles.container}>
+      <View ref={rootRef} style={StyleSheet.absoluteFill} pointerEvents="none" />
       {/* Header */}
       <View style={styles.header}>
         <View>
@@ -830,6 +918,11 @@ export const SavedArticlesScreen: React.FC = () => {
           <Text allowFontScaling={false} style={styles.headerSub}>{totalSaved} saved</Text>
         </View>
         <View style={styles.headerActions}>
+          {totalSaved > 0 && (
+            <Pressable style={styles.browseAllBtn} onPress={() => (selectMode ? exitSelect() : setSelectMode(true))} accessibilityRole="button">
+              <Text allowFontScaling={false} style={styles.browseAllBtnText}>{selectMode ? 'Cancel' : 'Select'}</Text>
+            </Pressable>
+          )}
           <Pressable style={styles.browseAllBtn} onPress={() => setAllBrowseVisible(true)}>
             <Text allowFontScaling={false} style={styles.browseAllBtnText}>Browse all</Text>
           </Pressable>
@@ -862,7 +955,7 @@ export const SavedArticlesScreen: React.FC = () => {
             </View>
             <View style={styles.emptyHintRow}>
               <Text allowFontScaling={false} style={styles.emptyHintIcon}>📂</Text>
-              <Text allowFontScaling={false} style={styles.emptyHintText}>Group saved articles by client, area, or project (Pro)</Text>
+              <Text allowFontScaling={false} style={styles.emptyHintText}>Group saved articles by client, area, or project</Text>
             </View>
           </View>
           <Pressable style={styles.emptyBrowseBtn} onPress={() => setAllBrowseVisible(true)}>
@@ -870,7 +963,11 @@ export const SavedArticlesScreen: React.FC = () => {
           </Pressable>
         </View>
       ) : (
-        <ScrollView contentContainerStyle={styles.scroll} showsVerticalScrollIndicator={false}>
+        <ScrollView contentContainerStyle={styles.scroll} showsVerticalScrollIndicator={false} scrollEnabled={!drag}>
+
+          {groups.length > 0 && !selectMode && (ungrouped.length > 0 || ungroupedPeds.length > 0) && (
+            <Text allowFontScaling={false} style={styles.dragHint}>Tip: press and hold an article, then drag it onto a group.</Text>
+          )}
 
           {/* Adult header — shown whenever the pediatric side is on, matching the PEDIATRIC header below */}
           {(showsPeds(practiceMode) || savedPeds.length > 0) && savedArticles.length > 0 && (
@@ -881,16 +978,19 @@ export const SavedArticlesScreen: React.FC = () => {
 
           {/* Named groups */}
           {groups.map((group) => {
-            const groupArticles = savedArticles.filter((a) => group.articleIds.includes(a.id));
+            const groupArticles = [...savedArticles, ...(savedPeds as unknown as Article[])].filter((a) => group.articleIds.includes(a.id));
             return (
+              <View key={group.id} ref={(v) => { groupRefs.current[group.id] = v; }} collapsable={false}>
               <GroupCard
-                key={group.id}
                 group={group}
+                dropHighlight={hoverGroupId === group.id}
                 articles={groupArticles}
                 expanded={expandedIds.has(group.id)}
                 onToggle={() => toggleExpand(group.id)}
                 onArticlePress={(article) =>
-                  router.push({ pathname: '/article/[id]', params: { id: article.id } })
+                  pedsIdSet.has(article.id)
+                    ? router.push({ pathname: '/peds/article/[id]', params: { id: article.id } })
+                    : router.push({ pathname: '/article/[id]', params: { id: article.id } })
                 }
                 onUnsaveArticle={handleUnsave}
                 onRemoveFromGroup={(articleId) => handleRemoveFromGroup(group.id, articleId)}
@@ -902,6 +1002,7 @@ export const SavedArticlesScreen: React.FC = () => {
                 onDelete={() => handleDelete(group.id)}
                 notedIds={notedIds}
               />
+              </View>
             );
           })}
 
@@ -913,17 +1014,18 @@ export const SavedArticlesScreen: React.FC = () => {
               </Text>
               {ungrouped.map((article) => {
                 const evColor = EVIDENCE_COLORS[article.evidenceLevel];
+                const sel = selectedIds.has(article.id);
                 return (
+                  <DraggableRow key={article.id} id={article.id} title={article.shortTitle} enabled={groups.length > 0 && !selectMode} drag={dragHandlers}>
                   <Pressable
-                    key={article.id}
-                    style={styles.articleRow}
-                    onPress={() => router.push({ pathname: '/article/[id]', params: { id: article.id } })}
-                    onLongPress={() => {
-                      if (groups.length === 0) return;
-                      setMovePickerArticleId(article.id);
-                    }}
-                    delayLongPress={400}
+                    style={[styles.articleRow, sel && styles.articleRowSelected, drag?.id === article.id && styles.articleRowDragging]}
+                    onPress={() => selectMode ? toggleSelected(article.id) : router.push({ pathname: '/article/[id]', params: { id: article.id } })}
                   >
+                    {selectMode && (
+                      <View style={[styles.selCheck, sel && styles.selCheckOn]}>
+                        {sel && <Text allowFontScaling={false} style={styles.selCheckMark}>✓</Text>}
+                      </View>
+                    )}
                     <View style={styles.articleRowLeft}>
                       <View style={styles.articleBadgeRow}>
                         <View style={[styles.evBadge, { backgroundColor: evColor.bg }]}>
@@ -943,7 +1045,7 @@ export const SavedArticlesScreen: React.FC = () => {
                       </Text>
                     </View>
                     <View style={styles.ungroupedActions}>
-                      {groups.length > 0 && (
+                      {!selectMode && (
                         <Pressable
                           style={styles.moveToGroupBtn}
                           onPress={() => {
@@ -954,6 +1056,7 @@ export const SavedArticlesScreen: React.FC = () => {
                           <Text allowFontScaling={false} style={styles.moveToGroupText}>→ Group</Text>
                         </Pressable>
                       )}
+                      {!selectMode && (
                       <Pressable
                         style={styles.unsaveBtn}
                         onPress={() => handleUnsave(article.id)}
@@ -963,27 +1066,35 @@ export const SavedArticlesScreen: React.FC = () => {
                       >
                         <Text allowFontScaling={false} style={styles.unsaveBtnText}>✕</Text>
                       </Pressable>
+                      )}
                     </View>
                   </Pressable>
+                  </DraggableRow>
                 );
               })}
             </View>
           )}
 
           {/* Saved pediatric articles */}
-          {savedPeds.length > 0 && (
+          {ungroupedPeds.length > 0 && (
             <View style={styles.ungroupedSection}>
               <Text allowFontScaling={false} style={[styles.ungroupedLabel, { color: colors.primaryDark }]}>
-                PEDIATRIC · {savedPeds.length}
+                PEDIATRIC{groups.length > 0 ? ' · UNGROUPED' : ''} · {ungroupedPeds.length}
               </Text>
-              {savedPeds.map((article) => {
+              {ungroupedPeds.map((article) => {
                 const evColor = EVIDENCE_COLORS[article.evidenceLevel];
+                const sel = selectedIds.has(article.id);
                 return (
+                  <DraggableRow key={article.id} id={article.id} title={article.shortTitle} enabled={groups.length > 0 && !selectMode} drag={dragHandlers}>
                   <Pressable
-                    key={article.id}
-                    style={styles.articleRow}
-                    onPress={() => router.push({ pathname: '/peds/article/[id]', params: { id: article.id } })}
+                    style={[styles.articleRow, sel && styles.articleRowSelected, drag?.id === article.id && styles.articleRowDragging]}
+                    onPress={() => selectMode ? toggleSelected(article.id) : router.push({ pathname: '/peds/article/[id]', params: { id: article.id } })}
                   >
+                    {selectMode && (
+                      <View style={[styles.selCheck, sel && styles.selCheckOn]}>
+                        {sel && <Text allowFontScaling={false} style={styles.selCheckMark}>✓</Text>}
+                      </View>
+                    )}
                     <View style={styles.articleRowLeft}>
                       <View style={styles.articleBadgeRow}>
                         <View style={[styles.evBadge, { backgroundColor: evColor.bg }]}>
@@ -998,6 +1109,12 @@ export const SavedArticlesScreen: React.FC = () => {
                       </Text>
                     </View>
                     <View style={styles.ungroupedActions}>
+                      {!selectMode && (
+                        <Pressable style={styles.moveToGroupBtn} onPress={() => setMovePickerArticleId(article.id)} hitSlop={8}>
+                          <Text allowFontScaling={false} style={styles.moveToGroupText}>→ Group</Text>
+                        </Pressable>
+                      )}
+                      {!selectMode && (
                       <Pressable
                         style={styles.unsaveBtn}
                         onPress={() => handleUnsave(article.id)}
@@ -1007,14 +1124,16 @@ export const SavedArticlesScreen: React.FC = () => {
                       >
                         <Text allowFontScaling={false} style={styles.unsaveBtnText}>✕</Text>
                       </Pressable>
+                      )}
                     </View>
                   </Pressable>
+                  </DraggableRow>
                 );
               })}
             </View>
           )}
 
-          <View style={{ height: 40 }} />
+          <View style={{ height: selectMode ? 110 : 40 }} />
         </ScrollView>
       )}
 
@@ -1054,33 +1173,51 @@ export const SavedArticlesScreen: React.FC = () => {
         }}
       />
 
-      {/* Move-to-group picker (for ungrouped articles) */}
-      {movePickerArticleId && groups.length > 0 && (
-        <Modal visible transparent animationType="slide" onRequestClose={() => setMovePickerArticleId(null)}>
-          <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={styles.modalOverlay}>
-            <Pressable style={styles.modalBackdrop} onPress={() => setMovePickerArticleId(null)} />
-            <View style={styles.pickerSheet}>
-              <View style={styles.modalHandle} />
-              <Text allowFontScaling={false} style={styles.pickerTitle}>Move to group</Text>
-              <ScrollView showsVerticalScrollIndicator={false} style={{ maxHeight: 280 }}>
-                {groups.map((g) => (
-                  <Pressable
-                    key={g.id}
-                    style={styles.moveGroupRow}
-                    onPress={() => handleMoveToGroup(g.id)}
-                  >
-                    <Text allowFontScaling={false} style={styles.moveGroupName}>{g.name}</Text>
-                    <Text allowFontScaling={false} style={styles.moveGroupCount}>{g.articleIds.length} articles</Text>
-                  </Pressable>
-                ))}
-                <View style={{ height: 16 }} />
-              </ScrollView>
-              <Pressable style={styles.moveCancelBtn} onPress={() => setMovePickerArticleId(null)}>
-                <Text allowFontScaling={false} style={styles.moveCancelText}>Cancel</Text>
-              </Pressable>
-            </View>
-          </KeyboardAvoidingView>
-        </Modal>
+      {/* Add one article to groups (→ Group button) */}
+      <GroupPickerSheet
+        visible={!!movePickerArticleId}
+        articleIds={movePickerArticleId ? [movePickerArticleId] : []}
+        title="Add to a group"
+        onClose={() => setMovePickerArticleId(null)}
+      />
+
+      {/* Bulk: add selected articles to groups */}
+      <GroupPickerSheet
+        visible={bulkSheet}
+        articleIds={Array.from(selectedIds)}
+        onClose={() => { setBulkSheet(false); exitSelect(); }}
+      />
+
+      {selectMode && (
+        <View style={styles.bulkBar}>
+          <Pressable
+            onPress={() => setSelectedIds(selectedIds.size === allIds.length ? new Set() : new Set(allIds))}
+            hitSlop={8}
+            accessibilityRole="button"
+          >
+            <Text allowFontScaling={false} style={styles.bulkLink}>{selectedIds.size === allIds.length ? 'Select none' : 'Select all'}</Text>
+          </Pressable>
+          <Text allowFontScaling={false} style={styles.bulkCount}>{selectedIds.size} selected</Text>
+          <Pressable
+            style={[styles.bulkBtn, selectedIds.size === 0 && { opacity: 0.5 }]}
+            onPress={() => setBulkSheet(true)}
+            disabled={selectedIds.size === 0}
+            accessibilityRole="button"
+          >
+            <Text allowFontScaling={false} style={styles.bulkBtnText}>Add to group</Text>
+          </Pressable>
+        </View>
+      )}
+
+      {/* Drag ghost */}
+      {drag && (
+        <View
+          pointerEvents="none"
+          style={[styles.dragGhost, { left: Math.max(8, drag.x - rootOffset.current.x - 120), top: drag.y - rootOffset.current.y - 28 }]}
+        >
+          <Text allowFontScaling={false} style={styles.dragGhostText} numberOfLines={2}>{drag.title}</Text>
+          <Text allowFontScaling={false} style={styles.dragGhostHint}>{hoverGroupId ? `Drop into ${groups.find((g) => g.id === hoverGroupId)?.name ?? 'group'}` : 'Drag onto a group'}</Text>
+        </View>
       )}
 
       {/* New group modal */}
@@ -1261,6 +1398,28 @@ const styles = StyleSheet.create({
   scroll: { paddingHorizontal: 16, paddingTop: 4 },
 
   // ── Group card ──
+  groupCardDrop: { borderColor: colors.primary, borderWidth: 2, backgroundColor: colors.primaryLighter },
+  dragHint: { fontFamily: 'Quicksand_500Medium', fontSize: 12, color: colors.textMuted, marginBottom: 10 },
+  articleRowSelected: { borderColor: colors.primary, backgroundColor: colors.primaryLighter },
+  articleRowDragging: { opacity: 0.4 },
+  selCheck: { width: 22, height: 22, borderRadius: 6, borderWidth: 2, borderColor: colors.border, alignItems: 'center', justifyContent: 'center', marginRight: 10, alignSelf: 'center' },
+  selCheckOn: { backgroundColor: colors.primary, borderColor: colors.primary },
+  selCheckMark: { color: '#fff', fontSize: 13, fontFamily: 'Quicksand_700Bold' },
+  bulkBar: {
+    position: 'absolute', left: 12, right: 12, bottom: 12, flexDirection: 'row', alignItems: 'center', gap: 12,
+    backgroundColor: colors.surface, borderRadius: 18, paddingHorizontal: 16, paddingVertical: 10,
+    borderWidth: 1.5, borderColor: colors.border, shadowColor: '#000', shadowOpacity: 0.12, shadowRadius: 10, shadowOffset: { width: 0, height: 4 }, elevation: 6,
+  },
+  bulkLink: { fontFamily: 'Quicksand_700Bold', fontSize: 14, color: colors.primaryDark },
+  bulkCount: { flex: 1, fontFamily: 'Quicksand_600SemiBold', fontSize: 13, color: colors.textMuted, textAlign: 'center' },
+  bulkBtn: { backgroundColor: colors.primaryDark, borderRadius: 12, paddingHorizontal: 14, minHeight: 44, justifyContent: 'center' },
+  bulkBtnText: { fontFamily: 'Quicksand_700Bold', fontSize: 14, color: '#fff' },
+  dragGhost: {
+    position: 'absolute', width: 240, backgroundColor: colors.surface, borderRadius: 14, padding: 12, gap: 4,
+    borderWidth: 2, borderColor: colors.primary, shadowColor: '#000', shadowOpacity: 0.2, shadowRadius: 12, shadowOffset: { width: 0, height: 6 }, elevation: 10,
+  },
+  dragGhostText: { fontFamily: 'Quicksand_700Bold', fontSize: 13, color: colors.text },
+  dragGhostHint: { fontFamily: 'Quicksand_600SemiBold', fontSize: 11, color: colors.primaryDark },
   groupCard: {
     backgroundColor: colors.surface,
     borderWidth: 1.5,

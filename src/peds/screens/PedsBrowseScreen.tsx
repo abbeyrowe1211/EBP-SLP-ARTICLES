@@ -15,7 +15,7 @@ import { toggleSavedArticle } from '@/store/savedArticlesStore';
 import { hapticLight } from '@/utils/haptics';
 import { useSavedIds } from '../useSavedIds';
 import { isPremium } from '@/config/premium';
-import { canBuildPlan, canSearchPatient } from '@/config/freePlans';
+import { canBuildPlan } from '@/config/freePlans';
 import { BrowseAudienceSwitch } from '../components/AudienceSwitch';
 import { usePedsArticles } from '../pedsArticles';
 import { PEDS_AREAS, AGE_RANGES, pedsAreaMeta } from '../options';
@@ -65,15 +65,6 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
         <View style={styles.tabHeader}>
           <View style={styles.tabTitleRow}>
             <Text allowFontScaling={false} style={styles.tabTitle}>Browse</Text>
-            <Pressable
-              style={styles.patientBtn}
-              onPress={() => {
-                if (!canSearchPatient()) { router.push('/paywall'); return; }
-                router.push('/patient-search');
-              }}
-            >
-              <Text allowFontScaling={false} style={styles.patientBtnText}>🔍 My patient</Text>
-            </Pressable>
           </View>
           <Text allowFontScaling={false} style={styles.meta}>
             Pediatric research · {shown.length} {shown.length === 1 ? 'article' : 'articles'}

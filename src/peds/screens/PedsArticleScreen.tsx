@@ -1,6 +1,6 @@
 // ─── Pediatric Article detail ─────────────────────────────────────────────────
 
-import React from 'react';
+import React, { useState } from 'react';
 import { View, Text, ScrollView, Pressable, StyleSheet, Linking } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
@@ -10,6 +10,7 @@ import { EVIDENCE_COLORS, EVIDENCE_LABELS } from '@/data/articles';
 import { usePlanAllowance } from '@/config/freePlans';
 import { SavedIcon } from '@/components/icons/NavIcons';
 import { toggleSavedArticle } from '@/store/savedArticlesStore';
+import { GroupPickerSheet } from '@/components/GroupPickerSheet';
 import { hapticLight } from '@/utils/haptics';
 import { useSavedIds } from '../useSavedIds';
 import { AGE_RANGES, pedsAreaMeta } from '../options';
@@ -26,6 +27,7 @@ export const PedsArticleScreen: React.FC<{ article: PedsArticle }> = ({ article 
   const router = useRouter();
   const { canBuild: premium } = usePlanAllowance();
   const saved = useSavedIds().has(article.id);
+  const [groupSheet, setGroupSheet] = useState(false);
   const ev = EVIDENCE_COLORS[article.evidenceLevel];
   const link = article.url || (article.pmid ? `https://pubmed.ncbi.nlm.nih.gov/${article.pmid}/` : null);
   const stats = Object.entries(article.sessionStats ?? {}).filter(([, v]) => !!v) as [string, string][];
@@ -38,7 +40,11 @@ export const PedsArticleScreen: React.FC<{ article: PedsArticle }> = ({ article 
           <Text allowFontScaling={false} style={styles.back}>← Back</Text>
         </Pressable>
         <Pressable
-          onPress={() => { hapticLight(); toggleSavedArticle(article.id); }}
+          onPress={async () => {
+            hapticLight();
+            const nowSaved = await toggleSavedArticle(article.id);
+            if (nowSaved) setGroupSheet(true); // optional: offer a group right away
+          }}
           hitSlop={8}
           style={[styles.saveBtn, saved && styles.saveBtnOn]}
           accessibilityLabel={saved ? 'Remove from saved' : 'Save article'}
@@ -128,6 +134,7 @@ export const PedsArticleScreen: React.FC<{ article: PedsArticle }> = ({ article 
         )}
         <View style={{ height: 40 }} />
       </ScrollView>
+      <GroupPickerSheet visible={groupSheet} articleIds={[article.id]} title="Saved! Add to a group?" onClose={() => setGroupSheet(false)} />
     </SafeAreaView>
   );
 };

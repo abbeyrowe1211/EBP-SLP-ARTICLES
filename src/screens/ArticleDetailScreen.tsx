@@ -28,6 +28,7 @@ import { useArticles } from '@/context/ArticlesContext';
 import { setLastRead } from '@/store/lastReadStore';
 import { pushRecentlyViewed } from '@/store/recentlyViewedStore';
 import { isArticleSaved, toggleSavedArticle } from '@/store/savedArticlesStore';
+import { GroupPickerSheet } from '@/components/GroupPickerSheet';
 import { hapticLight } from '@/utils/haptics';
 import { SavedIcon } from '@/components/icons/NavIcons';
 import { isPremium } from '@/config/premium';
@@ -82,6 +83,7 @@ export const ArticleDetailScreen: React.FC<Props> = ({ article }) => {
     })
     .slice(0, 3);
   const [saved, setSaved] = useState(false);
+  const [groupSheet, setGroupSheet] = useState(false);
   const [note, setNote] = useState('');
   const [printingArticle, setPrintingArticle] = useState(false);
   const saveNoteTimeout = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -136,6 +138,7 @@ export const ArticleDetailScreen: React.FC<Props> = ({ article }) => {
     hapticLight();
     const nowSaved = await toggleSavedArticle(article.id);
     setSaved(nowSaved);
+    if (nowSaved) setGroupSheet(true); // optional: offer a group right away
   }, [article.id]);
 
   const handlePrintArticle = async () => {
@@ -577,6 +580,7 @@ export const ArticleDetailScreen: React.FC<Props> = ({ article }) => {
         <View style={{ height: 40 }} />
       </ScrollView>
       </KeyboardAvoidingView>
+      <GroupPickerSheet visible={groupSheet} articleIds={[article.id]} title="Saved! Add to a group?" onClose={() => setGroupSheet(false)} />
     </SafeAreaView>
   );
 };
