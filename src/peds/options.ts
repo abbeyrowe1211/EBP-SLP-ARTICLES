@@ -4,7 +4,7 @@
 
 import { colors } from '@/theme/colors';
 import { areaVisual, type AreaVisual } from '@/components/icons/areaVisuals';
-import type { AgeRangeId, PedsArea, PedsGoal } from './types';
+import type { AgeRangeId, LanguageDomain, PedsArea, PedsGoal } from './types';
 
 // ─── Areas (ASHA Big Nine) ────────────────────────────────────────────────────
 export interface PedsAreaMeta extends AreaVisual {
@@ -241,3 +241,13 @@ export function getPedsGoals(area: PedsArea, age: AgeRangeId | null): string[] {
   const goals = PEDS_GOALS_BY_AREA[area] ?? PEDS_GOALS_BY_AREA.Language;
   return goals.filter((g) => !age || !g.ages || g.ages.includes(age)).map((g) => g.text);
 }
+
+// Language domains (sub-filter shown under the Language area in Browse)
+export const LANGUAGE_DOMAINS: { id: LanguageDomain; label: string }[] = [
+  { id: 'phonology', label: 'Phonology' },
+  { id: 'semantics', label: 'Semantics / Vocabulary' },
+  { id: 'syntax', label: 'Syntax / Grammar' },
+  { id: 'morphology', label: 'Morphology' },
+  { id: 'pragmatics', label: 'Pragmatics' },
+  { id: 'narrative', label: 'Narrative & Discourse' },
+];

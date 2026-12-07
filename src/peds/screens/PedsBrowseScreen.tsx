@@ -18,8 +18,8 @@ import { isPremium } from '@/config/premium';
 import { canBuildPlan } from '@/config/freePlans';
 import { BrowseAudienceSwitch } from '../components/AudienceSwitch';
 import { usePedsArticles } from '../pedsArticles';
-import { PEDS_AREAS, AGE_RANGES, pedsAreaMeta } from '../options';
-import type { AgeRangeId, PedsArea } from '../types';
+import { PEDS_AREAS, AGE_RANGES, LANGUAGE_DOMAINS, pedsAreaMeta } from '../options';
+import type { AgeRangeId, LanguageDomain, PedsArea } from '../types';
 
 export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: boolean }> = ({ asTab = false, showAudienceSwitch = false }) => {
   const router = useRouter();
@@ -27,6 +27,8 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
   const articles = usePedsArticles();
   const [area, setArea] = useState<PedsArea | null>((params.area as PedsArea) || null);
   const [age, setAge] = useState<AgeRangeId | null>(null);
+  const [domain, setDomain] = useState<LanguageDomain | null>(null);
+  const pickArea = (a: PedsArea | null) => { setArea(a); if (a !== 'Language') setDomain(null); };
   const [query, setQuery] = useState('');
   const savedIds = useSavedIds();
 
@@ -37,9 +39,16 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
       !q || [a.title, a.shortTitle, a.authors, a.summary, ...(a.tags ?? []), ...a.areas]
         .some((f) => (f ?? '').toLowerCase().includes(q));
     return articles
-      .filter((a) => (!area || a.areas.includes(area)) && (!age || a.ageRanges.includes(age)) && matches(a))
+      .filter((a) => {
+        // A language domain (e.g. Phonology) also pulls in studies filed under
+        // other areas, such as phonological speech sound treatment.
+        const areaOk = domain
+          ? (a.languageDomains ?? []).includes(domain)
+          : !area || a.areas.includes(area);
+        return areaOk && (!age || a.ageRanges.includes(age)) && matches(a);
+      })
       .sort((a, b) => (rank[a.evidenceLevel] ?? 4) - (rank[b.evidenceLevel] ?? 4) || b.year - a.year);
-  }, [articles, area, age, query]);
+  }, [articles, area, domain, age, query]);
 
   // Lightning bolt — generate a session plan (treatment-focused articles only)
   const handleGenerate = (a: (typeof articles)[number]) => {
@@ -98,13 +107,25 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
 
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chips} style={styles.chipScroll}>
         {[null, ...PEDS_AREAS.map((a) => a.area)].map((a) => (
-          <Pressable key={a ?? 'all'} style={[styles.chip, area === a && styles.chipOn]} onPress={() => setArea(a)}>
+          <Pressable key={a ?? 'all'} style={[styles.chip, area === a && styles.chipOn]} onPress={() => pickArea(a)}>
             <Text allowFontScaling={false} style={[styles.chipText, area === a && styles.chipTextOn]}>
               {a ? pedsAreaMeta(a).chip : 'All areas'}
             </Text>
           </Pressable>
         ))}
       </ScrollView>
+      {area === 'Language' && (
+        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chips} style={styles.chipScroll}>
+          {[null, ...LANGUAGE_DOMAINS].map((d) => {
+            const id = d?.id ?? null;
+            return (
+              <Pressable key={id ?? 'all'} style={[styles.chip, styles.subChip, domain === id && styles.subChipOn]} onPress={() => setDomain(id)}>
+                <Text allowFontScaling={false} style={[styles.chipText, domain === id && styles.subChipTextOn]}>{d ? d.label : 'All language'}</Text>
+              </Pressable>
+            );
+          })}
+        </ScrollView>
+      )}
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chips} style={styles.chipScroll}>
         {[null, ...AGE_RANGES].map((r) => {
           const id = r?.id ?? null;
@@ -126,7 +147,7 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
             <Text allowFontScaling={false} style={styles.emptyBody}>
               {articles.length === 0
                 ? 'Peer-reviewed pediatric and school-based research is being reviewed and added.'
-                : 'Try another keyword, area or age range.'}
+                : 'Try another keyword, area, language domain or age range.'}
             </Text>
           </View>
         ) : (
@@ -211,6 +232,9 @@ const styles = StyleSheet.create({
   chipOn: { backgroundColor: colors.primary, borderColor: colors.primary },
   chipText: { ...text.bodySmall, color: colors.textMuted, fontFamily: 'Quicksand_600SemiBold' },
   chipTextOn: { color: colors.surface },
+  subChip: { backgroundColor: colors.primaryLighter, borderColor: colors.primaryLighter },
+  subChipOn: { backgroundColor: colors.surface, borderColor: colors.primary },
+  subChipTextOn: { color: colors.primaryDeep, fontFamily: 'Quicksand_700Bold' },
   list: { padding: 20 },
   card: { backgroundColor: colors.surface, borderWidth: 1.5, borderColor: colors.border, borderRadius: 16, padding: 16, marginBottom: 10 },
   cardTopRow: { flexDirection: 'row', alignItems: 'flex-start', justifyContent: 'space-between', marginBottom: 10 },

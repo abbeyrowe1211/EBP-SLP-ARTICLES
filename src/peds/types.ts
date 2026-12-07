@@ -27,6 +27,8 @@ export type AgeRangeId =
 
 export type PracticeMode = 'adult' | 'pediatric' | 'both';
 
+export type LanguageDomain = 'phonology' | 'semantics' | 'syntax' | 'morphology' | 'pragmatics' | 'narrative';
+
 export interface PedsArticle {
   id: string;
   population: 'pediatric';
@@ -41,6 +43,8 @@ export interface PedsArticle {
   evidenceLevel: EvidenceLevel;
   evidenceType: string;
   areas: PedsArea[];
+  /** Language domains the study targeted or measured, taken from the article. */
+  languageDomains?: LanguageDomain[];
   /** Age bands the study's participants fall in. */
   ageRanges: AgeRangeId[];
   /** Optional settings the study was run in (e.g. "School pull-out"). */
