@@ -1,5 +1,6 @@
-// Wraps app.json. Only the internal pediatric test build ("peds-preview" EAS
-// profile, which sets EXPO_PUBLIC_ENABLE_PEDS=1) is changed: it gets its own
+// Wraps app.json. Only the pediatric test builds ("peds-preview" and
+// "peds-testflight" EAS
+// profiles, which set EXPO_PUBLIC_ENABLE_PEDS=1) are changed: it gets its own
 // name and bundle ID so it installs NEXT TO the App Store app instead of
 // replacing it. Every other build uses app.json exactly as-is.
 module.exports = ({ config }) => {

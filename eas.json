@@ -37,10 +37,25 @@
       "ios": {
         "simulator": false
       }
+    },
+    "peds-testflight": {
+      "distribution": "store",
+      "autoIncrement": true,
+      "env": {
+        "EXPO_PUBLIC_ENABLE_PEDS": "1",
+        "EXPO_PUBLIC_PEDS_TEST_PRO": "1"
+      },
+      "ios": {
+        "resourceClass": "m-medium",
+        "image": "macos-sequoia-15.6-xcode-26.2"
+      }
     }
   },
   "submit": {
     "production": {
+      "ios": {}
+    },
+    "peds-testflight": {
       "ios": {}
     }
   }
