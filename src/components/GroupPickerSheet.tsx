@@ -4,7 +4,7 @@
 // in My Articles. Articles can belong to several groups.
 
 import React, { useEffect, useState } from 'react';
-import { Modal, View, Text, Pressable, TextInput, ScrollView, StyleSheet } from 'react-native';
+import { Modal, View, Text, Pressable, TextInput, ScrollView, StyleSheet, KeyboardAvoidingView, Platform } from 'react-native';
 import { colors } from '@/theme/colors';
 import { getGroups, createGroup, setGroupArticles, subscribeGroups, type ArticleGroup } from '@/store/articleGroupsStore';
 import { hapticLight } from '@/utils/haptics';
@@ -52,15 +52,17 @@ export const GroupPickerSheet: React.FC<Props> = ({ visible, articleIds, title, 
   const count = articleIds.length;
   return (
     <Modal visible={visible} transparent animationType="slide" onRequestClose={onClose}>
+      {/* Lift the sheet above the keyboard so the group name box stays visible */}
+      <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
       <Pressable style={styles.backdrop} onPress={onClose} accessibilityLabel="Close" />
-      <View style={styles.sheet}>
+      <View style={[styles.sheet, adding && styles.sheetTyping]}>
         <View style={styles.handle} />
         <Text allowFontScaling={false} style={styles.title}>
           {title ?? (count === 1 ? 'Add to a group?' : `Add ${count} articles to a group`)}
         </Text>
         <Text allowFontScaling={false} style={styles.sub}>Optional. Groups help you organize by diagnosis, caseload or project.</Text>
 
-        <ScrollView style={{ maxHeight: 300 }} contentContainerStyle={{ gap: 8 }}>
+        <ScrollView style={{ maxHeight: adding ? 150 : 300 }} contentContainerStyle={{ gap: 8 }} keyboardShouldPersistTaps="handled">
           {groups.map((g) => {
             const on = isOn(g);
             return (
@@ -111,6 +113,7 @@ export const GroupPickerSheet: React.FC<Props> = ({ visible, articleIds, title, 
           <Text allowFontScaling={false} style={styles.doneText}>Done</Text>
         </Pressable>
       </View>
+      </KeyboardAvoidingView>
     </Modal>
   );
 };
@@ -121,6 +124,7 @@ const styles = StyleSheet.create({
     backgroundColor: colors.surface, borderTopLeftRadius: 24, borderTopRightRadius: 24,
     padding: 20, paddingBottom: 36, gap: 12,
   },
+  sheetTyping: { paddingBottom: 16 },
   handle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: colors.border, marginBottom: 4 },
   title: { fontFamily: 'Quicksand_700Bold', fontSize: 18, color: colors.text },
   sub: { fontFamily: 'Quicksand_500Medium', fontSize: 13, color: colors.textMuted, marginTop: -6 },
