@@ -159,9 +159,14 @@ const PhiSlide: React.FC<{ acknowledged: boolean; onAcknowledge: () => void }> =
       When saving a session plan, you will be asked to name it. Use a treatment approach, group name, or case code — do not use any patient identifiers. Keep any cross-reference between your plan labels and your actual patients in a separate, secure system.
     </Text>
 
-    <Text allowFontScaling={false} style={styles.sectionHeading}>Your data stays on your device</Text>
+    <Text allowFontScaling={false} style={styles.sectionHeading}>What stays on your device</Text>
     <Text allowFontScaling={false} style={styles.slideBody}>
-      All session data and plan information is stored locally on this device only. Nothing is transmitted to any server, shared with any third party, or backed up to the cloud.
+      Your saved articles, notes, plans and session data are stored only on this device. They aren't sent to us or backed up to the cloud. My Patient searches also run on your device.
+    </Text>
+
+    <Text allowFontScaling={false} style={styles.sectionHeading}>What's sent to AI</Text>
+    <Text allowFontScaling={false} style={styles.slideBody}>
+      When you generate a session plan, SOAP note phrases or a home practice handout, or ask the library a question, what you entered and the related article information are sent securely to Anthropic's Claude AI to create the response. Never include patient-identifying information in anything you type.
     </Text>
 
     <Pressable
