@@ -100,3 +100,16 @@
     <p>&copy; 2026 Rowe to Recovery LLC</p>
   </footer>
 </div>
+
+<!-- Hidden form so Netlify registers "topic-request" submissions sent from the
+     iOS app ("Request a research topic"). Not shown on the page. -->
+<form name="topic-request" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="hidden" name="form-name" value="topic-request">
+  <input name="bot-field">
+  <textarea name="topic"></textarea>
+  <input name="area">
+  <input name="setting">
+  <input name="source">
+</form>
+</body>
+</html>
