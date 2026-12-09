@@ -37,6 +37,8 @@ import { getTodaysFact, type ResearchFact, type FactArticle } from '@/services/r
 import { refreshFactNotifications } from '@/services/factNotifications';
 import { refreshAowNotifications } from '@/services/articleOfWeekService';
 import { canSearchPatient } from '@/config/freePlans';
+import { NotifPromptModal } from '@/components/NotifPromptModal';
+import { shouldShowNotifPrompt } from '@/services/notifPrompt';
 import { NewThisMonthSection } from '@/components/NewThisMonthSection';
 import { AnnualUpgradeCard } from '@/components/AnnualUpgradeCard';
 import { TopicRequestCard } from '@/components/TopicRequestCard';
@@ -438,6 +440,16 @@ export const HomeScreen = () => {
 
   useFocusEffect(useCallback(() => { load().catch(() => {}); }, [load]));
 
+  // One-time notification prompt, earned by a first save or session plan.
+  const [notifPromptOpen, setNotifPromptOpen] = useState(false);
+  useFocusEffect(useCallback(() => {
+    let cancelled = false;
+    const t = setTimeout(() => {
+      shouldShowNotifPrompt().then((show) => { if (show && !cancelled) setNotifPromptOpen(true); });
+    }, 600);
+    return () => { cancelled = true; clearTimeout(t); };
+  }, []));
+
   // Today's 1-minute research fact (a verbatim finding from one article in
   // the user's library), plus keeping the fact / Article of the Week
   // notification queues in step with the current mode and library.
@@ -518,6 +530,7 @@ export const HomeScreen = () => {
   return (
     <SafeAreaView edges={['top']} style={styles.container}>
       <MonthlyRecapModal recap={recap} visible={recapOpen} onClose={() => setRecapOpen(false)} />
+      <NotifPromptModal visible={notifPromptOpen && !recapOpen} onClose={() => setNotifPromptOpen(false)} />
 
       {/* App bar */}
       <View style={styles.appBar}>

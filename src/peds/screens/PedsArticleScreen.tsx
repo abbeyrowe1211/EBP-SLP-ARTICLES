@@ -11,6 +11,7 @@ import { usePlanAllowance } from '@/config/freePlans';
 import { SavedIcon } from '@/components/icons/NavIcons';
 import { toggleSavedArticle } from '@/store/savedArticlesStore';
 import { GroupPickerSheet } from '@/components/GroupPickerSheet';
+import { markNotifPromptEarned } from '@/services/notifPrompt';
 import { hapticLight } from '@/utils/haptics';
 import { useSavedIds } from '../useSavedIds';
 import { AGE_RANGES, pedsAreaMeta } from '../options';
@@ -43,7 +44,7 @@ export const PedsArticleScreen: React.FC<{ article: PedsArticle }> = ({ article 
           onPress={async () => {
             hapticLight();
             const nowSaved = await toggleSavedArticle(article.id);
-            if (nowSaved) setGroupSheet(true); // optional: offer a group right away
+            if (nowSaved) { setGroupSheet(true); markNotifPromptEarned(); } // optional: offer a group right away
           }}
           hitSlop={8}
           style={[styles.saveBtn, saved && styles.saveBtnOn]}

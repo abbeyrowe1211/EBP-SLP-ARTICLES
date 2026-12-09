@@ -29,6 +29,7 @@ import { setLastRead } from '@/store/lastReadStore';
 import { pushRecentlyViewed } from '@/store/recentlyViewedStore';
 import { isArticleSaved, toggleSavedArticle } from '@/store/savedArticlesStore';
 import { GroupPickerSheet } from '@/components/GroupPickerSheet';
+import { markNotifPromptEarned } from '@/services/notifPrompt';
 import { hapticLight } from '@/utils/haptics';
 import { SavedIcon } from '@/components/icons/NavIcons';
 import { isPremium } from '@/config/premium';
@@ -138,7 +139,7 @@ export const ArticleDetailScreen: React.FC<Props> = ({ article }) => {
     hapticLight();
     const nowSaved = await toggleSavedArticle(article.id);
     setSaved(nowSaved);
-    if (nowSaved) setGroupSheet(true); // optional: offer a group right away
+    if (nowSaved) { setGroupSheet(true); markNotifPromptEarned(); } // optional: offer a group right away
   }, [article.id]);
 
   const handlePrintArticle = async () => {

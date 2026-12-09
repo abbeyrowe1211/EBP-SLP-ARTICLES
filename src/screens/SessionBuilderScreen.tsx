@@ -1,4 +1,5 @@
 import { recordPlanGenerated } from '@/config/freePlans';
+import { markNotifPromptEarned } from '@/services/notifPrompt';
 import { FreePlanBanner } from '@/components/FreePlanBanner';
 import React, { useState, useEffect, useRef } from 'react';
 import {
@@ -478,6 +479,7 @@ export const SessionBuilderScreen: React.FC = () => {
     setLoading(true);
     try {
       const generated = await generateSessionPlan(article, params);
+      markNotifPromptEarned();
       await recordPlanGenerated(); // counts toward the free plans (no-op for subscribers)
       // Clinician-only extras ride along with the plan (never sent to the AI).
       const plan = { ...generated, clinicianGoal: clinicianGoal.trim() || undefined, sessionCues: cueTypes };

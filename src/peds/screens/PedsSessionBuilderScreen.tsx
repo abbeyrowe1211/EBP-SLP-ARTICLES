@@ -5,6 +5,7 @@
 // and pediatric cue types. Output is the same plan format as the adult app.
 
 import { recordPlanGenerated } from '@/config/freePlans';
+import { markNotifPromptEarned } from '@/services/notifPrompt';
 import { FreePlanBanner } from '@/components/FreePlanBanner';
 import React, { useEffect, useMemo, useState } from 'react';
 import { View, Text, ScrollView, Pressable, ActivityIndicator, Alert, TextInput, KeyboardAvoidingView, Platform } from 'react-native';
@@ -149,6 +150,7 @@ export const PedsSessionBuilderScreen: React.FC = () => {
         diagnosisContext, activityStyle, cueingApproach: approach, cueTypes,
         functionalGoal: selectedGoals.join(', '), materials,
       });
+      markNotifPromptEarned();
       await recordPlanGenerated(); // counts toward the free plans (no-op for subscribers)
       // Clinician-only extras ride along with the plan (never sent to the AI).
       const plan = { ...generated, clinicianGoal: clinicianGoal.trim() || undefined, sessionCues: cueTypes };
