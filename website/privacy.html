@@ -104,7 +104,7 @@
   <p class="page-hero">Privacy Policy</p>
   <h1 style="font-size: clamp(1.9rem, 4vw, 2.4rem);">How EBP&#8209;SLP handles information</h1>
   <p class="privacy-meta">
-    <span>Effective <strong style="color:var(--text)">August 29, 2026</strong></span>
+    <span>Effective <strong style="color:var(--text)">December 2026</strong></span>
     <span>App <strong style="color:var(--text)">EBP&#8209;SLP</strong></span>
     <span>Publisher <strong style="color:var(--text)">Rowe to Recovery LLC</strong></span>
   </p>
@@ -113,14 +113,14 @@
     <ul>
       <li>EBP&#8209;SLP doesn't have accounts, logins, or passwords &mdash; we never collect your name, email, or identity.</li>
       <li>Everything you save, write, or track in the app (articles, notes, session data, preferences) stays on your device. We don't have a server that receives it.</li>
-      <li>The only information that leaves your device is what Apple and RevenueCat need to process and manage a subscription &mdash; and it's tied to an anonymous ID, not to you.</li>
+      <li>Information leaves your device in two cases: what Apple and RevenueCat need to manage a subscription (tied to an anonymous ID, not to you), and the text you submit to the App's AI features, which is sent to Anthropic's Claude AI to create a response.</li>
       <li>EBP&#8209;SLP is a clinical reference and planning tool, not a medical record system. It is not HIPAA-compliant, and it should never be used to store information that identifies a patient.</li>
     </ul>
   </div>
 
   <section class="privacy-section" id="who-we-are">
     <h2><span class="idx">01</span>Who we are</h2>
-    <p>EBP&#8209;SLP is a mobile application for medical speech-language pathologists, published by <strong>Rowe to Recovery LLC</strong> (&ldquo;we,&rdquo; &ldquo;us,&rdquo; &ldquo;our&rdquo;). This policy explains what information EBP&#8209;SLP (the &ldquo;App&rdquo;) collects, what it doesn't, and how the small amount of information that does exist is handled.</p>
+    <p>EBP&#8209;SLP is a mobile application for speech-language pathologists who work with adults, children, or both, published by <strong>Rowe to Recovery LLC</strong> (&ldquo;we,&rdquo; &ldquo;us,&rdquo; &ldquo;our&rdquo;). This policy explains what information EBP&#8209;SLP (the &ldquo;App&rdquo;) collects, what it doesn't, and how the small amount of information that does exist is handled.</p>
     <p>This policy applies to the App itself. It doesn't apply to third-party sites you might reach by tapping a link inside the App, such as a source article's original journal page.</p>
   </section>
 
@@ -157,10 +157,16 @@
   </section>
 
   <section class="privacy-section" id="subscriptions">
-    <h2><span class="idx">04</span>Subscriptions &amp; payment</h2>
+    <h2><span class="idx">04</span>Subscriptions, payment &amp; AI features</h2>
     <p>EBP&#8209;SLP offers an optional paid subscription, processed entirely through Apple's In-App Purchase system. We never see or handle your card number, billing address, or other payment details &mdash; Apple processes those directly.</p>
     <p>To activate and manage your subscription, the App uses <strong>RevenueCat</strong>, a subscription-infrastructure service. When you open the App, RevenueCat assigns your install an anonymous, randomly generated identifier &mdash; not your name or email &mdash; and receives the purchase, renewal, and entitlement information needed to know whether your subscription is active. This is the one piece of information that leaves your device in the normal course of using the App.</p>
     <p>Apple's and RevenueCat's own privacy policies govern their handling of this data: <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a> and <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">RevenueCat's Privacy Policy</a>.</p>
+    <h3>AI features</h3>
+    <p>Some features use artificial intelligence: generating a session plan, generating SOAP note phrases, creating a home practice handout, and Ask the Library. When you use one of these features, the details you entered for it (for example, session parameters, collected session data, or your question) and the related article information are sent over an encrypted connection, through a server we operate, to <strong>Anthropic's Claude API</strong> to create the response. The response is returned to your device and stored there only if you save it. These requests don't include your name, an account, or any identifier for you.</p>
+    <p>Because the text you type is sent to an AI service, never include a patient's name or any other patient-identifying information. Anthropic's handling of this data is governed by <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic's Privacy Policy</a>.</p>
+    <p>My Patient searches run on your device and are not sent anywhere.</p>
+    <h3>Topic requests</h3>
+    <p>If you choose to send us a research topic request from inside the App, the topic you type and the selected clinical area are sent to us through our website so we can consider adding research on it. Don't include patient information in a request.</p>
   </section>
 
   <section class="privacy-section" id="phi">
@@ -184,6 +190,7 @@
     <h2><span class="idx">06</span>How information is used</h2>
     <p>Because nearly everything you enter stays on your device, there is very little for us to &ldquo;use.&rdquo; The device-local information described in Section 3 is used only by the App itself, on your device, to provide its features to you &mdash; showing your saved articles, remembering your notification preferences, and so on.</p>
     <p>The anonymous subscription data described in Section 4 is used solely to verify and manage your subscription &mdash; to determine whether the App should unlock premium features for your install.</p>
+    <p>Text you submit to an AI feature (Section 4) is used only to generate the response you asked for. Topic requests are used only to decide what research to add.</p>
     <p>We do not use any information to build advertising profiles, to train other products, or for any purpose beyond operating the App and its subscription.</p>
   </section>
 
@@ -194,6 +201,9 @@
     <ul>
       <li><strong>Apple</strong> &mdash; distributes the App and processes all in-app purchase payments.</li>
       <li><strong>RevenueCat</strong> &mdash; manages subscription status using the anonymous identifier described in Section 4.</li>
+      <li><strong>Anthropic</strong> &mdash; processes requests from the App's AI features, as described in Section 4.</li>
+      <li><strong>Netlify</strong> &mdash; hosts our website and the server that passes AI requests to Anthropic, and receives topic requests.</li>
+      <li><strong>GitHub</strong> &mdash; hosts the public article library the App downloads. That download contains no information about you.</li>
     </ul>
     <p>We may disclose information if required to by law, or to protect the rights, safety, or property of Rowe to Recovery LLC, our users, or the public &mdash; though given how little we hold, there is very little to disclose.</p>
   </section>
@@ -207,7 +217,7 @@
   <section class="privacy-section" id="security">
     <h2><span class="idx">09</span>Security</h2>
     <p>On-device information is protected by the security of your iOS device itself &mdash; the same protections (passcode, encryption at rest, Face ID/Touch ID) that protect the rest of your phone. We encourage keeping your device's own lock screen and software up to date, since that's the primary safeguard for anything stored in the App.</p>
-    <p>No method of storage or transmission is perfectly secure, but because so little information ever leaves your device, EBP&#8209;SLP's exposure is limited almost entirely to the anonymous subscription data described in Section 4, which is handled by Apple and RevenueCat's own security programs.</p>
+    <p>No method of storage or transmission is perfectly secure, but because so little information ever leaves your device, EBP&#8209;SLP's exposure is limited to the anonymous subscription data and AI feature requests described in Section 4, which are sent over encrypted connections and handled under Apple's, RevenueCat's, Netlify's and Anthropic's own security programs.</p>
   </section>
 
   <section class="privacy-section" id="children">
