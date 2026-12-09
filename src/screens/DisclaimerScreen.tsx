@@ -78,7 +78,7 @@ export const DisclaimerScreen: React.FC = () => {
 
         <Block
           title="PHI and privacy"
-          body="EBP-SLP is not HIPAA-compliant software and does not meet the technical, administrative, or physical safeguard requirements of the Health Insurance Portability and Accountability Act. Do not enter any Protected Health Information (PHI) into this application. Patient labels must be non-identifying. All data is stored locally on your device only."
+          body="EBP-SLP is not HIPAA-compliant software and does not meet the technical, administrative, or physical safeguard requirements of the Health Insurance Portability and Accountability Act. Do not enter any Protected Health Information (PHI) into this application. Patient labels must be non-identifying. Saved data is stored on your device only. Text you enter for AI features (session plans, SOAP phrases, home handouts and Ask the Library) is sent to Anthropic's Claude AI to generate the response."
         />
 
         <Block
