@@ -1,10 +1,11 @@
-// Wraps app.json. Only the pediatric test builds ("peds-preview" and
-// "peds-testflight" EAS
-// profiles, which set EXPO_PUBLIC_ENABLE_PEDS=1) are changed: it gets its own
-// name and bundle ID so it installs NEXT TO the App Store app instead of
-// replacing it. Every other build uses app.json exactly as-is.
+// Wraps app.json. Only the pediatric BETA builds ("peds-preview" and
+// "peds-testflight" EAS profiles, which set EXPO_PUBLIC_PEDS_BETA_APP=1) are
+// changed: they get their own name and bundle ID so they install NEXT TO the
+// App Store app instead of replacing it. Every other build, including the
+// production launch build (which turns pediatrics on with
+// EXPO_PUBLIC_ENABLE_PEDS=1), uses app.json's real app identity as-is.
 module.exports = ({ config }) => {
-  if (process.env.EXPO_PUBLIC_ENABLE_PEDS !== '1') return config;
+  if (process.env.EXPO_PUBLIC_PEDS_BETA_APP !== '1') return config;
   return {
     ...config,
     name: 'EBP Peds',

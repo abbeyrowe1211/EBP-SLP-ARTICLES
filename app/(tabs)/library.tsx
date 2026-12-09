@@ -20,7 +20,7 @@ import { text } from '@/theme/typography';
 function PlansLocked() {
   const router = useRouter();
 
-  const proFeatures = PREMIUM_FEATURES; // show all 4 pro features
+  const proFeatures = PREMIUM_FEATURES; // show all pro features
 
   return (
     <SafeAreaView edges={['top']} style={styles.container}>

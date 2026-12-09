@@ -26,13 +26,17 @@
       "ios": {
         "resourceClass": "m-medium",
         "image": "macos-sequoia-15.6-xcode-26.2"
+      },
+      "env": {
+        "EXPO_PUBLIC_ENABLE_PEDS": "1"
       }
     },
     "peds-preview": {
       "distribution": "internal",
       "env": {
         "EXPO_PUBLIC_ENABLE_PEDS": "1",
-        "EXPO_PUBLIC_PEDS_TEST_PRO": "1"
+        "EXPO_PUBLIC_PEDS_TEST_PRO": "1",
+        "EXPO_PUBLIC_PEDS_BETA_APP": "1"
       },
       "ios": {
         "simulator": false
@@ -43,7 +47,8 @@
       "autoIncrement": true,
       "env": {
         "EXPO_PUBLIC_ENABLE_PEDS": "1",
-        "EXPO_PUBLIC_PEDS_TEST_PRO": "1"
+        "EXPO_PUBLIC_PEDS_TEST_PRO": "1",
+        "EXPO_PUBLIC_PEDS_BETA_APP": "1"
       },
       "ios": {
         "resourceClass": "m-medium",

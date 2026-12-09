@@ -79,15 +79,21 @@ export const PREMIUM_FEATURES = [
     body: 'Describe your patient and instantly surface the most relevant EBP articles for their profile.',
   },
   {
+    icon: '💬',
+    title: 'Unlimited Ask the Library',
+    body: 'Ask clinical questions and get answers drawn only from the studies in the app, with sources.',
+  },
+  {
     icon: '⚡',
     title: 'Unlimited AI session plans',
-    body: "Build evidence-based session plans in seconds, tailored to your patient's severity, setting, and goals.",
+    body: "Build evidence-based session plans in seconds, tailored to your patient's severity, setting, and goals, plus a home practice handout for each.",
   },
   {
     icon: '📊',
     title: 'Live data collection',
     body: 'Track trials, accuracy, and cueing level in real time during sessions.',
   },
+
   {
     icon: '📝',
     title: 'SOAP note builder',
@@ -104,7 +110,8 @@ export const FREE_FEATURES = [
   'Browse & search by area, evidence level, or keyword',
   'Save articles & take clinical notes',
   'Organize saved articles into groups',
-  '2 free session plans with data collection',
+  '2 free session plans with data collection and home handouts',
   '3 free My Patient searches',
+  '3 free Ask the Library questions',
   'Export article summaries',
 ];
