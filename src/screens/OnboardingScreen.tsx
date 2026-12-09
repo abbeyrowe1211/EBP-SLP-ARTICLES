@@ -227,46 +227,35 @@ const EvidenceSlide: React.FC = () => (
   </ScrollView>
 );
 
-const MyPatientSlide: React.FC = () => (
+const HOW_TO_STEPS: { icon: string; title: string; body: string }[] = [
+  { icon: '🔍', title: 'Find research for your patient', body: "Tap My Patient on Home and describe who you're treating, or filter in Browse." },
+  { icon: '💬', title: 'Ask the Library', body: 'Ask a clinical question. Answers come only from the studies in the app.' },
+  { icon: '⚡', title: 'Build a session plan', body: 'Tap ⚡ on an article. Then collect data or make a home practice handout.' },
+  { icon: '📁', title: 'Save and organize', body: 'Save articles and sort them into groups in My Articles.' },
+];
+
+const HowToSlide: React.FC = () => (
   <ScrollView contentContainerStyle={styles.slideScroll} showsVerticalScrollIndicator={false}>
     <LinearGradient
       colors={[colors.pastelLavender, colors.pastelMint]}
       style={styles.iconCircle}
     >
-      <Text allowFontScaling={false} style={styles.iconEmoji}>🔍</Text>
+      <Text allowFontScaling={false} style={styles.iconEmoji}>✨</Text>
     </LinearGradient>
-    <Text allowFontScaling={false} style={styles.slideTitle}>Find articles for your patient</Text>
-    <Text allowFontScaling={false} style={styles.slideSubtitle}>Describe your patient — the app finds the evidence</Text>
+    <Text allowFontScaling={false} style={styles.slideTitle}>How it works</Text>
+    <Text allowFontScaling={false} style={styles.slideSubtitle}>From research to your next session</Text>
 
-    <Text allowFontScaling={false} style={styles.slideBody}>
-      Instead of searching by keyword or scrolling through areas, you can describe your patient in plain clinical language and EBP-SLP will surface the most relevant articles automatically.
-    </Text>
-
-    <Text allowFontScaling={false} style={styles.sectionHeading}>How to use it</Text>
-    <Text allowFontScaling={false} style={styles.slideBody}>
-      Tap the <Text allowFontScaling={false} style={{ fontFamily: 'Quicksand_700Bold', color: colors.primaryDeep }}>🔍 My patient</Text> button in the Browse tab header. Type a description of your patient — diagnosis, deficits, presentation, or goals. The more detail, the better the match.
-    </Text>
-
-    <View style={styles.exampleBlock}>
-      <Text allowFontScaling={false} style={styles.exampleBlockLabel}>EXAMPLE SEARCHES</Text>
-      {[
-        'Severe expressive aphasia post left hemisphere stroke',
-        "Parkinson's disease with hypophonia and reduced intelligibility",
-        'Adult TBI with attention, memory, and social communication deficits',
-        'Dysphagia with silent aspiration risk on thin liquids',
-        'Stuttering in adults with high social anxiety',
-      ].map((ex) => (
-        <View key={ex} style={styles.exampleRow}>
-          <Text allowFontScaling={false} style={styles.exampleDot}>›</Text>
-          <Text allowFontScaling={false} style={styles.exampleText}>{ex}</Text>
+    <View style={styles.tipList}>
+      {HOW_TO_STEPS.map((step, i) => (
+        <View key={step.title} style={styles.tipCard}>
+          <Text allowFontScaling={false} style={styles.tipIcon}>{step.icon}</Text>
+          <View style={{ flex: 1 }}>
+            <Text allowFontScaling={false} style={styles.tipTitle}>{i + 1}. {step.title}</Text>
+            <Text allowFontScaling={false} style={styles.tipBody}>{step.body}</Text>
+          </View>
         </View>
       ))}
     </View>
-
-    <Text allowFontScaling={false} style={styles.sectionHeading}>What you'll see</Text>
-    <Text allowFontScaling={false} style={styles.slideBody}>
-      Matched articles are ranked by relevance to your patient's presentation. Articles marked <Text allowFontScaling={false} style={{ fontFamily: 'Quicksand_700Bold', color: '#E65100' }}>⚡ Plan ready</Text> can generate a full evidence-based session plan directly — tap any result to read the article and get started.
-    </Text>
   </ScrollView>
 );
 
@@ -352,50 +341,12 @@ const GetStartedSlide: React.FC = () => (
       <Text allowFontScaling={false} style={styles.iconEmoji}>🚀</Text>
     </LinearGradient>
     <Text allowFontScaling={false} style={styles.slideTitle}>You're all set</Text>
-    <Text allowFontScaling={false} style={styles.slideSubtitle}>A few tips to get the most out of EBP-SLP</Text>
-
-    <View style={styles.tipList}>
-      {[
-        {
-          icon: '📚',
-          title: 'Start in Browse',
-          body: 'Find an article relevant to a patient you\'re seeing. Tap it to read the full summary and research findings.',
-        },
-        {
-          icon: '⚡',
-          title: 'Generate a session plan',
-          body: 'From any article, tap "Generate session plan" and fill in a few patient parameters. Claude will build a structured, evidence-faithful session in seconds.',
-        },
-        {
-          icon: '📊',
-          title: 'Collect data in the session',
-          body: 'After saving a plan, tap "Start data collection" to track trials, accuracy, and cueing level in real time.',
-        },
-        {
-          icon: '📁',
-          title: 'Organize your article library',
-          body: 'Save session plans to your Plans library, grouped by patient label. Review session history and track accuracy trends over time.',
-        },
-        ...(PEDS_ENABLED ? [{
-          icon: '🔀',
-          title: 'Switch Adult ⇄ Pediatric',
-          body: 'Change who you work with anytime: Profile tab → "Who do you work with?" → Adult, Pediatric or Both. Home updates right away.',
-        }] : []),
-        {
-          icon: '👤',
-          title: 'Set up your profile',
-          body: 'Add your name, credentials, and default session length in the Profile tab so the app is personalized from day one.',
-        },
-      ].map((tip) => (
-        <View key={tip.title} style={styles.tipCard}>
-          <Text allowFontScaling={false} style={styles.tipIcon}>{tip.icon}</Text>
-          <View style={{ flex: 1 }}>
-            <Text allowFontScaling={false} style={styles.tipTitle}>{tip.title}</Text>
-            <Text allowFontScaling={false} style={styles.tipBody}>{tip.body}</Text>
-          </View>
-        </View>
-      ))}
-    </View>
+    <Text allowFontScaling={false} style={styles.slideSubtitle}>
+      Try it now: tap 🔍 My Patient on Home and describe someone on your caseload.
+    </Text>
+    <Text allowFontScaling={false} style={styles.slideBody}>
+      Add your name and credentials anytime in the Profile tab.
+    </Text>
 
     {/* AI disclaimer */}
     <View style={styles.aiDisclaimer}>
@@ -460,8 +411,8 @@ export const OnboardingScreen: React.FC = () => {
   };
 
   const slides = PEDS_ENABLED
-    ? ['welcome', 'phi', 'mode', 'evidence', 'mypatient', 'notifications', 'getstarted']
-    : ['welcome', 'phi', 'evidence', 'mypatient', 'notifications', 'getstarted'];
+    ? ['welcome', 'phi', 'mode', 'evidence', 'howto', 'notifications', 'getstarted']
+    : ['welcome', 'phi', 'evidence', 'howto', 'notifications', 'getstarted'];
   const isLast = currentIndex === slides.length - 1;
   const isPhiSlide = currentIndex === 1;
   const canAdvance = !isPhiSlide || phiAcknowledged;
@@ -490,7 +441,7 @@ export const OnboardingScreen: React.FC = () => {
         case 'phi':        return <PhiSlide acknowledged={phiAcknowledged} onAcknowledge={() => setPhiAcknowledged(true)} />;
         case 'mode':       return <PracticeModeSlide />;
         case 'evidence':   return <EvidenceSlide />;
-        case 'mypatient':  return <MyPatientSlide />;
+        case 'howto':      return <HowToSlide />;
         case 'notifications': return (
           <NotificationsSlide
             value={notifOn}
