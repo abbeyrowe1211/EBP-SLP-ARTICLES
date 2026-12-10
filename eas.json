@@ -56,7 +56,9 @@
       "ios": {}
     },
     "peds-testflight": {
-      "ios": {}
+      "ios": {
+        "ascAppId": "6844509885"
+      }
     }
   }
 }
