@@ -7268,7 +7268,7 @@
       "The quality of the studies was very low.",
       "None of the research papers recognised echolalia as functional or meaningful."
     ],
-    "clinicalApplication": "No recommendations can be drawn from current echolalia intervention research. Treat echolalia as functional communication and work to understand what the child means, rather than trying to reduce it.",
+    "clinicalApplication": "No recommendations can be drawn for interventions that aim to reduce echolalia. The authors recommend looking for the communicative function of a child's echolalia, honoring those interactions, and building meaningful skills in social interaction.",
     "sessionStats": {
       "bestFit": "Autistic children who use echolalia"
     },
@@ -7279,6 +7279,611 @@
     "population": "pediatric",
     "isTreatmentFocused": false,
     "aowWeek": "2029-09-03",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "carson-2022-late-talker-interventions-sr",
+    "title": "A Systematic Review of Interventions for Late Talkers: Intervention Approaches, Elements, and Vocabulary Outcomes",
+    "shortTitle": "Late talker interventions: direct, indirect and hybrid",
+    "authors": "Carson, L., Baker, E., & Munro, N.",
+    "authorShort": "Carson et al.",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2022,
+    "pmid": "36251872",
+    "url": "https://pubs.asha.org/doi/full/10.1044/2022_AJSLP-21-00168",
+    "evidenceLevel": "1a",
+    "evidenceType": "Systematic review (34 studies, 1,207 participants)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool"
+    ],
+    "languageDomains": [
+      "semantics"
+    ],
+    "tags": [
+      "late talkers",
+      "toddlers",
+      "expressive vocabulary",
+      "receptive vocabulary",
+      "parent training",
+      "parent-implemented",
+      "direct intervention",
+      "hybrid"
+    ],
+    "summary": "Systematic review of 34 intervention studies (1,207 participants) for late talkers aged 18\u201342 months, grouped as direct, indirect (parent training) or hybrid. Expressive vocabulary improved in 93% of studies across all approaches; receptive vocabulary results were variable.",
+    "researchFindings": [
+      "Across 34 studies, nine used a direct intervention approach, 10 an indirect intervention approach, and 14 a hybrid intervention approach.",
+      "All indirect and hybrid approaches included parent training; direct approaches did not.",
+      "Improvements in expressive vocabulary were reported by 93% of studies, with variable results for the nine studies reporting receptive vocabulary outcomes.",
+      "The type and degree of reporting of intervention elements, and the tools and scores used to evaluate outcomes, varied within and across approaches.",
+      "There was a high degree of variability in methodological quality for the studies included."
+    ],
+    "clinicalApplication": "Late talkers showed expressive vocabulary gains with direct, parent-training and hybrid approaches, so choose the approach with the family. The authors stress discussing options with parents based on their needs, values and preferences, and monitoring progress as therapy goes.",
+    "sessionStats": {
+      "bestFit": "Late talkers 18\u201342 months and their parents"
+    },
+    "bestFitCriteria": [
+      "Toddler aged 18\u201342 months with a small expressive vocabulary",
+      "Choosing between clinician-led, parent-led or combined therapy"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2029-09-10",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "goldstein-2017-academic-vocabulary-automated",
+    "title": "Academic Vocabulary Learning in First Through Third Grade in Low-Income Schools: Effects of Automated Supplemental Instruction",
+    "shortTitle": "Automated academic vocabulary instruction, grades 1\u20133",
+    "authors": "Goldstein, H., Ziolkowski, R. A., Bojczyk, K. E., Marty, A., Schneider, N., Harpring, J., & Haring, C. D.",
+    "authorShort": "Goldstein et al.",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2017,
+    "pmid": "29114763",
+    "url": "https://pubs.asha.org/doi/full/10.1044/2017_JSLHR-L-17-0100",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized controlled trial, 3 years (241 students)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5"
+    ],
+    "languageDomains": [
+      "semantics"
+    ],
+    "tags": [
+      "academic vocabulary",
+      "Tier 2 words",
+      "vocabulary instruction",
+      "school-age",
+      "low-income",
+      "supplemental instruction",
+      "storybooks"
+    ],
+    "summary": "241 students aged 6\u20139 in high-poverty schools were randomly assigned to supplemental academic vocabulary instruction or a comparison group across first to third grade. Recorded lessons embedded in stories, 20 minutes 4 days a week, produced large effects on word recognition, receptive identification, expressive labeling and definitions; students with special needs gained less.",
+    "researchFindings": [
+      "Effects of a supplemental intervention targeting academic vocabulary in first through third grades were evaluated with 241 students (6\u20139 years old) from low-income families; students were randomly assigned to vocabulary instruction or comparison groups.",
+      "Recorded interactive activities were delivered through headphones for 20 min, 4 days per week, embedded within stories as a supplement to reading instruction.",
+      "Curriculum-based measures of word recognition, receptive identification, expressive labeling, and decontextualized definitions showed large effects for multiple levels of word learning.",
+      "Of the 324 academic vocabulary words taught in 3 years, children in the experimental group recognized a mean of 298 words (92%) and receptively identified a mean of 234 words (72%).",
+      "Students with higher initial PPVT-4 scores demonstrated greater word learning, whereas students with special needs demonstrated less growth in vocabulary."
+    ],
+    "clinicalApplication": "Brief, frequent, story-based academic vocabulary lessons led to large gains in the early grades. Children with special needs grew less from the automated lessons, so they may need more intensive or individualized vocabulary teaching.",
+    "sessionStats": {
+      "frequency": "4 days per week",
+      "sessionDuration": "20 minutes",
+      "bestFit": "Early elementary students with limited academic vocabulary"
+    },
+    "bestFitCriteria": [
+      "Student in grades 1\u20133",
+      "Low academic vocabulary",
+      "Classroom or small-group delivery"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2029-09-17",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "colenbrander-2019-orthographic-facilitation-sr",
+    "title": "To See or Not to See: How Does Seeing Spellings Support Vocabulary Learning?",
+    "shortTitle": "Showing written words helps vocabulary learning",
+    "authors": "Colenbrander, D., Miles, K. P., & Ricketts, J.",
+    "authorShort": "Colenbrander et al.",
+    "journal": "Language, Speech, and Hearing Services in Schools",
+    "year": 2019,
+    "pmid": "31600470",
+    "url": "https://pubs.asha.org/doi/full/10.1044/2019_LSHSS-VOIA-18-0135",
+    "evidenceLevel": "1a",
+    "evidenceType": "Systematic review (23 studies)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "languageDomains": [
+      "semantics"
+    ],
+    "tags": [
+      "orthographic facilitation",
+      "vocabulary",
+      "written words",
+      "spelling",
+      "DLD",
+      "autism",
+      "Down syndrome",
+      "word learning"
+    ],
+    "summary": "Systematic review of 23 studies comparing word learning with and without the word's written form. Seeing the spelling strongly improved learning of the word's spelling and spoken form, with some evidence for better learning of meaning, including small studies in DLD, autism, Down syndrome and reading difficulties.",
+    "researchFindings": [
+      "The search returned 3,529 results, and 23 of these met inclusion criteria comparing vocabulary learning when words were taught with and without their written forms.",
+      "There is strong evidence that the presence of a word's written form leads to improved learning of its spelling and spoken form.",
+      "There is also some evidence that it may lead to better learning of a word's meaning.",
+      "A small number of studies have shown that the presence of a word's written form benefits vocabulary learning in children with developmental language disorder, autism, Down syndrome, and reading difficulties.",
+      "It is not necessary to draw attention to the word's written form, but it should be clearly visible during the learning process.",
+      "The written form may not be beneficial for those who have extremely low levels of reading ability."
+    ],
+    "clinicalApplication": "When teaching new words, keep the written word visible; you don't need to draw attention to it. This may help children with DLD, autism, Down syndrome and reading difficulties, but children with very low reading skills may need spelling\u2013sound teaching first.",
+    "sessionStats": {
+      "bestFit": "School-age children learning new vocabulary who have some reading skills"
+    },
+    "bestFitCriteria": [
+      "Vocabulary goals",
+      "Child has beginning reading skills",
+      "DLD, autism, Down syndrome or reading difficulties"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2029-09-24",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "kirk-2009-morphological-awareness-intervention",
+    "title": "Integrated Morphological Awareness Intervention as a Tool for Improving Literacy",
+    "shortTitle": "Morphological awareness intervention for spelling and reading",
+    "authors": "Kirk, C., & Gillon, G. T.",
+    "authorShort": "Kirk & Gillon",
+    "journal": "Language, Speech, and Hearing Services in Schools",
+    "year": 2009,
+    "pmid": "18952810",
+    "url": "https://pubs.asha.org/doi/full/10.1044/0161-1461(2008/08-0009)",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized controlled trial (16 children)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "grades-3-5",
+      "middle"
+    ],
+    "languageDomains": [
+      "morphology"
+    ],
+    "tags": [
+      "morphological awareness",
+      "suffixes",
+      "base words",
+      "spelling",
+      "reading",
+      "literacy",
+      "word study"
+    ],
+    "summary": "Sixteen children aged 8;07\u201311;01 with specific spelling difficulties were randomly assigned to morphological awareness intervention or a control group. After an average of 19.4 sessions focused on suffixes, base words and spelling rules, the intervention group made significantly greater gains in reading and spelling accuracy and generalized to new words.",
+    "researchFindings": [
+      "Sixteen children aged between 8;07 and 11;01 who demonstrated specific spelling difficulties were randomly assigned to either an experimental or a control group.",
+      "Participants received an average of 19.4 sessions of intervention focused on the morphological structure of words, with particular attention to the orthographic rules that apply when suffixes are added to the base word.",
+      "The intervention combined morphological awareness with other forms of linguistic awareness, including phonology, orthography, syntax, and semantics.",
+      "The experimental group made significantly greater gains in reading and spelling accuracy than the control group on both experimental and standardized measures.",
+      "Participants were able to generalize to new words what they had learned in the intervention sessions."
+    ],
+    "clinicalApplication": "For older children with spelling difficulties, teach how words are built: base words, suffixes and the spelling rules for adding them. The authors recommend grouping spelling and word study words so their patterns are obvious rather than relying on memorized weekly lists.",
+    "sessionStats": {
+      "frequency": "About 19 sessions on average",
+      "bestFit": "Children aged about 8\u201311 with spelling difficulties"
+    },
+    "bestFitCriteria": [
+      "Child aged 8\u201311",
+      "Spelling or decoding difficulties with longer words",
+      "Literacy-related language goals"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2029-10-01",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "wood-2025-computer-morphology-vocabulary",
+    "title": "Computer-Delivered Morphology-Focused Vocabulary Instruction: A Pilot Study",
+    "shortTitle": "Computer-delivered morphology instruction in 3rd grade",
+    "authors": "Wood, C., Torres-Chavarro, M., Tibi, S., Schatschneider, C., & Ke, F.",
+    "authorShort": "Wood et al.",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2025,
+    "pmid": "39993149",
+    "url": "https://pubs.asha.org/doi/full/10.1044/2024_AJSLP-24-00319",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized pilot trial (263 students)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "grades-3-5"
+    ],
+    "languageDomains": [
+      "morphology",
+      "semantics"
+    ],
+    "tags": [
+      "morphology",
+      "prefixes",
+      "suffixes",
+      "roots",
+      "derivational morphology",
+      "computer-delivered",
+      "vocabulary",
+      "word study"
+    ],
+    "summary": "263 third graders in 14 classrooms were randomly assigned to a 6-week online morphology program or business-as-usual instruction. Students used it at least 3 times a week for 15\u201320 minutes; the program improved affix identification (effect size 0.33) and suffix choice (0.24), with similar gains for students who started low or high.",
+    "researchFindings": [
+      "Students (N = 263) in 14 third-grade classrooms were randomly assigned to a 6-week treatment or a wait-list comparison group that received business-as-usual instruction.",
+      "The modules provided explicit instruction on derivational morphemes, roots and bases, and the meanings of derived words.",
+      "Students accessed the online program at least 3 times a week for 15\u201320 min per session.",
+      "The treatment had significant positive effects on morphological knowledge, with an effect size of 0.33 for affix identification and 0.24 for suffix choice.",
+      "Students with low morphological knowledge at pretest demonstrated similar gains as students who were high performing at the onset.",
+      "The program was short (6 weeks), and there was no follow-up to examine retention."
+    ],
+    "clinicalApplication": "Short, frequent computer lessons on prefixes, suffixes and roots improved third graders' morphological knowledge, including students who started low. This could supplement classroom or therapy word study with little extra burden on teachers.",
+    "sessionStats": {
+      "frequency": "At least 3 times a week for 6 weeks",
+      "sessionDuration": "15\u201320 minutes",
+      "bestFit": "Third graders building word-part knowledge"
+    },
+    "bestFitCriteria": [
+      "Student in grade 3",
+      "Morphology or vocabulary goals",
+      "Access to a computer or tablet"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2029-10-08",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "storkel-2018-complexity-approach-target-selection",
+    "title": "The Complexity Approach to Phonological Treatment: How to Select Treatment Targets",
+    "shortTitle": "Complexity approach: how to select targets",
+    "authors": "Storkel, H. L.",
+    "authorShort": "Storkel",
+    "journal": "Language, Speech, and Hearing Services in Schools",
+    "year": 2018,
+    "pmid": "29582052",
+    "url": "https://pubs.asha.org/doi/full/10.1044/2017_LSHSS-17-0082",
+    "evidenceLevel": "3",
+    "evidenceType": "Clinical tutorial with 3 case examples",
+    "areas": [
+      "Speech Sound Disorders"
+    ],
+    "ageRanges": [
+      "preschool"
+    ],
+    "languageDomains": [
+      "phonology"
+    ],
+    "tags": [
+      "complexity approach",
+      "target selection",
+      "phonological disorder",
+      "stimulability",
+      "clusters",
+      "implicational universals",
+      "generalization"
+    ],
+    "summary": "Clinical tutorial on choosing targets for the complexity approach for preschoolers with phonological disorders. It reviews target selection by developmental norms, implicational universals, accuracy and stimulability, and provides free probes and worksheets illustrated with 3 preschool children.",
+    "researchFindings": [
+      "Evidence on selecting targets based on developmental norms, implicational universals, accuracy, and stimulability is reviewed.",
+      "Research suggests that treatment of late-acquired, marked, low-accuracy, or nonstimulable targets can trigger broad, system-wide change in phonology.",
+      "Free resources are provided to assess accuracy and stimulability of singletons and clusters, with target selection and generalization prediction worksheets.",
+      "Using these resources will likely add time to assessment and treatment planning, but the approach may reduce overall time in treatment.",
+      "Use of the worksheets is illustrated with 3 preschool children."
+    ],
+    "clinicalApplication": "To use the complexity approach, pick late-acquired, marked, low-accuracy or nonstimulable sounds or clusters as targets. Storkel's free probes and worksheets help you choose a complex target and predict which sounds should generalize.",
+    "sessionStats": {
+      "bestFit": "Preschoolers with phonological disorders"
+    },
+    "bestFitCriteria": [
+      "Preschool child with a phonological disorder",
+      "Multiple sound errors",
+      "Considering the complexity approach"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": false,
+    "access": "asha",
+    "aowWeek": "2029-10-15",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "oneill-2018-aided-aac-input-meta",
+    "title": "Effects of Interventions That Include Aided Augmentative and Alternative Communication Input on the Communication of Individuals With Complex Communication Needs: A Meta-Analysis",
+    "shortTitle": "Aided AAC input (modeling) meta-analysis",
+    "authors": "O'Neill, T., Light, J., & Pope, L.",
+    "authorShort": "O'Neill et al.",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2018,
+    "pmid": "29931287",
+    "url": "https://pubs.asha.org/doi/full/10.1044/2018_JSLHR-L-17-0132",
+    "evidenceLevel": "1a",
+    "evidenceType": "Meta-analysis (26 single-case + 2 group designs, 191 participants)",
+    "areas": [
+      "AAC"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "aided language modeling",
+      "aided AAC input",
+      "augmented input",
+      "partner training",
+      "AAC",
+      "complex communication needs",
+      "modeling"
+    ],
+    "summary": "Meta-analysis of 26 single-case designs (88 participants) and 2 group designs (103 participants) with people with developmental disabilities who use AAC. Interventions that included aided AAC input were highly effective for comprehension and expression across ages, disabilities and language levels, and often combined input with expectant delay, prompting, contingent responding and open-ended questions.",
+    "researchFindings": [
+      "A systematic search identified 26 single-case experimental designs (88 participants) and 2 group experimental designs (103 participants).",
+      "AAC interventions that included aided AAC input in isolation, or as part of a multicomponent intervention, were highly effective across participants of various ages, disabilities, and language skills.",
+      "Interventions typically included aided AAC input with expectant delay, direct prompting, contingent responding, and open-ended questions.",
+      "Interventions were highly effective in supporting comprehension and expression across pragmatics, semantics, and morphosyntax.",
+      "These interventions can be effective when implemented by everyday communication partners in naturally occurring environments over relatively short periods."
+    ],
+    "clinicalApplication": "Model on the AAC system yourself and train parents and school staff to do the same. Aided input works alone or with expectant delay, prompts, contingent responses and open-ended questions, so you can tailor it to each setting.",
+    "sessionStats": {
+      "bestFit": "Children and teens with developmental disabilities who use aided AAC"
+    },
+    "bestFitCriteria": [
+      "Uses or is starting a speech-generating device or communication board",
+      "Partners can be trained to model",
+      "Comprehension or expression goals"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "access": "asha",
+    "aowWeek": "2029-10-22",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "binger-2024-core-fringe-toddlers",
+    "title": "How Toddlers Use Core and Fringe Vocabulary: What's in an Utterance?",
+    "shortTitle": "How toddlers combine core and fringe words (AAC vocabulary)",
+    "authors": "Binger, C., Magallanes, P., Miguel, V. S., Harrington, N., & Hahs-Vaughn, D.",
+    "authorShort": "Binger et al.",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2024,
+    "pmid": "38507571",
+    "url": "https://pubs.asha.org/doi/full/10.1044/2024_AJSLP-23-00366",
+    "evidenceLevel": "3",
+    "evidenceType": "Descriptive study (112 language transcripts)",
+    "areas": [
+      "AAC",
+      "Language"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool"
+    ],
+    "languageDomains": [
+      "semantics",
+      "syntax"
+    ],
+    "tags": [
+      "core vocabulary",
+      "fringe vocabulary",
+      "vocabulary selection",
+      "AAC",
+      "early language",
+      "preliterate",
+      "MLU"
+    ],
+    "summary": "Analysis of 112 language transcripts from typically developing toddlers (30 months) against common core vocabulary lists. Utterances combining core and fringe words were longer and more grammatically and semantically advanced than core-only or fringe-only utterances, and smaller core lists yielded few core-only utterances.",
+    "researchFindings": [
+      "Descriptive and inferential statistics were used to analyze 112 transcripts of typically developing toddlers (aged 2.5 years), in reference to a range of commonly used core vocabulary lists.",
+      "The proportion of utterances that were core only, fringe only, or core + fringe varied dramatically depending on the size of the core list used, with smaller core lists yielding few core-only utterances.",
+      "Utterances containing both core and fringe vocabulary were grammatically and semantically superior to core-only or fringe-only utterances, as shown by mean length of utterance and total number of words.",
+      "Relying on word frequency counts is an insufficient basis for selecting vocabulary for aided preliterate communicators.",
+      "The findings are relevant to any symbolic communicator at early stages of lexical and grammatical development, regardless of age."
+    ],
+    "clinicalApplication": "Don't build an early AAC system on core words alone. Toddlers' most advanced utterances mix core and fringe words, so give beginning aided communicators both, guided by typical language development.",
+    "sessionStats": {
+      "bestFit": "Beginning, preliterate AAC users at early language stages"
+    },
+    "bestFitCriteria": [
+      "Selecting vocabulary for a new AAC system",
+      "Early symbolic communicator",
+      "Preliterate"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": false,
+    "access": "asha",
+    "aowWeek": "2029-10-29",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "spaulding-2006-eligibility-low-scores-language-tests",
+    "title": "Eligibility Criteria for Language Impairment: Is the Low End of Normal Always Appropriate?",
+    "shortTitle": "Do low test scores identify language impairment? (43 test manuals)",
+    "authors": "Spaulding, T. J., Plante, E., & Farinella, K. A.",
+    "authorShort": "Spaulding et al.",
+    "journal": "Language, Speech, and Hearing Services in Schools",
+    "year": 2006,
+    "pmid": "16615750",
+    "url": "https://pubs.asha.org/doi/full/10.1044/0161-1461(2006/007)",
+    "evidenceLevel": "3",
+    "evidenceType": "Review of 43 test manuals",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "assessment",
+      "standardized tests",
+      "eligibility",
+      "sensitivity",
+      "specificity",
+      "diagnostic accuracy",
+      "cutoff scores",
+      "CELF"
+    ],
+    "summary": "Review of data in 43 commercial child language test manuals. In most tests, children with language impairment scored above 1.5 SD below the mean, and within 1 SD for 27% of tests. Only 9 tests reported sensitivity and specificity, and 5 of those reached acceptable accuracy (80% or better).",
+    "researchFindings": [
+      "Data from 43 commercially available tests of child language were compiled to see whether evidence supports their use in identifying language impairment.",
+      "A majority of tests reported that children with language impairment scored above 1.5 SD below the mean, and scores were within 1 SD of the mean for more than a quarter (27%) of the tests.",
+      "Sensitivity and specificity, the primary evidence needed for identification, were available for 9 of the 43 tests; acceptable accuracy (80% or better) was reported for 5 of these.",
+      "For example, the CELF-4 reported 87% sensitivity and 96% specificity at a cutoff standard score of 70.",
+      "District eligibility criteria in multiple states require low test scores (for example, \u22121.5 to \u22122.0 SD)."
+    ],
+    "clinicalApplication": "A fixed low-score cutoff (like \u22121.5 SD) can miss children with language impairment. Choose tests that report sensitivity and specificity of 80% or better, and use the manual's empirically derived cutoff. This review is from 2006, so check current editions' manuals.",
+    "sessionStats": {
+      "bestFit": "Choosing and interpreting standardized language tests for eligibility"
+    },
+    "bestFitCriteria": [
+      "Diagnostic or eligibility testing",
+      "Comparing standardized language tests",
+      "Child scoring in the low-average range"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": false,
+    "access": "asha",
+    "aowWeek": "2029-11-05",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "nelson-2022-tele-tills-equivalence",
+    "title": "Evaluating the Equivalence of Telepractice and Traditional Administration of the Test of Integrated Language and Literacy Skills",
+    "shortTitle": "TILLS by telepractice vs in person",
+    "authors": "Nelson, N. W., & Plante, E.",
+    "authorShort": "Nelson & Plante",
+    "journal": "Language, Speech, and Hearing Services in Schools",
+    "year": 2022,
+    "pmid": "35333543",
+    "url": "https://pubs.asha.org/doi/full/10.1044/2022_LSHSS-21-00056",
+    "evidenceLevel": "3",
+    "evidenceType": "Counterbalanced comparison (51 students)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "TILLS",
+      "assessment",
+      "telepractice",
+      "standardized tests",
+      "language and literacy",
+      "nonword repetition"
+    ],
+    "summary": "51 students aged 6\u201318 took the TILLS twice, by telepractice and face to face, in counterbalanced order. Disorder decisions agreed 96% of the time (49 of 51), and scores agreed moderately to highly except Nonword Repetition, which differed for students without headsets.",
+    "researchFindings": [
+      "Participants were 51 children and adolescents aged 6\u20137 (n = 9), 8\u201311 (n = 21), and 12\u201318 years (n = 21), assessed twice within 2\u20134 weeks in counterbalanced order.",
+      "Identification showed 96% agreement between methods (49 of 51 decisions); the two disagreements were 'disorder' on Tele-TILLS and 'no disorder' in person.",
+      "Moderate to high agreement was found between all composite and subtest scores, except Nonword Repetition.",
+      "No Nonword Repetition differences were found for students who wore headsets (n = 12), whereas differences were found for those who did not (n = 34).",
+      "Caution is warranted when testing 6- to 7-year-olds, for whom Nonword Repetition is part of the Identification Core score; the small, homogeneous sample limits generalizability.",
+      "Testing by telepractice required the assistance of an adult facilitator."
+    ],
+    "clinicalApplication": "The TILLS can be given by telepractice with results close to in-person testing. Have the student wear a headset, prepare an on-site adult facilitator, and be cautious interpreting Nonword Repetition for 6\u20137-year-olds.",
+    "sessionStats": {
+      "bestFit": "Students 6\u201318 assessed with the TILLS via telepractice"
+    },
+    "bestFitCriteria": [
+      "Language/literacy evaluation",
+      "Telepractice assessment",
+      "Using the TILLS"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": false,
+    "access": "asha",
+    "aowWeek": "2029-11-12",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "dinello-2025-echolalia-interventions-scoping",
+    "title": "Intervention Techniques Targeting Echolalia: A Scoping Review",
+    "shortTitle": "Interventions targeting echolalia: scoping review",
+    "authors": "Dinello, A., & Gladfelter, A.",
+    "authorShort": "Dinello & Gladfelter",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2025,
+    "pmid": "40073434",
+    "url": "https://pubs.asha.org/doi/full/10.1044/2025_AJSLP-24-00211",
+    "evidenceLevel": "3",
+    "evidenceType": "Scoping review (74 articles)",
+    "areas": [
+      "Language",
+      "Social Communication"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle"
+    ],
+    "tags": [
+      "echolalia",
+      "autism",
+      "gestalt language processing",
+      "neurodiversity-affirming",
+      "applied behavior analysis",
+      "delayed echolalia"
+    ],
+    "summary": "Scoping review of 74 articles on interventions targeting echolalia in autistic people. Most used applied behavior analysis principles and aimed to reduce echolalia; nearly all reported less echolalia, but very few reported more speech or communication attempts. The authors conclude clinicians should avoid interventions aimed at reducing echolalia.",
+    "researchFindings": [
+      "Search terms were entered into seven databases, and 74 total articles were included.",
+      "Most interventions utilized principles of applied behavior analysis.",
+      "Nearly all studies reported decreased echolalia; very few reported increased speech output or communicative attempts.",
+      "Most participants were male and White/Caucasian, if sex, race, or ethnic data were reported at all.",
+      "Autistic self-advocates have made it clear that they are opposed to interventions that seek to eliminate autistic traits, including echolalia.",
+      "Only intervention studies after 2013 were included."
+    ],
+    "clinicalApplication": "Echolalia is a functional form of communication. Weighing the evidence with client values, the authors recommend avoiding interventions aimed at reducing it.",
+    "sessionStats": {
+      "bestFit": "Autistic clients who use echolalia"
+    },
+    "bestFitCriteria": [
+      "Autistic client with immediate or delayed echolalia",
+      "Planning goals related to echolalia"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": false,
+    "access": "asha",
+    "aowWeek": "2029-11-19",
     "addedMonth": "2026-12"
   }
 ]
