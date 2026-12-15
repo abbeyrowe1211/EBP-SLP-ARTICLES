@@ -136,12 +136,12 @@
       "verbal contingencies",
       "early intervention"
     ],
-    "summary": "RCT of 54 preschoolers (3\u20136 years) who stutter in two New Zealand clinics: the Lidcombe Program vs no Lidcombe treatment. At 9 months, stuttering was 1.5% of syllables with Lidcombe vs 3.9% in controls \u2014 more than double the minimum clinically worthwhile difference.",
+    "summary": "Randomized trial in two New Zealand clinics comparing the Lidcombe Program with no Lidcombe treatment in 54 preschoolers (3\u20136 years) who stutter. At 9 months, children who had Lidcombe stuttered on 1.5% of syllables, compared with 3.9% for controls, a gap more than twice the smallest difference considered clinically worthwhile.",
     "researchFindings": [
       "54 children aged 3\u20136 stuttering at least 2% of syllables were randomized: 29 to the Lidcombe Program, 25 to control.",
       "Stuttering was measured from parent-collected recordings of conversation outside the clinic, with blinded assessment.",
       "At 9 months, stuttering was 1.5% syllables stuttered with Lidcombe vs 3.9% for controls (P = 0.003).",
-      "The 2.3% difference was more than double the minimum clinically worthwhile difference.",
+      "The gap between groups (2.3%) was over twice the smallest difference the authors considered clinically worthwhile.",
       "The authors conclude the Lidcombe Program is efficacious for preschool stuttering and support early intervention."
     ],
     "clinicalApplication": "The Lidcombe Program is an efficacious, parent-delivered treatment for preschool children who stutter, so offer early treatment rather than waiting for natural recovery. The program details are in the full text and the Lidcombe treatment guide.",
@@ -189,7 +189,7 @@
       "199 children aged 3\u20136 (\u22653% syllables stuttered, onset \u22656 months earlier) were randomized to the Lidcombe Program (99) or RESTART-DCM (100).",
       "At 18 months, 76.5% (Lidcombe) vs 71.4% (RESTART-DCM) were not stuttering (p = 0.42).",
       "Stuttering declined faster with Lidcombe in the first 3 months (p = 0.005).",
-      "At 18 months, stuttering frequency was 1.2% vs 1.5% syllables stuttered.",
+      "Stuttering frequency at 18 months was 1.2% of syllables in one group and 1.5% in the other.",
       "Lidcombe scored slightly better on most secondary outcomes, but no differences were significant."
     ],
     "clinicalApplication": "Both the Lidcombe Program and RESTART-DCM gave similar outcomes for preschool stuttering by 18 months, with Lidcombe working faster early on. Choose based on family preference and what you can deliver.",
@@ -288,7 +288,7 @@
     "summary": "Prospective study of 350 children with permanent hearing loss: earlier amplification and cochlear implantation predicted better language at age 5, and the benefit grew with the degree of hearing loss. Newborn screening itself had no significant effect on outcomes after these factors were accounted for.",
     "researchFindings": [
       "350 children with permanent childhood hearing loss were followed prospectively; language was measured at 5 years.",
-      "Analyses adjusted for nonverbal IQ, degree of hearing loss, sex, birth weight, maternal education, additional disabilities and communication mode.",
+      "The analyses controlled for sex, birth weight, nonverbal IQ, how severe the hearing loss was, the mother's education, any additional disabilities and the child's communication mode.",
       "The benefit of early intervention increased as hearing loss increased.",
       "Amplification starting at 24 months vs 3 months was linked to poorer language (\u221211.8 points at 70 dB HL; \u22126.8 at 50 dB HL).",
       "Cochlear implantation at 24 months vs 6 months was linked to poorer language (\u221221.4 points).",
@@ -343,11 +343,11 @@
     "summary": "A 57-member international, multidisciplinary Delphi panel agreed on terminology for children's language problems. 'Language Disorder' describes language difficulties that cause functional impairment and are associated with poor prognosis; 'Developmental Language Disorder' (DLD) is used when there is no known biomedical cause.",
     "researchFindings": [
       "57 panel members from a range of professions and nationalities rated 21 statements over two Delphi rounds; 19 reached at least 78% agreement, condensed into 12 final consensus statements.",
-      "'Language Disorder' is recommended for a profile of difficulties that causes functional impairment in everyday life and is associated with poor prognosis.",
+      "The panel recommends the term 'Language Disorder' for language difficulties that are expected to persist (poor prognosis) and that impair everyday functioning.",
       "'Developmental Language Disorder' (DLD) is endorsed when the language disorder is not associated with a known biomedical cause.",
       "Risk factors (neurobiological or environmental) do not rule out a DLD diagnosis.",
-      "DLD can co-occur with other neurodevelopmental disorders such as ADHD.",
-      "DLD does not require a mismatch between verbal and nonverbal ability."
+      "A child with DLD can also have another neurodevelopmental condition, for example ADHD.",
+      "A DLD diagnosis doesn't depend on a gap between verbal and nonverbal ability."
     ],
     "clinicalApplication": "Use 'Developmental Language Disorder' for children whose language difficulties affect everyday functioning and have no known biomedical cause. Don't require a gap between verbal and nonverbal scores, and don't rule out DLD because of risk factors or a co-occurring condition such as ADHD.",
     "sessionStats": {
@@ -396,7 +396,7 @@
     "summary": "Cochrane review of RCTs for childhood apraxia of speech found only one trial: 26 children aged 4\u201312 with mild\u2013moderate CAS received intensive ReST or NDP-3 (1-hour sessions, 4 days a week for 3 weeks). Both improved word accuracy, consistency and connected speech at one month; neither can be recommended over the other.",
     "researchFindings": [
       "Only one RCT met inclusion criteria (searched to April 2017): 26 children aged 4\u201312 with mild\u2013moderate CAS of unknown cause.",
-      "It compared the Nuffield Dyspraxia Programme-3 (NDP-3) and Rapid Syllable Transition Treatment (ReST).",
+      "The trial compared two treatments: Rapid Syllable Transition Treatment (ReST) and the Nuffield Dyspraxia Programme-3 (NDP-3).",
       "Treatment was intensive: 1-hour sessions, 4 days a week for 3 weeks.",
       "Both treatments improved accuracy on treated and untreated words, speech consistency and connected speech at one month post-treatment (moderate-quality evidence).",
       "The trial didn't measure functional communication, and the two treatments weren't formally compared.",
@@ -504,7 +504,7 @@
       "Autism symptom severity (ADOS-G) fell 3.9 points with PACT vs 2.9 with usual care \u2014 a non-significant difference (effect size \u22120.24).",
       "PACT improved parental synchronous responses to the child (effect 1.22) and child initiations with the parent (0.41).",
       "Parent\u2013child shared attention showed a trend toward improvement (0.33).",
-      "Effects on directly assessed language and adaptive functioning in school were small.",
+      "Only small effects were seen on language measured directly by assessors and on adaptive functioning at school.",
       "The authors couldn't recommend PACT for reducing autism symptoms but noted a clear benefit for parent\u2013child dyadic social communication."
     ],
     "clinicalApplication": "Coaching parents to respond in sync with their young autistic child can improve parent\u2013child communication and the child's initiations with the parent. Don't expect it to reduce overall autism symptoms or change school language and adaptive outcomes much on its own.",
@@ -558,9 +558,9 @@
     "researchFindings": [
       "29 studies were included, covering single-case and group designs; participants older than 13 were excluded.",
       "Three studies directly compared NDBI with and without AAC.",
-      "NDBIs had a strong impact on language across study types.",
-      "Both aggregate and comparative effect sizes were notably larger when AAC was included in NDBI procedures.",
-      "The authors conclude that combining AAC with NDBIs may lead to better language outcomes than NDBIs alone."
+      "Across the different study designs, NDBIs had large effects on language.",
+      "When NDBI procedures included AAC, effect sizes were clearly larger, both overall and in head-to-head comparisons.",
+      "The authors suggest that adding AAC to an NDBI may produce better language outcomes than using an NDBI on its own."
     ],
     "clinicalApplication": "For minimally speaking autistic children, build aided AAC into naturalistic, play-based intervention rather than waiting to see if speech emerges. The combination produced larger language gains than naturalistic intervention alone.",
     "sessionStats": {
@@ -606,9 +606,9 @@
       "neurological impairment",
       "feeding"
     ],
-    "summary": "Cochrane review of treatments for oropharyngeal dysphagia in children with neurological impairment. Only three small trials were found (two oral sensorimotor programs for cerebral palsy, one lip-strengthening study in myotonic dystrophy), and there was insufficient evidence to judge any oral-motor therapy effective.",
+    "summary": "Cochrane review of treatments for oropharyngeal dysphagia in children with neurological impairment. The search found only three small trials: two of oral sensorimotor programs in cerebral palsy and one of lip-strengthening in myotonic dystrophy. The evidence wasn't enough to decide whether any oral-motor therapy works.",
     "researchFindings": [
-      "Three studies met criteria: two oral sensorimotor interventions for children with cerebral palsy vs standard care, and lip-strengthening exercises for children with myotonic dystrophy type 1 vs no treatment.",
+      "Three trials qualified. Two compared oral sensorimotor treatment with standard care in children with cerebral palsy, and one compared lip-strengthening exercises with no treatment in children with myotonic dystrophy type 1.",
       "Participants in the included studies ranged from about 4 to 21 years.",
       "Results couldn't be combined because populations and approaches differed too much.",
       "Studies had small samples, and two had high risk of bias (attrition or unblinded parent-rated outcomes).",
@@ -661,13 +661,13 @@
       "interdisciplinary",
       "terminology"
     ],
-    "summary": "Consensus statement proposing \"Pediatric Feeding Disorder\" (PFD) as a unifying diagnostic term: impaired oral intake that is not age-appropriate and is associated with medical, nutritional, feeding skill and/or psychosocial dysfunction. It is built on the WHO International Classification of Functioning, Disability and Health (ICF).",
+    "summary": "Consensus paper proposing \"Pediatric Feeding Disorder\" (PFD) as one shared diagnostic term. PFD means oral intake that is impaired and not appropriate for the child's age, together with medical, nutritional, feeding-skill and/or psychosocial dysfunction. The framework is based on the WHO International Classification of Functioning, Disability and Health (ICF).",
     "researchFindings": [
       "Pediatric feeding disorders lacked a universally accepted definition; earlier diagnostic paradigms typically used the lens of a single professional discipline.",
       "The authors state that feeding disorders need comprehensive assessment and treatment across 4 related domains: medical, psychosocial, feeding skill-based, and associated nutritional complications.",
-      "PFD is defined as impaired oral intake that is not age-appropriate and is associated with medical, nutritional, feeding skill and/or psychosocial dysfunction.",
+      "PFD is defined as oral intake that is impaired and not right for the child's age, linked with dysfunction in medical, nutritional, feeding-skill and/or psychosocial areas.",
       "The criteria incorporate functional limitations, using the ICF framework.",
-      "The authors propose the criteria will help characterize heterogeneous patient groups, include all relevant disciplines in treatment planning, and promote common terminology for practice, research and policy."
+      "According to the authors, the criteria should help describe varied groups of patients, bring every relevant discipline into treatment planning, and give practice, research and policy a shared vocabulary."
     ],
     "clinicalApplication": "Use the PFD definition and its four domains (medical, nutritional, feeding skill, psychosocial) to frame feeding assessment and to bring the relevant disciplines into treatment planning, rather than viewing the feeding problem through one discipline alone.",
     "sessionStats": {
@@ -714,11 +714,11 @@
     ],
     "summary": "Pilot RCT of PT-F, an 11-session, individually delivered parent training program combining behavioral strategies and nutritional guidance, in 42 children aged 2 to 7 with autism and feeding problems. Compared with a waitlist, PT-F produced significantly greater reductions on both parent-reported feeding outcomes, with high attendance, satisfaction and fidelity.",
     "researchFindings": [
-      "42 children aged 2 to 7 years 11 months with autism and feeding problems were assigned to 11 sessions of PT-F over 20 weeks or a waitlist control.",
+      "42 autistic children with feeding problems, aged 2 to 7 years 11 months, were assigned either to PT-F (11 sessions across 20 weeks) or to a waitlist control.",
       "Attendance was 85% and 94% of parents would recommend the program; therapist integrity was 97% and parent adherence 94%.",
       "PT-F children showed significantly greater reductions on the Brief Autism Mealtime Behavior Inventory-Revised (p = .003) and About Your Child's Eating (p = .001).",
       "On the independent evaluator's Clinical Global Impression-Improvement, 48.8% of PT-F children were responders versus 0% on the waitlist (p = .006).",
-      "Disruptive behavior and caregiver stress showed nonsignificant trends favoring PT-F.",
+      "Trends for caregiver stress and disruptive behavior favored PT-F but were not significant.",
       "The authors describe this as an initial trial supporting a larger efficacy trial."
     ],
     "clinicalApplication": "For young autistic children with mealtime and feeding problems, a structured parent training program that pairs behavioral strategies with nutritional guidance is a feasible option with promising early results. This was a small pilot trial, so effects need confirming in a larger study.",
@@ -815,7 +815,7 @@
       "feasibility",
       "parent involvement"
     ],
-    "summary": "Feasibility trial comparing Palin Stammering Therapy for School aged Children (Palin STSC 8\u201314) with usual treatment, randomising therapists. Recruitment targets were exceeded, therapy and research processes were acceptable, and fidelity was high. It tested whether a full trial is feasible, not whether the therapy works.",
+    "summary": "Feasibility trial, randomized by therapist, comparing Palin Stammering Therapy for School aged Children (Palin STSC 8\u201314) with usual care. More participants were recruited than targeted, the therapy and research procedures were acceptable, and therapists delivered the therapy with high fidelity. The trial asked whether a full trial could be run, not whether the therapy is effective.",
     "researchFindings": [
       "The authors note there is no high-level evidence of effective therapy for children who stutter aged 8\u201314.",
       "Therapists were randomised (stratified by service); 67 children aged 8;0\u201314;11 and 37 SLTs were recruited, exceeding targets.",
@@ -871,8 +871,8 @@
     ],
     "summary": "SMART trial of 61 minimally verbal autistic children aged 5\u20138 receiving a blended play-based intervention (JASP + EMT) with or without a speech-generating device (SGD). Starting with the SGD led to more spontaneous communicative utterances, novel words and comments than spoken words alone.",
     "researchFindings": [
-      "61 minimally verbal autistic children aged 5 to 8 were randomised to JASP + EMT with or without an SGD for 6 months, with a 3-month follow-up.",
-      "Stage 1: all children received 2 sessions per week for 3 months; stage 2 was adapted (more sessions or adding the SGD) based on early response.",
+      "For 6 months, 61 minimally verbal autistic children aged 5 to 8 were randomly assigned to JASP + EMT either with or without a speech-generating device (SGD), and were followed up 3 months later.",
+      "In stage 1, every child had 2 sessions a week for 3 months. In stage 2, treatment was adjusted according to early response, either by adding sessions or by adding the SGD.",
       "Primary outcome was total spontaneous communicative utterances; secondary outcomes were novel words and comments in a natural language sample.",
       "Spontaneous communicative utterances, novel words and comments all favored starting with the SGD (JASP + EMT + SGD) over spoken words alone.",
       "Starting with the SGD and intensifying it for slow responders led to better post-treatment outcomes."
@@ -928,12 +928,12 @@
       "evidence base",
       "AMSTAR 2"
     ],
-    "summary": "Mega-review of 84 literature reviews, systematic reviews and meta-analyses (2000 to mid-2020) on aided AAC interventions for children with intellectual and developmental disabilities. Reviews have become slightly more rigorous over 20 years but still have methodological weaknesses that limit the strength of evidence.",
+    "summary": "Mega-review of 84 reviews and meta-analyses (2000 to mid-2020) on aided AAC for children with intellectual and developmental disabilities. Over 20 years the reviews became a little more rigorous, but methodological weaknesses still limit how strong the evidence is.",
     "researchFindings": [
       "84 reviews and meta-analyses of aided AAC interventions for children with IDD, published 2000 to mid-2020, were included.",
-      "Participant and interventionist demographics, interventions, settings, outcomes and recommendations were summarized for each review.",
+      "For every review, the authors summarized who the participants and interventionists were, the interventions and settings, the outcomes, and the recommendations.",
       "Methodological rigor was rated with AMSTAR 2.",
-      "Rigor increased slightly over 20 years, but weaknesses remain that detract from the strength of evidence for AAC with this population.",
+      "Review quality improved a little across the 20 years, but remaining weaknesses reduce the strength of the evidence for AAC in this population.",
       "The authors suggest ways to improve review rigor and identify areas for future AAC research."
     ],
     "clinicalApplication": "Use this as a map of the AAC review literature for children with IDD. When relying on a review to choose an aided AAC approach, check its methodological quality, because the authors found many reviews have weaknesses.",
@@ -981,13 +981,13 @@
       "problem solving",
       "family involvement"
     ],
-    "summary": "Systematic review of interventions to improve hospital-to-school reintegration for children and youth with acquired brain injury (ABI). 17 articles (350 participants aged 4\u201319) met inclusion; 14 reported at least one significant improvement in cognitive, social, psychological or behavioral functioning or knowledge of ABI.",
+    "summary": "Systematic review of interventions to help children and youth with acquired brain injury (ABI) return from hospital to school. 17 articles (350 participants aged 4\u201319) were included, and 14 of them found at least one significant gain in cognitive, social, psychological or behavioral functioning or in knowledge about ABI.",
     "researchFindings": [
       "17 of 6,933 articles met inclusion, reporting on 350 participants aged 4\u201319 (mean 11.5 years).",
       "Interventions ranged from 1 to 119 sessions, lasting 20 minutes to 4 hours.",
       "Most involved multiple one-to-one sessions with a trained clinician or educator, homework and parent involvement.",
       "Interventions were delivered in hospitals, schools and online.",
-      "14 articles reported at least one significant improvement in cognitive, social, psychological or behavioral functioning or ABI knowledge; effect sizes ranged from small to large.",
+      "In 14 articles there was at least one significant gain, in cognitive, social, psychological or behavioral functioning or in knowledge about ABI; effect sizes were small to large.",
       "A meta-analysis was not possible because the studies were too heterogeneous."
     ],
     "clinicalApplication": "When planning return to school after brain injury, cognitive, behavioral and problem-solving interventions with homework and parent involvement have potential to help. The authors call for more comprehensive programs that link rehab clinicians, educators, students and families.",
@@ -1031,7 +1031,7 @@
       "shared reading",
       "reading risk"
     ],
-    "summary": "RCT of 324 preschoolers from low-income backgrounds at risk for reading difficulties, randomized to combinations of meaning-focused (dialogic or shared reading) and code-focused (phonological awareness, letter knowledge, or both) interventions or control. Each intervention improved only its own skill area; combining them did not boost outcomes across areas.",
+    "summary": "Randomized trial of 324 preschoolers from low-income backgrounds at risk for reading difficulties. Children received combinations of meaning-focused instruction (dialogic or shared reading) and code-focused instruction (phonological awareness, letter knowledge, or both), or were in a control group. Each type of instruction improved only the skills it taught, and combining types did not add benefits across skill areas.",
     "researchFindings": [
       "324 preschoolers (mean age 54 months) from low-income backgrounds were randomized to intervention combinations or a control group.",
       "Meaning-focused options were dialogic reading or shared reading; code-focused options were phonological awareness, letter knowledge, or both.",
@@ -1086,11 +1086,11 @@
       "teaching assistants",
       "school-based"
     ],
-    "summary": "RCT of a reading and language intervention delivered by trained teaching assistants in daily 40-minute sessions to 57 children with Down syndrome (aged about 5 to 10) in mainstream primary schools. After 20 weeks, the intervention group made greater progress in single-word reading, letter-sound knowledge, phoneme blending and taught vocabulary, with little transfer to untaught skills.",
+    "summary": "Randomized trial of a reading and language program for 57 children with Down syndrome (about 5 to 10 years old) in mainstream primary schools, delivered by trained teaching assistants in 40-minute daily sessions. After 20 weeks, children in the program had progressed more in single-word reading, letter-sound knowledge, phoneme blending and the vocabulary they were taught, with little carryover to skills that weren't taught.",
     "researchFindings": [
       "57 children with Down syndrome in UK mainstream primary schools, aged 5;02 to 10;00 at the start, were randomized to immediate (40 weeks) or delayed (20 weeks) intervention.",
       "Trained teaching assistants delivered individual daily 40-minute sessions.",
-      "After 20 weeks, the intervention group made significantly greater progress in single-word reading, letter-sound knowledge, phoneme blending and taught expressive vocabulary.",
+      "By 20 weeks, the intervention group had improved significantly more than the comparison group in single-word reading, letter-sound knowledge, phoneme blending and expressive vocabulary for taught words.",
       "Effects did not transfer to nonword reading, spelling, standardized vocabulary, expressive information or grammar.",
       "After 40 weeks the intervention group stayed numerically ahead on most key measures, but differences were not significant.",
       "Younger children, those attending more sessions, and those with better initial receptive language made more progress."
@@ -1253,16 +1253,16 @@
       "consonants",
       "toddlers"
     ],
-    "summary": "Pilot RCT of enhanced milieu teaching with phonological emphasis (EMT+PE) for 19 toddlers (15\u201336 months) with nonsyndromic cleft lip and/or palate. After forty-eight 30-minute sessions over 6 months, the treatment group had better receptive language and a higher percentage of consonants correct than business-as-usual.",
+    "summary": "Pilot randomized trial of enhanced milieu teaching with phonological emphasis (EMT+PE) in 19 toddlers (15\u201336 months) with nonsyndromic cleft lip and/or palate. Treatment was forty-eight 30-minute sessions across 6 months. Afterward, treated toddlers had better receptive language and a higher percentage of consonants correct than toddlers in usual care.",
     "researchFindings": [
       "19 children aged 15\u201336 months (mean 25) with nonsyndromic cleft lip and/or palate and typical cognitive development were randomized to EMT+PE or business-as-usual.",
       "The treatment group received forty-eight 30-minute sessions, twice weekly over 6 months, from trained SLPs in a university clinic.",
       "Treatment fidelity was high.",
-      "At the end of intervention the treatment group had significantly better receptive language and percentage of consonants correct.",
+      "When treatment ended, the EMT+PE group was significantly ahead on receptive language and on percentage of consonants correct.",
       "Gains favored treatment on most language measures, but only receptive language, parent-reported expressive vocabulary and consonants correct were significant.",
-      "The authors call for replication with a larger sample and long-term follow-up."
+      "The authors say the results need to be replicated in a bigger sample with longer follow-up."
     ],
-    "clinicalApplication": "For toddlers with cleft lip and/or palate, a naturalistic, play-based approach that models and expands target sounds and words (EMT+PE) is a promising early intervention for both speech and language. Evidence is from a small pilot trial.",
+    "clinicalApplication": "EMT+PE is a play-based, naturalistic approach in which the adult models and expands target sounds and words. For toddlers with cleft lip and/or palate, this small pilot suggests it may help both early speech and early language.",
     "sessionStats": {
       "frequency": "Twice weekly for 6 months",
       "sessionLength": "30 minutes",
@@ -1317,9 +1317,9 @@
       "The author describes appropriate school return after mild TBI as particularly challenging for youth.",
       "Medical providers need assessment and management skills with an understanding of school demands.",
       "Schools need policies and procedures that prepare staff to support a gradual return with academic accommodations.",
-      "Ongoing communication between the family, student, school and medical provider is described as essential to recovery.",
+      "The paper stresses that the family, the student, the school and the medical provider need to keep communicating throughout recovery.",
       "A gradual return-to-school process is proposed, with levels of recommended activity and criteria for advancing.",
-      "A 10-element Progressive Activities of Controlled Exertion (PACE) model is introduced to manage symptom exacerbation."
+      "It presents a 10-element model, Progressive Activities of Controlled Exertion (PACE), for managing flare-ups of symptoms."
     ],
     "clinicalApplication": "When a student returns to school after a concussion, use a gradual, staged return with academic accommodations, advance based on symptoms, and keep the family, school team and medical provider communicating. This is an expert framework rather than a treatment trial.",
     "sessionStats": {
@@ -1364,12 +1364,12 @@
       "toddlers",
       "naturalistic intervention"
     ],
-    "summary": "RCT of enhanced milieu teaching with phonological emphasis (EMT+PE) for 30 toddlers (15\u201336 months) with nonsyndromic cleft palate with or without cleft lip. Treatment was not a significant predictor of consonant accuracy or inventory after intervention, but compensatory errors and nasal emission fell more in the treatment group, and children who used more words per minute benefited most.",
+    "summary": "Randomized trial of enhanced milieu teaching with phonological emphasis (EMT+PE) in 30 toddlers (15\u201336 months) with nonsyndromic cleft palate, with or without cleft lip. Receiving treatment did not significantly predict consonant accuracy or consonant inventory afterward. However, compensatory errors and nasal emission decreased more in treated toddlers, and those who said more words per minute gained the most.",
     "researchFindings": [
       "30 children aged 15\u201336 months (mean 25) with nonsyndromic cleft palate \u00b1 cleft lip and typical cognition were randomised to EMT+PE or business as usual.",
       "The treatment group received 48 sessions of 30 minutes over 6 months from a trained SLP in a university clinic; fidelity was high.",
-      "Primary outcomes were percent consonants correct, consonant inventory, compensatory articulation errors and nasal emission.",
-      "Controlling for pre-intervention characteristics, intervention was not a significant predictor of post-intervention consonant accuracy or inventory.",
+      "The primary outcomes were consonant inventory, percent consonants correct, nasal emission and compensatory articulation errors.",
+      "After accounting for the children's characteristics before treatment, being in the intervention group did not significantly predict consonant accuracy or consonant inventory afterward.",
       "Compensatory errors and nasal emission decreased in both groups, but more in the EMT+PE group.",
       "Words per minute differentiated children who benefited from those who did not."
     ],
@@ -1424,8 +1424,8 @@
       "280 studies were screened and 12 treatment-based studies using complex input were included.",
       "Participants were native English speakers aged 3;5 to 6;10 with normal hearing.",
       "Outcomes were improvement on treated sounds and generalization to untreated sounds.",
-      "Complex input improved production of complex speech sounds (d = 1.08, CI 0.98\u20131.19).",
-      "Complex input also facilitated production of untreated simple speech sounds (d = 2.69, CI 1.98\u20133.54)."
+      "Targeting complex input led to better production of complex speech sounds (d = 1.08, CI 0.98\u20131.19).",
+      "It also led to gains on simpler speech sounds that weren't treated (d = 2.69, CI 1.98\u20133.54)."
     ],
     "clinicalApplication": "When selecting targets for a child with a speech sound disorder, consider complex targets: in these studies, treating complex sounds improved those sounds and generalized to untreated simpler ones.",
     "sessionStats": {
@@ -1475,7 +1475,7 @@
     ],
     "summary": "Single-case study of 12 children aged 10\u201316 with residual /r/ errors, each treated for 7 one-hour sessions with ultrasound visual feedback and 7 without, using a motor-learning chaining framework. Both treatments produced about a 30% average gain in accuracy on untreated words, with individual children responding differently.",
     "researchFindings": [
-      "12 children aged 10\u201316 with residual errors on rhotics took part in a multiple-baseline single-case design with two treatment phases.",
+      "The study used a multiple-baseline single-case design with two treatment phases in 12 children aged 10\u201316 who had residual rhotic errors.",
       "Each child had rhotics in one syllable position treated for 7 one-hour sessions with ultrasound feedback and in another position without it; order was counterbalanced.",
       "Both phases used motor learning principles through chaining procedures.",
       "On average, both treatments increased accuracy of untreated words by about 30% in seven sessions.",
@@ -1529,8 +1529,8 @@
     "summary": "RCT of the AAC Generative Language Intervention (AAC-GLI) for young children with Down syndrome and severe speech impairment. All families got an AAC workshop and all children got AAC devices; the intervention group also had 4 months of twice-weekly play-based sessions and showed strong gains in aided grammar (mean length of utterance in symbols).",
     "researchFindings": [
       "Children were aged 3;0 to 5;11 with Down syndrome and severe speech impairment (under 50% intelligible with context).",
-      "Families in both groups attended half-day AAC implementation workshops, and all children received AAC devices.",
-      "The intervention group also received 4 months of twice-weekly play-based AAC-GLI sessions.",
+      "Every child was given an AAC device, and families in both groups went to half-day workshops on using AAC.",
+      "In addition, the intervention group had play-based AAC-GLI sessions twice a week for 4 months.",
       "Progress was measured with a weighted mean length of utterance in symbols (W-MLUSym).",
       "Strong effects favored the intervention group on W-MLUSym.",
       "Enrollment was reduced and attrition increased because of COVID-19 shutdowns."
@@ -1587,7 +1587,7 @@
       "45 nonverbal or minimally verbal autistic children (aged 2;11 to 5;0) and 95 peers without disabilities took part, across 4 cohorts.",
       "The SGD was an iPad 2 with a voice-output app; children were randomly assigned to trained peers or a business-as-usual condition with untrained peers.",
       "Treatment children showed significantly higher rates of communication than the comparison group.",
-      "They showed more balanced responses and initiations, a measure of reciprocity.",
+      "Their balance of initiating and responding improved, which the authors used as a measure of reciprocity.",
       "Gains generalized and were maintained.",
       "Fidelity was high for both school staff and peers."
     ],
@@ -1635,11 +1635,11 @@
     ],
     "summary": "Study of 34 kindergarteners with DLD learning words through interactive book reading under different combinations of dose (exposures per session) and dose frequency (number of sessions). Children learned words in every format, so varying dose and frequency did not change learning, but they forgot many newly learned words after treatment ended.",
     "researchFindings": [
-      "34 kindergarten children with DLD (aged 5;0\u20136;2) were taught one word set using Dose 6 \u00d7 Dose Frequency 6.",
-      "They were taught another set using Dose 4 \u00d7 Dose Frequency 9 or Dose 9 \u00d7 Dose Frequency 4, assigned at random.",
+      "Participants were 34 kindergartners with DLD (aged 5;0\u20136;2). Each child learned one set of words with Dose 6 \u00d7 Dose Frequency 6.",
+      "Each child also learned a second set of words with either Dose 4 \u00d7 Dose Frequency 9 or Dose 9 \u00d7 Dose Frequency 4, chosen at random.",
       "Children learned a significant number of words in every format.",
-      "Significant forgetting of newly learned words occurred in all formats once treatment stopped.",
-      "Individual differences in word learning were related to CELF Core Language and Understanding Spoken Paragraphs scores."
+      "With every format, children forgot a significant share of the new words after treatment ended.",
+      "How well individual children learned words was linked to their CELF Core Language and Understanding Spoken Paragraphs scores."
     ],
     "clinicalApplication": "When teaching vocabulary through interactive book reading to kindergartners with DLD, you can trade off exposures per session against number of sessions without changing learning, as long as overall intensity is adequate. Plan review of taught words, because forgetting after treatment was significant.",
     "sessionStats": {
@@ -1697,7 +1697,7 @@
       "Participants were monolingual children with DLD with mean ages from 3 to 18 years.",
       "Studies varied widely in intensity, intervention targets and outcomes.",
       "Pragmatic intervention was feasible in all delivery models: individual, small group and large group.",
-      "Most interventions encouraged conversation and narrative skills, often through parent-child interaction or shared book reading.",
+      "Most of the interventions worked on narrative and conversation skills, frequently through shared book reading or parent\u2013child interaction.",
       "Indirect intervention, under continuous specialist supervision, also contributed to improved pragmatic skills."
     ],
     "clinicalApplication": "Children with DLD can have pragmatic difficulties too: explicitly teach conversation and narrative skills in structured intervention, in whatever group size fits your caseload. Parent- or staff-delivered pragmatic work can help when supervised by the SLP. Evidence is too varied to recommend a specific intensity.",
@@ -1744,11 +1744,11 @@
       "oral stimulation",
       "transition to oral feeding"
     ],
-    "summary": "ASHA systematic review of 12 studies on oral motor interventions for preterm infants. Nonnutritive sucking, alone or with oral/perioral stimulation, showed strong positive findings for some feeding physiology measures and for shortening the transition to oral feeding; prefeeding stimulation was equivocal, and no intervention consistently improved weight gain.",
+    "summary": "ASHA systematic review of 12 studies of oral motor interventions for preterm infants. Nonnutritive sucking, either alone or combined with oral/perioral stimulation, had strong positive results for some measures of feeding physiology and for a shorter move to oral feeding. Results for prefeeding stimulation were unclear, and no intervention reliably improved weight gain.",
     "researchFindings": [
       "Literature from 1960 to 2007 was searched; 12 studies met criteria, with widely varying methodological quality.",
-      "Three interventions were studied: nonnutritive sucking (NNS), oral/perioral stimulation, and NNS plus oral/perioral stimulation.",
-      "NNS alone and with oral/perioral stimulation showed strong positive findings for some feeding/swallowing physiology variables.",
+      "The review covered three interventions: nonnutritive sucking (NNS), oral/perioral stimulation, and the two combined.",
+      "NNS, both by itself and combined with oral/perioral stimulation, had strong positive results on some measures of feeding and swallowing physiology.",
       "These approaches also reduced the transition time to oral feeding.",
       "Prefeeding stimulation showed equivocal results.",
       "No oral motor intervention gave consistent positive results on weight gain or growth, and no study reported pulmonary health outcomes."
@@ -1797,7 +1797,7 @@
     "summary": "Meta-analysis of 18 RCTs (848 preterm infants). Oral motor intervention reduced the time to full oral feeds and length of hospital stay, and increased feeding efficiency and weight gain.",
     "researchFindings": [
       "Four databases were searched to July 2020; 18 RCTs with 848 participants were included.",
-      "Outcomes were transition time to oral feeding, length of hospital stay, feeding efficiency and weight gain.",
+      "The outcomes analyzed were weight gain, feeding efficiency, length of hospital stay, and how long it took to transition to oral feeding.",
       "Oral motor intervention reduced transition time to full oral feeds.",
       "It reduced length of hospital stay.",
       "It increased feeding efficiency and weight gain.",
@@ -1850,11 +1850,11 @@
       "can't vs won't eat",
       "caregivers"
     ],
-    "summary": "Clinical focus article reviewing the definition, contributing factors, diagnosis and current interventions for pediatric feeding disorders in infants and children. It highlights the SLP's role on the multidisciplinary team, especially in determining whether a child cannot or will not eat, and collaboration with behavioral psychologists and caregivers.",
+    "summary": "Clinical focus article on pediatric feeding disorders in infants and children: how they are defined, what contributes to them, how they are diagnosed and how they are currently treated. It describes the SLP's place on the multidisciplinary team, particularly in working out whether a child can't eat or won't eat, and working with behavioral psychologists and caregivers.",
     "researchFindings": [
       "Pediatric feeding disorders are described as complex because of varied underlying causes and their effects on health, safety, growth and psychosocial development.",
       "A multidisciplinary team approach is described as essential for accurate diagnosis and prompt intervention.",
-      "The SLP has an integral role in determining whether a child cannot or will not eat.",
+      "A central part of the SLP's role is working out whether a child is unable to eat or unwilling to eat.",
       "Collaboration between SLPs, psychologists/behavioral specialists and parents/caregivers is described as essential to advancing therapy goals.",
       "The authors conclude successful management is only possible with a multidisciplinary team that includes caregivers."
     ],
@@ -2006,14 +2006,14 @@
       "SLPA",
       "school-based"
     ],
-    "summary": "ASHA systematic review of service delivery models for elementary school students. Only 5 studies met criteria; some evidence suggests classroom-based services are at least as effective as pullout for some goals, and that well-trained SLPAs using SLP-prepared manuals can serve some children with language problems.",
+    "summary": "ASHA systematic review of service delivery models for students in elementary school. Just 5 studies qualified. There is some evidence that, for certain goals, classroom-based services work at least as well as pullout, and that well-trained SLPAs following manuals written by SLPs can serve some children with language problems effectively.",
     "researchFindings": [
       "The review covered 30 years of peer-reviewed studies addressing 16 questions about service delivery for elementary school-age students.",
       "Eligible designs were randomized trials, nonrandomized comparisons and single-subject designs.",
       "Only 5 studies met criteria, addressing pullout, classroom-based and indirect-consultative models.",
-      "Some evidence suggests classroom-based direct services are at least as effective as pullout for some goals.",
-      "Highly trained speech-language pathology assistants using SLP-prepared manuals can provide effective services for some children with language problems.",
-      "Because evidence is limited, the authors say clinicians must rely on reason-based practice and their own data."
+      "For certain goals, there is some evidence that direct services in the classroom work at least as well as pullout services.",
+      "Some children with language problems can be served effectively by well-trained speech-language pathology assistants who follow manuals the SLP has prepared.",
+      "With so little evidence, the authors advise clinicians to combine reason-based practice with data they collect themselves."
     ],
     "clinicalApplication": "Classroom-based services can be a reasonable alternative to pullout for some goals, and trained SLPAs can deliver manualized language intervention under SLP direction. With so little research, track your own students' data to judge which model works.",
     "sessionStats": {
@@ -2120,10 +2120,10 @@
     ],
     "summary": "Cochrane review of 25 RCTs of speech and language therapy for children and adolescents with primary speech and language delay or disorder. Therapy was effective for expressive phonology and expressive vocabulary, evidence for expressive syntax was mixed, and there was little evidence of benefit for receptive difficulties.",
     "researchFindings": [
-      "RCTs of speech and language therapy for children or adolescents with primary speech and language delay/disorder were reviewed; 25 studies were used in the meta-analysis.",
+      "The review looked at randomized trials of speech and language therapy for children and teens whose primary difficulty was a speech and language delay or disorder; 25 of these studies went into the meta-analysis.",
       "Therapy was effective for phonological difficulties (SMD 0.44) and vocabulary difficulties (SMD 0.89).",
       "There was less evidence of effectiveness for receptive difficulties (SMD -0.04).",
-      "Findings for expressive syntax interventions were mixed (SMD 1.02, 95% CI 0.04\u20132.01).",
+      "Results were mixed for interventions targeting expressive syntax (SMD 1.02, 95% CI 0.04\u20132.01).",
       "No significant differences were found between clinician-delivered therapy and therapy delivered by trained parents, or between group and individual therapy.",
       "Using typically developing language peers in therapy had a positive effect (SMD 2.29).",
       "The authors note a large degree of heterogeneity across results."
@@ -2178,7 +2178,7 @@
     "researchFindings": [
       "216 children aged 6\u20139 with language impairment were randomized to Fast ForWord Language, academic enrichment, computer-assisted language intervention, or individualized language intervention from an SLP.",
       "All children received 1 hour 40 minutes of treatment, 5 days a week, for 6 weeks.",
-      "Children in all four conditions improved significantly on a global language test and a backward masking test.",
+      "Across all four conditions, children made significant gains on a backward masking test and on a broad language test.",
       "Children with poor backward masking did not improve more on language measures with Fast ForWord than with the other conditions.",
       "Fast ForWord and computer-assisted language intervention groups had higher phonological awareness scores at 6-month follow-up than the SLP-individualized and academic enrichment groups.",
       "The authors conclude the findings question the temporal processing hypothesis and the benefit of acoustically modified speech."
@@ -2228,8 +2228,8 @@
     "summary": "RCT of the Heidelberg Parent-based Language Intervention, a short, structured parent group program, for 2-year-olds with specific expressive language delay. At age 3, 75% of the intervention group had normal expressive language versus 44% of the waiting group.",
     "researchFindings": [
       "58 children aged about 2 (mean 24.7 months) with specific expressive language delay and no receptive deficits were randomized to intervention or a 12-month waiting group.",
-      "Mothers in the intervention group took part in the 3-month Heidelberg Parent-based Language Intervention.",
-      "Children were reassessed 6 and 12 months after pretest by blinded assessors; 47 were analyzed.",
+      "In the intervention group, mothers attended the Heidelberg Parent-based Language Intervention, which ran for 3 months.",
+      "Assessors who didn't know group assignment retested the children 6 and 12 months after pretest; 47 children were included in the analysis.",
       "At age 3, 75% of the intervention group had normal expressive language, compared with 44% of the waiting group.",
       "8% of the intervention group versus 26% of the waiting group met criteria for specific language impairment at age 3."
     ],
@@ -2385,8 +2385,8 @@
       "Data came from two RCTs of parent-implemented language intervention using AAC (speech-generating devices) or spoken language only.",
       "Of 109 children who completed intervention, 45 produced spoken target vocabulary words by the end.",
       "Speech sound accuracy did not differ significantly between intervention groups.",
-      "Intervention group and baseline receptive and expressive language skills significantly predicted the number of spoken target words.",
-      "AAC intervention resulted in significantly more spoken target vocabulary words than spoken-language intervention."
+      "The number of target words children said aloud was significantly predicted by which intervention they received and by their receptive and expressive language at baseline.",
+      "Children who had AAC intervention said significantly more of the target words than children who had spoken-language intervention."
     ],
     "clinicalApplication": "Use this when families worry that AAC will stop their toddler from talking: in these trials, parent-implemented AAC intervention produced more spoken words, with no difference in speech sound errors.",
     "sessionStats": {
@@ -2436,10 +2436,10 @@
     "summary": "Cluster-randomized trial of 31 five-year-olds with specific language impairment receiving 8 classroom-based small-group grammar sessions. A cueing hierarchy that elicited a correct production after an error led to significantly more progress than recasting.",
     "researchFindings": [
       "31 five-year-old children with specific language impairment had 8 small-group, classroom-based treatment sessions.",
-      "14 received a cueing procedure designed to elicit a correct production after an error; 17 received recasting with no further production required.",
-      "The cueing group made significantly more progress over the 8-week treatment period, with a medium-large effect; the recasting effect was negligible.",
+      "After an error, 14 children were cued to produce the correct form; the other 17 heard a recast and weren't asked to say anything more.",
+      "Over the 8-week treatment, the cueing group progressed significantly more, with a medium-to-large effect, while recasting had almost no effect.",
       "Groups did not differ in maintenance 8 weeks after treatment.",
-      "In single-subject analyses, 50% of the cueing group and 12% of the recasting group showed a significant treatment effect."
+      "When each child was analyzed individually, 50% in the cueing group and 12% in the recasting group had a significant treatment effect."
     ],
     "clinicalApplication": "For young children with DLD working on grammar, use a structured cueing hierarchy that gets the child to produce the correct form after an error, rather than only recasting it back to them.",
     "sessionStats": {
@@ -2550,10 +2550,10 @@
       "motor learning",
       "intensive"
     ],
-    "summary": "RCT of 26 children aged 4\u201312 with CAS comparing Rapid Syllable Transition Treatment (ReST) and the Nuffield Dyspraxia Programme (NDP3), each delivered in 1-hour sessions 4 days a week for 3 weeks. Both produced large treatment effects and generalization; ReST maintained gains better at 4 months.",
+    "summary": "Randomized trial in 26 children aged 4\u201312 with CAS comparing Rapid Syllable Transition Treatment (ReST) with the Nuffield Dyspraxia Programme (NDP3). Both were given in 1-hour sessions, 4 days a week for 3 weeks. Both treatments had large effects and generalized, and gains were better maintained with ReST at 4 months.",
     "researchFindings": [
       "26 children aged 4\u201312 with mild to severe CAS were randomized to ReST or NDP3.",
-      "Treatment was 1-hour sessions, 4 days a week for 3 weeks, delivered by trained, supervised SLP students at a university clinic.",
+      "Trained SLP students, under supervision, gave the treatment at a university clinic in 1-hour sessions, 4 days a week for 3 weeks.",
       "Blinded assessors measured articulation and prosodic accuracy before treatment and at 1 week, 1 month and 4 months after.",
       "Both treatments showed large treatment effects and significant generalization to untreated stimuli.",
       "ReST maintained gains from 1 week to 4 months post-treatment more effectively than NDP3."
@@ -2607,7 +2607,7 @@
     "summary": "RCT of 54 preschoolers with speech sound disorder comparing multiple oppositions therapy 3 times a week for 8 weeks, once a week for 24 weeks, or a storybook control. The 3-times-a-week schedule produced significantly better phonological gains, even with the same total number of sessions.",
     "researchFindings": [
       "54 preschool children with speech sound disorder were randomized to multiple oppositions 3 times a week for 8 weeks, multiple oppositions once a week for 24 weeks, or a storybook control.",
-      "Percentage of consonants correct (PCC) was evaluated at 8 weeks and after 24 sessions, and gains were checked after a 6-week maintenance period.",
+      "Percentage of consonants correct (PCC) was measured at 8 weeks and again after 24 sessions, and maintenance was checked after a 6-week break.",
       "The 3-times-a-week group had significantly better outcomes than the weekly and control groups at 8 weeks, and than the weekly group after 24 sessions.",
       "The weekly group did not differ significantly from the control group.",
       "Gains during the maintenance period did not differ between the two multiple oppositions schedules."
@@ -2715,7 +2715,7 @@
     ],
     "summary": "Randomized trial of 65 French-speaking 4-year-olds with phonological disorder who all received individual therapy, a home program and small-group phonological awareness work over 12 weeks, in different combinations. Outcomes were best when the parent home program matched the type of direct therapy.",
     "researchFindings": [
-      "65 four-year-olds with developmental phonological disorder received individual speech therapy, a home program and small-group phonological awareness intervention over 12 weeks.",
+      "Over 12 weeks, 65 four-year-olds with developmental phonological disorder had individual speech therapy, a home program, and phonological awareness work in small groups.",
       "Children were randomized to 4 combinations: output- or input-oriented individual therapy, paired with an articulation practice or dialogic reading home program.",
       "There was a significant interaction between the type of individual therapy and the type of home program for targeted speech accuracy and explicit phonological awareness.",
       "The authors conclude that teaching parents home procedures congruent with the direct therapy was the most effective strategy."
@@ -2767,12 +2767,12 @@
       "motor chaining",
       "school-age"
     ],
-    "summary": "Pilot RCT of 14 children aged 6\u201313 with CAS receiving 12 sessions over 6 weeks of either ReST or ultrasound biofeedback with motor chaining. Both groups improved speech sound accuracy on untreated words and sentences and kept the gains at 1 month; there was no difference between the two.",
+    "summary": "Pilot randomized trial in 14 children aged 6\u201313 with CAS, who had 12 sessions over 6 weeks of either ReST or ultrasound biofeedback with motor chaining. Children in both groups became more accurate on untreated words and sentences and kept those gains 1 month later; the two treatments didn't differ.",
     "researchFindings": [
       "14 children aged 6\u201313 with CAS were randomized to ReST or ultrasound biofeedback with a speech motor chaining structure.",
       "Each group received 12 sessions over 6 weeks from trained, supervised students.",
       "Both groups improved significantly on treated items.",
-      "Both improved speech sound accuracy on untreated words and sentences, retained at 1-month follow-up.",
+      "Both groups became more accurate with speech sounds in untreated words and sentences, and the gains held at the 1-month follow-up.",
       "Prosody did not improve pre to post in either group, but significant prosodic improvement was found at 1-month follow-up.",
       "There was no difference between groups at any time point."
     ],
@@ -2877,7 +2877,7 @@
     "researchFindings": [
       "48 children diagnosed with autism between 18 and 30 months were randomized to ESDM for 2 years or referral to community providers.",
       "ESDM is based on developmental and applied behavior analytic principles and was delivered by trained therapists and parents.",
-      "ESDM children showed significant improvements in IQ, adaptive behavior and autism diagnosis compared with the community group.",
+      "Compared with the community group, children who received ESDM improved significantly in IQ, in adaptive behavior and in autism diagnosis.",
       "After 2 years, the ESDM group improved 17.6 standard score points on average versus 7.0 in the comparison group.",
       "The ESDM group kept pace with typical development in adaptive behavior, while the comparison group fell further behind.",
       "ESDM children were more likely to have their diagnosis change from autism to PDD-NOS."
@@ -2980,8 +2980,8 @@
     "summary": "RCT of a 24-session caregiver-mediated joint attention intervention for toddlers with autism. Compared with a waitlist, toddlers improved in joint engagement, responsiveness to joint attention and variety of functional play, with skills maintained 1 year later.",
     "researchFindings": [
       "Caregivers and toddlers with autism were randomized to immediate treatment or a waitlist.",
-      "The intervention consisted of 24 caregiver-mediated sessions, with follow-up 1 year later.",
-      "The immediate treatment group made significant improvements in targeted areas of joint engagement.",
+      "Caregivers delivered the intervention over 24 sessions, and children were followed up after 1 year.",
+      "Children in the immediate-treatment group improved significantly in the joint engagement areas that were targeted.",
       "Medium to large effects were found for responsiveness to joint attention and diversity of functional play.",
       "These skills were maintained 1 year after intervention."
     ],
@@ -3030,7 +3030,7 @@
     "summary": "Meta-analysis of 29 studies (1,442 children, mean age about 3\u00bd) of early intervention for young autistic children. Intervention had a significant overall effect on social communication (g = 0.36), with the largest benefits around age 3.8, and no difference by who delivered it.",
     "researchFindings": [
       "29 studies including 1,442 children with autism (mean age 3.55 years) were included.",
-      "The overall effect of intervention on social communication outcomes was significant (g = 0.36).",
+      "Overall, intervention had a significant effect on social communication outcomes (g = 0.36).",
       "Child age was related to effect size, with maximum benefit at about 3.81 years.",
       "Results did not differ significantly by who implemented the intervention.",
       "Larger effects were found for context-bound outcome measures than for more generalized ones."
@@ -3138,8 +3138,8 @@
     "summary": "Meta-analysis of PECS for children with autism aged 1\u201311 (8 single-subject experiments and 3 group studies). PECS produced small to moderate gains in communication, but gains in speech were small to negative; the authors call it promising but not yet established.",
     "researchFindings": [
       "PECS literature from 1994 to June 2009 was reviewed, using scientific rigor as an inclusion criterion.",
-      "8 single-subject experiments (18 participants) and 3 group studies (95 PECS participants, 65 comparison) were included.",
-      "PECS was judged a promising but not yet established evidence-based intervention for children with autism aged 1\u201311.",
+      "The analysis included 3 group studies (95 children using PECS, 65 comparison children) and 8 single-subject experiments (18 participants).",
+      "For children with autism aged 1\u201311, the authors rated PECS as promising but not yet an established evidence-based intervention.",
       "Training produced small to moderate gains in communication.",
       "Gains in speech were small to negative.",
       "Concerns about maintenance and generalization were identified; Phase IV was noted as possibly influential for speech outcomes."
@@ -3185,12 +3185,12 @@
       "preschool",
       "home program"
     ],
-    "summary": "Single-subject study of parent-child interaction therapy with 6 preschoolers (3;3\u20134;10) who had stuttered for over a year. After 6 clinic sessions and 6 weeks of home consolidation, 4 of the 6 children significantly reduced stuttering with both parents.",
+    "summary": "Single-subject study of parent-child interaction therapy for 6 preschoolers (3;3\u20134;10) who had been stuttering for more than a year. Therapy was 6 clinic sessions followed by 6 weeks of consolidation at home. By the end, 4 of the 6 children stuttered significantly less with both parents.",
     "researchFindings": [
       "Six children aged 3;3\u20134;10 who had stuttered for more than 12 months took part.",
       "Therapy was 6 clinic sessions followed by 6 weeks of parent-led home consolidation.",
       "Stuttering was measured from home play with parents before, during and up to 12 months after therapy.",
-      "Four of the 6 children significantly reduced stuttering with both parents by the end of therapy.",
+      "At the end of therapy, stuttering with both parents had dropped significantly for four of the 6 children.",
       "The authors highlight individual variation in response."
     ],
     "clinicalApplication": "Parent-child interaction therapy is an option for preschoolers who stutter, with a short clinic phase and parent-led home practice. Response varies by child, so track stuttering data closely.",
@@ -3239,9 +3239,9 @@
     "summary": "Phase I trial of syllable-timed speech for 10 children aged 6\u201311 who stutter, practiced in clinic and at home with parents. Nine months in, half the children had reduced stuttering by more than 50%, with improved avoidance and quality-of-life scores, though responses varied.",
     "researchFindings": [
       "10 children aged 6\u201311 who stutter were trained, with their parents, to use syllable-timed speech at near-normal rates.",
-      "The technique was practiced in the clinic and at home in everyday conversations.",
+      "Children practiced the technique in everyday conversation, both in the clinic and at home.",
       "Nine months after starting, stuttering had decreased by more than 50% for half the children; 2 children reached 81% and 87% reductions.",
-      "Intention-to-treat analysis showed a clinically and statistically significant group reduction in stuttering.",
+      "In the intention-to-treat analysis, stuttering for the group as a whole dropped by an amount that was both statistically and clinically significant.",
       "Self-reported severity, situation avoidance and quality-of-life scores mostly supported the results.",
       "Response to treatment varied considerably between children."
     ],
@@ -3288,10 +3288,10 @@
       "dosage",
       "literacy"
     ],
-    "summary": "Meta-analysis of 53 experimental and quasi-experimental studies (6,053 students) of reading intervention for K\u20135 students with or at risk for dyslexia. Intervention had a significant effect on norm-referenced reading outcomes (g = 0.33); higher dosage was linked to larger effects, and comprehension effects were smaller than word reading/spelling effects.",
+    "summary": "Meta-analysis of 53 experimental and quasi-experimental studies (6,053 students) of reading intervention in grades K\u20135 for students who have or are at risk for dyslexia. The overall effect on norm-referenced reading measures was significant (g = 0.33). More intervention was associated with bigger effects, and effects on comprehension were smaller than on word reading and spelling.",
     "researchFindings": [
-      "53 studies from 1980\u20132020 (6,053 students in grades K\u20135 with or at risk for word reading difficulties) were included.",
-      "Instruction had a significant main effect on norm-referenced reading outcomes (g = 0.33).",
+      "The analysis included 53 studies published 1980\u20132020, with 6,053 K\u20135 students who had or were at risk for word reading difficulties.",
+      "Overall, intervention significantly improved scores on norm-referenced reading measures (g = 0.33).",
       "Effects varied significantly across studies.",
       "Dosage and outcome domain were the only significant moderators.",
       "Higher-dosage studies were associated with larger effects.",
@@ -3343,10 +3343,10 @@
     ],
     "summary": "8th graders with serious reading difficulties who had responded poorly to intervention in grades 6 and 7 received a year of daily, 50-minute intervention in groups of 2\u20134. They scored significantly higher than comparison students in comprehension and word identification, though most still did not reach grade level.",
     "researchFindings": [
-      "Students with reading difficulties were randomized to treatment or comparison at the start of grade 6.",
-      "The grade 8 study included original treatment (n = 28) and comparison (n = 13) students who failed the state reading comprehension test in grades 6 and 7.",
-      "In grade 8, the treatment group received a 50-minute, daily, individualized intensive reading intervention in groups of 2\u20134 students.",
-      "Treatment students scored significantly higher on comprehension (effect size 1.20) and word identification (effect size 0.49).",
+      "At the beginning of grade 6, students with reading difficulties were randomly assigned to treatment or comparison.",
+      "The grade 8 analysis followed students from the original treatment (n = 28) and comparison (n = 13) groups who had not passed the state reading comprehension test in grades 6 and 7.",
+      "During grade 8, the treatment group had intensive, individualized reading intervention for 50 minutes every day in groups of 2\u20134.",
+      "Students in the treatment group scored significantly higher in comprehension (effect size 1.20) and word identification (effect size 0.49).",
       "Most students still lacked grade-level reading proficiency after 3 years of intervention."
     ],
     "clinicalApplication": "Middle schoolers with severe, persistent reading difficulties still benefit from intensive, very small-group daily intervention, even after poor response in earlier years. Plan for long-term support.",
@@ -3395,11 +3395,11 @@
     ],
     "summary": "Follow-up of the PACT trial about 6 years after a parent-mediated social communication intervention for 2\u20134-year-olds with autism. Children in the PACT group showed an overall reduction in autism symptom severity and more initiations with parents across the trial and follow-up, but no group difference in language at follow-up.",
     "researchFindings": [
-      "PACT was an RCT of a parent-mediated social communication intervention for children aged 2\u20134 with core autism.",
+      "The original PACT study was a randomized trial of social communication intervention, delivered through parents, for children aged 2\u20134 with core autism.",
       "121 of 152 original participants were assessed at a median of 5.75 years after the trial ended (mean age 10.5).",
       "Across the whole trial and follow-up, the PACT group showed reduced autism symptom severity (ADOS effect size 0.55, p = .004).",
       "Child initiations with parents were significantly greater across the study period (effect size 0.33, p = .004).",
-      "There were no group differences in the language composite at follow-up.",
+      "At follow-up, the groups didn't differ on the language composite.",
       "The authors describe these as the first results showing long-term symptom reduction after an RCT of early autism intervention."
     ],
     "clinicalApplication": "Coaching parents to respond to and build on their young autistic child's communication can have lasting effects on social communication and symptom severity, years after therapy ends.",
@@ -3501,7 +3501,7 @@
     ],
     "summary": "Systematic review of 10 studies (393 children, mostly under 7, many with neurological impairment) of neuromuscular electrical stimulation for oropharyngeal dysphagia. Swallowing improved after NMES in all studies, but study quality was moderate to high risk of bias, follow-up was short, and the authors say uncertainty remains.",
     "researchFindings": [
-      "10 studies were included (5 RCTs, 4 case series, 1 cohort), with 393 children aged 18 or under; mean or median age was below 7.",
+      "The review included 10 studies (5 RCTs, 4 case series and 1 cohort study) with 393 children aged 18 or under; the mean or median age was under 7.",
       "Swallowing function improved after NMES in all studies.",
       "In the RCTs, standardized mean differences versus control ranged from 0.18 to 1.49.",
       "Eight studies reported feeding ability, which improved in all but one.",
@@ -3551,7 +3551,7 @@
     ],
     "summary": "Pilot RCT of 14 infants with cerebral palsy and oropharyngeal dysphagia comparing 12 weeks of babiEAT, a neuroplasticity and motor-learning feeding program, with standard care. babiEAT infants drank more efficiently, needed fewer compensatory strategies with cup drinking, ate more advanced textures and had shorter mealtimes, without harming intake, aspiration risk or weight.",
     "researchFindings": [
-      "14 infants with both CP and oropharyngeal dysphagia were randomized to 12 weeks of babiEAT or standard care.",
+      "14 infants who had both CP and oropharyngeal dysphagia were randomly assigned to standard care or to babiEAT for 12 weeks.",
       "babiEAT and standard care were equally feasible and acceptable.",
       "babiEAT parents rated recommendations as more effective, were more likely to recommend the program and reported higher quality of life.",
       "babiEAT infants showed greater efficiency in fluid intake and fewer compensatory strategies with cup drinking.",
@@ -3600,14 +3600,14 @@
       "tube feeding",
       "VFSS"
     ],
-    "summary": "Pilot study of NMES during feeding therapy for infants and young children (0\u201324 months) with neurological impairment and severe dysphagia. All 7 children who completed treatment improved on videofluoroscopy, and none were fully tube fed at the end (versus 5 of 7 at baseline). No adverse events beyond mild skin irritation occurred.",
+    "summary": "Pilot study adding NMES to feeding therapy for infants and young children (0\u201324 months) with severe dysphagia and neurological impairment. Every one of the 7 children who finished treatment improved on videofluoroscopy. At baseline 5 of 7 were fed entirely by tube, and none were by the end. Apart from mild skin irritation, there were no adverse events.",
     "researchFindings": [
       "Ten infants and young children aged 0\u201324 months with neurological impairment and severe dysphagia on VFSS were enrolled; 7 completed treatment (median age 8.9 months).",
       "NMES sessions lasted 20\u201345 minutes, twice weekly for 2\u20134 months, given during feeding therapy by a trained OT (median 18 treatments).",
       "All 7 who completed treatment showed improved swallow function on VFSS.",
       "Of 5 children not safe to feed orally at baseline, 3 reached full and 2 partial oral feeding.",
       "5 of 7 were fully tube fed at baseline versus 0 of 7 at the end.",
-      "No adverse events occurred other than mild skin irritation; 5 of 7 caregivers felt feeding improved."
+      "Mild skin irritation was the only adverse event, and 5 of 7 caregivers said feeding had improved."
     ],
     "clinicalApplication": "NMES added to feeding therapy appeared safe and acceptable for infants with neurological impairment and severe dysphagia in this small pilot. Without a control group, trials are needed before drawing conclusions about effectiveness.",
     "sessionStats": {
@@ -3761,13 +3761,13 @@
       "requesting",
       "child preference"
     ],
-    "summary": "Meta-analysis of 19 single-case studies (66 children, mean age 4.9) comparing speech-generating devices with other AAC modes. Children learned to request equally well with SGDs and picture exchange, learned better with SGDs than manual sign, and learned more easily with whichever mode they preferred.",
+    "summary": "Meta-analysis of 19 single-case studies (66 children, mean age 4.9) comparing speech-generating devices with other AAC modes. For requesting, SGDs and picture exchange worked about equally well, SGDs worked better than manual sign, and children learned more easily with the mode they preferred.",
     "researchFindings": [
       "19 single-case experimental studies with 66 participants (mean age 4.9 years) were included.",
       "All but one study used requesting as the primary outcome.",
       "There were no differences between SGDs and picture exchange for learning to request.",
-      "Children preferred SGDs over manual sign and learned to request more successfully with SGDs than with sign.",
-      "Children who preferred picture exchange learned to request more easily with picture exchange than with SGDs."
+      "Children liked SGDs more than manual sign and were more successful learning to request with an SGD than with signs.",
+      "When children preferred picture exchange, they learned requesting more easily with it than with an SGD."
     ],
     "clinicalApplication": "When choosing an AAC mode for a young child, SGDs and picture exchange work about equally well for requesting, so let the child's preference guide you. SGDs outperformed manual sign in these studies.",
     "sessionStats": {
@@ -3819,7 +3819,7 @@
       "After baseline, each received a conversation-based intervention during a personal collage-building activity.",
       "Conversations were transcribed and analyzed with SALT.",
       "All four increased at least one linguistic target.",
-      "Three increased verbs and grammatically correct spontaneous clauses, two increased personal pronouns, and one used more bound morphemes."
+      "Three participants used more verbs and more grammatical spontaneous clauses, two used more personal pronouns, and one used more bound morphemes."
     ],
     "clinicalApplication": "Teens who use AAC can build grammar (verbs, pronouns, full clauses) through meaningful conversation about personal topics, not just drills. Results varied, so track each student's targets.",
     "sessionStats": {
@@ -3870,13 +3870,13 @@
       "alternative access",
       "beginning communicators"
     ],
-    "summary": "Single-case study teaching 3 school-age students with multiple disabilities, who were beginning communicators, to use triadic gaze to make selections on a low-tech eye-gaze board. All three learned the skill and generalized it to familiar communication partners.",
+    "summary": "Single-case study with 3 school-age students who had multiple disabilities and were early communicators. They were taught to make choices on a low-tech eye-gaze board using triadic gaze. All three learned it and carried it over to familiar communication partners.",
     "researchFindings": [
-      "Three school-age students with multiple disabilities who were beginning communicators took part in a multiple-baseline design.",
+      "The study used a multiple-baseline design with three school-age students who had multiple disabilities and were at an early stage of communication.",
       "Instruction taught triadic gaze to make selections on an eye-gaze board.",
       "All three participants acquired triadic gaze as an access method in response to instruction.",
       "Effect size estimates suggested instruction was effective.",
-      "The skill generalized to interactions with familiar communication partners after instruction ended."
+      "After teaching ended, students carried the skill over to interactions with communication partners they knew."
     ],
     "clinicalApplication": "For students with multiple disabilities and limited mobility, you can directly teach triadic gaze (looking at the symbol, then the partner) as a low-tech AAC access method, and it can carry over to familiar partners.",
     "sessionStats": {
@@ -3980,13 +3980,13 @@
     "summary": "Meta-analysis of 21 studies (497 pediatric patients) on voice after open airway reconstruction for laryngotracheal stenosis. Patients had moderately reduced voice quality (mean CAPE-V 55.6) and reduced voice-related quality of life, with supraglottic phonation and abnormal vocal fold mobility among common findings.",
     "researchFindings": [
       "21 studies involving 497 pediatric patients who had open airway reconstruction were included.",
-      "Laryngotracheoplasty was the most common procedure, followed by cricotracheal resection.",
+      "The most frequent procedure was laryngotracheoplasty; cricotracheal resection was second.",
       "Mean CAPE-V score was 55.6 (95% CI 47.9\u201363.3).",
       "Mean pediatric Voice Handicap Index was 35.6 and mean Pediatric Voice-Related Quality of Life score was 83.7.",
-      "Common findings included supraglottic phonation, anterior commissure blunting, posterior glottic diastasis and abnormal vocal fold mobility.",
+      "Frequent findings were supraglottic phonation, blunting of the anterior commissure, posterior glottic diastasis and abnormal vocal fold movement.",
       "Study protocols and outcome measures were inconsistent."
     ],
-    "clinicalApplication": "Children who have had open airway reconstruction often have moderately reduced voice quality and voice-related quality of life. Include voice assessment (e.g., CAPE-V, pVHI) in their follow-up and consider voice intervention.",
+    "clinicalApplication": "Voice problems are common after open airway reconstruction: voice quality and voice-related quality of life are often moderately affected. Add a voice assessment (e.g., CAPE-V, pVHI) to follow-up care and consider whether therapy is needed.",
     "sessionStats": {
       "bestFit": "Children after open airway reconstruction"
     },
@@ -4032,9 +4032,9 @@
     "summary": "Systematic review of 40 studies (24 group-design, 16 single-case) of interventions to improve narrative language in US preschool and elementary children. Interventions had positive effects (d = 0.51\u20130.54 in group studies, 1.24 in single-case studies). Effective programs shared manualized curricula, chances to tell stories, visual and verbal supports, direct story grammar teaching and real children's books.",
     "researchFindings": [
       "40 studies with narrative outcomes were included: 24 group-design (RCTs and quasi-experimental) and 16 single-case design studies.",
-      "Meta-analyses of 26 studies showed overall positive effects: d = 0.51 and 0.54 in group-design studies and d = 1.24 in single-case studies.",
+      "Across 26 studies, the meta-analyses found positive effects overall: d = 0.51 and 0.54 for group designs and d = 1.24 for single-case designs.",
       "Interventions improved both narrative production and comprehension across diverse learners.",
-      "Common features included manualized curricula, opportunities to produce narratives, verbal and visual supports, direct instruction of story grammar, and authentic children's literature."
+      "Shared features included manualized curricula, direct teaching of story grammar, visual and verbal supports, chances for children to tell narratives, and real children's books."
     ],
     "clinicalApplication": "Narrative intervention works for preschool and elementary children. Build sessions around real books, teach story grammar directly, use visual supports, and give children lots of chances to tell their own stories.",
     "sessionStats": {
@@ -4082,11 +4082,11 @@
       "learning disabilities",
       "middle school"
     ],
-    "summary": "Systematic review of 7 group-design studies of narrative and expository discourse interventions for students aged 9\u201314 with language-related learning disabilities. Effects were equivocal to moderate within the treatment setting but small for generalization. The strongest studies used explicit instruction of expository texts with visual supports and student-made notes or graphic organizers.",
+    "summary": "Systematic review of 7 group-design studies of narrative and expository discourse intervention for students aged 9\u201314 with language-related learning disabilities. Within the treatment setting, effects ranged from unclear to moderate, and generalization effects were small. The strongest studies explicitly taught expository texts using visual supports and notes or graphic organizers the students made themselves.",
     "researchFindings": [
       "Of 33 group-design studies of narrative or expository discourse interventions for students aged 9\u201314, 7 met inclusion criteria.",
       "Effects were equivocal to moderate for near-transfer (within treatment) outcomes and equivocal to small for far-transfer (generalization) outcomes.",
-      "The most effective studies used explicit instruction of expository texts with visual supports and student-generated materials such as notes or graphic organizers.",
+      "The studies with the best results taught expository texts explicitly, with visual supports and with materials students created, like their own notes or graphic organizers.",
       "These used moderate dosage (180\u2013300 minutes over 6\u20138 weeks) in one-on-one or paired settings.",
       "Effects were larger for children with reading and/or language disorders than for those with general academic difficulties."
     ],
@@ -4298,8 +4298,8 @@
     "researchFindings": [
       "56 dual language learners in grades 2\u20135 with English reading comprehension difficulties, half with DLD, were randomized to Spanish-support intervention or control.",
       "EMBRACE had children move images on an iPad to build and show understanding of multichapter stories.",
-      "The overall intervention effect was not statistically significant.",
-      "The intervention was most effective with narrative (vs expository) and easier (vs harder) texts.",
+      "Overall, the intervention's effect wasn't statistically significant.",
+      "It worked best with narrative texts rather than expository ones, and with easier rather than harder texts.",
       "Children with lower initial English decoding and comprehension benefited more."
     ],
     "clinicalApplication": "For dual language learners with weak reading, having children physically act out or manipulate story images may help comprehension, especially with narrative, easier texts and for weaker readers. Match text difficulty to the child.",
@@ -4349,7 +4349,7 @@
     "summary": "Systematic review of 7 studies comparing telehealth and in-person speech-language intervention for primary school-age children. Both groups made significant and similar improvements on five of six outcome measures; the authors call the evidence limited but promising.",
     "researchFindings": [
       "132 articles were screened and 7 were included.",
-      "Telehealth and in-person participants made significant and similar improvements on five of six outcome measures.",
+      "On five of six outcome measures, children seen by telehealth and children seen in person improved significantly and to a similar degree.",
       "The authors describe the evidence as limited but promising.",
       "They note the potential value for rural children with limited in-person services, and call for more rigorous designs."
     ],
@@ -4394,13 +4394,13 @@
       "app",
       "telepractice"
     ],
-    "summary": "Single-case randomization study of 4 children aged 9\u201310 with residual /r/ errors treated entirely by telepractice with an app (Speech Therapist's App for /r/ Treatment), with sessions randomly assigned to biofeedback or no biofeedback. All four responded to the overall treatment with moderate to very large effects.",
+    "summary": "Single-case randomization study of 4 children aged 9\u201310 with residual /r/ errors, treated fully through telepractice using an app (Speech Therapist's App for /r/ Treatment). Sessions were randomly assigned to include biofeedback or not. All four children responded to the treatment overall, with effects from moderate to very large.",
     "researchFindings": [
       "Four children aged 9\u201310 with residual errors on American English /r/ took part.",
       "Sessions were randomly assigned to practice with or without visual-acoustic biofeedback, all using the Speech Therapist's App for /r/ Treatment and all via telepractice.",
       "Progress was measured with blinded listener ratings of word probes.",
-      "All participants showed a clinically significant response to the treatment package, with moderate to very large effects.",
-      "One participant showed a significant advantage for biofeedback, though treatment order may confound this."
+      "Every child had a clinically significant response to the overall treatment, with effects from moderate to very large.",
+      "For one child, biofeedback had a significant advantage, but the order of treatments may explain this."
     ],
     "clinicalApplication": "App-based treatment for residual /r/ errors can work over telepractice. Visual-acoustic biofeedback is a tool to try, though its specific added benefit needs larger studies.",
     "sessionStats": {
@@ -4444,15 +4444,15 @@
       "intellectual disability",
       "caregiver coaching"
     ],
-    "summary": "Meta-analysis of 18 studies of parent-implemented language interventions for children 18\u201360 months with primary or secondary language impairments. These interventions had a significant positive impact on receptive and expressive language for children with and without intellectual disabilities.",
+    "summary": "Meta-analysis of 18 studies of language interventions delivered by parents to children aged 18\u201360 months with primary or secondary language impairments. Receptive and expressive language improved significantly, both for children with intellectual disabilities and for those without.",
     "researchFindings": [
       "18 studies of parent-implemented language interventions for children aged 18\u201360 months with primary and secondary language impairments were included.",
       "Effect sizes were calculated for 7 language outcomes and analyzed separately by outcome and comparison group.",
-      "Parent-implemented interventions had a significant positive impact on receptive and expressive language.",
+      "Interventions delivered by parents significantly improved both receptive and expressive language.",
       "Benefits were found for children with and without intellectual disabilities.",
-      "Effect sizes ranged from -0.15 to 0.82 depending on outcome and comparison group."
+      "Depending on the outcome and the comparison group, effect sizes went from -0.15 to 0.82."
     ],
-    "clinicalApplication": "Training parents to use language-support strategies is an effective approach to early language intervention for toddlers and preschoolers with language impairments, including those with intellectual disabilities.",
+    "clinicalApplication": "For toddlers and preschoolers with language impairment, including children with intellectual disabilities, teaching parents to use language-support strategies works as an early language intervention.",
     "sessionStats": {
       "bestFit": "Children 18\u201360 months with language impairment and their parents"
     },
@@ -4501,8 +4501,8 @@
     "researchFindings": [
       "194 minimally verbal (under 20 functional words) autistic children aged 5\u20138 were randomized to start with DTT or JASP-EMT for 6 weeks.",
       "At week 6, early responders were re-randomized to continue or add parent training; slower responders to continue or combine DTT and JASP-EMT, through week 16.",
-      "Intervention was delivered at school (DTT, JASP-EMT) and at home (parent training).",
-      "There was no difference between starting with DTT or JASP-EMT on socially communicative utterances (p = .41).",
+      "DTT and JASP-EMT were given at school, and parent training took place at home.",
+      "Socially communicative utterances didn't differ whether children began with DTT or with JASP-EMT (p = .41).",
       "The most favorable sequence started with DTT, added parent training for early responders and JASP-EMT for slower responders (average gain 7.68 utterances).",
       "Differences among the 8 adaptive sequences were modest."
     ],
@@ -4553,8 +4553,8 @@
     "summary": "RCT of 82 autistic toddlers testing when to start intensive, individualized parent coaching (Early Social Interaction). Toddlers who got Individual-ESI at 18 months made greater gains in language, social communication and self-help than those who got it at 27 months.",
     "researchFindings": [
       "82 autistic toddlers and their caregivers received 9 months of Individual-ESI (intensive parent coaching) and 9 months of Group-ESI, in randomized order.",
-      "Families received Individual-ESI at either 18 or 27 months of age.",
-      "Children who received Individual-ESI earlier showed greater gains than those who received it later.",
+      "Families started Individual-ESI either when the child was 18 months old or at 27 months.",
+      "Starting Individual-ESI earlier led to bigger gains than starting it later.",
       "Gains included use and understanding of language, social communication and self-help skills.",
       "The timing effect was specific to the individualized coaching model, ruling out simple age effects."
     ],
@@ -4760,13 +4760,13 @@
       "video feedback",
       "parent training"
     ],
-    "summary": "RCT of a play-based pragmatic language intervention for 71 autistic children aged 6\u201311, who attended 10 weekly clinic play sessions with a typically developing peer while parents supported practice at home. Pragmatic language improved most in the intervention-first group, and gains held 3 months later at clinic and home.",
+    "summary": "Randomized trial of a play-based pragmatic language intervention for 71 autistic children aged 6\u201311. Children had 10 weekly play sessions in the clinic with a typically developing peer, and parents supported practice at home. The group that received intervention first improved most in pragmatic language, and the gains held 3 months later in both clinic and home.",
     "researchFindings": [
       "71 autistic children aged 6\u201311 were randomized to intervention-first or waitlist-first.",
-      "Children attended 10 weekly clinic play sessions with a typically developing peer; parents mediated practice components at home.",
+      "Each week for 10 weeks, children had a play session in the clinic with a typically developing peer, and parents led practice activities at home.",
       "Pragmatics were measured with the Pragmatics Observational Measure (POM-2) and Social Emotional Evaluation before, after and 3 months later.",
       "POM-2 gains were greatest for the intervention-first group (d = 0.57).",
-      "Treatment effects were maintained at 3-month follow-up (d = 0.49\u20130.64).",
+      "The treatment effects held at the 3-month follow-up (d = 0.49\u20130.64).",
       "POM-2 scores did not differ between clinic and home at follow-up."
     ],
     "clinicalApplication": "For school-age autistic children, combine play with a typically developing peer, video feedback and parent-supported home practice to improve pragmatic language that carries over to home.",
@@ -4819,8 +4819,8 @@
     "summary": "RCT of a Polish adaptation of PEERS for 29 autistic adolescents aged 11\u201316, delivered partly online because of COVID-19. PEERS produced large gains in social skills, social skills knowledge and get-togethers with peers, mostly maintained at 6 months, with no difference by delivery mode.",
     "researchFindings": [
       "29 autistic adolescents aged 11\u201316 were randomized to treatment or a waitlist control.",
-      "Due to COVID-19 restrictions, the treatment group received part of the intervention online (hybrid).",
-      "PEERS produced large effects on teens' social skills, knowledge about social skills and number of get-togethers with peers.",
+      "Because of COVID-19 restrictions, part of the treatment group's program was delivered online (a hybrid format).",
+      "PEERS had large effects on teens' social skills, on what they knew about social skills, and on how often they got together with peers.",
       "Most effects were maintained at 6-month follow-up.",
       "Delivery mode (hybrid vs in-person) did not affect treatment effects."
     ],
@@ -4869,7 +4869,7 @@
     "summary": "16-week RCT of the MEAL Plan, a structured parent training program for autistic children aged 3\u20138 with moderate food selectivity, compared with general autism parent education. 47% of MEAL Plan children were rated responders versus 5% in parent education, with better mealtime behavior and more food eaten.",
     "researchFindings": [
       "38 autistic children aged 3\u20138 with moderate food selectivity were randomized to the MEAL Plan or parent education (19 each).",
-      "The MEAL Plan (10 core and 3 booster sessions) taught nutrition, meal structure and strategies to expand the child's diet; parent education covered autism without feeding guidance.",
+      "The MEAL Plan had 10 core sessions plus 3 boosters covering nutrition, structuring meals and ways to broaden the child's diet; the comparison parent education covered autism but gave no feeding guidance.",
       "Attrition was under 10%, attendance over 80% and therapist fidelity over 90%.",
       "At week 16, 47.4% of MEAL Plan children were positive responders on the Clinical Global Impression scale versus 5.3% with parent education.",
       "MEAL Plan children improved more on the Brief Autism Mealtime Behaviors Inventory and ate more grams during a meal observation."
@@ -4924,9 +4924,9 @@
     "researchFindings": [
       "No common characteristics (such as autism symptom severity) best described autistic youth with feeding or eating problems.",
       "Almost all studies focused on feeding problems (selective or picky eating); few examined eating disorder symptoms.",
-      "Some researchers reported eating disorder symptoms may occur more often in autistic individuals than peers.",
+      "Some studies suggested that symptoms of eating disorders may be more common in autistic people than in their peers.",
       "Many studies used \"feeding\" and \"eating\" problems interchangeably.",
-      "The authors propose \"eating problems\" for behaviors involving preoccupation with food, eating or body image, and \"feeding problems\" when that preoccupation is absent."
+      "The authors suggest using \"eating problems\" when behaviors involve preoccupation with eating, food or body image, and \"feeding problems\" when there is no such preoccupation."
     ],
     "clinicalApplication": "When an autistic child or teen has difficulty with food, consider whether it is a feeding problem (selective eating without body-image concerns) or an eating problem (with them), since that shapes referrals and treatment. Involve caregivers.",
     "sessionStats": {
@@ -4975,7 +4975,7 @@
     "summary": "Meta-analysis of 35 studies (192 participants aged 4\u201318) of ultrasound visual biofeedback in articulation therapy. The pooled effect on accuracy was large (d2 = 1.32), but results varied widely and there were signs of publication bias, so the authors call it promising rather than proven.",
     "researchFindings": [
       "35 studies with 192 participants aged 4\u201318 with speech sound disorders were included; 16 were meta-analyzed.",
-      "The pooled effect on articulation accuracy was d2 = 1.32 (95% CI 0.54\u20132.10).",
+      "Pooled across studies, the effect on articulation accuracy was d2 = 1.32 (95% CI 0.54\u20132.10).",
       "Heterogeneity was very high (I2 = 97%), with effects ranging from -0.26 to 4.78.",
       "Funnel plot asymmetry suggested possible publication bias.",
       "Patterns by SSD subtype and treatment intensity emerged, but small samples limited subgroup analysis.",
@@ -5032,7 +5032,7 @@
     "researchFindings": [
       "128 meta-analyses from 44 reports were re-estimated and their evidence credibility assessed.",
       "More than half of non-overlapping meta-analyses favored the interventions.",
-      "Early intensive behavioral, developmental, NDBI and parent-mediated interventions had suggestive evidence on at least one outcome in preschool children (e.g., social communication, cognition, adaptive behavior).",
+      "For preschoolers, there was suggestive evidence on at least one outcome (such as social communication, cognition or adaptive behavior) for early intensive behavioral, developmental, NDBI and parent-mediated interventions.",
       "Parent-mediated interventions had highly suggestive evidence for reducing disruptive behavior in early school-aged children.",
       "Social skills groups had suggestive evidence for improving social communication and overall autism symptoms in school-aged children and adolescents.",
       "Only four meta-analyses remained significant when limited to RCTs at low risk of detection bias."
@@ -5142,7 +5142,7 @@
       "1,668 articles were screened and 28 included, focusing on mild TBI, concussion or post-concussion symptoms in children and adolescents.",
       "Articles were grouped as generalist-based (7), specialist-based (12) and web/telemedicine (6) services; one covered both generalists and specialists.",
       "Specialists were more proactive in treating concussion than generalists.",
-      "Most research on generalists emphasized the need for education and training.",
+      "Studies of generalist providers mostly stressed that they need more education and training.",
       "Only four studies addressed costs."
     ],
     "clinicalApplication": "Children and teens with concussion may get very different care depending on whether they see a generalist or specialist. Advocate for proactive, coordinated concussion management and education for providers and schools.",
@@ -5242,9 +5242,9 @@
       "long-term outcomes",
       "parent-home treatment"
     ],
-    "summary": "Long-term follow-up (average 4 years) of a controlled trial of intensive smooth speech, parent-home smooth speech and intensive EMG feedback for children and adolescents aged 11\u201318 who stutter. Gains were maintained long term, with no differences between the three treatments.",
+    "summary": "Follow-up, an average of 4 years later, of a controlled trial for children and teens aged 11\u201318 who stutter. The trial compared intensive smooth speech, smooth speech delivered by parents at home, and intensive EMG feedback. Improvements lasted over the long term, and the three treatments didn't differ.",
     "researchFindings": [
-      "The original controlled trial compared intensive smooth speech, parent-home smooth speech and intensive electromyography feedback for children and adolescents aged 11\u201318 who stutter.",
+      "In the original controlled trial, children and teens aged 11\u201318 who stutter received one of three treatments: intensive smooth speech, smooth speech done with parents at home, or intensive electromyography (EMG) feedback.",
       "All three treatments were effective compared with no treatment at 12 months.",
       "This follow-up assessed outcomes an average of 4 years after treatment.",
       "Treatment gains were maintained, with stuttering rates similar to 1-year outcomes.",
@@ -5298,14 +5298,14 @@
       "integrated phonological awareness",
       "AAC"
     ],
-    "summary": "Systematic review of 42 treatment articles (1970\u20132012) for childhood apraxia of speech in children and adolescents under 18. Most participants responded positively, but only 7 of 13 approaches in single-case studies showed maintenance or generalization. Three approaches had enough evidence for interim clinical use: Integral Stimulation/DTTC, Rapid Syllable Transition Treatment and Integrated Phonological Awareness Intervention.",
+    "summary": "Systematic review of 42 treatment articles (1970\u20132012) on childhood apraxia of speech in children and teens younger than 18. Most participants responded well, but in single-case studies only 7 of 13 approaches showed maintenance or generalization. Three approaches had enough evidence to use clinically for now: Integral Stimulation/DTTC, Rapid Syllable Transition Treatment, and Integrated Phonological Awareness Intervention.",
     "researchFindings": [
       "Included studies treated at least one child or adolescent under 18 with CAS or suspected CAS.",
       "42 articles were analyzed: 23 Phase I/II single-case experimental designs and 19 case series or descriptive studies.",
       "Only 6 articles showed high confidence in the CAS diagnosis.",
       "The 13 approaches in single-case studies targeted speech motor skills (6), linguistic skills (5) or AAC (2).",
       "Most participants responded positively, but only 7 of 13 approaches reported maintenance and/or generalization.",
-      "Three approaches had preponderant evidence: Integral Stimulation/Dynamic Temporal and Tactile Cueing, Rapid Syllable Transition Treatment and Integrated Phonological Awareness Intervention."
+      "The weight of evidence supported three approaches: Integral Stimulation/Dynamic Temporal and Tactile Cueing, Rapid Syllable Transition Treatment, and Integrated Phonological Awareness Intervention."
     ],
     "clinicalApplication": "For children with CAS, DTTC/integral stimulation, ReST and Integrated Phonological Awareness Intervention have the most support for interim clinical use. Build maintenance and generalization checks into your plan, since many studies didn't measure them.",
     "sessionStats": {
@@ -5526,10 +5526,10 @@
     "summary": "Systematic review of 21 studies of behavioral treatment for children (aged 2\u201318) with benign vocal fold lesions such as nodules. All studies reported improvement; findings generally favored direct voice training over indirect approaches (vocal hygiene or counseling) and longer over short-term treatment, but study quality varied.",
     "researchFindings": [
       "21 studies of behavioral treatment for children with presumed phonotraumatic lesions (vocal fold nodules and edema) were included; participants were 2 to 18 years old.",
-      "Eight research designs and three intervention types were found: direct voice training, indirect treatment (vocal hygiene or counseling) and comparisons of methods.",
+      "Studies used eight different research designs and looked at three kinds of intervention: direct voice training, indirect treatment (counseling or vocal hygiene), and comparisons between methods.",
       "The most common method was eclectic direct intervention focusing on vocal exercises or voicing patterns.",
       "All studies reported improvement after intervention.",
-      "Findings generally suggested an advantage of direct over indirect intervention and of longer over short-term treatment.",
+      "Overall, results tended to favor direct over indirect treatment, and longer over shorter treatment.",
       "Limitations included heterogeneous methods, missing outcome information and inappropriate statistics."
     ],
     "clinicalApplication": "For children with vocal nodules, include direct voice exercises, not just vocal hygiene education, and plan for an adequate length of treatment. Better-controlled studies are still needed.",
@@ -5581,7 +5581,7 @@
     "researchFindings": [
       "Nine children with Down syndrome and motor speech disorders, aged 4;6 to 8;10, took part in a multiple-baseline single-subject design.",
       "Treatment was 16 one-hour sessions within 4 weeks targeting healthy vocal loudness.",
-      "All participants completed the full dose of LSVT LOUD with no adverse effects.",
+      "Every participant finished the whole LSVT LOUD dose, and there were no adverse effects.",
       "All showed gains on one or more outcomes (single-word intelligibility, acoustic voice measures or parent perceptions).",
       "Improvements were more often on trained maximum performance tasks than on generalization tasks; some children responded strongly and others less.",
       "Parents liked the protocol and said they would strongly recommend it."
@@ -5693,7 +5693,7 @@
       "Literature from 1990 to July 2015 was searched across PubMed, Embase, ERIC, CINAHL and SportDiscus.",
       "Validated tools are available to help diagnose and manage pediatric mild TBI.",
       "A significant body of research identifies features linked to serious intracranial injury, delayed recovery and long-term sequelae.",
-      "High-quality studies of treatments meant to improve mild TBI outcomes are currently lacking.",
+      "So far there are no high-quality studies of treatments aimed at improving outcomes after mild TBI.",
       "The review was used to develop the CDC evidence-based clinical guideline."
     ],
     "clinicalApplication": "Use this review and the CDC guideline it supports as the evidence base for pediatric concussion care on your team. Note that intervention evidence was limited, so monitor recovery and individualize support.",
@@ -5743,8 +5743,8 @@
       "22 of 37 children (59%) from the original Phase II trial took part, now aged 8\u201314.",
       "Outcomes included clinician-rated severity and child-reported stuttering impact, communication attitudes and anxiety; parents also rated severity.",
       "Full responders improved significantly on all outcomes and maintained gains at 2 years.",
-      "Partial responders maintained reduced stuttering severity; reductions in anxiety, communication attitude and impact stayed below pre-treatment levels but were not significant.",
-      "Non-responders showed short-term psychosocial improvements that were not consistently sustained after 2 years."
+      "Children who partly responded kept their lower stuttering severity; their anxiety, communication attitude and impact scores stayed below where they were before treatment, though these changes weren't significant.",
+      "Children who didn't respond had some psychosocial improvements early on, but these weren't reliably maintained at 2 years."
     ],
     "clinicalApplication": "The Lidcombe Program can be an option for school-age children who stutter, with lasting gains for those who respond well. Monitor progress over time and individualize treatment for children who respond partially or not at all.",
     "sessionStats": {
@@ -5791,9 +5791,9 @@
     "summary": "Systematic review of tools for measuring the psychological impact of stuttering in children aged 7\u201312. Only six measures were found, none had adequate measurement properties across all domains and none showed clear responsiveness to change; the CAT and OASES-S had the most support.",
     "researchFindings": [
       "Targeted measures for children who stutter aged 7\u201312; the protocol was registered with PROSPERO.",
-      "Only six measures were identified for quality appraisal using the Terwee et al. (2007) tool.",
+      "Just six measures qualified to be rated for quality with the Terwee et al. (2007) tool.",
       "No tool had adequate properties across all eight domains assessed.",
-      "No measure had clear evidence of responsiveness to clinical change.",
+      "None of the measures had clear evidence that it detects change during treatment.",
       "The Communication Attitude Test (CAT) and OASES for School-Age Children received the most ratings supporting their measurement properties."
     ],
     "clinicalApplication": "When assessing how stuttering affects a school-age child emotionally, the CAT and OASES-S are the best-supported options, but interpret change scores cautiously because no tool has proven responsiveness to treatment.",
@@ -5844,7 +5844,7 @@
     "researchFindings": [
       "Included 111 effectiveness studies, 25 qualitative papers and 1 mixed-methods paper.",
       "Populations covered preschool children, school-aged children, adolescents and adults.",
-      "There was evidence of positive outcomes across all types of interventions, with considerable individual variation.",
+      "Every type of intervention showed some evidence of positive outcomes, though results varied a lot between individuals.",
       "About two-thirds of the studies were at higher risk of bias, and heterogeneity prevented meta-analysis.",
       "Qualitative studies highlighted the need to tailor programs to the individual, including interpersonal and social elements."
     ],
@@ -5893,10 +5893,10 @@
     ],
     "summary": "Clinical tutorial from the Michael Palin Centre on desensitization activities for parents of children who stutter of all ages, helping parents recognize and manage their emotional reactions and feel confident supporting their child.",
     "researchFindings": [
-      "Describes the rationale and benefit of including parents of children who stutter of all ages in therapy.",
+      "Explains why and how it helps to involve parents of children who stutter, at any age, in therapy.",
       "Defines desensitization and how it has traditionally been used with adults and children who stutter.",
-      "Presents research on the impact of a child's stuttering on parents.",
-      "Gives examples of group and individual parent activities used at the Michael Palin Centre, with desired outcomes, how to measure them and how to address pitfalls."
+      "Reviews research on how a child's stuttering affects the parents.",
+      "Shares examples of individual and group activities for parents used at the Michael Palin Centre, including the goals, ways to measure them, and how to handle common pitfalls."
     ],
     "clinicalApplication": "Build parent desensitization into stuttering therapy so parents can recognize and manage their own emotional reactions, feel knowledgeable and confident, and better support their child's progress.",
     "sessionStats": {
@@ -5994,7 +5994,7 @@
       "Versus standard care, it is uncertain whether oral stimulation shortens transition to oral feeding (MD -4.07 days, very low certainty) or hospital stay (MD -4.33 days, very low certainty).",
       "Versus a non-oral intervention, it is uncertain whether oral stimulation shortens transition to exclusive oral feeding (MD -7.17 days, very low certainty).",
       "Versus a non-oral intervention, oral stimulation may reduce hospital stay (MD -6.15 days, low certainty).",
-      "Oral stimulation may have little or no effect on days of parenteral nutrition.",
+      "Oral stimulation may make little or no difference to the number of days on parenteral nutrition.",
       "Most trials had weaknesses in allocation concealment and masking; 32 trials were ongoing."
     ],
     "clinicalApplication": "Oral stimulation is widely used in the NICU and may shorten hospital stay, but the evidence is low to very low certainty. Use it within a broader feeding plan and monitor each infant's response.",
@@ -6044,11 +6044,11 @@
     ],
     "summary": "Review of flexible endoscopic evaluation of swallowing (FEES) in children. Because clinical evaluation cannot reliably predict mostly silent aspiration, instrumental assessment is advocated, and FEES is safe, valid and usable at all ages, including during breastfeeding and with real foods in the child's preferred position.",
     "researchFindings": [
-      "Clinical evaluation cannot validly predict aspiration, which is mostly silent in children.",
+      "In children, aspiration is usually silent, and a clinical (bedside) evaluation can't reliably predict it.",
       "A team approach that includes instrumental swallowing assessment is advocated.",
-      "FEES has been shown to be safe and valid and is increasingly used in children of all ages.",
-      "It allows testing with real-life foods and liquids in the child's optimal or preferred position, including during breastfeeding, and assessment of fatigue and treatment strategies.",
-      "The protocol covers anatomy and physiology, trials of different consistencies and evaluation of treatment methods.",
+      "Research supports FEES as safe and valid, and clinicians are using it more and more with children of every age.",
+      "It lets the clinician test everyday foods and liquids with the child in their best or preferred position, including while breastfeeding, and check fatigue and treatment strategies.",
+      "The protocol includes looking at anatomy and physiology, trying different consistencies, and testing treatment methods.",
       "Infant FEES needs adaptations, including readiness for nutritive trials.",
       "The authors call for standardized training and validated protocols for pediatric FEES."
     ],
@@ -6095,12 +6095,12 @@
     ],
     "summary": "Meta-analysis of 46 studies (1,590 children aged 12\u201396 months) on Enhanced Milieu Teaching. Study quality was high, effects were similar whether EMT was used alone or with other components, and EMT was more effective when caregivers delivered it than when therapists did.",
     "researchFindings": [
-      "Reviewed 29 single-case and 17 group design studies with 1,590 children.",
+      "The meta-analysis covered 29 single-case and 17 group-design studies including 1,590 children.",
       "39 of 46 studies met What Works Clearinghouse standards without reservations (low risk of bias).",
       "Children were 12\u201396 months old; the largest groups were 25\u201336 months (n = 578) and 49\u201360 months (n = 559).",
       "Diagnoses included language delay (n = 663), autism (n = 411), no diagnosis (n = 274), cleft palate (n = 102), developmental delay (n = 51), at risk for language delay (n = 51) and Down syndrome (n = 37).",
-      "Effects were comparable when EMT was implemented alone or with another intervention component.",
-      "EMT was more effective when implemented by caregivers than by therapists.",
+      "EMT worked about as well by itself as when it was combined with another intervention component.",
+      "EMT had larger effects when caregivers delivered it than when therapists did.",
       "Most studies did not report enough participant demographics."
     ],
     "clinicalApplication": "Enhanced Milieu Teaching is a well-supported naturalistic approach for young children with emerging language. Coaching caregivers to use it may give the biggest effect.",
@@ -6145,11 +6145,11 @@
       "reading comprehension",
       "school-based"
     ],
-    "summary": "Secondary analysis of an RCT of the SKILL narrative language program with 355 Grade 1\u20134 students at risk for English language and literacy difficulties. Effects on narrative language were similar for bilingual (n = 148) and monolingual (n = 207) students, and bilingual students did not need a set level of English proficiency to benefit.",
+    "summary": "Secondary analysis of a randomized trial of the SKILL narrative language program with 355 students in Grades 1\u20134 at risk for difficulties with English language and literacy. Bilingual (n = 148) and monolingual (n = 207) students gained similarly in narrative language, and bilingual students didn't need a minimum level of English to benefit.",
     "researchFindings": [
-      "355 Grade 1\u20134 students at risk for English language and literacy difficulties were randomized to SKILL or business-as-usual instruction.",
+      "Students in Grades 1\u20134 (n = 355) at risk for English language and literacy difficulties were randomly assigned to SKILL or to their usual instruction.",
       "SKILL has 37 manualized lessons in three phases: story structure and causal language, creating a situation model, and integration into long-term memory.",
-      "Outcomes included oral and written narrative language and reading comprehension in English.",
+      "Outcomes were reading comprehension in English and narrative language, both spoken and written.",
       "SKILL's effects did not differ between monolinguals and bilinguals on most narrative language measures.",
       "Effects did not vary based on pre-intervention language performance for either group."
     ],
@@ -6205,7 +6205,7 @@
       "504 unique articles were screened (2000\u20132019); 14 met full inclusion criteria.",
       "Five types of nonstandardized assessment were found: discourse analysis (3), observation during an instrumental activity of daily living (4), virtual reality tasks (3), structured cognitive tasks (2) and functional rating scales (2).",
       "Participants in the included studies were children and adolescents, with reported age ranges spanning 4 to 20 years, most within about 7\u201317.",
-      "Skills targeted included attention, working memory, self-regulation, planning, multitasking, social problem-solving, inferencing and macrolevel discourse.",
+      "Targeted skills included working memory, attention, planning, self-regulation, multitasking, inferencing, social problem-solving and macrolevel discourse.",
       "Even severely impaired survivors of pediatric TBI can score in the average range on standardized tests.",
       "Most studies compared nonstandardized results with standardized subtests and checklists; more validation research is needed."
     ],
@@ -6254,13 +6254,13 @@
       "IgE",
       "psychosocial"
     ],
-    "summary": "Scoping review of 40 papers on feeding in children aged 0\u201318 with current or past food allergies. Food refusal or aversion, anxiety with eating and poor intake were most often reported, along with slow eating, immature diet and delayed oral sensory-motor skills.",
+    "summary": "Scoping review of 40 papers on feeding in children aged 0\u201318 who have or had food allergies. The most common reports were refusing or avoiding food, anxiety around eating and low intake. Papers also described slow eating, an immature diet and delayed oral sensory-motor skills.",
     "researchFindings": [
       "Included papers (2001\u20132022) describing feeding skill and psychosocial characteristics in children aged 0\u201318 with current or past food allergy.",
       "40 papers were included: 22 on non-IgE-mediated, 11 on IgE-mediated and 4 nonspecific.",
-      "In the psychosocial domain, food refusal/aversion, anxiety with eating and poor intake were the most frequently reported, regardless of allergy subtype.",
-      "Less was reported on feeding skills, but slowness in eating, immature diet and delays in oral sensory-motor skills were described.",
-      "Characteristics mapped across the feeding skill and psychosocial domains of pediatric feeding disorder."
+      "Whatever the type of allergy, the psychosocial issues reported most often were refusing or avoiding food, anxiety around eating, and low intake.",
+      "Feeding skills were reported less often, but papers did describe slow eating, an immature diet and delayed oral sensory-motor skills.",
+      "The features found fit within the psychosocial and feeding-skill domains of pediatric feeding disorder."
     ],
     "clinicalApplication": "Ask about food allergy history when evaluating a child for feeding difficulties, and screen children with food allergies for food refusal, eating anxiety and oral-motor delays.",
     "sessionStats": {
@@ -6307,14 +6307,14 @@
       "stories",
       "generalization"
     ],
-    "summary": "Systematic review of 16 word-learning studies with children aged 5\u201311 with DLD. Interventions that explicitly targeted phonological and semantic word features had the most high-quality studies reporting vocabulary gains. Adding stories during those interventions helped, but stories alone were less effective, and gains rarely transferred to untaught words.",
+    "summary": "Systematic review of 16 word-learning studies in children aged 5\u201311 with DLD. The approach with the most high-quality studies showing vocabulary gains was explicitly teaching words' sound (phonological) and meaning (semantic) features. Adding stories to that teaching helped, stories by themselves worked less well, and gains seldom spread to words that weren't taught.",
     "researchFindings": [
-      "Sixteen relevant studies were identified with most appraised as medium quality.",
-      "Interventions tended to be delivered individually in school by speech and language therapists.",
-      "Interventions explicitly targeting phonological and semantic word features had the most high-quality studies reporting significant vocabulary gain.",
-      "The inclusion of stories to provide context implicitly during phonological and semantic interventions was beneficial, though stories alone were less effective.",
-      "Gains did not generally transfer to non-targeted words and showed depreciation following therapy.",
-      "Children with more severe language difficulties were less responsive to contextual cues during story reading."
+      "Sixteen relevant studies were found, and most were rated as medium quality.",
+      "Most interventions were given one-to-one at school by speech and language therapists.",
+      "Teaching words' phonological and semantic features explicitly was the approach with the most high-quality studies showing significant vocabulary gains.",
+      "Using stories to give context alongside phonological and semantic teaching helped, but stories on their own were less effective.",
+      "Gains usually didn't carry over to words that weren't targeted, and they declined after therapy ended.",
+      "Children whose language difficulties were more severe made less use of context during story reading."
     ],
     "clinicalApplication": "Because gains are usually limited to the words you teach, choose target words with the child that matter in their curriculum, interests and routines. Start with combined phonological-semantic cues, add stories for context, and build in frequent chances to use the words to support generalization and maintenance.",
     "sessionStats": {
@@ -6364,10 +6364,10 @@
     ],
     "summary": "Clinical focus article arguing for robust vocabulary instruction with emergent bilingual adolescents, focused on high-utility academic words and morphological analysis of Latin roots. It presents five design principles, synthesizes findings from implementation trials of the authors' program, and applies the approach to SLP practice.",
     "researchFindings": [
-      "Robust vocabulary instruction focuses on high-utility academic words that carry abstract meanings and appear in texts across content areas (e.g., diminish, ambiguous).",
-      "Clinicians should focus on high-utility academic words, and they should teach morphological problem-solving skills for generative word learning.",
-      "Clinicians should leverage emergent bilingual learners' home language resources for developing morphological problem-solving skill.",
-      "Even for learners whose home languages are not Latinate, there can be benefits for introducing morphological connections."
+      "Robust vocabulary instruction targets useful academic words that have abstract meanings and show up in texts across subjects (for example, diminish or ambiguous).",
+      "The author advises clinicians to target high-utility academic words and to teach students how to use word parts (morphology) to figure out new words on their own.",
+      "Clinicians should draw on emergent bilingual students' home language to build these morphological problem-solving skills.",
+      "Pointing out morphological connections can help even when a student's home language isn't Latin-based."
     ],
     "clinicalApplication": "For bilingual adolescents at intermediate and advanced English proficiency, target high-utility academic (tier 2) words and teach students to break down Latin roots to work out unfamiliar words. Connect new words to the student's home language where possible.",
     "sessionStats": {
@@ -6411,11 +6411,11 @@
     ],
     "summary": "Single-case study of the STAR self-questioning strategy (stop to ask and respond) with two small groups of fifth graders with low reading comprehension. Students chorally read expository passages and answered embedded questions while prompts were faded; on average, both groups answered more comprehension questions correctly.",
     "researchFindings": [
-      "Two small groups of three fifth grade students performing among the lowest on reading comprehension in their general education classroom participated.",
-      "All participants were not identified as having disabilities and received instruction in a general education classroom.",
-      "Students were taught to stop to ask and respond to questions (STAR strategy) while chorally reading expository text passages.",
-      "Results indicated the groups, on average, demonstrated an increase in the number of comprehension questions answered correctly.",
-      "This study demonstrated that self-questioning can be implemented in a small group (tier 2) instructional context."
+      "Participants were two small groups of three fifth graders who were among the weakest in reading comprehension in their general education class.",
+      "None of the students had an identified disability, and all were taught in a general education classroom.",
+      "While reading expository passages aloud together, students learned to pause and ask and answer questions (the STAR strategy).",
+      "On average, both groups answered more comprehension questions correctly.",
+      "The study shows self-questioning can be taught to a small group as tier 2 instruction."
     ],
     "clinicalApplication": "Self-questioning can be taught in small groups: model stopping at set points to ask and answer questions about the text, then fade the prompts. Note that these students had no identified disabilities and the intervention was delivered by educators, not SLPs.",
     "sessionStats": {
@@ -6462,10 +6462,10 @@
     ],
     "summary": "Meta-analysis of 45 controlled studies (1,529 children, average age 63 months) of theory-of-mind training. Training was more effective than control procedures, with a moderately strong effect, and outcomes increased with longer training sessions. Included studies involved both typically developing children and clinical groups such as autism and hearing loss.",
     "researchFindings": [
-      "32 papers with 45 studies or experiments included 1,529 children with an average age of 63 months.",
-      "ToM training procedures were more effective than control procedures and their aggregate effect size was moderately strong (Hedges' g = 0.75).",
-      "ToM skill-related outcomes increased with length of training sessions.",
-      "Studies with clinical populations, such as children with autism or hearing impairment, were retained alongside studies of typically developing children."
+      "The analysis combined 45 studies or experiments from 32 papers, with 1,529 children whose average age was 63 months.",
+      "ToM training worked better than control procedures, with a moderately strong overall effect (Hedges' g = 0.75).",
+      "Longer training sessions were associated with larger gains on ToM-related outcomes.",
+      "Studies of typically developing children were analyzed together with studies of clinical groups, such as autistic children or children with hearing impairment."
     ],
     "clinicalApplication": "Perspective-taking and false-belief understanding can be taught directly, and longer sessions were linked to bigger gains. Because the review mixed typically developing and clinical groups, expect effects for a specific diagnosis to vary.",
     "sessionStats": {
@@ -6512,10 +6512,10 @@
     ],
     "summary": "RCT with 135 autistic children aged 8\u201313 (verbal IQ above 70) comparing theory of mind training with a waitlist. On structured observations, the training group improved significantly more in empathic responsiveness from baseline to post-test.",
     "researchFindings": [
-      "The study sample included 135 children with ASD aged 8\u201313 (mean 9.5 years), 119 of them boys.",
-      "Children were randomly assigned to an intervention group (72 children) or a waitlist control group (63 children).",
-      "Inclusion criteria were a clinical diagnosis of ASD and a verbal IQ score within the normal range (> 70).",
-      "When comparing change scores of empathic responsiveness from baseline to post-test, the intervention group performed significantly better than the waitlist group."
+      "Participants were 135 children with ASD aged 8\u201313 (mean 9.5 years); 119 were boys.",
+      "Children were randomized to the intervention (72 children) or a waitlist control (63 children).",
+      "To take part, children needed a clinical ASD diagnosis and a verbal IQ in the normal range (> 70).",
+      "Change in empathic responsiveness from baseline to post-test was significantly greater in the intervention group than in the waitlist group."
     ],
     "clinicalApplication": "Theory of mind training improved how autistic children responded to others' feelings, not just their understanding of them. The evidence applies to verbal children aged 8\u201313 with verbal IQ in the typical range.",
     "sessionStats": {
@@ -6564,13 +6564,13 @@
       "behavioral intervention",
       "meta-analysis"
     ],
-    "summary": "Meta-analysis of 33 RCTs of clinician-administered behavioral interventions for children and adolescents (4\u201317 years) with social deficits, mostly autism. Intervention groups made significantly greater gains in social function and social cognition than controls, regardless of diagnosis.",
+    "summary": "Meta-analysis of 33 randomized trials of behavioral interventions delivered by clinicians to children and teens (4\u201317 years) with social deficits, most of them autistic. Compared with controls, children who received intervention improved significantly more in social function and social cognition, whatever their diagnosis.",
     "researchFindings": [
-      "Randomized clinical trials that enrolled participants aged 4 to 17 years with social deficits and a clinician-administered behavioral intervention were included.",
-      "31 trials with 2,131 participants (mean age 10.8 years; 23 trials in autism, 4 in ADHD, 4 in other conditions) were analyzed for social function.",
-      "Significantly greater gains in social function were found among participants who received an intervention than among control groups (Hedges g = 0.61).",
-      "Twelve studies including 487 individuals with ASD showed better performance on social cognitive tasks in treatment groups (Hedges g = 0.67).",
-      "21 studies (68%) were rated as having a higher risk of bias, most commonly owing to a lack of blinding for outcome assessors."
+      "To be included, a trial had to be randomized, test a behavioral intervention given by a clinician, and enroll 4- to 17-year-olds with social deficits.",
+      "The social function analysis covered 31 trials and 2,131 participants (mean age 10.8 years): 23 trials in autism, 4 in ADHD and 4 in other conditions.",
+      "Participants who received intervention improved significantly more in social function than those in control groups (Hedges g = 0.61).",
+      "In twelve studies with 487 autistic participants, treatment groups did better on social cognition tasks (Hedges g = 0.67).",
+      "21 studies (68%) were judged at higher risk of bias, usually because outcome assessors weren't blinded."
     ],
     "clinicalApplication": "Structured social skills training delivered by clinicians is supported across diagnoses, not only autism. The review included only clinic-based studies, so the results may not apply directly to school or community groups.",
     "sessionStats": {
@@ -6616,11 +6616,11 @@
     ],
     "summary": "Seven children aged 9\u201316 with residual /r/ errors each received both ultrasound and visual-acoustic biofeedback (45 minutes each) across 10 visits. Five showed acquisition in practiced words and three showed clinically significant generalization; only one child did significantly better with one biofeedback type (visual-acoustic).",
     "researchFindings": [
-      "Seven children ages 9\u201316 years with residual rhotic errors participated in 10 treatment visits, each with 45 min of ultrasound and 45 min of visual-acoustic biofeedback.",
-      "Five participants demonstrated acquisition of practiced words during the combined treatment package.",
-      "Three participants demonstrated a clinically significant degree of generalization to untreated words on posttreatment probes.",
-      "Most participants did not demonstrate a statistically significant difference between the ultrasound and visual-acoustic conditions, but one participant showed greater improvement in /\u0279/ during visual-acoustic biofeedback.",
-      "Participants' auditory-perceptual acuity on an /\u0279/\u2212/w/ identification task was identified as a possible correlate of generalization."
+      "Seven children aged 9\u201316 with residual rhotic errors had 10 treatment visits; each visit included 45 min of ultrasound biofeedback and 45 min of visual-acoustic biofeedback.",
+      "During the combined treatment, five children learned to produce the words they practiced.",
+      "On probes after treatment, three children generalized to untreated words to a clinically significant degree.",
+      "For most children, the ultrasound and visual-acoustic conditions didn't differ significantly, though one child improved more on /\u0279/ with visual-acoustic biofeedback.",
+      "How well children could tell /\u0279/ from /w/ in a listening task may be linked to how much they generalized."
     ],
     "clinicalApplication": "For residual /r/ errors, either biofeedback type can work, and most children did not respond better to one than the other. Some children may respond better to one type, so try both, and consider checking how well the child hears the /r/\u2013/w/ difference.",
     "sessionStats": {
@@ -6670,11 +6670,11 @@
     ],
     "summary": "Four preschoolers with Down syndrome (ages 3\u20135) and typically developing peers took part in small-group dialogic reading using Read, Ask, Answer, Prompt. Adding aided AAC modeling increased correctly identified symbols for 3 children and rate of symbolic communication for 2, though gains did not generalize to play.",
     "researchFindings": [
-      "Four children with DS between 3;1 and 5;3 and 5 typically developing peers participated.",
-      "A strategy called Read, Ask, Answer, Prompt was applied during the baseline and intervention sessions.",
-      "A functional relation was demonstrated between AAC modeling and percentage of correctly identified symbols for 3 participants and rate of symbolic communication for 2 participants.",
-      "Increases in rate of symbolic communication did not generalize to thematic play contexts.",
-      "AAC-MOD is an effective strategy for teaching target vocabulary and increasing rate of symbolic communication in young children with DS."
+      "Participants were four children with Down syndrome aged 3;1 to 5;3, along with 5 typically developing peers.",
+      "Both baseline and intervention sessions used a strategy called Read, Ask, Answer, Prompt.",
+      "AAC modeling had a functional relation with the percentage of symbols identified correctly for 3 children, and with the rate of symbolic communication for 2 children.",
+      "The higher rate of symbolic communication didn't carry over to thematic play.",
+      "The authors conclude that AAC modeling (AAC-MOD) works for teaching target vocabulary and increasing symbolic communication in young children with Down syndrome."
     ],
     "clinicalApplication": "During shared reading, model on the AAC system as you talk about the book, alongside a routine like Read, Ask, Answer, Prompt. Check symbol understanding first, and pair the child with a peer who has strong social skills.",
     "sessionStats": {
@@ -6719,12 +6719,12 @@
       "principles of motor learning",
       "blocked practice"
     ],
-    "summary": "Tutorial on current best practices for American English /r/ distortions in children with residual speech errors. It reviews the articulatory requirements of /r/ with example phonetic cues and shaping strategies, explains principles of acquisition for early therapy, and names practices that lack scientific support.",
+    "summary": "Tutorial on best current practice for American English /r/ distortions in children with residual speech errors. It explains what the tongue and lips need to do for /r/, with sample phonetic cues and shaping strategies, describes principles of acquisition for the early stage of therapy, and identifies practices without scientific support.",
     "researchFindings": [
-      "The common articulatory requirements of /r/ include an oral constriction, a pharyngeal constriction, tongue body lowering, lateral bracing, and slight lip rounding.",
-      "Principles of acquisition (e.g., blocked practice, frequent knowledge of performance feedback) are reviewed to help clinicians structure the earliest stages of treatment to establish /r/.",
-      "Examples of approaches that currently lack scientific support include nonspeech oral motor exercises, tactile cues along the mylohyoid muscle, and heterogeneous groupings in group therapy.",
-      "For children who are not stimulable or are only minimally stimulable, principles of acquisition may guide how /r/ is practiced, with later stages emphasizing principles of speech motor learning to encourage generalization."
+      "Producing /r/ usually requires a constriction in the mouth and another in the pharynx, a lowered tongue body, the sides of the tongue braced against the teeth (lateral bracing), and a little lip rounding.",
+      "The tutorial reviews principles of acquisition, such as blocked practice and frequent knowledge-of-performance feedback, to guide how clinicians set up the first stage of therapy when /r/ is being established.",
+      "Approaches the authors list as lacking scientific support are nonspeech oral motor exercises, touch cues along the mylohyoid muscle under the chin, and group therapy that mixes children with different needs.",
+      "When a child can't produce /r/ at all or only rarely with cues, principles of acquisition can shape practice at first; later stages shift to principles of speech motor learning to promote generalization."
     ],
     "clinicalApplication": "Cue the specific movements /r/ needs: raise the front of the tongue, pull the tongue root back, lower the back of the tongue, raise the sides to the back molars and slightly round the lips. Use blocked practice and frequent knowledge-of-performance feedback early, then shift toward motor learning principles that support generalization. Skip nonspeech oral motor exercises.",
     "sessionStats": {
@@ -6768,13 +6768,13 @@
       "aided language stimulation",
       "packaged intervention"
     ],
-    "summary": "Systematic review of 99 single-case designs on augmented input (modeling language verbally and on a communication device at the same time). Across high-quality studies, about two thirds showed it was effective, but it was inconsistent on its own; packaged interventions that included augmented input worked better, especially for younger children, those with stronger receptive language and those without other diagnoses.",
+    "summary": "Systematic review of 99 single-case designs on augmented input, where the partner models language by speaking and using the communication device at once. In high-quality studies, about two thirds of designs showed it was effective, but used alone it worked inconsistently. Intervention packages that included augmented input worked better, especially for younger people, people with stronger receptive language, and people without additional diagnoses.",
     "researchFindings": [
-      "Searches yielded 99 single case designs in 26 sources; participants ranged in age from 2;2 to 56;0, with a median age of 5;10.",
-      "Across high-quality studies, two thirds of designs indicated that augmented input was effective compared to baseline conditions and alternative interventions.",
-      "Across high-quality studies, augmented input was inconsistently effective as a stand-alone intervention.",
-      "Packaged interventions that included augmented input were typically more effective than augmented input in isolation, particularly for individuals who were young, had strong receptive language skills, or had no comorbid diagnoses.",
-      "There was no evidence in this review that augmented input resulted in contratherapeutic or worsened outcomes for any participants."
+      "The search found 99 single-case designs across 26 sources. Participants were aged 2;2 to 56;0 (median 5;10).",
+      "In high-quality studies, two thirds of designs showed augmented input was effective when compared with baseline and with other interventions.",
+      "When used as the only intervention, augmented input didn't work consistently in high-quality studies.",
+      "Intervention packages that included augmented input usually outperformed augmented input alone, most of all for people who were young, who had strong receptive language, or who had no other diagnoses.",
+      "The review found nothing to suggest augmented input made outcomes worse for any participant."
     ],
     "clinicalApplication": "Model on the device as you talk, but don't rely on modeling alone: pair it with systematic prompting and reinforcement in meaningful activities. Expect the strongest response in younger children and those with stronger receptive language.",
     "sessionStats": {
@@ -6820,12 +6820,12 @@
       "reading comprehension",
       "Tier 2"
     ],
-    "summary": "RCT with 62 fourth and fifth graders with reading disabilities. Students in 25 small-group lessons (40 minutes each) learned to paraphrase sections of text by naming the main topic and the most important idea about it, using text structure. They improved in identifying text structure and generating main ideas, but not on a broader reading comprehension measure.",
+    "summary": "Randomized trial with 62 fourth and fifth graders who had reading disabilities. In 25 small-group lessons of 40 minutes, students practiced paraphrasing sections of text by stating what each was mainly about and its key idea, using text structure. They got better at identifying text structure and writing main ideas, but didn't improve on a broader reading comprehension test.",
     "researchFindings": [
-      "Students (N = 62) were randomly assigned to receive the Tier 2-type intervention or business-as-usual instruction.",
-      "Students in the intervention received 25, 40-minute lessons focused on paraphrasing sections of text by identifying the main topic and the most important idea about that topic.",
-      "Results yielded statistically significant, positive effects on text structure identification (g = 0.75) and main idea generation (g = 0.70).",
-      "There was no statistically significant effect on a far-transfer measure of reading comprehension."
+      "All 62 students were randomly assigned to a Tier 2-style intervention or to their usual instruction.",
+      "The intervention was 25 lessons of 40 minutes. Students learned to paraphrase each section of text by stating what it was mainly about and the key idea about that topic.",
+      "The intervention had significant positive effects on identifying text structure (g = 0.75) and on generating main ideas (g = 0.70).",
+      "On a broader reading comprehension test (far transfer), the effect wasn't statistically significant."
     ],
     "clinicalApplication": "To build main idea skills, teach students to name the topic of a section and the most important idea about it, using the text's structure as a guide. Expect gains on main idea tasks before broader reading comprehension. This was a reading intervention delivered in schools, not by SLPs.",
     "sessionStats": {
@@ -6879,12 +6879,12 @@
     ],
     "summary": "Systematic review (35 articles) and meta-analysis (14 studies) of conversational recasts for grammatical development in children with language impairment. Study quality varied, but most studies supported recasts, with average effect sizes of .96 on proximal measures and .76 on distal measures.",
     "researchFindings": [
-      "Systematic searches resulted in 35 articles for the systematic review; the meta-analysis included 14 studies.",
-      "Included studies had participants between the ages of 18 months and 10 years who spoke English.",
-      "Study quality and thus strength of evidence varied substantially.",
-      "Across all phases, the vast majority of studies provided support for the use of recasts.",
-      "Meta-analyses found average effect sizes of .96 for proximal measures and .76 for distal measures, reflecting a positive benefit of about 0.75 to 1.00 standard deviation.",
-      "The available evidence is limited, but it is supportive of the use of recasts in grammatical intervention."
+      "The search found 35 articles for the systematic review, and 14 studies went into the meta-analysis.",
+      "Participants in the included studies were English-speaking children aged 18 months to 10 years.",
+      "The quality of the studies, and so the strength of the evidence, differed a great deal.",
+      "At every phase of research, nearly all studies supported using recasts.",
+      "Average effect sizes were .96 on proximal measures and .76 on distal measures, which the authors describe as a benefit of roughly 0.75 to 1.00 standard deviation.",
+      "The evidence is limited, but it supports using recasts in grammar intervention."
     ],
     "clinicalApplication": "Recasts (repeating the child's utterance back with the grammar corrected or expanded) are supported for grammar goals in children with language impairment. Use them within focused intervention on specific targets.",
     "sessionStats": {
@@ -6934,12 +6934,12 @@
     ],
     "summary": "Thirty children aged 10\u201314 with specific language impairment were taught adverbial, object complement and relative clauses in sequence, once or twice a week. Most improved on sentence probes, especially adverbial and relative clauses, with meaningful gains on an oral language test; twice-weekly sessions gave no advantage.",
     "researchFindings": [
-      "The study investigated a complex sentence treatment at 2 dosage levels with 30 school-age children ages 10\u201314 years with specific language impairment.",
-      "Three types of complex sentences (adverbial, object complement, relative) were taught in sequence in once or twice weekly dosage conditions.",
-      "Treatment was effective at improving performance on the sentence probes for the majority of participants, with the largest effect sizes for adverbial and relative clauses.",
-      "Significant and clinically meaningful pre\u2013post treatment gains were found on a comprehensive oral language test, but not on reading and writing measures.",
-      "There was no treatment advantage for the higher dosage group.",
-      "Lower pretest scores on sentence-level measures correlated with greater treatment effects and gains."
+      "The study tested a complex sentence treatment, given at 2 different doses, with 30 children aged 10\u201314 years who had specific language impairment.",
+      "Children were taught three complex sentence types in order (adverbial, object complement, then relative clauses), either once or twice a week.",
+      "Most children improved on the sentence probes, and effects were largest for adverbial and relative clauses.",
+      "From before to after treatment, children made significant, clinically meaningful gains on a comprehensive oral language test, but not on reading or writing measures.",
+      "The group that had sessions more often didn't do any better.",
+      "Children who scored lower on sentence-level measures before treatment tended to show bigger treatment effects and gains."
     ],
     "clinicalApplication": "Older students with language impairment can still make gains on complex sentences with focused teaching of one clause type at a time. Adverbial and relative clauses responded best, and once-weekly sessions were as effective as twice-weekly. Plan separately for carryover to reading and writing.",
     "sessionStats": {
@@ -6988,13 +6988,13 @@
       "older school-age",
       "DLD"
     ],
-    "summary": "Twelve Dutch children with SLI (mean age 11;2) at a special school received a metalinguistic, multimodal intervention for relative clauses twice a week for 5 weeks. Production improved significantly after 5 hours of intervention and was maintained 3 months later; comprehension did not change.",
+    "summary": "Twelve Dutch children with SLI (mean age 11;2) attending a special school had a metalinguistic, multimodal intervention for relative clauses, twice a week for 5 weeks. After 5 hours of intervention, their production of relative clauses was significantly better and stayed that way 3 months later, but comprehension didn't change.",
     "researchFindings": [
-      "Participants were 12 monolingual Dutch children with SLI (mean age 11;2) at a special school for children with speech and language disorders.",
-      "Children received individual treatment with a protocolled intervention programme twice a week during 5 weeks.",
-      "Measurement directly post-therapy showed that 5 h of intervention produced significant improvement on the relative clause production tasks, but not on the relative clause comprehension task.",
-      "The gains were maintained 3 months later.",
-      "The intervention was adapted to suit poor readers, using motor and tactile/kinesthetic dimensions alongside metalinguistic teaching."
+      "Participants were 12 Dutch children with SLI who spoke only Dutch (mean age 11;2) and attended a special school for children with speech and language disorders.",
+      "Each child had one-to-one treatment following a set protocol, twice a week for 5 weeks.",
+      "Right after therapy, 5 h of intervention had significantly improved performance on relative clause production tasks, but not on the comprehension task.",
+      "At 3 months after therapy, children had kept their gains.",
+      "To suit children with weak reading, the program combined metalinguistic teaching with motor and tactile/kinesthetic elements."
     ],
     "clinicalApplication": "Explicitly teaching grammar rules with visual and hands-on supports helped older children produce relative clauses, even with weak reading skills. Keep direct grammar intervention on the table for older students.",
     "sessionStats": {
@@ -7044,11 +7044,11 @@
     ],
     "summary": "Review of child language studies in ASHA journals (2000\u20132011) that used language samples. About 25% of child-focused studies used language samples, and reporting of procedures was very inconsistent. The authors propose a checklist covering sampling context, sample length, transcription and reliability.",
     "researchFindings": [
-      "Approximately 25% of all child-focused studies use language samples to help characterize participants and/or derive dependent variables.",
-      "The authors found remarkable inconsistencies in the reporting of language sampling procedures.",
-      "Children with specific language impairment produced higher MLUs, more advanced syntactic features, and more complex semantic features in an interview sampling context compared with a free-play context (Evans & Craig).",
-      "Gavin and Giles (1996) found adequate reliability associated with samples 20 min in length or containing at least 100 utterances.",
-      "Samples obtained from highly controlled contexts (e.g., narrative retell) and older participants are likely to be more reliable than less controlled (e.g., conversational) samples."
+      "About 25% of child-focused studies collect language samples, either to describe participants or as an outcome measure.",
+      "How studies reported their language sampling procedures varied widely.",
+      "The review cites Evans and Craig: children with specific language impairment had higher MLUs and more advanced syntax and semantics when sampled in an interview than in free play.",
+      "It also cites Gavin and Giles (1996): samples were adequately reliable when they lasted 20 min or included at least 100 utterances.",
+      "Samples from more controlled tasks (such as narrative retell) and from older children are likely more reliable than less controlled samples like conversation."
     ],
     "clinicalApplication": "When you take a language sample, the context changes the results (interview vs. free play vs. narrative retell), and short samples are less reliable. Aim for about 20 minutes or 100 utterances, and record your context and transcription method so you can compare samples over time.",
     "sessionStats": {
@@ -7096,11 +7096,11 @@
     ],
     "summary": "Critical review of Natural Language Acquisition (NLA) and the 'gestalt language processor' (GLP) label. The authors conclude that GLP is definitionally and conceptually troubled, evidence is lacking that it is a legitimate clinical entity, and NLA's stages and recommendations lack empirical support.",
     "researchFindings": [
-      "In NLA, delayed echolalia is presumed raw source material that GLPs use to acquire language in a stage-like progression from delayed echolalia to spontaneous speech.",
-      "The term 'gestalt language processor' is definitionally and conceptually troubled, and the assertion that autistic people are GLPs is misleading and unhelpful.",
-      "Evidence is lacking that GLP represents a legitimate clinical entity.",
-      "The theoretical basis of NLA lacks empirical support; NLA stages are implausible and their accompanying assessment and support recommendations lack justification.",
-      "The authors recommend individualized, theoretically-sound, evidence-based, neurodiversity-affirming supports."
+      "NLA assumes that GLPs build language out of delayed echolalia, moving through stages from delayed echolalia to spontaneous speech.",
+      "The authors argue that the term 'gestalt language processor' has definitional and conceptual problems, and that calling autistic people GLPs is misleading and unhelpful.",
+      "There is no evidence yet that GLP is a valid clinical category.",
+      "The theory behind NLA has no empirical support: its stages are implausible, and the assessment and support recommendations tied to them aren't justified.",
+      "Instead, the authors recommend supports that are individualized, grounded in sound theory and evidence, and neurodiversity-affirming."
     ],
     "clinicalApplication": "There is no published treatment research on NLA yet, and this review argues its framework isn't supported. If you use NLA, be transparent with families about the evidence, and keep supports individualized and neurodiversity-affirming.",
     "sessionStats": {
@@ -7151,12 +7151,12 @@
     ],
     "summary": "Forty-nine students aged 9\u201316 at a specialist school for DLD received 20 idiom sessions over two terms: 1:1 SLT sessions one term and classroom sessions (co-taught by English teachers and SLTs) the other. Idiom explanation and use improved with large effects in both blocks and were maintained for three months; idiom identification and interpretation did not.",
     "researchFindings": [
-      "Forty-nine 9\u201316 year-olds from a specialist school for children with DLD received twenty intervention sessions to develop idiom skills during two school terms.",
-      "One group received ten 30-minute 1:1 SLT intervention sessions once per week for the first term, followed by classroom-based intervention; 25 participants received the same intervention in the reverse order.",
-      "Classroom-based intervention was delivered collaboratively by English teachers and SLTs during English lessons.",
-      "Idiom explanation (block 1: d = 1.02; block 2: d = 0.97) and use (block 1: d = 0.94; block 2: d = 0.81) progressed significantly more during intervention than baseline.",
-      "Idiom identification and interpretation skills did not progress significantly more during intervention blocks than the baseline period.",
-      "Post-intervention levels were maintained for three months, but scores did not improve further."
+      "Forty-nine students aged 9\u201316 at a specialist school for children with DLD had twenty sessions of idiom intervention across two school terms.",
+      "One group had ten 30-minute 1:1 SLT sessions, once a week, in the first term and then classroom-based intervention; the other 25 students had the same two blocks in reverse order.",
+      "English teachers and SLTs co-taught the classroom-based intervention during English lessons.",
+      "During intervention, students improved significantly more than during baseline in explaining idioms (block 1: d = 1.02; block 2: d = 0.97) and in using them (block 1: d = 0.94; block 2: d = 0.81).",
+      "Identifying and interpreting idioms didn't improve significantly more during intervention than during baseline.",
+      "Students kept their post-intervention gains for three months, though scores didn't keep rising."
     ],
     "clinicalApplication": "Teach idioms directly to older students with DLD, focusing on explaining and using them. 1:1 therapy was more effective, but co-taught classroom lessons also worked and are a good option when 1:1 isn't feasible.",
     "sessionStats": {
@@ -7210,11 +7210,11 @@
     ],
     "summary": "Ninety-nine 5-year-olds in Tenerife, with and without DLD, were assigned to intervention or control groups. A multitiered program (95 one-hour sessions, delivered jointly by teachers and SLPs) targeted vocabulary, morphology, syntax, narratives, inferences, working memory and semantic fluency; children with DLD who received it made greater gains in receptive language and executive function.",
     "researchFindings": [
-      "Participants were 99 five-year-old pupils, with and without DLD, divided into two control and two experimental groups.",
-      "The programme followed a multitiered system of support (MTSS) model, with 95 sessions lasting 60 min each delivered jointly by teachers and speech and language therapists.",
-      "It focused on lexical-semantic, morphological, syntactic and narrative skills; inferences; verbal working memory; and semantic fluency.",
-      "The DLD and TD intervention groups showed greater gains following the programme, especially in word classes-receptive, sentence structure, verbal working memory and semantic fluency.",
-      "Gains in verbal working memory and semantic fluency correlated positively with gains on the three CELF-4-Spanish subtests."
+      "The 99 participants were five-year-olds with and without DLD, split into two experimental groups and two control groups.",
+      "The program used a multitiered system of support (MTSS) model: 95 sessions of 60 min, co-delivered by teachers and speech and language therapists.",
+      "It targeted vocabulary and meaning (lexical-semantic), morphology, syntax and narrative, along with inferencing, verbal working memory and semantic fluency.",
+      "Both intervention groups (DLD and TD) gained more, especially in receptive word classes, sentence structure, verbal working memory and semantic fluency.",
+      "Children who gained more in verbal working memory and semantic fluency also tended to gain more on the three CELF-4-Spanish subtests."
     ],
     "clinicalApplication": "Receptive language can be targeted directly in young children with DLD. Combine vocabulary, grammar, narrative and inference work with working memory activities, and collaborate with teachers so it happens at classroom and small-group levels.",
     "sessionStats": {
@@ -7262,11 +7262,11 @@
     ],
     "summary": "Systematic review of 15 studies (10 interventions) for echolalia in autistic children. Interventions generally decreased echolalia, but definitions and measures varied widely, study quality was very low, and none recognized echolalia as functional or meaningful.",
     "researchFindings": [
-      "A total of 15 studies met predetermined inclusion criteria; ten interventions were found across the 15 papers.",
-      "Interventions generally decreased levels of echolalia.",
-      "There were considerable inconsistencies in the definitions and conceptualisations of echolalia, administration, generalisation techniques and measures used.",
-      "The quality of the studies was very low.",
-      "None of the research papers recognised echolalia as functional or meaningful."
+      "A total of 15 studies met the criteria set in advance; together the 15 papers described ten interventions.",
+      "In general, the interventions reduced how much echolalia children used.",
+      "Studies varied widely in how they defined and thought about echolalia, how interventions were delivered, how generalization was promoted, and what they measured.",
+      "The studies were rated as very low quality.",
+      "No study treated echolalia as functional or meaningful communication."
     ],
     "clinicalApplication": "No recommendations can be drawn for interventions that aim to reduce echolalia. The authors recommend looking for the communicative function of a child's echolalia, honoring those interactions, and building meaningful skills in social interaction.",
     "sessionStats": {
@@ -7315,11 +7315,11 @@
     ],
     "summary": "Systematic review of 34 intervention studies (1,207 participants) for late talkers aged 18\u201342 months, grouped as direct, indirect (parent training) or hybrid. Expressive vocabulary improved in 93% of studies across all approaches; receptive vocabulary results were variable.",
     "researchFindings": [
-      "Across 34 studies, nine used a direct intervention approach, 10 an indirect intervention approach, and 14 a hybrid intervention approach.",
-      "All indirect and hybrid approaches included parent training; direct approaches did not.",
-      "Improvements in expressive vocabulary were reported by 93% of studies, with variable results for the nine studies reporting receptive vocabulary outcomes.",
-      "The type and degree of reporting of intervention elements, and the tools and scores used to evaluate outcomes, varied within and across approaches.",
-      "There was a high degree of variability in methodological quality for the studies included."
+      "Of the 34 studies, nine took a direct approach, 10 an indirect approach and 14 a hybrid approach.",
+      "Parent training was part of every indirect and hybrid approach, but not of the direct approaches.",
+      "93% of studies reported gains in expressive vocabulary; the nine studies that measured receptive vocabulary had mixed results.",
+      "Studies differed, both within and between approaches, in which intervention elements they reported and how fully, and in the tools and scores they used to measure outcomes.",
+      "The methodological quality of the included studies varied widely."
     ],
     "clinicalApplication": "Late talkers showed expressive vocabulary gains with direct, parent-training and hybrid approaches, so choose the approach with the family. The authors stress discussing options with parents based on their needs, values and preferences, and monitoring progress as therapy goes.",
     "sessionStats": {
@@ -7368,11 +7368,11 @@
     ],
     "summary": "241 students aged 6\u20139 in high-poverty schools were randomly assigned to supplemental academic vocabulary instruction or a comparison group across first to third grade. Recorded lessons embedded in stories, 20 minutes 4 days a week, produced large effects on word recognition, receptive identification, expressive labeling and definitions; students with special needs gained less.",
     "researchFindings": [
-      "Effects of a supplemental intervention targeting academic vocabulary in first through third grades were evaluated with 241 students (6\u20139 years old) from low-income families; students were randomly assigned to vocabulary instruction or comparison groups.",
-      "Recorded interactive activities were delivered through headphones for 20 min, 4 days per week, embedded within stories as a supplement to reading instruction.",
-      "Curriculum-based measures of word recognition, receptive identification, expressive labeling, and decontextualized definitions showed large effects for multiple levels of word learning.",
-      "Of the 324 academic vocabulary words taught in 3 years, children in the experimental group recognized a mean of 298 words (92%) and receptively identified a mean of 234 words (72%).",
-      "Students with higher initial PPVT-4 scores demonstrated greater word learning, whereas students with special needs demonstrated less growth in vocabulary."
+      "241 students aged 6\u20139 from low-income families were randomly assigned to supplemental academic vocabulary instruction or a comparison group, from first through third grade.",
+      "Lessons were recorded, interactive and built into stories; children listened on headphones for 20 min, 4 days per week, in addition to their reading instruction.",
+      "On curriculum-based tests of recognizing words, identifying them receptively, labeling them expressively and defining them out of context, the instruction had large effects at several levels of word knowledge.",
+      "Across 3 years, 324 academic words were taught. On average, the experimental group recognized 298 of them (92%) and identified 234 receptively (72%).",
+      "Students who started with higher PPVT-4 scores learned more words, and students with special needs grew less in vocabulary."
     ],
     "clinicalApplication": "Brief, frequent, story-based academic vocabulary lessons led to large gains in the early grades. Children with special needs grew less from the automated lessons, so they may need more intensive or individualized vocabulary teaching.",
     "sessionStats": {
@@ -7427,12 +7427,12 @@
     ],
     "summary": "Systematic review of 23 studies comparing word learning with and without the word's written form. Seeing the spelling strongly improved learning of the word's spelling and spoken form, with some evidence for better learning of meaning, including small studies in DLD, autism, Down syndrome and reading difficulties.",
     "researchFindings": [
-      "The search returned 3,529 results, and 23 of these met inclusion criteria comparing vocabulary learning when words were taught with and without their written forms.",
-      "There is strong evidence that the presence of a word's written form leads to improved learning of its spelling and spoken form.",
-      "There is also some evidence that it may lead to better learning of a word's meaning.",
-      "A small number of studies have shown that the presence of a word's written form benefits vocabulary learning in children with developmental language disorder, autism, Down syndrome, and reading difficulties.",
-      "It is not necessary to draw attention to the word's written form, but it should be clearly visible during the learning process.",
-      "The written form may not be beneficial for those who have extremely low levels of reading ability."
+      "Of 3,529 search results, 23 studies qualified; each compared how well vocabulary was learned when words were taught with versus without their spellings shown.",
+      "The evidence strongly shows that seeing a word's spelling helps people learn how it's spelled and how it's said.",
+      "Some evidence suggests seeing the spelling may also help people learn what the word means.",
+      "A few studies found that showing the written word helps vocabulary learning in children with developmental language disorder, autism, Down syndrome or reading difficulties.",
+      "The written word should be clearly in view while words are being learned, but there's no need to point it out.",
+      "Seeing the spelling may not help people whose reading ability is extremely low."
     ],
     "clinicalApplication": "When teaching new words, keep the written word visible; you don't need to draw attention to it. This may help children with DLD, autism, Down syndrome and reading difficulties, but children with very low reading skills may need spelling\u2013sound teaching first.",
     "sessionStats": {
@@ -7480,13 +7480,13 @@
       "literacy",
       "word study"
     ],
-    "summary": "Sixteen children aged 8;07\u201311;01 with specific spelling difficulties were randomly assigned to morphological awareness intervention or a control group. After an average of 19.4 sessions focused on suffixes, base words and spelling rules, the intervention group made significantly greater gains in reading and spelling accuracy and generalized to new words.",
+    "summary": "Randomized trial with sixteen children aged 8;07\u201311;01 who had specific spelling difficulties, assigned to morphological awareness intervention or a control group. After 19.4 sessions on average, working on base words, suffixes and spelling rules, the intervention group improved significantly more in reading and spelling accuracy and applied what they learned to new words.",
     "researchFindings": [
-      "Sixteen children aged between 8;07 and 11;01 who demonstrated specific spelling difficulties were randomly assigned to either an experimental or a control group.",
-      "Participants received an average of 19.4 sessions of intervention focused on the morphological structure of words, with particular attention to the orthographic rules that apply when suffixes are added to the base word.",
-      "The intervention combined morphological awareness with other forms of linguistic awareness, including phonology, orthography, syntax, and semantics.",
-      "The experimental group made significantly greater gains in reading and spelling accuracy than the control group on both experimental and standardized measures.",
-      "Participants were able to generalize to new words what they had learned in the intervention sessions."
+      "Sixteen children with specific spelling difficulties, aged 8;07 to 11;01, were randomly placed in an experimental group or a control group.",
+      "Children had 19.4 intervention sessions on average, working on how words are built from parts, with a focus on the spelling rules for adding suffixes to base words.",
+      "Morphological awareness was taught together with other kinds of linguistic awareness: phonology, orthography, syntax and semantics.",
+      "On both study-made and standardized tests, the experimental group improved significantly more than the control group in reading and spelling accuracy.",
+      "Children applied what they learned in sessions to words they hadn't practiced."
     ],
     "clinicalApplication": "For older children with spelling difficulties, teach how words are built: base words, suffixes and the spelling rules for adding them. The authors recommend grouping spelling and word study words so their patterns are obvious rather than relying on memorized weekly lists.",
     "sessionStats": {
@@ -7536,14 +7536,14 @@
       "vocabulary",
       "word study"
     ],
-    "summary": "263 third graders in 14 classrooms were randomly assigned to a 6-week online morphology program or business-as-usual instruction. Students used it at least 3 times a week for 15\u201320 minutes; the program improved affix identification (effect size 0.33) and suffix choice (0.24), with similar gains for students who started low or high.",
+    "summary": "Randomized pilot in which 263 third graders from 14 classrooms either used a 6-week online morphology program or had their usual instruction. Students used the program at least 3 times a week for 15\u201320 minutes. It improved affix identification (effect size 0.33) and suffix choice (0.24), and students who started low gained as much as those who started high.",
     "researchFindings": [
-      "Students (N = 263) in 14 third-grade classrooms were randomly assigned to a 6-week treatment or a wait-list comparison group that received business-as-usual instruction.",
-      "The modules provided explicit instruction on derivational morphemes, roots and bases, and the meanings of derived words.",
-      "Students accessed the online program at least 3 times a week for 15\u201320 min per session.",
-      "The treatment had significant positive effects on morphological knowledge, with an effect size of 0.33 for affix identification and 0.24 for suffix choice.",
-      "Students with low morphological knowledge at pretest demonstrated similar gains as students who were high performing at the onset.",
-      "The program was short (6 weeks), and there was no follow-up to examine retention."
+      "263 students from 14 third-grade classrooms were randomly assigned to 6 weeks of the program or to a wait-list group that continued usual instruction.",
+      "The modules taught derivational morphemes, roots and bases, and what derived words mean, all explicitly.",
+      "Students logged in to the program at least 3 times a week, for 15\u201320 min each time.",
+      "Morphological knowledge improved significantly, with effect sizes of 0.33 for affix identification and 0.24 for suffix choice.",
+      "Students who began with low morphological knowledge gained about as much as students who began high.",
+      "The program lasted only 6 weeks, and the study didn't follow students afterward to see whether gains were kept."
     ],
     "clinicalApplication": "Short, frequent computer lessons on prefixes, suffixes and roots improved third graders' morphological knowledge, including students who started low. This could supplement classroom or therapy word study with little extra burden on teachers.",
     "sessionStats": {
@@ -7594,11 +7594,11 @@
     ],
     "summary": "Clinical tutorial on choosing targets for the complexity approach for preschoolers with phonological disorders. It reviews target selection by developmental norms, implicational universals, accuracy and stimulability, and provides free probes and worksheets illustrated with 3 preschool children.",
     "researchFindings": [
-      "Evidence on selecting targets based on developmental norms, implicational universals, accuracy, and stimulability is reviewed.",
-      "Research suggests that treatment of late-acquired, marked, low-accuracy, or nonstimulable targets can trigger broad, system-wide change in phonology.",
-      "Free resources are provided to assess accuracy and stimulability of singletons and clusters, with target selection and generalization prediction worksheets.",
-      "Using these resources will likely add time to assessment and treatment planning, but the approach may reduce overall time in treatment.",
-      "Use of the worksheets is illustrated with 3 preschool children."
+      "The tutorial reviews evidence for choosing targets by developmental norms, implicational universals, accuracy and stimulability.",
+      "Research suggests that treating sounds that are late-acquired, marked, low in accuracy or not stimulable can lead to broad change across the child's whole sound system.",
+      "The article offers free tools for testing accuracy and stimulability of singletons and clusters, plus worksheets for choosing targets and predicting generalization.",
+      "These tools will probably make assessment and planning take longer, but the approach may shorten total time in treatment.",
+      "The worksheets are demonstrated with 3 preschool children."
     ],
     "clinicalApplication": "To use the complexity approach, pick late-acquired, marked, low-accuracy or nonstimulable sounds or clusters as targets. Storkel's free probes and worksheets help you choose a complex target and predict which sounds should generalize.",
     "sessionStats": {
@@ -7648,11 +7648,11 @@
     ],
     "summary": "Meta-analysis of 26 single-case designs (88 participants) and 2 group designs (103 participants) with people with developmental disabilities who use AAC. Interventions that included aided AAC input were highly effective for comprehension and expression across ages, disabilities and language levels, and often combined input with expectant delay, prompting, contingent responding and open-ended questions.",
     "researchFindings": [
-      "A systematic search identified 26 single-case experimental designs (88 participants) and 2 group experimental designs (103 participants).",
-      "AAC interventions that included aided AAC input in isolation, or as part of a multicomponent intervention, were highly effective across participants of various ages, disabilities, and language skills.",
-      "Interventions typically included aided AAC input with expectant delay, direct prompting, contingent responding, and open-ended questions.",
-      "Interventions were highly effective in supporting comprehension and expression across pragmatics, semantics, and morphosyntax.",
-      "These interventions can be effective when implemented by everyday communication partners in naturally occurring environments over relatively short periods."
+      "The search found 26 single-case experiments (88 participants) and 2 group experiments (103 participants).",
+      "Interventions that included aided AAC input, alone or as one part of a larger package, were highly effective for participants of many ages, disabilities and language levels.",
+      "Aided AAC input was usually combined with expectant delay, direct prompts, contingent responses and open-ended questions.",
+      "The interventions strongly supported both understanding and expression in pragmatics, semantics and morphosyntax.",
+      "Everyday communication partners, in natural settings and over fairly short periods, delivered these interventions effectively."
     ],
     "clinicalApplication": "Model on the AAC system yourself and train parents and school staff to do the same. Aided input works alone or with expectant delay, prompts, contingent responses and open-ended questions, so you can tailor it to each setting.",
     "sessionStats": {
@@ -7704,11 +7704,11 @@
     ],
     "summary": "Analysis of 112 language transcripts from typically developing toddlers (30 months) against common core vocabulary lists. Utterances combining core and fringe words were longer and more grammatically and semantically advanced than core-only or fringe-only utterances, and smaller core lists yielded few core-only utterances.",
     "researchFindings": [
-      "Descriptive and inferential statistics were used to analyze 112 transcripts of typically developing toddlers (aged 2.5 years), in reference to a range of commonly used core vocabulary lists.",
-      "The proportion of utterances that were core only, fringe only, or core + fringe varied dramatically depending on the size of the core list used, with smaller core lists yielding few core-only utterances.",
-      "Utterances containing both core and fringe vocabulary were grammatically and semantically superior to core-only or fringe-only utterances, as shown by mean length of utterance and total number of words.",
-      "Relying on word frequency counts is an insufficient basis for selecting vocabulary for aided preliterate communicators.",
-      "The findings are relevant to any symbolic communicator at early stages of lexical and grammatical development, regardless of age."
+      "The researchers analyzed 112 language transcripts from typically developing toddlers (aged 2.5 years), comparing their words against several widely used core vocabulary lists.",
+      "How many utterances counted as core-only, fringe-only or core + fringe changed a great deal with the size of the core list; with smaller lists, very few utterances were core-only.",
+      "Utterances that mixed core and fringe words were more advanced in grammar and meaning than core-only or fringe-only utterances, based on mean length of utterance and total number of words.",
+      "Word frequency counts alone aren't a good enough basis for choosing vocabulary for preliterate children who use aided AAC.",
+      "The authors note that the results apply to anyone at an early stage of vocabulary and grammar development who communicates with symbols, whatever their age."
     ],
     "clinicalApplication": "Don't build an early AAC system on core words alone. Toddlers' most advanced utterances mix core and fringe words, so give beginning aided communicators both, guided by typical language development.",
     "sessionStats": {
@@ -7757,13 +7757,13 @@
       "cutoff scores",
       "CELF"
     ],
-    "summary": "Review of data in 43 commercial child language test manuals. In most tests, children with language impairment scored above 1.5 SD below the mean, and within 1 SD for 27% of tests. Only 9 tests reported sensitivity and specificity, and 5 of those reached acceptable accuracy (80% or better).",
+    "summary": "The authors looked at the data published in 43 commercial child language test manuals. For most tests, children with language impairment scored higher than 1.5 SD below the mean, and for 27% of tests their scores were within 1 SD of the mean. Only 9 tests reported sensitivity and specificity, and 5 of those had acceptable accuracy (80% or better).",
     "researchFindings": [
-      "Data from 43 commercially available tests of child language were compiled to see whether evidence supports their use in identifying language impairment.",
-      "A majority of tests reported that children with language impairment scored above 1.5 SD below the mean, and scores were within 1 SD of the mean for more than a quarter (27%) of the tests.",
-      "Sensitivity and specificity, the primary evidence needed for identification, were available for 9 of the 43 tests; acceptable accuracy (80% or better) was reported for 5 of these.",
-      "For example, the CELF-4 reported 87% sensitivity and 96% specificity at a cutoff standard score of 70.",
-      "District eligibility criteria in multiple states require low test scores (for example, \u22121.5 to \u22122.0 SD)."
+      "The authors gathered data from 43 commercial child language tests to check whether there was evidence supporting their use to identify language impairment.",
+      "In most tests, children with language impairment scored higher than 1.5 SD below the mean, and in over a quarter of tests (27%) their scores fell within 1 SD of the mean.",
+      "Only 9 of the 43 tests reported sensitivity and specificity, the key evidence for identification, and 5 of those had acceptable accuracy (80% or better).",
+      "As one example, the CELF-4 manual reported 87% sensitivity and 96% specificity when a standard score of 70 was used as the cutoff.",
+      "Several states' district eligibility rules require low test scores, for example \u22121.5 to \u22122.0 SD."
     ],
     "clinicalApplication": "A fixed low-score cutoff (like \u22121.5 SD) can miss children with language impairment. Choose tests that report sensitivity and specificity of 80% or better, and use the manual's empirically derived cutoff. This review is from 2006, so check current editions' manuals.",
     "sessionStats": {
@@ -7811,12 +7811,12 @@
     ],
     "summary": "51 students aged 6\u201318 took the TILLS twice, by telepractice and face to face, in counterbalanced order. Disorder decisions agreed 96% of the time (49 of 51), and scores agreed moderately to highly except Nonword Repetition, which differed for students without headsets.",
     "researchFindings": [
-      "Participants were 51 children and adolescents aged 6\u20137 (n = 9), 8\u201311 (n = 21), and 12\u201318 years (n = 21), assessed twice within 2\u20134 weeks in counterbalanced order.",
-      "Identification showed 96% agreement between methods (49 of 51 decisions); the two disagreements were 'disorder' on Tele-TILLS and 'no disorder' in person.",
-      "Moderate to high agreement was found between all composite and subtest scores, except Nonword Repetition.",
-      "No Nonword Repetition differences were found for students who wore headsets (n = 12), whereas differences were found for those who did not (n = 34).",
-      "Caution is warranted when testing 6- to 7-year-olds, for whom Nonword Repetition is part of the Identification Core score; the small, homogeneous sample limits generalizability.",
-      "Testing by telepractice required the assistance of an adult facilitator."
+      "The 51 participants were in three age bands, 6\u20137 (n = 9), 8\u201311 (n = 21) and 12\u201318 years (n = 21), and each was tested twice within 2\u20134 weeks, with the order of methods counterbalanced.",
+      "The two methods agreed on 49 of 51 disorder decisions (96%); in the two disagreements, Tele-TILLS said 'disorder' and in-person testing said 'no disorder'.",
+      "Scores agreed moderately to highly across all composites and subtests except Nonword Repetition.",
+      "Nonword Repetition scores didn't differ for students who used headsets (n = 12), but did differ for students who didn't (n = 34).",
+      "The authors urge caution with 6- to 7-year-olds, whose Identification Core score includes Nonword Repetition, and note that the small, similar sample limits how far the results apply.",
+      "An adult facilitator had to help on the student's end during telepractice testing."
     ],
     "clinicalApplication": "The TILLS can be given by telepractice with results close to in-person testing. Have the student wear a headset, prepare an on-site adult facilitator, and be cautious interpreting Nonword Repetition for 6\u20137-year-olds.",
     "sessionStats": {
@@ -7863,14 +7863,14 @@
       "applied behavior analysis",
       "delayed echolalia"
     ],
-    "summary": "Scoping review of 74 articles on interventions targeting echolalia in autistic people. Most used applied behavior analysis principles and aimed to reduce echolalia; nearly all reported less echolalia, but very few reported more speech or communication attempts. The authors conclude clinicians should avoid interventions aimed at reducing echolalia.",
+    "summary": "Scoping review of 74 articles on interventions aimed at echolalia in autistic people. Most were based on applied behavior analysis and tried to reduce echolalia. Nearly every study reported less echolalia, but very few found more speech or more attempts to communicate. The authors conclude clinicians should avoid interventions designed to reduce echolalia.",
     "researchFindings": [
-      "Search terms were entered into seven databases, and 74 total articles were included.",
-      "Most interventions utilized principles of applied behavior analysis.",
-      "Nearly all studies reported decreased echolalia; very few reported increased speech output or communicative attempts.",
-      "Most participants were male and White/Caucasian, if sex, race, or ethnic data were reported at all.",
-      "Autistic self-advocates have made it clear that they are opposed to interventions that seek to eliminate autistic traits, including echolalia.",
-      "Only intervention studies after 2013 were included."
+      "The authors searched seven databases and included 74 articles.",
+      "Most of the interventions were based on applied behavior analysis principles.",
+      "Almost every study found echolalia decreased, but very few found more speech or more communication attempts.",
+      "Where studies reported sex, race or ethnicity at all, most participants were male and White/Caucasian.",
+      "Autistic self-advocates have stated clearly that they oppose interventions aimed at removing autistic traits, echolalia included.",
+      "The review included only intervention studies published after 2013."
     ],
     "clinicalApplication": "Echolalia is a functional form of communication. Weighing the evidence with client values, the authors recommend avoiding interventions aimed at reducing it.",
     "sessionStats": {
