@@ -6275,5 +6275,1010 @@
     "access": "asha",
     "aowWeek": "2029-04-23",
     "addedMonth": "2026-12"
+  },
+  {
+    "id": "ansari-2025-vocabulary-interventions-dld-sr",
+    "title": "Vocabulary interventions for children with developmental language disorder: a systematic review",
+    "shortTitle": "Vocabulary interventions for children with DLD: systematic review",
+    "authors": "Ansari, R., Chiat, S., Cartwright, M., & Herman, R.",
+    "authorShort": "Ansari et al.",
+    "journal": "Frontiers in Psychology",
+    "year": 2025,
+    "pmid": "40177040",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11962024/",
+    "evidenceLevel": "1a",
+    "evidenceType": "Systematic review (16 studies, synthesis without meta-analysis)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5"
+    ],
+    "languageDomains": [
+      "semantics"
+    ],
+    "tags": [
+      "vocabulary",
+      "word learning",
+      "DLD",
+      "phonological-semantic",
+      "semantic features",
+      "stories",
+      "generalization"
+    ],
+    "summary": "Systematic review of 16 word-learning studies with children aged 5\u201311 with DLD. Interventions that explicitly targeted phonological and semantic word features had the most high-quality studies reporting vocabulary gains. Adding stories during those interventions helped, but stories alone were less effective, and gains rarely transferred to untaught words.",
+    "researchFindings": [
+      "Sixteen relevant studies were identified with most appraised as medium quality.",
+      "Interventions tended to be delivered individually in school by speech and language therapists.",
+      "Interventions explicitly targeting phonological and semantic word features had the most high-quality studies reporting significant vocabulary gain.",
+      "The inclusion of stories to provide context implicitly during phonological and semantic interventions was beneficial, though stories alone were less effective.",
+      "Gains did not generally transfer to non-targeted words and showed depreciation following therapy.",
+      "Children with more severe language difficulties were less responsive to contextual cues during story reading."
+    ],
+    "clinicalApplication": "Because gains are usually limited to the words you teach, choose target words with the child that matter in their curriculum, interests and routines. Start with combined phonological-semantic cues, add stories for context, and build in frequent chances to use the words to support generalization and maintenance.",
+    "sessionStats": {
+      "bestFit": "School-age children (5\u201311) with DLD and vocabulary difficulties"
+    },
+    "bestFitCriteria": [
+      "Child aged 5\u201311 with DLD",
+      "Vocabulary or word-learning goals",
+      "Targets tied to curriculum or daily routines"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "aowWeek": "2029-04-30",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "crosson-2019-robust-vocabulary-emergent-bilingual",
+    "title": "Key Elements of Robust Vocabulary Instruction for Emergent Bilingual Adolescents",
+    "shortTitle": "Robust vocabulary instruction with Latin roots for bilingual adolescents",
+    "authors": "Crosson, A. C., McKeown, M. G., Robbins, K. P., & Brown, K. J.",
+    "authorShort": "Crosson et al.",
+    "journal": "Language, Speech, and Hearing Services in Schools",
+    "year": 2019,
+    "pmid": "31600466",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8765193/",
+    "evidenceLevel": "3",
+    "evidenceType": "Clinical focus article",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "middle",
+      "high"
+    ],
+    "languageDomains": [
+      "semantics",
+      "morphology"
+    ],
+    "tags": [
+      "robust vocabulary",
+      "tier 2",
+      "academic vocabulary",
+      "morphology",
+      "Latin roots",
+      "emergent bilingual",
+      "adolescents"
+    ],
+    "summary": "Clinical focus article arguing for robust vocabulary instruction with emergent bilingual adolescents, focused on high-utility academic words and morphological analysis of Latin roots. It presents five design principles, synthesizes findings from implementation trials of the authors' program, and applies the approach to SLP practice.",
+    "researchFindings": [
+      "Robust vocabulary instruction focuses on high-utility academic words that carry abstract meanings and appear in texts across content areas (e.g., diminish, ambiguous).",
+      "Clinicians should focus on high-utility academic words, and they should teach morphological problem-solving skills for generative word learning.",
+      "Clinicians should leverage emergent bilingual learners' home language resources for developing morphological problem-solving skill.",
+      "Even for learners whose home languages are not Latinate, there can be benefits for introducing morphological connections."
+    ],
+    "clinicalApplication": "For bilingual adolescents at intermediate and advanced English proficiency, target high-utility academic (tier 2) words and teach students to break down Latin roots to work out unfamiliar words. Connect new words to the student's home language where possible.",
+    "sessionStats": {
+      "bestFit": "Emergent bilingual adolescents, including those with language and literacy disorders"
+    },
+    "bestFitCriteria": [
+      "Adolescent learning English",
+      "Academic vocabulary goals",
+      "Intermediate to advanced English proficiency"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "aowWeek": "2029-05-07",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "joseph-2019-self-questioning-star-reading",
+    "title": "Stop to Ask and Respond: Effects of a Small-Group Self-Questioning Intervention on Reading Comprehension Performance",
+    "shortTitle": "Stop to Ask and Respond: small-group self-questioning",
+    "authors": "Joseph, L. M., Alber-Morgan, S., Amspaugh, L. A., Ross, K., Helton, M., Konrad, M., & Davenport, C.",
+    "authorShort": "Joseph et al.",
+    "journal": "Research and Practice in the Schools",
+    "year": 2019,
+    "pmid": "32685607",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7367087/",
+    "evidenceLevel": "2",
+    "evidenceType": "Single-case multiple probe design (2 groups, 6 students)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "grades-3-5"
+    ],
+    "tags": [
+      "self-questioning",
+      "STAR strategy",
+      "reading comprehension",
+      "expository text",
+      "small group",
+      "Tier 2"
+    ],
+    "summary": "Single-case study of the STAR self-questioning strategy (stop to ask and respond) with two small groups of fifth graders with low reading comprehension. Students chorally read expository passages and answered embedded questions while prompts were faded; on average, both groups answered more comprehension questions correctly.",
+    "researchFindings": [
+      "Two small groups of three fifth grade students performing among the lowest on reading comprehension in their general education classroom participated.",
+      "All participants were not identified as having disabilities and received instruction in a general education classroom.",
+      "Students were taught to stop to ask and respond to questions (STAR strategy) while chorally reading expository text passages.",
+      "Results indicated the groups, on average, demonstrated an increase in the number of comprehension questions answered correctly.",
+      "This study demonstrated that self-questioning can be implemented in a small group (tier 2) instructional context."
+    ],
+    "clinicalApplication": "Self-questioning can be taught in small groups: model stopping at set points to ask and answer questions about the text, then fade the prompts. Note that these students had no identified disabilities and the intervention was delivered by educators, not SLPs.",
+    "sessionStats": {
+      "bestFit": "Upper-elementary students with weak reading comprehension"
+    },
+    "bestFitCriteria": [
+      "Grades 3\u20135",
+      "Reading comprehension goals",
+      "Small-group setting"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "aowWeek": "2029-05-14",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "hofmann-2016-theory-of-mind-training-meta",
+    "title": "Training children's theory-of-mind: A meta-analysis of controlled studies",
+    "shortTitle": "Theory of mind training for children: meta-analysis",
+    "authors": "Hofmann, S. G., Doan, S. N., Sprung, M., Wilson, A., Ebesutani, C., Andrews, L. A., Curtiss, J., & Harris, P. L.",
+    "authorShort": "Hofmann et al.",
+    "journal": "Cognition",
+    "year": 2016,
+    "pmid": "26901235",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4792776/",
+    "evidenceLevel": "1a",
+    "evidenceType": "Meta-analysis (45 controlled studies, 1,529 children)",
+    "areas": [
+      "Social Communication"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2"
+    ],
+    "languageDomains": [
+      "pragmatics"
+    ],
+    "tags": [
+      "theory of mind",
+      "perspective taking",
+      "false belief",
+      "social cognition",
+      "training"
+    ],
+    "summary": "Meta-analysis of 45 controlled studies (1,529 children, average age 63 months) of theory-of-mind training. Training was more effective than control procedures, with a moderately strong effect, and outcomes increased with longer training sessions. Included studies involved both typically developing children and clinical groups such as autism and hearing loss.",
+    "researchFindings": [
+      "32 papers with 45 studies or experiments included 1,529 children with an average age of 63 months.",
+      "ToM training procedures were more effective than control procedures and their aggregate effect size was moderately strong (Hedges' g = 0.75).",
+      "ToM skill-related outcomes increased with length of training sessions.",
+      "Studies with clinical populations, such as children with autism or hearing impairment, were retained alongside studies of typically developing children."
+    ],
+    "clinicalApplication": "Perspective-taking and false-belief understanding can be taught directly, and longer sessions were linked to bigger gains. Because the review mixed typically developing and clinical groups, expect effects for a specific diagnosis to vary.",
+    "sessionStats": {
+      "bestFit": "Young children working on perspective taking and understanding others' thoughts and beliefs"
+    },
+    "bestFitCriteria": [
+      "Preschool or early elementary child",
+      "Perspective-taking or social cognition goals"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "aowWeek": "2029-05-21",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "holopainen-2019-tom-training-empathy-autism-rct",
+    "title": "Does Theory of Mind Training Enhance Empathy in Autism?",
+    "shortTitle": "Theory of mind training and empathy in autistic children (RCT)",
+    "authors": "Holopainen, A., de Veld, D. M. J., Hoddenbach, E., & Begeer, S.",
+    "authorShort": "Holopainen et al.",
+    "journal": "Journal of Autism and Developmental Disorders",
+    "year": 2019,
+    "pmid": "30074122",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6751147/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized controlled trial (135 children)",
+    "areas": [
+      "Social Communication"
+    ],
+    "ageRanges": [
+      "grades-3-5",
+      "middle"
+    ],
+    "languageDomains": [
+      "pragmatics"
+    ],
+    "tags": [
+      "theory of mind",
+      "perspective taking",
+      "empathy",
+      "autism",
+      "social skills",
+      "RCT"
+    ],
+    "summary": "RCT with 135 autistic children aged 8\u201313 (verbal IQ above 70) comparing theory of mind training with a waitlist. On structured observations, the training group improved significantly more in empathic responsiveness from baseline to post-test.",
+    "researchFindings": [
+      "The study sample included 135 children with ASD aged 8\u201313 (mean 9.5 years), 119 of them boys.",
+      "Children were randomly assigned to an intervention group (72 children) or a waitlist control group (63 children).",
+      "Inclusion criteria were a clinical diagnosis of ASD and a verbal IQ score within the normal range (> 70).",
+      "When comparing change scores of empathic responsiveness from baseline to post-test, the intervention group performed significantly better than the waitlist group."
+    ],
+    "clinicalApplication": "Theory of mind training improved how autistic children responded to others' feelings, not just their understanding of them. The evidence applies to verbal children aged 8\u201313 with verbal IQ in the typical range.",
+    "sessionStats": {
+      "bestFit": "Verbal autistic children aged 8\u201313 with perspective-taking goals"
+    },
+    "bestFitCriteria": [
+      "Autistic child aged 8\u201313",
+      "Verbal IQ in typical range",
+      "Perspective-taking or empathy goals"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "aowWeek": "2029-05-28",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "darling-2021-behavioral-intervention-social-challenges-meta",
+    "title": "Behavioral Intervention for Social Challenges in Children and Adolescents: A Systematic Review and Meta-analysis",
+    "shortTitle": "Social skills interventions for children and teens: meta-analysis",
+    "authors": "Darling, S. J., Goods, M., Ryan, N. P., Chisholm, A. K., Haebich, K., & Payne, J. M.",
+    "authorShort": "Darling et al.",
+    "journal": "JAMA Pediatrics",
+    "year": 2021,
+    "pmid": "34661613",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8524357/",
+    "evidenceLevel": "1a",
+    "evidenceType": "Systematic review and meta-analysis (33 RCTs)",
+    "areas": [
+      "Social Communication"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "languageDomains": [
+      "pragmatics"
+    ],
+    "tags": [
+      "social skills",
+      "social cognition",
+      "autism",
+      "ADHD",
+      "behavioral intervention",
+      "meta-analysis"
+    ],
+    "summary": "Meta-analysis of 33 RCTs of clinician-administered behavioral interventions for children and adolescents (4\u201317 years) with social deficits, mostly autism. Intervention groups made significantly greater gains in social function and social cognition than controls, regardless of diagnosis.",
+    "researchFindings": [
+      "Randomized clinical trials that enrolled participants aged 4 to 17 years with social deficits and a clinician-administered behavioral intervention were included.",
+      "31 trials with 2,131 participants (mean age 10.8 years; 23 trials in autism, 4 in ADHD, 4 in other conditions) were analyzed for social function.",
+      "Significantly greater gains in social function were found among participants who received an intervention than among control groups (Hedges g = 0.61).",
+      "Twelve studies including 487 individuals with ASD showed better performance on social cognitive tasks in treatment groups (Hedges g = 0.67).",
+      "21 studies (68%) were rated as having a higher risk of bias, most commonly owing to a lack of blinding for outcome assessors."
+    ],
+    "clinicalApplication": "Structured social skills training delivered by clinicians is supported across diagnoses, not only autism. The review included only clinic-based studies, so the results may not apply directly to school or community groups.",
+    "sessionStats": {
+      "bestFit": "Children and teens aged 4\u201317 with social difficulties (autism, ADHD and others)"
+    },
+    "bestFitCriteria": [
+      "Child or teen with social communication difficulties",
+      "Clinic-based social skills goals"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "aowWeek": "2029-06-04",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "benway-2021-biofeedback-types-residual-r",
+    "title": "Comparing Biofeedback Types for Children With Residual /\u0279/ Errors in American English: A Single-Case Randomization Design",
+    "shortTitle": "Ultrasound vs visual-acoustic biofeedback for residual /r/",
+    "authors": "Benway, N. R., Hitchcock, E. R., McAllister, T., Feeny, G. T., Hill, J., & Preston, J. L.",
+    "authorShort": "Benway et al.",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2021,
+    "pmid": "34232693",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8702873/",
+    "evidenceLevel": "2",
+    "evidenceType": "Single-case randomization design (7 children)",
+    "areas": [
+      "Speech Sound Disorders"
+    ],
+    "ageRanges": [
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "/r/",
+      "rhotic",
+      "residual speech errors",
+      "biofeedback",
+      "ultrasound",
+      "visual-acoustic",
+      "generalization"
+    ],
+    "summary": "Seven children aged 9\u201316 with residual /r/ errors each received both ultrasound and visual-acoustic biofeedback (45 minutes each) across 10 visits. Five showed acquisition in practiced words and three showed clinically significant generalization; only one child did significantly better with one biofeedback type (visual-acoustic).",
+    "researchFindings": [
+      "Seven children ages 9\u201316 years with residual rhotic errors participated in 10 treatment visits, each with 45 min of ultrasound and 45 min of visual-acoustic biofeedback.",
+      "Five participants demonstrated acquisition of practiced words during the combined treatment package.",
+      "Three participants demonstrated a clinically significant degree of generalization to untreated words on posttreatment probes.",
+      "Most participants did not demonstrate a statistically significant difference between the ultrasound and visual-acoustic conditions, but one participant showed greater improvement in /\u0279/ during visual-acoustic biofeedback.",
+      "Participants' auditory-perceptual acuity on an /\u0279/\u2212/w/ identification task was identified as a possible correlate of generalization."
+    ],
+    "clinicalApplication": "For residual /r/ errors, either biofeedback type can work, and most children did not respond better to one than the other. Some children may respond better to one type, so try both, and consider checking how well the child hears the /r/\u2013/w/ difference.",
+    "sessionStats": {
+      "frequency": "10 visits",
+      "sessionDuration": "90 minutes (45 min of each biofeedback type)",
+      "bestFit": "Children aged 9\u201316 with residual /r/ errors (no CAS)"
+    },
+    "bestFitCriteria": [
+      "Child aged 9\u201316",
+      "Residual /r/ distortion",
+      "Access to ultrasound or visual-acoustic biofeedback"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "aowWeek": "2029-06-11",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "quinn-2020-aac-modeling-dialogic-reading-down-syndrome",
+    "title": "Teaching Preschoolers With Down Syndrome Using Augmentative and Alternative Communication Modeling During Small Group Dialogic Reading",
+    "shortTitle": "AAC modeling during dialogic reading for preschoolers with Down syndrome",
+    "authors": "Quinn, E. D., Kaiser, A. P., & Ledford, J. R.",
+    "authorShort": "Quinn et al.",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2020,
+    "pmid": "31697898",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8645247/",
+    "evidenceLevel": "2",
+    "evidenceType": "Single-case multiple probe design (4 children with Down syndrome)",
+    "areas": [
+      "AAC"
+    ],
+    "ageRanges": [
+      "preschool"
+    ],
+    "languageDomains": [
+      "semantics"
+    ],
+    "tags": [
+      "AAC",
+      "aided modeling",
+      "dialogic reading",
+      "shared reading",
+      "Read Ask Answer Prompt",
+      "Down syndrome",
+      "peers"
+    ],
+    "summary": "Four preschoolers with Down syndrome (ages 3\u20135) and typically developing peers took part in small-group dialogic reading using Read, Ask, Answer, Prompt. Adding aided AAC modeling increased correctly identified symbols for 3 children and rate of symbolic communication for 2, though gains did not generalize to play.",
+    "researchFindings": [
+      "Four children with DS between 3;1 and 5;3 and 5 typically developing peers participated.",
+      "A strategy called Read, Ask, Answer, Prompt was applied during the baseline and intervention sessions.",
+      "A functional relation was demonstrated between AAC modeling and percentage of correctly identified symbols for 3 participants and rate of symbolic communication for 2 participants.",
+      "Increases in rate of symbolic communication did not generalize to thematic play contexts.",
+      "AAC-MOD is an effective strategy for teaching target vocabulary and increasing rate of symbolic communication in young children with DS."
+    ],
+    "clinicalApplication": "During shared reading, model on the AAC system as you talk about the book, alongside a routine like Read, Ask, Answer, Prompt. Check symbol understanding first, and pair the child with a peer who has strong social skills.",
+    "sessionStats": {
+      "bestFit": "Preschoolers with Down syndrome and severe speech intelligibility challenges who use symbols"
+    },
+    "bestFitCriteria": [
+      "Preschooler using aided AAC",
+      "Shared or dialogic reading routines",
+      "Peer available for small group"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "aowWeek": "2029-06-18",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "preston-2020-tutorial-motor-based-r",
+    "title": "Tutorial: Motor-Based Treatment Strategies for /r/ Distortions",
+    "shortTitle": "Tutorial: motor-based treatment strategies for /r/",
+    "authors": "Preston, J. L., Benway, N. R., Leece, M. C., Hitchcock, E. R., & McAllister, T.",
+    "authorShort": "Preston et al.",
+    "journal": "Language, Speech, and Hearing Services in Schools",
+    "year": 2020,
+    "pmid": "32783706",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7842851/",
+    "evidenceLevel": "3",
+    "evidenceType": "Clinical tutorial",
+    "areas": [
+      "Speech Sound Disorders"
+    ],
+    "ageRanges": [
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "/r/",
+      "rhotic",
+      "residual speech errors",
+      "phonetic cues",
+      "shaping",
+      "principles of motor learning",
+      "blocked practice"
+    ],
+    "summary": "Tutorial on current best practices for American English /r/ distortions in children with residual speech errors. It reviews the articulatory requirements of /r/ with example phonetic cues and shaping strategies, explains principles of acquisition for early therapy, and names practices that lack scientific support.",
+    "researchFindings": [
+      "The common articulatory requirements of /r/ include an oral constriction, a pharyngeal constriction, tongue body lowering, lateral bracing, and slight lip rounding.",
+      "Principles of acquisition (e.g., blocked practice, frequent knowledge of performance feedback) are reviewed to help clinicians structure the earliest stages of treatment to establish /r/.",
+      "Examples of approaches that currently lack scientific support include nonspeech oral motor exercises, tactile cues along the mylohyoid muscle, and heterogeneous groupings in group therapy.",
+      "For children who are not stimulable or are only minimally stimulable, principles of acquisition may guide how /r/ is practiced, with later stages emphasizing principles of speech motor learning to encourage generalization."
+    ],
+    "clinicalApplication": "Cue the specific movements /r/ needs: raise the front of the tongue, pull the tongue root back, lower the back of the tongue, raise the sides to the back molars and slightly round the lips. Use blocked practice and frequent knowledge-of-performance feedback early, then shift toward motor learning principles that support generalization. Skip nonspeech oral motor exercises.",
+    "sessionStats": {
+      "bestFit": "School-age children with residual /r/ distortions"
+    },
+    "bestFitCriteria": [
+      "Residual /r/ distortion",
+      "Child not yet stimulable or minimally stimulable",
+      "Planning cues and practice structure"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "aowWeek": "2029-06-25",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "chazin-2021-augmented-input-sr",
+    "title": "A Systematic Review of Augmented Input Interventions and Exploratory Analysis of Moderators",
+    "shortTitle": "Augmented input (aided modeling) interventions: systematic review",
+    "authors": "Chazin, K. T., Ledford, J. R., & Pak, N. S.",
+    "authorShort": "Chazin et al.",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2021,
+    "pmid": "33789063",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10110354/",
+    "evidenceLevel": "1a",
+    "evidenceType": "Systematic review (99 single-case designs in 26 sources)",
+    "areas": [
+      "AAC"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle"
+    ],
+    "tags": [
+      "AAC",
+      "augmented input",
+      "aided modeling",
+      "aided language stimulation",
+      "packaged intervention"
+    ],
+    "summary": "Systematic review of 99 single-case designs on augmented input (modeling language verbally and on a communication device at the same time). Across high-quality studies, about two thirds showed it was effective, but it was inconsistent on its own; packaged interventions that included augmented input worked better, especially for younger children, those with stronger receptive language and those without other diagnoses.",
+    "researchFindings": [
+      "Searches yielded 99 single case designs in 26 sources; participants ranged in age from 2;2 to 56;0, with a median age of 5;10.",
+      "Across high-quality studies, two thirds of designs indicated that augmented input was effective compared to baseline conditions and alternative interventions.",
+      "Across high-quality studies, augmented input was inconsistently effective as a stand-alone intervention.",
+      "Packaged interventions that included augmented input were typically more effective than augmented input in isolation, particularly for individuals who were young, had strong receptive language skills, or had no comorbid diagnoses.",
+      "There was no evidence in this review that augmented input resulted in contratherapeutic or worsened outcomes for any participants."
+    ],
+    "clinicalApplication": "Model on the device as you talk, but don't rely on modeling alone: pair it with systematic prompting and reinforcement in meaningful activities. Expect the strongest response in younger children and those with stronger receptive language.",
+    "sessionStats": {
+      "bestFit": "Children learning to use aided AAC, especially young children with stronger receptive language"
+    },
+    "bestFitCriteria": [
+      "Learning to use an aided AAC system",
+      "Partner who can model on the device",
+      "Can combine modeling with prompting"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "aowWeek": "2029-07-02",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "stevens-2020-paraphrasing-text-structure-main-idea-rct",
+    "title": "The Effects of a Paraphrasing and Text Structure Intervention on the Main Idea Generation and Reading Comprehension of Students with Reading Disabilities in Grades 4 and 5",
+    "shortTitle": "Paraphrasing and text structure for main idea (grades 4\u20135)",
+    "authors": "Stevens, E. A., Vaughn, S., House, L., & Stillman-Spisak, S.",
+    "authorShort": "Stevens et al.",
+    "journal": "Scientific Studies of Reading",
+    "year": 2020,
+    "pmid": "33041619",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7539662/",
+    "evidenceLevel": "1b",
+    "evidenceType": "Randomized controlled trial (62 students)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "grades-3-5"
+    ],
+    "languageDomains": [
+      "narrative"
+    ],
+    "tags": [
+      "main idea",
+      "key details",
+      "paraphrasing",
+      "text structure",
+      "expository text",
+      "reading comprehension",
+      "Tier 2"
+    ],
+    "summary": "RCT with 62 fourth and fifth graders with reading disabilities. Students in 25 small-group lessons (40 minutes each) learned to paraphrase sections of text by naming the main topic and the most important idea about it, using text structure. They improved in identifying text structure and generating main ideas, but not on a broader reading comprehension measure.",
+    "researchFindings": [
+      "Students (N = 62) were randomly assigned to receive the Tier 2-type intervention or business-as-usual instruction.",
+      "Students in the intervention received 25, 40-minute lessons focused on paraphrasing sections of text by identifying the main topic and the most important idea about that topic.",
+      "Results yielded statistically significant, positive effects on text structure identification (g = 0.75) and main idea generation (g = 0.70).",
+      "There was no statistically significant effect on a far-transfer measure of reading comprehension."
+    ],
+    "clinicalApplication": "To build main idea skills, teach students to name the topic of a section and the most important idea about it, using the text's structure as a guide. Expect gains on main idea tasks before broader reading comprehension. This was a reading intervention delivered in schools, not by SLPs.",
+    "sessionStats": {
+      "frequency": "25 lessons",
+      "sessionDuration": "40 minutes",
+      "bestFit": "Upper-elementary students with reading difficulties working on main idea"
+    },
+    "bestFitCriteria": [
+      "Grades 4\u20135",
+      "Main idea or key detail goals",
+      "Expository text",
+      "Small group"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "aowWeek": "2029-07-09",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "cleave-2015-recasts-sr-meta",
+    "title": "The Efficacy of Recasts in Language Intervention: A Systematic Review and Meta-Analysis",
+    "shortTitle": "Recasts in grammar intervention: systematic review and meta-analysis",
+    "authors": "Cleave, P. L., Becker, S. D., Curran, M. K., Van Horne, A. J., & Fey, M. E.",
+    "authorShort": "Cleave et al.",
+    "journal": "American Journal of Speech-Language Pathology",
+    "year": 2015,
+    "pmid": "25654306",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4450887/",
+    "evidenceLevel": "1a",
+    "evidenceType": "Systematic review (35 articles) and meta-analysis (14 studies)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool",
+      "k-2",
+      "grades-3-5"
+    ],
+    "languageDomains": [
+      "syntax",
+      "morphology"
+    ],
+    "tags": [
+      "recasts",
+      "expansions",
+      "grammar",
+      "morphosyntax",
+      "language impairment",
+      "conversational recasts"
+    ],
+    "summary": "Systematic review (35 articles) and meta-analysis (14 studies) of conversational recasts for grammatical development in children with language impairment. Study quality varied, but most studies supported recasts, with average effect sizes of .96 on proximal measures and .76 on distal measures.",
+    "researchFindings": [
+      "Systematic searches resulted in 35 articles for the systematic review; the meta-analysis included 14 studies.",
+      "Included studies had participants between the ages of 18 months and 10 years who spoke English.",
+      "Study quality and thus strength of evidence varied substantially.",
+      "Across all phases, the vast majority of studies provided support for the use of recasts.",
+      "Meta-analyses found average effect sizes of .96 for proximal measures and .76 for distal measures, reflecting a positive benefit of about 0.75 to 1.00 standard deviation.",
+      "The available evidence is limited, but it is supportive of the use of recasts in grammatical intervention."
+    ],
+    "clinicalApplication": "Recasts (repeating the child's utterance back with the grammar corrected or expanded) are supported for grammar goals in children with language impairment. Use them within focused intervention on specific targets.",
+    "sessionStats": {
+      "bestFit": "Children 18 months to 10 years with language impairment working on grammatical targets"
+    },
+    "bestFitCriteria": [
+      "Grammar or morphology goals",
+      "Child producing utterances you can recast"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "aowWeek": "2029-07-16",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "balthazar-2018-complex-sentences-older-school-age",
+    "title": "Targeting Complex Sentences in Older School Children With Specific Language Impairment: Results From an Early-Phase Treatment Study",
+    "shortTitle": "Complex sentence treatment for children 10\u201314 with language impairment",
+    "authors": "Balthazar, C. H., & Scott, C. M.",
+    "authorShort": "Balthazar & Scott",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2018,
+    "pmid": "29490376",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6195070/",
+    "evidenceLevel": "2",
+    "evidenceType": "Early-phase treatment study, 2 dosage levels (30 children)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "languageDomains": [
+      "syntax"
+    ],
+    "tags": [
+      "complex sentences",
+      "complex syntax",
+      "adverbial clauses",
+      "relative clauses",
+      "object complements",
+      "conjunctions",
+      "dosage",
+      "DLD"
+    ],
+    "summary": "Thirty children aged 10\u201314 with specific language impairment were taught adverbial, object complement and relative clauses in sequence, once or twice a week. Most improved on sentence probes, especially adverbial and relative clauses, with meaningful gains on an oral language test; twice-weekly sessions gave no advantage.",
+    "researchFindings": [
+      "The study investigated a complex sentence treatment at 2 dosage levels with 30 school-age children ages 10\u201314 years with specific language impairment.",
+      "Three types of complex sentences (adverbial, object complement, relative) were taught in sequence in once or twice weekly dosage conditions.",
+      "Treatment was effective at improving performance on the sentence probes for the majority of participants, with the largest effect sizes for adverbial and relative clauses.",
+      "Significant and clinically meaningful pre\u2013post treatment gains were found on a comprehensive oral language test, but not on reading and writing measures.",
+      "There was no treatment advantage for the higher dosage group.",
+      "Lower pretest scores on sentence-level measures correlated with greater treatment effects and gains."
+    ],
+    "clinicalApplication": "Older students with language impairment can still make gains on complex sentences with focused teaching of one clause type at a time. Adverbial and relative clauses responded best, and once-weekly sessions were as effective as twice-weekly. Plan separately for carryover to reading and writing.",
+    "sessionStats": {
+      "frequency": "Once or twice weekly (no difference between doses)",
+      "bestFit": "Students aged 10\u201314 with language impairment who struggle with complex sentences"
+    },
+    "bestFitCriteria": [
+      "Student aged 10\u201314",
+      "Errors formulating or understanding complex sentences",
+      "Adverbial, object complement or relative clause targets"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "aowWeek": "2029-07-23",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "zwitserlood-2015-metataal-complex-syntax",
+    "title": "'MetaTaal': enhancing complex syntax in children with specific language impairment--a metalinguistic and multimodal approach",
+    "shortTitle": "MetaTaal: metalinguistic teaching of relative clauses",
+    "authors": "Zwitserlood, R., Wijnen, F., van Weerdenburg, M., & Verhoeven, L.",
+    "authorShort": "Zwitserlood et al.",
+    "journal": "International Journal of Language & Communication Disorders",
+    "year": 2015,
+    "pmid": "25703047",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4492443/",
+    "evidenceLevel": "2",
+    "evidenceType": "Quasi-experimental multiple-baseline design (12 children)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "grades-3-5",
+      "middle"
+    ],
+    "languageDomains": [
+      "syntax"
+    ],
+    "tags": [
+      "complex syntax",
+      "relative clauses",
+      "metalinguistic",
+      "explicit grammar",
+      "multimodal",
+      "visual support",
+      "older school-age",
+      "DLD"
+    ],
+    "summary": "Twelve Dutch children with SLI (mean age 11;2) at a special school received a metalinguistic, multimodal intervention for relative clauses twice a week for 5 weeks. Production improved significantly after 5 hours of intervention and was maintained 3 months later; comprehension did not change.",
+    "researchFindings": [
+      "Participants were 12 monolingual Dutch children with SLI (mean age 11;2) at a special school for children with speech and language disorders.",
+      "Children received individual treatment with a protocolled intervention programme twice a week during 5 weeks.",
+      "Measurement directly post-therapy showed that 5 h of intervention produced significant improvement on the relative clause production tasks, but not on the relative clause comprehension task.",
+      "The gains were maintained 3 months later.",
+      "The intervention was adapted to suit poor readers, using motor and tactile/kinesthetic dimensions alongside metalinguistic teaching."
+    ],
+    "clinicalApplication": "Explicitly teaching grammar rules with visual and hands-on supports helped older children produce relative clauses, even with weak reading skills. Keep direct grammar intervention on the table for older students.",
+    "sessionStats": {
+      "frequency": "Twice weekly for 5 weeks",
+      "bestFit": "Older school-age children with language impairment, including poor readers"
+    },
+    "bestFitCriteria": [
+      "Child aged about 9\u201313",
+      "Relative clause or complex syntax goals",
+      "Benefits from visual or hands-on supports"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "aowWeek": "2029-07-30",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "finestack-2014-reporting-language-sampling",
+    "title": "Reporting child language sampling procedures",
+    "shortTitle": "Language sampling procedures: what to report",
+    "authors": "Finestack, L. H., Payesteh, B., Disher, J. R., & Julien, H. M.",
+    "authorShort": "Finestack et al.",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2014,
+    "pmid": "25399013",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4346310/",
+    "evidenceLevel": "3",
+    "evidenceType": "Literature review with reporting checklist",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "tags": [
+      "language sample analysis",
+      "LSA",
+      "assessment",
+      "MLU",
+      "sampling context",
+      "sample length",
+      "reliability"
+    ],
+    "summary": "Review of child language studies in ASHA journals (2000\u20132011) that used language samples. About 25% of child-focused studies used language samples, and reporting of procedures was very inconsistent. The authors propose a checklist covering sampling context, sample length, transcription and reliability.",
+    "researchFindings": [
+      "Approximately 25% of all child-focused studies use language samples to help characterize participants and/or derive dependent variables.",
+      "The authors found remarkable inconsistencies in the reporting of language sampling procedures.",
+      "Children with specific language impairment produced higher MLUs, more advanced syntactic features, and more complex semantic features in an interview sampling context compared with a free-play context (Evans & Craig).",
+      "Gavin and Giles (1996) found adequate reliability associated with samples 20 min in length or containing at least 100 utterances.",
+      "Samples obtained from highly controlled contexts (e.g., narrative retell) and older participants are likely to be more reliable than less controlled (e.g., conversational) samples."
+    ],
+    "clinicalApplication": "When you take a language sample, the context changes the results (interview vs. free play vs. narrative retell), and short samples are less reliable. Aim for about 20 minutes or 100 utterances, and record your context and transcription method so you can compare samples over time.",
+    "sessionStats": {
+      "bestFit": "Planning or interpreting child language samples"
+    },
+    "bestFitCriteria": [
+      "Collecting language samples for assessment or progress",
+      "Choosing sampling context and length"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": false,
+    "aowWeek": "2029-08-06",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "hutchins-2024-nla-gestalt-language-critical-analysis",
+    "title": "Natural language acquisition and gestalt language processing: A critical analysis of their application to autism and speech language therapy",
+    "shortTitle": "Gestalt language processing and NLA: a critical analysis",
+    "authors": "Hutchins, T. L., Knox, S. E., & Fletcher, E. C.",
+    "authorShort": "Hutchins et al.",
+    "journal": "Autism & Developmental Language Impairments",
+    "year": 2024,
+    "pmid": "38784430",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11113044/",
+    "evidenceLevel": "3",
+    "evidenceType": "Critical review",
+    "areas": [
+      "Language",
+      "Social Communication"
+    ],
+    "ageRanges": [
+      "birth-2",
+      "preschool",
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "gestalt language processing",
+      "GLP",
+      "Natural Language Acquisition",
+      "NLA",
+      "echolalia",
+      "autism",
+      "delayed echolalia"
+    ],
+    "summary": "Critical review of Natural Language Acquisition (NLA) and the 'gestalt language processor' (GLP) label. The authors conclude that GLP is definitionally and conceptually troubled, evidence is lacking that it is a legitimate clinical entity, and NLA's stages and recommendations lack empirical support.",
+    "researchFindings": [
+      "In NLA, delayed echolalia is presumed raw source material that GLPs use to acquire language in a stage-like progression from delayed echolalia to spontaneous speech.",
+      "The term 'gestalt language processor' is definitionally and conceptually troubled, and the assertion that autistic people are GLPs is misleading and unhelpful.",
+      "Evidence is lacking that GLP represents a legitimate clinical entity.",
+      "The theoretical basis of NLA lacks empirical support; NLA stages are implausible and their accompanying assessment and support recommendations lack justification.",
+      "The authors recommend individualized, theoretically-sound, evidence-based, neurodiversity-affirming supports."
+    ],
+    "clinicalApplication": "There is no published treatment research on NLA yet, and this review argues its framework isn't supported. If you use NLA, be transparent with families about the evidence, and keep supports individualized and neurodiversity-affirming.",
+    "sessionStats": {
+      "bestFit": "Clinicians weighing NLA or gestalt language processing for autistic clients"
+    },
+    "bestFitCriteria": [
+      "Autistic client with echolalia",
+      "Considering NLA or GLP-based approaches"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": false,
+    "aowWeek": "2029-08-13",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "benjamin-2020-idiom-intervention-dld",
+    "title": "Investigating the effectiveness of idiom intervention for 9-16-year-olds with developmental language disorder",
+    "shortTitle": "Idiom intervention for 9\u201316-year-olds with DLD",
+    "authors": "Benjamin, L., Newton, C., & Ebbels, S.",
+    "authorShort": "Benjamin et al.",
+    "journal": "International Journal of Language & Communication Disorders",
+    "year": 2020,
+    "pmid": "31867833",
+    "url": "https://discovery.ucl.ac.uk/id/eprint/10088872/",
+    "evidenceLevel": "2",
+    "evidenceType": "Intervention study with baseline period and crossover order (49 students)",
+    "areas": [
+      "Language",
+      "Social Communication"
+    ],
+    "ageRanges": [
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "languageDomains": [
+      "pragmatics",
+      "semantics"
+    ],
+    "tags": [
+      "idioms",
+      "figurative language",
+      "non-literal language",
+      "DLD",
+      "classroom intervention",
+      "1:1 therapy",
+      "adolescents"
+    ],
+    "summary": "Forty-nine students aged 9\u201316 at a specialist school for DLD received 20 idiom sessions over two terms: 1:1 SLT sessions one term and classroom sessions (co-taught by English teachers and SLTs) the other. Idiom explanation and use improved with large effects in both blocks and were maintained for three months; idiom identification and interpretation did not.",
+    "researchFindings": [
+      "Forty-nine 9\u201316 year-olds from a specialist school for children with DLD received twenty intervention sessions to develop idiom skills during two school terms.",
+      "One group received ten 30-minute 1:1 SLT intervention sessions once per week for the first term, followed by classroom-based intervention; 25 participants received the same intervention in the reverse order.",
+      "Classroom-based intervention was delivered collaboratively by English teachers and SLTs during English lessons.",
+      "Idiom explanation (block 1: d = 1.02; block 2: d = 0.97) and use (block 1: d = 0.94; block 2: d = 0.81) progressed significantly more during intervention than baseline.",
+      "Idiom identification and interpretation skills did not progress significantly more during intervention blocks than the baseline period.",
+      "Post-intervention levels were maintained for three months, but scores did not improve further."
+    ],
+    "clinicalApplication": "Teach idioms directly to older students with DLD, focusing on explaining and using them. 1:1 therapy was more effective, but co-taught classroom lessons also worked and are a good option when 1:1 isn't feasible.",
+    "sessionStats": {
+      "frequency": "Once weekly",
+      "sessionDuration": "30 minutes (1:1 sessions)",
+      "bestFit": "Students aged 9\u201316 with DLD who struggle with idioms and figurative language"
+    },
+    "bestFitCriteria": [
+      "Student aged 9\u201316 with DLD",
+      "Figurative language or idiom goals",
+      "1:1 or classroom co-teaching available"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "aowWeek": "2029-08-20",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "acosta-rodriguez-2022-oral-comprehension-preschool-dld",
+    "title": "Intervention for oral language comprehension skills in preschoolers with developmental language disorder",
+    "shortTitle": "Oral language comprehension program for 5-year-olds with DLD",
+    "authors": "Acosta-Rodr\u00edguez, V. M., Ram\u00edrez-Santana, G. M., & Hern\u00e1ndez-Exp\u00f3sito, S.",
+    "authorShort": "Acosta-Rodr\u00edguez et al.",
+    "journal": "International Journal of Language & Communication Disorders",
+    "year": 2022,
+    "pmid": "34882931",
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/1460-6984.12676",
+    "evidenceLevel": "2",
+    "evidenceType": "Controlled trial with 4 groups (99 children)",
+    "areas": [
+      "Language"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2"
+    ],
+    "languageDomains": [
+      "semantics",
+      "morphology",
+      "syntax",
+      "narrative"
+    ],
+    "tags": [
+      "receptive language",
+      "oral language comprehension",
+      "following directions",
+      "DLD",
+      "MTSS",
+      "working memory",
+      "teacher-SLP collaboration"
+    ],
+    "summary": "Ninety-nine 5-year-olds in Tenerife, with and without DLD, were assigned to intervention or control groups. A multitiered program (95 one-hour sessions, delivered jointly by teachers and SLPs) targeted vocabulary, morphology, syntax, narratives, inferences, working memory and semantic fluency; children with DLD who received it made greater gains in receptive language and executive function.",
+    "researchFindings": [
+      "Participants were 99 five-year-old pupils, with and without DLD, divided into two control and two experimental groups.",
+      "The programme followed a multitiered system of support (MTSS) model, with 95 sessions lasting 60 min each delivered jointly by teachers and speech and language therapists.",
+      "It focused on lexical-semantic, morphological, syntactic and narrative skills; inferences; verbal working memory; and semantic fluency.",
+      "The DLD and TD intervention groups showed greater gains following the programme, especially in word classes-receptive, sentence structure, verbal working memory and semantic fluency.",
+      "Gains in verbal working memory and semantic fluency correlated positively with gains on the three CELF-4-Spanish subtests."
+    ],
+    "clinicalApplication": "Receptive language can be targeted directly in young children with DLD. Combine vocabulary, grammar, narrative and inference work with working memory activities, and collaborate with teachers so it happens at classroom and small-group levels.",
+    "sessionStats": {
+      "frequency": "95 sessions",
+      "sessionDuration": "60 minutes",
+      "bestFit": "5-year-olds with DLD and receptive language difficulties"
+    },
+    "bestFitCriteria": [
+      "Preschool or kindergarten child with DLD",
+      "Receptive language or comprehension goals",
+      "Teacher collaboration possible"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": true,
+    "aowWeek": "2029-08-27",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "blackburn-2023-echolalia-interventions-sr",
+    "title": "A systematic review of interventions for echolalia in autistic children",
+    "shortTitle": "Interventions for echolalia in autistic children: systematic review",
+    "authors": "Blackburn, C., Tueres, M., Sandanayake, N., Roberts, J., & Sutherland, R.",
+    "authorShort": "Blackburn et al.",
+    "journal": "International Journal of Language & Communication Disorders",
+    "year": 2023,
+    "pmid": "37462136",
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/1460-6984.12931",
+    "evidenceLevel": "1a",
+    "evidenceType": "Systematic review (15 studies)",
+    "areas": [
+      "Language",
+      "Social Communication"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5"
+    ],
+    "tags": [
+      "echolalia",
+      "autism",
+      "gestalt language processing",
+      "neurodiversity-affirming",
+      "delayed echolalia"
+    ],
+    "summary": "Systematic review of 15 studies (10 interventions) for echolalia in autistic children. Interventions generally decreased echolalia, but definitions and measures varied widely, study quality was very low, and none recognized echolalia as functional or meaningful.",
+    "researchFindings": [
+      "A total of 15 studies met predetermined inclusion criteria; ten interventions were found across the 15 papers.",
+      "Interventions generally decreased levels of echolalia.",
+      "There were considerable inconsistencies in the definitions and conceptualisations of echolalia, administration, generalisation techniques and measures used.",
+      "The quality of the studies was very low.",
+      "None of the research papers recognised echolalia as functional or meaningful."
+    ],
+    "clinicalApplication": "No recommendations can be drawn from current echolalia intervention research. Treat echolalia as functional communication and work to understand what the child means, rather than trying to reduce it.",
+    "sessionStats": {
+      "bestFit": "Autistic children who use echolalia"
+    },
+    "bestFitCriteria": [
+      "Autistic child using immediate or delayed echolalia",
+      "Planning goals around echolalia"
+    ],
+    "population": "pediatric",
+    "isTreatmentFocused": false,
+    "aowWeek": "2029-09-03",
+    "addedMonth": "2026-12"
   }
 ]
