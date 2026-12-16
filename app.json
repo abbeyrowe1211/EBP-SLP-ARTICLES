@@ -18,6 +18,11 @@
       "bundleIdentifier": "com.abbeyrowe.ebpslp",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
+      },
+      "entitlements": {
+        "com.apple.security.application-groups": [
+          "group.com.abbeyrowe.ebpslp"
+        ]
       }
     },
     "android": {
@@ -43,7 +48,8 @@
           "color": "#5B21B6",
           "sounds": []
         }
-      ]
+      ],
+      "@bacons/apple-targets"
     ],
     "experiments": {
       "typedRoutes": true
@@ -52,7 +58,8 @@
       "router": {},
       "eas": {
         "projectId": "bc93e679-d775-4570-8894-b142fe99ecb1"
-      }
+      },
+      "appGroup": "group.com.abbeyrowe.ebpslp"
     }
   }
 }
