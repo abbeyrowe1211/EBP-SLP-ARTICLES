@@ -23,7 +23,8 @@
         "com.apple.security.application-groups": [
           "group.com.abbeyrowe.ebpslp"
         ]
-      }
+      },
+      "appleTeamId": "ZNVF48JDWN"
     },
     "android": {
       "package": "com.ebpslp.app",
