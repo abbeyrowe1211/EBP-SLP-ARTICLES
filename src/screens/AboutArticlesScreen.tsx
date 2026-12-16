@@ -28,15 +28,15 @@ const EVIDENCE_LEVELS = [
     label: 'Level 2',
     color: '#7E22CE',
     bg: '#E9D5FF',
-    title: 'Cohort studies & expert tutorials',
-    desc: 'Strong observational studies or authoritative clinical reviews. Good evidence base.',
+    title: 'Controlled, single-case & cohort studies',
+    desc: 'Non-randomized controlled trials, single-case experimental designs and cohort studies. Some systematic and scoping reviews are also rated Level 2. A good evidence base.',
   },
   {
     label: 'Level 3',
     color: '#C2410C',
     bg: '#FED7AA',
-    title: 'Case studies & expert opinion',
-    desc: 'Smaller or less controlled evidence. Still valuable — especially for rare conditions.',
+    title: 'Tutorials, expert reviews & descriptive studies',
+    desc: 'Clinical tutorials, narrative and scoping reviews, consensus statements, and case or descriptive studies. Still valuable — especially where trials are rare.',
   },
 ];
 

@@ -99,8 +99,8 @@ export function getFoundationArticles(): Article[] {
 export const EVIDENCE_LABELS: Record<EvidenceLevel, string> = {
   '1a': 'Level 1a · Systematic review',
   '1b': 'Level 1b · RCT',
-  '2': 'Level 2 · Review',
-  '3': 'Level 3 · Case series',
+  '2': 'Level 2 · Moderate evidence',
+  '3': 'Level 3 · Expert / descriptive',
 };
 
 export const EVIDENCE_COLORS: Record<EvidenceLevel, { bg: string; text: string }> = {
