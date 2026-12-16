@@ -1570,44 +1570,6 @@
     ]
   },
   {
-    "id": "yorkston-2010-dysarthria-management",
-    "title": "Management of Motor Speech Disorders in Children and Adults",
-    "shortTitle": "Management of Dysarthria: Evidence-Based Framework",
-    "authors": "Yorkston, K. M., Beukelman, D. R., Strand, E. A., & Hakel, M.",
-    "authorShort": "Yorkston et al.",
-    "journal": "PRO-ED (textbook, 3rd edition)",
-    "year": 2010,
-    "evidenceLevel": "3",
-    "evidenceType": "Book / clinical reference",
-    "areas": [
-      "Motor Speech"
-    ],
-    "tags": [
-      "Dysarthria",
-      "Management",
-      "Treatment framework",
-      "Intelligibility",
-      "ALS",
-      "Degenerative disease",
-      "AAC",
-      "Compensatory strategies"
-    ],
-    "summary": "Yorkston et al., PRO-ED, 2010: Management of Motor Speech Disorders in Children and Adults (3rd ed.). This is a book or clinical program, not a research article, so the app can't summarize specific findings from it.",
-    "isFoundation": false,
-    "isTreatmentFocused": false,
-    "researchFindings": [
-      "Clinical reference: Management of Motor Speech Disorders in Children and Adults (3rd ed.) (Yorkston et al., PRO-ED, 2010).",
-      "Specific content isn't summarized here because the text isn't freely available to verify."
-    ],
-    "clinicalApplication": "Use this as a background reference. For verified, current evidence on this topic, see the more recent articles in the library.",
-    "sessionStats": {
-      "bestFit": "Background reference"
-    },
-    "bestFitCriteria": [
-      "Clinicians wanting the classic or foundational reference on this topic."
-    ]
-  },
-  {
     "id": "beukelman-2011-als-speech",
     "title": "Communication Support for People with ALS",
     "shortTitle": "Speech & AAC Management in ALS",
@@ -1650,44 +1612,6 @@
       "Counseling patients and families about communication changes."
     ],
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3096454/"
-  },
-  {
-    "id": "duffy-2013-motor-speech-assessment",
-    "title": "Motor Speech Disorders: Substrates, Differential Diagnosis, and Management",
-    "shortTitle": "Duffy: Motor Speech Disorders \u2014 Assessment & Management",
-    "authors": "Duffy, J. R.",
-    "authorShort": "Duffy",
-    "journal": "Elsevier Mosby",
-    "year": 2013,
-    "evidenceLevel": "3",
-    "evidenceType": "Book / clinical reference",
-    "areas": [
-      "Motor Speech"
-    ],
-    "tags": [
-      "Dysarthria",
-      "Apraxia of Speech",
-      "Motor speech",
-      "Differential diagnosis",
-      "Assessment",
-      "Classification",
-      "AOS",
-      "Neurogenic communication"
-    ],
-    "summary": "Duffy, Elsevier Mosby, 2013: Motor Speech Disorders: Substrates, Differential Diagnosis, and Management (3rd ed.). This is a book or clinical program, not a research article, so the app can't summarize specific findings from it.",
-    "isFoundation": false,
-    "isTreatmentFocused": false,
-    "researchFindings": [
-      "Clinical reference: Motor Speech Disorders: Substrates, Differential Diagnosis, and Management (3rd ed.) (Duffy, Elsevier Mosby, 2013).",
-      "Specific content isn't summarized here because the text isn't freely available to verify."
-    ],
-    "clinicalApplication": "Use this as a background reference. For verified, current evidence on this topic, see the more recent articles in the library.",
-    "sessionStats": {
-      "bestFit": "Background reference"
-    },
-    "bestFitCriteria": [
-      "Clinicians wanting the classic or foundational reference on this topic."
-    ]
   },
   {
     "id": "togher-2013-social-comm-tbi",
@@ -5126,46 +5050,6 @@
     }
   },
   {
-    "id": "albert-1973-mit",
-    "title": "Melodic Intonation Therapy for Aphasia",
-    "shortTitle": "Melodic Intonation Therapy (Original 1973)",
-    "authors": "Albert, M. L., Sparks, R. W., & Helm, N. A.",
-    "authorShort": "Albert, Sparks & Helm",
-    "journal": "Archives of Neurology",
-    "evidenceLevel": "3",
-    "evidenceType": "Clinical report (classic)",
-    "year": 1973,
-    "isFoundation": true,
-    "isTreatmentFocused": true,
-    "pmid": "4717723",
-    "url": "https://doi.org/10.1001/archneur.1973.00490260074018",
-    "areas": [
-      "Language"
-    ],
-    "tags": [
-      "Melodic Intonation Therapy",
-      "MIT",
-      "Nonfluent aphasia",
-      "Singing",
-      "Right hemisphere",
-      "Broca's aphasia",
-      "Language production"
-    ],
-    "researchFindings": [
-      "Albert, Sparks & Helm (1973), Archives of Neurology, 29(2):130\u2013131: early report on Melodic Intonation Therapy.",
-      "No abstract is available and the full text is not freely accessible, so specific findings are not listed."
-    ],
-    "bestFitCriteria": [
-      "Clinicians learning the origins of MIT.",
-      "Citing the original MIT report."
-    ],
-    "summary": "The 1973 paper by Albert, Sparks and Helm introducing Melodic Intonation Therapy for aphasia (Archives of Neurology). No abstract is available and the full text isn't free, so its specific content can't be summarized here.",
-    "clinicalApplication": "This is a historical reference for Melodic Intonation Therapy. For evidence on MIT's effectiveness, see the 2025 systematic review of music-based interventions and other recent MIT studies in the library.",
-    "sessionStats": {
-      "bestFit": "Background reference for Melodic Intonation Therapy"
-    }
-  },
-  {
     "id": "andrews-1983-stuttering-review",
     "title": "Stuttering: A Review of Research Findings and Theories Circa 1982",
     "shortTitle": "Stuttering: Review of Research Findings and Theories",
@@ -5658,46 +5542,6 @@
       "frequency": "5 hours/week (group)",
       "dose": "4 months",
       "bestFit": "Chronic aphasia"
-    }
-  },
-  {
-    "id": "sparks-1974-mit",
-    "title": "Aphasia Rehabilitation Resulting from Melodic Intonation Therapy",
-    "shortTitle": "MIT: Aphasia Rehabilitation Results and Protocol (1974)",
-    "authors": "Sparks, R., Helm, N., & Albert, M.",
-    "authorShort": "Sparks, Helm & Albert",
-    "journal": "Cortex",
-    "evidenceLevel": "3",
-    "evidenceType": "Clinical report (classic)",
-    "year": 1974,
-    "isFoundation": true,
-    "isTreatmentFocused": true,
-    "pmid": "4452250",
-    "areas": [
-      "Language"
-    ],
-    "tags": [
-      "Melodic Intonation Therapy",
-      "MIT",
-      "Aphasia",
-      "Nonfluent aphasia",
-      "Treatment protocol",
-      "Right hemisphere",
-      "Singing",
-      "Broca's aphasia"
-    ],
-    "researchFindings": [
-      "Sparks, Helm & Albert (1974), Cortex, 10(4):303\u2013316: early report on outcomes of Melodic Intonation Therapy.",
-      "No abstract is available, so specific findings are not listed."
-    ],
-    "bestFitCriteria": [
-      "Clinicians learning the origins of MIT.",
-      "Citing early MIT outcome reports."
-    ],
-    "summary": "The 1974 paper by Sparks, Helm and Albert on aphasia rehabilitation with Melodic Intonation Therapy (Cortex). No abstract is available, so its specific content can't be summarized here.",
-    "clinicalApplication": "This is a historical reference for Melodic Intonation Therapy. For current evidence on MIT, see the 2025 systematic review of music-based interventions and other recent MIT studies in the library.",
-    "sessionStats": {
-      "bestFit": "Background reference for Melodic Intonation Therapy"
     }
   },
   {
@@ -8942,5 +8786,142 @@
     "isFoundation": false,
     "aowWeek": "2027-03-22",
     "addedMonth": "2026-12"
+  },
+  {
+    "id": "mitchell-2017-cochrane-dysarthria-interventions",
+    "title": "Interventions for dysarthria due to stroke and other adult-acquired, non-progressive brain injury",
+    "shortTitle": "Cochrane: Dysarthria Interventions After Stroke and Brain Injury",
+    "authors": "Mitchell, C., Bowen, A., Tyson, S., Butterfint, Z., & Conroy, P.",
+    "authorShort": "Mitchell et al.",
+    "journal": "Cochrane Database of Systematic Reviews",
+    "year": 2017,
+    "pmid": "28121021",
+    "evidenceLevel": "1a",
+    "evidenceType": "Cochrane systematic review (5 RCTs, n=234)",
+    "areas": [
+      "Motor Speech"
+    ],
+    "tags": [
+      "Dysarthria",
+      "Stroke",
+      "Brain Injury",
+      "Intelligibility",
+      "Cochrane"
+    ],
+    "summary": "Cochrane review of randomized trials of treatment for dysarthria caused by stroke or other non-progressive brain injury in adults. Only five small trials (234 participants) qualified. They gave no evidence of lasting benefit at the activity level, and only very low-quality evidence of an immediate benefit on impairment-level measures.",
+    "isFoundation": true,
+    "isTreatmentFocused": true,
+    "researchFindings": [
+      "Five small RCTs with 234 participants were included; none had enough participants for adequate power, and two had low risk of bias.",
+      "No trial compared treatment with no treatment, or tested different timing, dose or intensity of the same treatment.",
+      "Three trials tested behavioural treatments, one tested acupuncture and one tested transcranial magnetic stimulation; four of the five enrolled only people with stroke.",
+      "At 3\u20139 months, there was no evidence of a lasting effect on activity-level outcomes (SMD 0.18, 95% CI \u22120.18 to 0.55; 3 trials, 116 participants; low quality).",
+      "Right after treatment, impairment-level outcomes were significantly better with intervention (SMD 0.47, 95% CI 0.02 to 0.92; 4 trials, 99 participants; very low quality).",
+      "The authors advise that people with dysarthria after stroke or brain injury keep receiving rehabilitation as clinical guidelines recommend."
+    ],
+    "clinicalApplication": "Continue dysarthria rehabilitation following clinical guidelines, but be aware the RCT evidence is limited: this review found only very low-quality evidence of short-term impairment-level gains and no evidence yet of lasting activity- or participation-level change. Measure functional outcomes, not only impairment.",
+    "sessionStats": {
+      "bestFit": "Adults with dysarthria after stroke or other non-progressive brain injury"
+    },
+    "bestFitCriteria": [
+      "Adult with dysarthria",
+      "Stroke or other non-progressive acquired brain injury",
+      "Planning or justifying dysarthria treatment"
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6464736/",
+    "addedMonth": "2026-12",
+    "aowWeek": "2027-03-29"
+  },
+  {
+    "id": "popescu-2022-mit-aphasia-meta-analysis",
+    "title": "Melodic Intonation Therapy for aphasia: A multi-level meta-analysis of randomized controlled trials and individual participant data",
+    "shortTitle": "Melodic Intonation Therapy for Aphasia: Meta-Analysis",
+    "authors": "Popescu, T., Stahl, B., Wiernik, B. M., Haiduk, F., Zemanek, M., Helm, H., Matzinger, T., Beisteiner, R., & Fitch, W. T.",
+    "authorShort": "Popescu et al.",
+    "journal": "Annals of the New York Academy of Sciences",
+    "year": 2022,
+    "pmid": "35918503",
+    "evidenceLevel": "1a",
+    "evidenceType": "Multi-level meta-analysis of RCTs and individual participant data (22 studies, n=129)",
+    "areas": [
+      "Language"
+    ],
+    "tags": [
+      "Aphasia",
+      "Melodic Intonation Therapy",
+      "MIT",
+      "Stroke",
+      "Repetition",
+      "Nonfluent Aphasia"
+    ],
+    "summary": "Meta-analysis of 22 studies (129 participants) of Melodic Intonation Therapy for aphasia after stroke, analysing randomized and non-randomized data separately. In the randomized trials, MIT had a small-to-moderate effect on validated measures of non-communicative language expression, driven mostly by better repetition. The estimate was very uncertain, and there was little evidence of gains in everyday communication.",
+    "isFoundation": true,
+    "isTreatmentFocused": true,
+    "researchFindings": [
+      "Of 606 studies screened, 22 studies with 129 participants were eligible.",
+      "On validated outcomes, the RCT evidence showed MIT had a small-to-moderate effect on non-communicative language expression, though the estimate was very uncertain.",
+      "Non-RCT data gave effect sizes 5.7 times larger than RCT data (g = 2.01 for case reports vs 0.35 for RCTs).",
+      "In non-RCT data, effects got smaller the more months after stroke treatment started, which points to spontaneous recovery inflating results.",
+      "Changing the original MIT protocol didn't consistently make treatment more or less beneficial.",
+      "Gains on validated tests came mostly from repetition tasks, not from everyday communication ability.",
+      "The authors conclude MIT shows promise for improving trained and untrained items on unvalidated measures, along with validated repetition tasks, but may be limited for everyday communication."
+    ],
+    "clinicalApplication": "MIT may help repetition after stroke, and it improved trained and untrained items on unvalidated measures. Expect smaller effects than case reports suggest and limited carryover to everyday communication, so pair MIT with functional communication goals and measure everyday outcomes.",
+    "sessionStats": {
+      "bestFit": "Adults with post-stroke aphasia"
+    },
+    "bestFitCriteria": [
+      "Adult with post-stroke aphasia",
+      "Impaired verbal expression",
+      "Repetition is a treatment target"
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9804200/",
+    "addedMonth": "2026-12",
+    "aowWeek": "2027-04-05"
+  },
+  {
+    "id": "lam-2016-clear-speech-variants-parkinsons",
+    "title": "Clear Speech Variants: An Acoustic Study in Parkinson's Disease",
+    "shortTitle": "Clear Speech Instructions in Parkinson's Disease",
+    "authors": "Lam, J., & Tjaden, K.",
+    "authorShort": "Lam & Tjaden",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2016,
+    "pmid": "27355431",
+    "evidenceLevel": "3",
+    "evidenceType": "Experimental acoustic study (14 speakers with PD, 14 controls)",
+    "areas": [
+      "Motor Speech"
+    ],
+    "tags": [
+      "Clear Speech",
+      "Parkinson's Disease",
+      "Dysarthria",
+      "Overenunciate",
+      "Acoustics",
+      "Intelligibility"
+    ],
+    "summary": "Acoustic study in which 14 speakers with Parkinson's disease and 14 controls read sentences in their habitual way and with three clear-speech instructions: clear, overenunciate, and as if talking to someone with a hearing impairment. Each instruction changed speech in its own way. Overenunciate changed articulation most and slowed rate most, while the hearing-impaired instruction changed pitch and loudness most.",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "researchFindings": [
+      "14 speakers with Parkinson's disease and 14 controls read 18 sentences from the Sentence Intelligibility Test in four conditions: habitual, clear, overenunciate and hearing impaired.",
+      "On most measures, every clear-speech variant was different from habitual speech.",
+      "Overenunciate led to the biggest changes in vowel space area and vowel durations, and to the slowest articulation rate.",
+      "The hearing-impaired instruction led to the longest fricatives and the biggest changes in fundamental frequency and sound pressure level.",
+      "The authors suggest that different clear-speech instructions may work on different speech subsystems."
+    ],
+    "clinicalApplication": "When using clear speech with a client with Parkinson's disease, choose the instruction for the subsystem you want to change: \"overenunciate\" for articulation and rate, \"speak as if to someone with hearing loss\" for loudness and pitch. This study measured acoustics, not intelligibility or treatment outcomes.",
+    "sessionStats": {
+      "bestFit": "Adults with Parkinson's disease and hypokinetic dysarthria"
+    },
+    "bestFitCriteria": [
+      "Adult with Parkinson's disease",
+      "Reduced intelligibility or speech precision",
+      "Candidate for clear-speech strategies"
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5280060/",
+    "addedMonth": "2026-12",
+    "aowWeek": "2027-04-12"
   }
 ]
