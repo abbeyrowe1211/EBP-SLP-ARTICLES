@@ -199,7 +199,7 @@ const EvidenceSlide: React.FC = () => (
     <View style={styles.accessNote}>
       <Text allowFontScaling={false} style={styles.accessNoteTitle}>ℹ️  A note on access</Text>
       <Text allowFontScaling={false} style={styles.accessNoteBody}>
-        The creator does not have access to paid institutional journal subscriptions, so articles are limited to those with free full-text or abstract access. Some relevant paywalled research may not be represented here.
+        The creator does not have access to paid institutional journal subscriptions, so articles are limited to those with free full text, free abstracts, or free access with an ASHA membership. Some relevant paywalled research may not be represented here.
       </Text>
     </View>
 

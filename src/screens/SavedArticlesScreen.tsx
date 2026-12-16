@@ -547,7 +547,7 @@ const NewGroupModal: React.FC<{
             style={styles.newGroupInput}
             value={name}
             onChangeText={setName}
-            placeholder="e.g. Aphasia, Dysphagia Research, Favourites…"
+            placeholder="e.g. Aphasia, Dysphagia Research, Favorites…"
             placeholderTextColor={colors.textMuted}
             autoFocus
             returnKeyType="done"
