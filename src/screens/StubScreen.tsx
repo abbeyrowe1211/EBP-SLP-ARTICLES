@@ -13,10 +13,10 @@ export const StubScreen: React.FC<Props> = ({ title, subtitle }) => (
   <SafeAreaView edges={['top']} style={styles.container}>
     <View style={styles.content}>
       <Text allowFontScaling={false} style={styles.emoji}>🚧</Text>
-      <Text allowFontScaling={false} style={styles.title}>{title}</Text>
-      <Text allowFontScaling={false} style={styles.subtitle}>{subtitle}</Text>
+      <Text maxFontSizeMultiplier={1.35} style={styles.title}>{title}</Text>
+      <Text maxFontSizeMultiplier={1.35} style={styles.subtitle}>{subtitle}</Text>
       <View style={styles.divider} />
-      <Text allowFontScaling={false} style={styles.note}>
+      <Text maxFontSizeMultiplier={1.35} style={styles.note}>
         Coming in the next build phase. Home screen is live now — tap around the bottom nav and
         scroll to see the full design system in action.
       </Text>

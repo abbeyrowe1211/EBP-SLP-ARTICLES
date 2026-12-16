@@ -14,7 +14,7 @@ export default function PedsArticleRoute() {
   if (!article) {
     return (
       <SafeAreaView style={{ flex: 1, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.bg }}>
-        <Text allowFontScaling={false} style={{ color: colors.textMuted }}>Article not found.</Text>
+        <Text maxFontSizeMultiplier={1.35} style={{ color: colors.textMuted }}>Article not found.</Text>
       </SafeAreaView>
     );
   }

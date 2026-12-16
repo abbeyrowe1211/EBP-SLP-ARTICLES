@@ -100,25 +100,25 @@ const BrowseAllModal: React.FC<{
             accessibilityLabel="Close"
             accessibilityRole="button"
           >
-            <Text allowFontScaling={false} style={browseStyles.closeBtnText}>✕</Text>
+            <Text maxFontSizeMultiplier={1.35} style={browseStyles.closeBtnText}>✕</Text>
           </Pressable>
-          <Text allowFontScaling={false} style={browseStyles.title}>Browse all articles</Text>
+          <Text maxFontSizeMultiplier={1.35} style={browseStyles.title}>Browse all articles</Text>
           <Pressable style={browseStyles.doneBtn} onPress={onClose}>
-            <Text allowFontScaling={false} style={browseStyles.doneBtnText}>Done</Text>
+            <Text maxFontSizeMultiplier={1.35} style={browseStyles.doneBtnText}>Done</Text>
           </Pressable>
         </View>
 
         {/* "Adding to group" banner — shown when opened from a group card */}
         {targetGroupId && targetGroupName ? (
           <View style={browseStyles.addingToBanner}>
-            <Text allowFontScaling={false} style={browseStyles.addingToBannerText}>
-              Adding to · <Text allowFontScaling={false} style={browseStyles.addingToGroupName}>{targetGroupName}</Text>
+            <Text maxFontSizeMultiplier={1.35} style={browseStyles.addingToBannerText}>
+              Adding to · <Text maxFontSizeMultiplier={1.35} style={browseStyles.addingToGroupName}>{targetGroupName}</Text>
             </Text>
           </View>
         ) : null}
 
         <View style={browseStyles.searchRow}>
-          <TextInput allowFontScaling={false}
+          <TextInput maxFontSizeMultiplier={1.35}
             style={browseStyles.search}
             value={query}
             onChangeText={setQuery}
@@ -135,7 +135,7 @@ const BrowseAllModal: React.FC<{
               accessibilityRole="button"
             >
               <View style={browseStyles.searchClearCircle}>
-                <Text allowFontScaling={false} style={browseStyles.searchClearText}>✕</Text>
+                <Text maxFontSizeMultiplier={1.35} style={browseStyles.searchClearText}>✕</Text>
               </View>
             </Pressable>
           )}
@@ -149,18 +149,18 @@ const BrowseAllModal: React.FC<{
               <View key={article.id} style={browseStyles.row}>
                 <Pressable style={browseStyles.rowInfo} onPress={() => onReadArticle(article)}>
                   <View style={[browseStyles.evBadge, { backgroundColor: evColor.bg }]}>
-                    <Text allowFontScaling={false} style={[browseStyles.evBadgeText, { color: evColor.text }]}>
+                    <Text maxFontSizeMultiplier={1.35} style={[browseStyles.evBadgeText, { color: evColor.text }]}>
                       {EVIDENCE_LABELS[article.evidenceLevel]}
                     </Text>
                   </View>
-                  <Text allowFontScaling={false} style={browseStyles.rowTitle} numberOfLines={2}>{article.shortTitle}</Text>
-                  <Text allowFontScaling={false} style={browseStyles.rowMeta}>{article.authorShort} · {article.year} · {article.areas[0]}</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={browseStyles.rowTitle} numberOfLines={2}>{article.shortTitle}</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={browseStyles.rowMeta}>{article.authorShort} · {article.year} · {article.areas[0]}</Text>
                 </Pressable>
                 <Pressable
                   style={[browseStyles.saveBtn, saved && browseStyles.saveBtnActive]}
                   onPress={() => handleSavePress(article.id)}
                 >
-                  <Text allowFontScaling={false} style={[browseStyles.saveBtnText, saved && browseStyles.saveBtnTextActive]}>
+                  <Text maxFontSizeMultiplier={1.35} style={[browseStyles.saveBtnText, saved && browseStyles.saveBtnTextActive]}>
                     {saved ? '✓ Saved' : 'Save'}
                   </Text>
                 </Pressable>
@@ -176,8 +176,8 @@ const BrowseAllModal: React.FC<{
             <Pressable style={browseStyles.groupPickerBackdrop} onPress={() => setGroupPickerArticleId(null)} />
             <View style={browseStyles.groupPickerSheet}>
               <View style={browseStyles.sheetHandle} />
-              <Text allowFontScaling={false} style={browseStyles.sheetTitle}>Add to a group?</Text>
-              <Text allowFontScaling={false} style={browseStyles.sheetSub}>Article saved — choose a group or skip.</Text>
+              <Text maxFontSizeMultiplier={1.35} style={browseStyles.sheetTitle}>Add to a group?</Text>
+              <Text maxFontSizeMultiplier={1.35} style={browseStyles.sheetSub}>Article saved — choose a group or skip.</Text>
               <ScrollView style={{ maxHeight: 240 }} showsVerticalScrollIndicator={false}>
                 {groups.map((g) => (
                   <Pressable
@@ -188,8 +188,8 @@ const BrowseAllModal: React.FC<{
                       setGroupPickerArticleId(null);
                     }}
                   >
-                    <Text allowFontScaling={false} style={browseStyles.groupOptionName}>{g.name}</Text>
-                    <Text allowFontScaling={false} style={browseStyles.groupOptionCount}>{g.articleIds.length} articles</Text>
+                    <Text maxFontSizeMultiplier={1.35} style={browseStyles.groupOptionName}>{g.name}</Text>
+                    <Text maxFontSizeMultiplier={1.35} style={browseStyles.groupOptionCount}>{g.articleIds.length} articles</Text>
                   </Pressable>
                 ))}
               </ScrollView>
@@ -197,13 +197,13 @@ const BrowseAllModal: React.FC<{
                 style={browseStyles.newGroupOptionRow}
                 onPress={() => { setNewGroupInputVisible(true); setNewGroupName(''); }}
               >
-                <Text allowFontScaling={false} style={browseStyles.newGroupOptionText}>+ New group</Text>
+                <Text maxFontSizeMultiplier={1.35} style={browseStyles.newGroupOptionText}>+ New group</Text>
               </Pressable>
               <Pressable
                 style={browseStyles.skipRow}
                 onPress={() => { onSaveToGroup(groupPickerArticleId, null); setGroupPickerArticleId(null); }}
               >
-                <Text allowFontScaling={false} style={browseStyles.skipText}>Save without group</Text>
+                <Text maxFontSizeMultiplier={1.35} style={browseStyles.skipText}>Save without group</Text>
               </Pressable>
             </View>
           </View>
@@ -218,8 +218,8 @@ const BrowseAllModal: React.FC<{
             <Pressable style={browseStyles.groupPickerBackdrop} onPress={() => setNewGroupInputVisible(false)} />
             <View style={browseStyles.groupPickerSheet}>
               <View style={browseStyles.sheetHandle} />
-              <Text allowFontScaling={false} style={browseStyles.sheetTitle}>New group</Text>
-              <TextInput allowFontScaling={false}
+              <Text maxFontSizeMultiplier={1.35} style={browseStyles.sheetTitle}>New group</Text>
+              <TextInput maxFontSizeMultiplier={1.35}
                 style={browseStyles.newGroupInput}
                 value={newGroupName}
                 onChangeText={setNewGroupName}
@@ -230,7 +230,7 @@ const BrowseAllModal: React.FC<{
               />
               <View style={browseStyles.newGroupActions}>
                 <Pressable style={browseStyles.ngCancelBtn} onPress={() => setNewGroupInputVisible(false)}>
-                  <Text allowFontScaling={false} style={browseStyles.ngCancelText}>Cancel</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={browseStyles.ngCancelText}>Cancel</Text>
                 </Pressable>
                 <Pressable
                   style={browseStyles.ngCreateBtn}
@@ -241,7 +241,7 @@ const BrowseAllModal: React.FC<{
                     setGroupPickerArticleId(null);
                   }}
                 >
-                  <Text allowFontScaling={false} style={browseStyles.ngCreateText}>Create</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={browseStyles.ngCreateText}>Create</Text>
                 </Pressable>
               </View>
             </View>
@@ -465,14 +465,14 @@ const ArticlePickerModal: React.FC<{
         <View style={styles.pickerSheet}>
           <View style={styles.modalHandle} />
           <View style={styles.pickerHeader}>
-            <Text allowFontScaling={false} style={styles.pickerTitle}>Add articles to group</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.pickerTitle}>Add articles to group</Text>
             <Pressable style={styles.doneBtn} onPress={() => onDone([...selected])}>
-              <Text allowFontScaling={false} style={styles.doneBtnText}>Done</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.doneBtnText}>Done</Text>
             </Pressable>
           </View>
           <ScrollView showsVerticalScrollIndicator={false}>
             {savedArticles.length === 0 ? (
-              <Text allowFontScaling={false} style={styles.pickerEmpty}>No saved articles yet. Save articles from Browse first.</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.pickerEmpty}>No saved articles yet. Save articles from Browse first.</Text>
             ) : (
               savedArticles.map((article) => {
                 const evColor = EVIDENCE_COLORS[article.evidenceLevel];
@@ -492,10 +492,10 @@ const ArticlePickerModal: React.FC<{
                           {EVIDENCE_LABELS[article.evidenceLevel]}
                         </Text>
                       </View>
-                      <Text allowFontScaling={false} style={styles.pickerRowTitle} numberOfLines={2}>
+                      <Text maxFontSizeMultiplier={1.35} style={styles.pickerRowTitle} numberOfLines={2}>
                         {article.shortTitle}
                       </Text>
-                      <Text allowFontScaling={false} style={styles.pickerRowMeta}>
+                      <Text maxFontSizeMultiplier={1.35} style={styles.pickerRowMeta}>
                         {article.authorShort} · {article.year}
                       </Text>
                     </View>
@@ -542,8 +542,8 @@ const NewGroupModal: React.FC<{
         <Pressable style={styles.modalBackdrop} onPress={onClose} />
         <View style={styles.newGroupSheet}>
           <View style={styles.modalHandle} />
-          <Text allowFontScaling={false} style={styles.newGroupTitle}>New group</Text>
-          <TextInput allowFontScaling={false}
+          <Text maxFontSizeMultiplier={1.35} style={styles.newGroupTitle}>New group</Text>
+          <TextInput maxFontSizeMultiplier={1.35}
             style={styles.newGroupInput}
             value={name}
             onChangeText={setName}
@@ -555,10 +555,10 @@ const NewGroupModal: React.FC<{
           />
           <View style={styles.newGroupActions}>
             <Pressable style={styles.cancelBtn} onPress={onClose}>
-              <Text allowFontScaling={false} style={styles.cancelBtnText}>Cancel</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.cancelBtnText}>Cancel</Text>
             </Pressable>
             <Pressable style={styles.createBtn} onPress={handleSave}>
-              <Text allowFontScaling={false} style={styles.createBtnText}>Create</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.createBtnText}>Create</Text>
             </Pressable>
           </View>
         </View>
@@ -622,9 +622,9 @@ const GroupCard: React.FC<{
     {/* Group header */}
     <Pressable style={styles.groupHeader} onPress={onToggle}>
       <View style={styles.groupHeaderLeft}>
-        <Text allowFontScaling={false} style={styles.groupName}>{group.name}</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.groupName}>{group.name}</Text>
         <View style={styles.groupCountBadge}>
-          <Text allowFontScaling={false} style={styles.groupCountText}>{articles.length}</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.groupCountText}>{articles.length}</Text>
         </View>
       </View>
       <View style={styles.groupHeaderRight}>
@@ -635,7 +635,7 @@ const GroupCard: React.FC<{
           accessibilityLabel="Rename group"
           accessibilityRole="button"
         >
-          <Text allowFontScaling={false} style={styles.groupMenuBtnText}>✎</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.groupMenuBtnText}>✎</Text>
         </Pressable>
         <Pressable
           style={[styles.groupMenuBtn, styles.groupDeleteBtn]}
@@ -644,7 +644,7 @@ const GroupCard: React.FC<{
           accessibilityLabel="Delete group"
           accessibilityRole="button"
         >
-          <Text allowFontScaling={false} style={styles.groupDeleteBtnText}>🗑</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.groupDeleteBtnText}>🗑</Text>
         </Pressable>
         <Text allowFontScaling={false} style={styles.chevron}>{expanded ? '▲' : '▼'}</Text>
       </View>
@@ -653,7 +653,7 @@ const GroupCard: React.FC<{
     {expanded && (
       <View style={styles.groupBody}>
         {articles.length === 0 ? (
-          <Text allowFontScaling={false} style={styles.groupEmptyText}>No articles yet — tap below to add some.</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.groupEmptyText}>No articles yet — tap below to add some.</Text>
         ) : (
           articles.map((article) => {
             const evColor = EVIDENCE_COLORS[article.evidenceLevel];
@@ -672,8 +672,8 @@ const GroupCard: React.FC<{
                       </View>
                     )}
                   </View>
-                  <Text allowFontScaling={false} style={styles.articleRowTitle} numberOfLines={2}>{article.shortTitle}</Text>
-                  <Text allowFontScaling={false} style={styles.articleRowMeta}>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.articleRowTitle} numberOfLines={2}>{article.shortTitle}</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.articleRowMeta}>
                     {article.authorShort} · {article.year} · {article.areas[0]}
                   </Text>
                 </View>
@@ -685,7 +685,7 @@ const GroupCard: React.FC<{
                     accessibilityLabel="Remove from group"
                     accessibilityRole="button"
                   >
-                    <Text allowFontScaling={false} style={styles.removeFromGroupText}>✕</Text>
+                    <Text maxFontSizeMultiplier={1.35} style={styles.removeFromGroupText}>✕</Text>
                   </Pressable>
                 </View>
               </Pressable>
@@ -693,7 +693,7 @@ const GroupCard: React.FC<{
           })
         )}
         <Pressable style={styles.addArticlesBtn} onPress={onAddArticles}>
-          <Text allowFontScaling={false} style={styles.addArticlesBtnText}>+ Add articles</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.addArticlesBtnText}>+ Add articles</Text>
         </Pressable>
       </View>
     )}
@@ -914,17 +914,17 @@ export const SavedArticlesScreen: React.FC = () => {
       {/* Header */}
       <View style={styles.header}>
         <View>
-          <Text allowFontScaling={false} style={styles.headerTitle}>My Articles</Text>
-          <Text allowFontScaling={false} style={styles.headerSub}>{totalSaved} saved</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.headerTitle}>My Articles</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.headerSub}>{totalSaved} saved</Text>
         </View>
         <View style={styles.headerActions}>
           {totalSaved > 0 && (
             <Pressable style={styles.browseAllBtn} onPress={() => (selectMode ? exitSelect() : setSelectMode(true))} accessibilityRole="button">
-              <Text allowFontScaling={false} style={styles.browseAllBtnText}>{selectMode ? 'Cancel' : 'Select'}</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.browseAllBtnText}>{selectMode ? 'Cancel' : 'Select'}</Text>
             </Pressable>
           )}
           <Pressable style={styles.browseAllBtn} onPress={() => setAllBrowseVisible(true)}>
-            <Text allowFontScaling={false} style={styles.browseAllBtnText}>Browse all</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.browseAllBtnText}>Browse all</Text>
           </Pressable>
           <Pressable
             style={styles.newGroupBtn}
@@ -932,46 +932,46 @@ export const SavedArticlesScreen: React.FC = () => {
               setNewGroupVisible(true);
             }}
           >
-            <Text allowFontScaling={false} style={styles.newGroupBtnText}>+ Group</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.newGroupBtnText}>+ Group</Text>
           </Pressable>
         </View>
       </View>
 
       {totalSaved === 0 ? (
         <View style={styles.emptyState}>
-          <Text allowFontScaling={false} style={styles.emptyIllustration}>📚</Text>
-          <Text allowFontScaling={false} style={styles.emptyTitle}>Your article library</Text>
-          <Text allowFontScaling={false} style={styles.emptyBody}>
+          <Text maxFontSizeMultiplier={1.35} style={styles.emptyIllustration}>📚</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.emptyTitle}>Your article library</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.emptyBody}>
             Save EBP articles from Browse and they'll live here — organized into groups, ready for clinical reference.
           </Text>
           <View style={styles.emptyHints}>
             <View style={styles.emptyHintRow}>
               <Text allowFontScaling={false} style={styles.emptyHintIcon}>🔍</Text>
-              <Text allowFontScaling={false} style={styles.emptyHintText}>Find articles by practice area or keyword</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.emptyHintText}>Find articles by practice area or keyword</Text>
             </View>
             <View style={styles.emptyHintRow}>
               <Text allowFontScaling={false} style={styles.emptyHintIcon}>🔖</Text>
-              <Text allowFontScaling={false} style={styles.emptyHintText}>Tap the bookmark icon to save any article</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.emptyHintText}>Tap the bookmark icon to save any article</Text>
             </View>
             <View style={styles.emptyHintRow}>
               <Text allowFontScaling={false} style={styles.emptyHintIcon}>📂</Text>
-              <Text allowFontScaling={false} style={styles.emptyHintText}>Group saved articles by client, area, or project</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.emptyHintText}>Group saved articles by client, area, or project</Text>
             </View>
           </View>
           <Pressable style={styles.emptyBrowseBtn} onPress={() => setAllBrowseVisible(true)}>
-            <Text allowFontScaling={false} style={styles.emptyBrowseBtnText}>Browse articles →</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.emptyBrowseBtnText}>Browse articles →</Text>
           </Pressable>
         </View>
       ) : (
         <ScrollView contentContainerStyle={styles.scroll} showsVerticalScrollIndicator={false} scrollEnabled={!drag}>
 
           {groups.length > 0 && !selectMode && (ungrouped.length > 0 || ungroupedPeds.length > 0) && (
-            <Text allowFontScaling={false} style={styles.dragHint}>Tip: press and hold an article, then drag it onto a group.</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.dragHint}>Tip: press and hold an article, then drag it onto a group.</Text>
           )}
 
           {/* Adult header — shown whenever the pediatric side is on, matching the PEDIATRIC header below */}
           {(showsPeds(practiceMode) || savedPeds.length > 0) && savedArticles.length > 0 && (
-            <Text allowFontScaling={false} style={[styles.ungroupedLabel, styles.audienceHeader]}>
+            <Text maxFontSizeMultiplier={1.35} style={[styles.ungroupedLabel, styles.audienceHeader]}>
               ADULT · {savedArticles.length}
             </Text>
           )}
@@ -1009,7 +1009,7 @@ export const SavedArticlesScreen: React.FC = () => {
           {/* Ungrouped */}
           {ungrouped.length > 0 && (
             <View style={styles.ungroupedSection}>
-              <Text allowFontScaling={false} style={styles.ungroupedLabel}>
+              <Text maxFontSizeMultiplier={1.35} style={styles.ungroupedLabel}>
                 UNGROUPED · {ungrouped.length}
               </Text>
               {ungrouped.map((article) => {
@@ -1039,8 +1039,8 @@ export const SavedArticlesScreen: React.FC = () => {
                           </View>
                         )}
                       </View>
-                      <Text allowFontScaling={false} style={styles.articleRowTitle} numberOfLines={2}>{article.shortTitle}</Text>
-                      <Text allowFontScaling={false} style={styles.articleRowMeta}>
+                      <Text maxFontSizeMultiplier={1.35} style={styles.articleRowTitle} numberOfLines={2}>{article.shortTitle}</Text>
+                      <Text maxFontSizeMultiplier={1.35} style={styles.articleRowMeta}>
                         {article.authorShort} · {article.year} · {article.areas[0]}
                       </Text>
                     </View>
@@ -1053,7 +1053,7 @@ export const SavedArticlesScreen: React.FC = () => {
                           }}
                           hitSlop={8}
                         >
-                          <Text allowFontScaling={false} style={styles.moveToGroupText}>→ Group</Text>
+                          <Text maxFontSizeMultiplier={1.35} style={styles.moveToGroupText}>→ Group</Text>
                         </Pressable>
                       )}
                       {!selectMode && (
@@ -1064,7 +1064,7 @@ export const SavedArticlesScreen: React.FC = () => {
                         accessibilityLabel="Remove from saved"
                         accessibilityRole="button"
                       >
-                        <Text allowFontScaling={false} style={styles.unsaveBtnText}>✕</Text>
+                        <Text maxFontSizeMultiplier={1.35} style={styles.unsaveBtnText}>✕</Text>
                       </Pressable>
                       )}
                     </View>
@@ -1078,7 +1078,7 @@ export const SavedArticlesScreen: React.FC = () => {
           {/* Saved pediatric articles */}
           {ungroupedPeds.length > 0 && (
             <View style={styles.ungroupedSection}>
-              <Text allowFontScaling={false} style={[styles.ungroupedLabel, { color: colors.primaryDark }]}>
+              <Text maxFontSizeMultiplier={1.35} style={[styles.ungroupedLabel, { color: colors.primaryDark }]}>
                 PEDIATRIC{groups.length > 0 ? ' · UNGROUPED' : ''} · {ungroupedPeds.length}
               </Text>
               {ungroupedPeds.map((article) => {
@@ -1103,15 +1103,15 @@ export const SavedArticlesScreen: React.FC = () => {
                           </Text>
                         </View>
                       </View>
-                      <Text allowFontScaling={false} style={styles.articleRowTitle} numberOfLines={2}>{article.shortTitle}</Text>
-                      <Text allowFontScaling={false} style={styles.articleRowMeta}>
+                      <Text maxFontSizeMultiplier={1.35} style={styles.articleRowTitle} numberOfLines={2}>{article.shortTitle}</Text>
+                      <Text maxFontSizeMultiplier={1.35} style={styles.articleRowMeta}>
                         {article.authorShort} · {article.year} · {pedsAreaMeta(article.areas[0]).chip}
                       </Text>
                     </View>
                     <View style={styles.ungroupedActions}>
                       {!selectMode && (
                         <Pressable style={styles.moveToGroupBtn} onPress={() => setMovePickerArticleId(article.id)} hitSlop={8}>
-                          <Text allowFontScaling={false} style={styles.moveToGroupText}>→ Group</Text>
+                          <Text maxFontSizeMultiplier={1.35} style={styles.moveToGroupText}>→ Group</Text>
                         </Pressable>
                       )}
                       {!selectMode && (
@@ -1122,7 +1122,7 @@ export const SavedArticlesScreen: React.FC = () => {
                         accessibilityLabel="Remove from saved"
                         accessibilityRole="button"
                       >
-                        <Text allowFontScaling={false} style={styles.unsaveBtnText}>✕</Text>
+                        <Text maxFontSizeMultiplier={1.35} style={styles.unsaveBtnText}>✕</Text>
                       </Pressable>
                       )}
                     </View>
@@ -1195,16 +1195,16 @@ export const SavedArticlesScreen: React.FC = () => {
             hitSlop={8}
             accessibilityRole="button"
           >
-            <Text allowFontScaling={false} style={styles.bulkLink}>{selectedIds.size === allIds.length ? 'Select none' : 'Select all'}</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.bulkLink}>{selectedIds.size === allIds.length ? 'Select none' : 'Select all'}</Text>
           </Pressable>
-          <Text allowFontScaling={false} style={styles.bulkCount}>{selectedIds.size} selected</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.bulkCount}>{selectedIds.size} selected</Text>
           <Pressable
             style={[styles.bulkBtn, selectedIds.size === 0 && { opacity: 0.5 }]}
             onPress={() => setBulkSheet(true)}
             disabled={selectedIds.size === 0}
             accessibilityRole="button"
           >
-            <Text allowFontScaling={false} style={styles.bulkBtnText}>Add to group</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.bulkBtnText}>Add to group</Text>
           </Pressable>
         </View>
       )}
@@ -1215,8 +1215,8 @@ export const SavedArticlesScreen: React.FC = () => {
           pointerEvents="none"
           style={[styles.dragGhost, { left: Math.max(8, drag.x - rootOffset.current.x - 120), top: drag.y - rootOffset.current.y - 28 }]}
         >
-          <Text allowFontScaling={false} style={styles.dragGhostText} numberOfLines={2}>{drag.title}</Text>
-          <Text allowFontScaling={false} style={styles.dragGhostHint}>{hoverGroupId ? `Drop into ${groups.find((g) => g.id === hoverGroupId)?.name ?? 'group'}` : 'Drag onto a group'}</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.dragGhostText} numberOfLines={2}>{drag.title}</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.dragGhostHint}>{hoverGroupId ? `Drop into ${groups.find((g) => g.id === hoverGroupId)?.name ?? 'group'}` : 'Drag onto a group'}</Text>
         </View>
       )}
 
@@ -1240,8 +1240,8 @@ export const SavedArticlesScreen: React.FC = () => {
       <Modal visible={!!renameGroupId} transparent animationType="fade" onRequestClose={() => setRenameGroupId(null)}>
         <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={saStyles.overlay}>
           <View style={saStyles.card}>
-            <Text allowFontScaling={false} style={saStyles.title}>Rename group</Text>
-            <TextInput allowFontScaling={false}
+            <Text maxFontSizeMultiplier={1.35} style={saStyles.title}>Rename group</Text>
+            <TextInput maxFontSizeMultiplier={1.35}
               style={saStyles.input}
               value={renameText}
               onChangeText={setRenameText}
@@ -1253,10 +1253,10 @@ export const SavedArticlesScreen: React.FC = () => {
             />
             <View style={saStyles.actions}>
               <Pressable style={saStyles.cancelBtn} onPress={() => setRenameGroupId(null)}>
-                <Text allowFontScaling={false} style={saStyles.cancelText}>Cancel</Text>
+                <Text maxFontSizeMultiplier={1.35} style={saStyles.cancelText}>Cancel</Text>
               </Pressable>
               <Pressable style={saStyles.confirmBtn} onPress={confirmRename}>
-                <Text allowFontScaling={false} style={saStyles.confirmText}>Save</Text>
+                <Text maxFontSizeMultiplier={1.35} style={saStyles.confirmText}>Save</Text>
               </Pressable>
             </View>
           </View>
@@ -1267,15 +1267,15 @@ export const SavedArticlesScreen: React.FC = () => {
       <Modal visible={!!deleteGroupId} transparent animationType="fade" onRequestClose={() => setDeleteGroupId(null)}>
         <View style={saStyles.overlay}>
           <View style={saStyles.card}>
-            <Text allowFontScaling={false} style={saStyles.icon}>🗑</Text>
-            <Text allowFontScaling={false} style={saStyles.title}>Delete "{groups.find(g => g.id === deleteGroupId)?.name}"?</Text>
-            <Text allowFontScaling={false} style={saStyles.body}>The group will be removed. Saved articles stay in your library.</Text>
+            <Text maxFontSizeMultiplier={1.35} style={saStyles.icon}>🗑</Text>
+            <Text maxFontSizeMultiplier={1.35} style={saStyles.title}>Delete "{groups.find(g => g.id === deleteGroupId)?.name}"?</Text>
+            <Text maxFontSizeMultiplier={1.35} style={saStyles.body}>The group will be removed. Saved articles stay in your library.</Text>
             <View style={saStyles.actions}>
               <Pressable style={saStyles.cancelBtn} onPress={() => setDeleteGroupId(null)}>
-                <Text allowFontScaling={false} style={saStyles.cancelText}>Cancel</Text>
+                <Text maxFontSizeMultiplier={1.35} style={saStyles.cancelText}>Cancel</Text>
               </Pressable>
               <Pressable style={[saStyles.confirmBtn, saStyles.destructiveBtn]} onPress={confirmDelete}>
-                <Text allowFontScaling={false} style={saStyles.confirmText}>Delete</Text>
+                <Text maxFontSizeMultiplier={1.35} style={saStyles.confirmText}>Delete</Text>
               </Pressable>
             </View>
           </View>
@@ -1286,14 +1286,14 @@ export const SavedArticlesScreen: React.FC = () => {
       <Modal visible={!!unsaveArticleId} transparent animationType="fade" onRequestClose={() => setUnsaveArticleId(null)}>
         <View style={saStyles.overlay}>
           <View style={saStyles.card}>
-            <Text allowFontScaling={false} style={saStyles.title}>Remove from saved?</Text>
-            <Text allowFontScaling={false} style={saStyles.body}>This article will be unsaved and removed from all groups.</Text>
+            <Text maxFontSizeMultiplier={1.35} style={saStyles.title}>Remove from saved?</Text>
+            <Text maxFontSizeMultiplier={1.35} style={saStyles.body}>This article will be unsaved and removed from all groups.</Text>
             <View style={saStyles.actions}>
               <Pressable style={saStyles.cancelBtn} onPress={() => setUnsaveArticleId(null)}>
-                <Text allowFontScaling={false} style={saStyles.cancelText}>Cancel</Text>
+                <Text maxFontSizeMultiplier={1.35} style={saStyles.cancelText}>Cancel</Text>
               </Pressable>
               <Pressable style={[saStyles.confirmBtn, saStyles.destructiveBtn]} onPress={confirmUnsave}>
-                <Text allowFontScaling={false} style={saStyles.confirmText}>Remove</Text>
+                <Text maxFontSizeMultiplier={1.35} style={saStyles.confirmText}>Remove</Text>
               </Pressable>
             </View>
           </View>

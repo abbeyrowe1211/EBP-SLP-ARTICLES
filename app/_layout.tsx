@@ -13,16 +13,16 @@ import {
 } from '@expo-google-fonts/quicksand';
 import { View, Text, TextInput, Image, Animated, StyleSheet } from 'react-native';
 
-// ── Global: disable system font-size scaling so large-text accessibility
-//    settings don't break the app's fixed layouts.
-//    Both allowFontScaling=false AND maxFontSizeMultiplier=1 are set because
-//    some Expo/iOS versions respond to one but not the other.
+// ── Global: follow the iPhone's text size setting, capped at 135% so the
+//    larger accessibility sizes don't break fixed layouts. Most Text elements
+//    also set maxFontSizeMultiplier explicitly (React 19 ignores defaultProps on
+//    function components), and icons/badges/the share card keep fixed sizes.
 if ((Text as any).defaultProps == null) (Text as any).defaultProps = {};
-(Text as any).defaultProps.allowFontScaling = false;
-(Text as any).defaultProps.maxFontSizeMultiplier = 1;
+(Text as any).defaultProps.allowFontScaling = true;
+(Text as any).defaultProps.maxFontSizeMultiplier = 1.35;
 if ((TextInput as any).defaultProps == null) (TextInput as any).defaultProps = {};
-(TextInput as any).defaultProps.allowFontScaling = false;
-(TextInput as any).defaultProps.maxFontSizeMultiplier = 1;
+(TextInput as any).defaultProps.allowFontScaling = true;
+(TextInput as any).defaultProps.maxFontSizeMultiplier = 1.35;
 
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import Purchases from 'react-native-purchases';
@@ -61,9 +61,9 @@ function LoadingSplash({ opacity }: { opacity: Animated.Value }) {
           resizeMode="contain"
         />
       </View>
-      <Text allowFontScaling={false} style={styles.appName}>EBP-SLP</Text>
+      <Text maxFontSizeMultiplier={1.35} style={styles.appName}>EBP-SLP</Text>
       <View style={styles.divider} />
-      <Text allowFontScaling={false} style={styles.quote}>{quote}</Text>
+      <Text maxFontSizeMultiplier={1.35} style={styles.quote}>{quote}</Text>
     </Animated.View>
   );
 }
@@ -131,6 +131,7 @@ export default function RootLayout() {
           <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
           <Stack.Screen name="onboarding" options={{ headerShown: false, gestureEnabled: false }} />
           <Stack.Screen name="disclaimer" options={{ headerShown: false }} />
+          <Stack.Screen name="about-articles" options={{ headerShown: false }} />
           <Stack.Screen name="paywall" options={{ headerShown: false, presentation: 'modal' }} />
         </Stack>
       </ArticlesProvider>

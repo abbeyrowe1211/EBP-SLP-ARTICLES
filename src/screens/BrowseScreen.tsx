@@ -122,15 +122,15 @@ const ArticleCard: React.FC<{
         </View>
       </View>
 
-      <Text allowFontScaling={false} style={styles.cardTitle} numberOfLines={2}>
+      <Text maxFontSizeMultiplier={1.35} style={styles.cardTitle} numberOfLines={2}>
         {article.shortTitle}
       </Text>
 
-      <Text allowFontScaling={false} style={styles.cardMeta}>
+      <Text maxFontSizeMultiplier={1.35} style={styles.cardMeta}>
         {article.authorShort} · {article.journal.split(',')[0]} · {article.year}
       </Text>
 
-      <Text allowFontScaling={false} style={styles.cardSummary} numberOfLines={3}>
+      <Text maxFontSizeMultiplier={1.35} style={styles.cardSummary} numberOfLines={3}>
         {article.summary}
       </Text>
     </Pressable>
@@ -150,9 +150,9 @@ const AreaSection: React.FC<{
 }> = ({ area, articles, savedIds, onPress, onToggleSave, onGeneratePress, onLongPress }) => (
   <View style={styles.section}>
     <View style={styles.sectionHeader}>
-      <Text allowFontScaling={false} style={styles.sectionTitle}>{area}</Text>
+      <Text maxFontSizeMultiplier={1.35} style={styles.sectionTitle}>{area}</Text>
       <View style={styles.sectionCount}>
-        <Text allowFontScaling={false} style={styles.sectionCountText}>{articles.length}</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.sectionCountText}>{articles.length}</Text>
       </View>
     </View>
     {articles.map((article) => (
@@ -410,7 +410,7 @@ export const BrowseScreen: React.FC<{ showAudienceSwitch?: boolean }> = ({ showA
           // ── Search bar ──
           <View style={styles.searchBar}>
             <SearchIcon color={colors.textMuted} size={16} />
-            <TextInput allowFontScaling={false}
+            <TextInput maxFontSizeMultiplier={1.35}
               ref={searchInputRef}
               style={styles.searchInput}
               value={searchQuery}
@@ -422,13 +422,13 @@ export const BrowseScreen: React.FC<{ showAudienceSwitch?: boolean }> = ({ showA
               onSubmitEditing={Keyboard.dismiss}
             />
             <Pressable onPress={closeSearch} style={styles.cancelBtn}>
-              <Text allowFontScaling={false} style={styles.cancelText}>Cancel</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.cancelText}>Cancel</Text>
             </Pressable>
           </View>
         ) : (
           // ── Normal header ──
           <>
-            <Text allowFontScaling={false} style={styles.screenTitle}>Browse</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Browse</Text>
             <View style={styles.headerRight}>
               <Pressable
                 style={styles.searchBtn}
@@ -461,7 +461,7 @@ export const BrowseScreen: React.FC<{ showAudienceSwitch?: boolean }> = ({ showA
               style={[styles.chip, selectedArea === a.value && styles.chipActive]}
               onPress={() => selectArea(a.value as AshaArea | 'All')}
             >
-              <Text allowFontScaling={false}
+              <Text maxFontSizeMultiplier={1.35}
                 numberOfLines={1}
                 style={[styles.chipText, selectedArea === a.value && styles.chipTextActive]}
               >
@@ -498,7 +498,7 @@ export const BrowseScreen: React.FC<{ showAudienceSwitch?: boolean }> = ({ showA
               style={[styles.chip, styles.evChip, isActive && styles.evChipActive]}
               onPress={() => toggleEvidenceFilter(opt.value)}
             >
-              <Text allowFontScaling={false}
+              <Text maxFontSizeMultiplier={1.35}
                 numberOfLines={1}
                 style={[styles.chipText, isActive && styles.evChipTextActive]}
               >
@@ -512,19 +512,19 @@ export const BrowseScreen: React.FC<{ showAudienceSwitch?: boolean }> = ({ showA
 
       {/* Results count + sort toggle + refresh indicator */}
       <View style={styles.resultsRow}>
-        <Text allowFontScaling={false} style={styles.resultsText}>{resultsLabel()}</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.resultsText}>{resultsLabel()}</Text>
         <View style={styles.resultsRight}>
           {isLoading && (
             <View style={styles.refreshPill}>
               <ActivityIndicator size="small" color={colors.primary} style={{ transform: [{ scale: 0.7 }] }} />
-              <Text allowFontScaling={false} style={styles.refreshText}>Updating…</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.refreshText}>Updating…</Text>
             </View>
           )}
           <Pressable
             style={[styles.sortToggle, sortBy === 'evidence' && styles.sortToggleActive]}
             onPress={() => setSortBy(sortBy === 'newest' ? 'evidence' : 'newest')}
           >
-            <Text allowFontScaling={false} style={[styles.sortToggleText, sortBy === 'evidence' && styles.sortToggleTextActive]}>
+            <Text maxFontSizeMultiplier={1.35} style={[styles.sortToggleText, sortBy === 'evidence' && styles.sortToggleTextActive]}>
               {sortBy === 'newest' ? '🕐 Newest' : '⭐ Evidence'}
             </Text>
           </Pressable>
@@ -534,14 +534,14 @@ export const BrowseScreen: React.FC<{ showAudienceSwitch?: boolean }> = ({ showA
       {/* Network error banner */}
       {fetchError && !errorDismissed && (
         <View style={styles.errorBanner}>
-          <Text allowFontScaling={false} style={styles.errorText}>Couldn't refresh articles — showing saved content</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.errorText}>Couldn't refresh articles — showing saved content</Text>
           <Pressable
             onPress={() => setErrorDismissed(true)}
             hitSlop={8}
             accessibilityLabel="Dismiss"
             accessibilityRole="button"
           >
-            <Text allowFontScaling={false} style={styles.errorDismiss}>✕</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.errorDismiss}>✕</Text>
           </Pressable>
         </View>
       )}
@@ -555,8 +555,8 @@ export const BrowseScreen: React.FC<{ showAudienceSwitch?: boolean }> = ({ showA
       >
         {feed.length === 0 ? (
           <View style={styles.empty}>
-            <Text allowFontScaling={false} style={styles.emptyTitle}>No results</Text>
-            <Text allowFontScaling={false} style={styles.emptyBody}>
+            <Text maxFontSizeMultiplier={1.35} style={styles.emptyTitle}>No results</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.emptyBody}>
               {searchQuery.trim()
                 ? `No articles matched "${searchQuery.trim()}". Try a different keyword.`
                 : 'No articles in this area yet. Check back soon.'}
@@ -598,30 +598,30 @@ export const BrowseScreen: React.FC<{ showAudienceSwitch?: boolean }> = ({ showA
               <View {...sheetPanResponder.panHandlers}>
                 <View style={gpStyles.handle} />
               </View>
-              <Text allowFontScaling={false} style={gpStyles.title}>🔖 Saved!</Text>
-              <Text allowFontScaling={false} style={gpStyles.subtitle}>Add to a group?</Text>
+              <Text maxFontSizeMultiplier={1.35} style={gpStyles.title}>🔖 Saved!</Text>
+              <Text maxFontSizeMultiplier={1.35} style={gpStyles.subtitle}>Add to a group?</Text>
 
               {groups.length > 0 && (
                 <ScrollView style={{ maxHeight: 220 }} showsVerticalScrollIndicator={false}>
                   {groups.map((g) => (
                     <Pressable key={g.id} style={gpStyles.groupRow} onPress={() => handleGroupSelected(g.id)}>
-                      <Text allowFontScaling={false} style={gpStyles.groupName}>{g.name}</Text>
-                      <Text allowFontScaling={false} style={gpStyles.groupCount}>{g.articleIds.length} articles</Text>
+                      <Text maxFontSizeMultiplier={1.35} style={gpStyles.groupName}>{g.name}</Text>
+                      <Text maxFontSizeMultiplier={1.35} style={gpStyles.groupCount}>{g.articleIds.length} articles</Text>
                     </Pressable>
                   ))}
                 </ScrollView>
               )}
 
               <Pressable style={gpStyles.newGroupRow} onPress={() => { setNewGroupName(''); setNewGroupInputVisible(true); }}>
-                <Text allowFontScaling={false} style={gpStyles.newGroupText}>+ New group</Text>
+                <Text maxFontSizeMultiplier={1.35} style={gpStyles.newGroupText}>+ New group</Text>
               </Pressable>
 
               <View style={gpStyles.bottomRow}>
                 <Pressable style={gpStyles.skipBtn} onPress={() => { setGroupPickerVisible(false); setPendingArticleId(null); }}>
-                  <Text allowFontScaling={false} style={gpStyles.skipText}>No group</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={gpStyles.skipText}>No group</Text>
                 </Pressable>
                 <Pressable style={gpStyles.undoBtn} onPress={handleUndoSave}>
-                  <Text allowFontScaling={false} style={gpStyles.undoText}>Undo save</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={gpStyles.undoText}>Undo save</Text>
                 </Pressable>
               </View>
             </Animated.View>
@@ -631,8 +631,8 @@ export const BrowseScreen: React.FC<{ showAudienceSwitch?: boolean }> = ({ showA
           {newGroupInputVisible && (
             <View style={gpStyles.sheet}>
               <View style={gpStyles.handle} />
-              <Text allowFontScaling={false} style={gpStyles.title}>New group</Text>
-              <TextInput allowFontScaling={false}
+              <Text maxFontSizeMultiplier={1.35} style={gpStyles.title}>New group</Text>
+              <TextInput maxFontSizeMultiplier={1.35}
                 style={gpStyles.input}
                 value={newGroupName}
                 onChangeText={setNewGroupName}
@@ -644,10 +644,10 @@ export const BrowseScreen: React.FC<{ showAudienceSwitch?: boolean }> = ({ showA
               />
               <View style={gpStyles.inputActions}>
                 <Pressable style={gpStyles.cancelBtn} onPress={() => setNewGroupInputVisible(false)}>
-                  <Text allowFontScaling={false} style={gpStyles.cancelBtnText}>Back</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={gpStyles.cancelBtnText}>Back</Text>
                 </Pressable>
                 <Pressable style={gpStyles.createBtn} onPress={handleNewGroupSave}>
-                  <Text allowFontScaling={false} style={gpStyles.createBtnText}>Create</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={gpStyles.createBtnText}>Create</Text>
                 </Pressable>
               </View>
             </View>

@@ -274,23 +274,23 @@ const ResultCard: React.FC<{
             </View>
           )}
         </View>
-        <Text allowFontScaling={false} style={styles.cardArrow}>›</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.cardArrow}>›</Text>
       </View>
 
-      <Text allowFontScaling={false} style={styles.cardTitle} numberOfLines={2}>{article.shortTitle}</Text>
-      <Text allowFontScaling={false} style={styles.cardMeta}>{article.authorShort} · {article.year}</Text>
+      <Text maxFontSizeMultiplier={1.35} style={styles.cardTitle} numberOfLines={2}>{article.shortTitle}</Text>
+      <Text maxFontSizeMultiplier={1.35} style={styles.cardMeta}>{article.authorShort} · {article.year}</Text>
 
       {matchedTerms.length > 0 && (
         <View style={styles.matchRow}>
           {matchedTerms.slice(0, 3).map((term) => (
             <View key={term} style={styles.matchPill}>
-              <Text allowFontScaling={false} style={styles.matchPillText}>{term}</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.matchPillText}>{term}</Text>
             </View>
           ))}
         </View>
       )}
 
-      <Text allowFontScaling={false} style={styles.cardSummary} numberOfLines={2}>{article.summary}</Text>
+      <Text maxFontSizeMultiplier={1.35} style={styles.cardSummary} numberOfLines={2}>{article.summary}</Text>
     </Pressable>
   );
 };
@@ -474,16 +474,16 @@ export const PatientScenarioScreen: React.FC = () => {
       {/* Header */}
       <View style={styles.topBar}>
         <Pressable onPress={() => router.navigate('/(tabs)')} style={styles.backBtn}>
-          <Text allowFontScaling={false} style={styles.backText}>← Home</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.backText}>← Home</Text>
         </Pressable>
-        <Text allowFontScaling={false} style={[styles.screenTitle, { flex: 1, textAlign: 'center' }]}>
+        <Text maxFontSizeMultiplier={1.35} style={[styles.screenTitle, { flex: 1, textAlign: 'center' }]}>
           Evidence-Based Plans for My Patient
         </Text>
       </View>
 
       {/* Search bar */}
       <View style={styles.searchWrap}>
-        <TextInput allowFontScaling={false}
+        <TextInput maxFontSizeMultiplier={1.35}
           ref={inputRef}
           style={styles.searchInput}
           value={query}
@@ -504,14 +504,14 @@ export const PatientScenarioScreen: React.FC = () => {
           {isSearching ? (
             <ActivityIndicator color={colors.surface} size="small" />
           ) : (
-            <Text allowFontScaling={false} style={styles.searchBtnText}>Search</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.searchBtnText}>Search</Text>
           )}
         </Pressable>
       </View>
 
       {rawMode === 'both' && <BrowseAudienceSwitch />}
 
-      <Text allowFontScaling={false} style={styles.hint}>
+      <Text maxFontSizeMultiplier={1.35} style={styles.hint}>
         Describe your patient's diagnosis, deficits, or goals. The more detail, the better the match.
       </Text>
 
@@ -530,10 +530,10 @@ export const PatientScenarioScreen: React.FC = () => {
         {/* Examples */}
         {!hasSearched && (
           <>
-            <Text allowFontScaling={false} style={styles.sectionLabel}>TRY AN EXAMPLE</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>TRY AN EXAMPLE</Text>
             {EXAMPLES.map((ex) => (
               <Pressable key={ex} style={styles.exampleBtn} onPress={() => handleExample(ex)}>
-                <Text allowFontScaling={false} style={styles.exampleText}>{ex}</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.exampleText}>{ex}</Text>
                 <Text allowFontScaling={false} style={styles.exampleArrow}>→</Text>
               </Pressable>
             ))}
@@ -544,7 +544,7 @@ export const PatientScenarioScreen: React.FC = () => {
         {hasSearched && (
           <>
             <View style={styles.resultsHeader}>
-              <Text allowFontScaling={false} style={styles.sectionLabel}>
+              <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>
                 {results.length > 0
                   ? `${results.length} ARTICLE${results.length !== 1 ? 'S' : ''} MATCHED`
                   : 'NO MATCHES'}
@@ -553,25 +553,25 @@ export const PatientScenarioScreen: React.FC = () => {
                 onPress={() => { setQuery(''); setResults([]); setSuggestedAreas([]); setHasSearched(false); }}
                 style={styles.clearBtn}
               >
-                <Text allowFontScaling={false} style={styles.clearBtnText}>Clear</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.clearBtnText}>Clear</Text>
               </Pressable>
             </View>
 
             {results.length === 0 ? (
               <View style={styles.emptyState}>
                 <Text allowFontScaling={false} style={styles.emptyIcon}>🔍</Text>
-                <Text allowFontScaling={false} style={styles.emptyTitle}>No articles matched</Text>
-                <Text allowFontScaling={false} style={styles.emptyBody}>
+                <Text maxFontSizeMultiplier={1.35} style={styles.emptyTitle}>No articles matched</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.emptyBody}>
                   Try different clinical terms — diagnosis names, deficit types, or treatment approaches work well.
                 </Text>
                 {suggestedAreas.length > 0 && (
                   <View style={styles.areaSection}>
-                    <Text allowFontScaling={false} style={styles.areaSectionLabel}>BROWSE BY TOPIC</Text>
+                    <Text maxFontSizeMultiplier={1.35} style={styles.areaSectionLabel}>BROWSE BY TOPIC</Text>
                     <View style={styles.areaChipRow}>
                       {suggestedAreas.map((s) => (
                         <Pressable key={`${s.audience}|${s.area}`} style={styles.areaChip} onPress={() => handleAreaPress(s)}>
                           <Text allowFontScaling={false} style={styles.areaChipIcon}>{areaEmoji(s.area)}</Text>
-                          <Text allowFontScaling={false} style={styles.areaChipText}>
+                          <Text maxFontSizeMultiplier={1.35} style={styles.areaChipText}>
                             {s.area}{bothMode ? (s.audience === 'pediatric' ? ' · Pediatric' : ' · Adult') : ''}
                           </Text>
                         </Pressable>
@@ -582,7 +582,7 @@ export const PatientScenarioScreen: React.FC = () => {
               </View>
             ) : (
               <>
-                <Text allowFontScaling={false} style={styles.queryEcho}>Best matches for: <Text allowFontScaling={false} style={styles.queryEchoItalic}>"{query}"</Text></Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.queryEcho}>Best matches for: <Text maxFontSizeMultiplier={1.35} style={styles.queryEchoItalic}>"{query}"</Text></Text>
                 {results.map((r) => (
                   <ResultCard
                     key={r.article.id}
@@ -592,21 +592,21 @@ export const PatientScenarioScreen: React.FC = () => {
                   />
                 ))}
                 <View style={styles.tipCard}>
-                  <Text allowFontScaling={false} style={styles.tipText}>
-                    💡 Articles with ⚡ <Text allowFontScaling={false} style={{ fontFamily: 'Quicksand_700Bold' }}>Plan ready</Text> can generate a full evidence-based session plan directly from the article detail page.
+                  <Text maxFontSizeMultiplier={1.35} style={styles.tipText}>
+                    💡 Articles with ⚡ <Text maxFontSizeMultiplier={1.35} style={{ fontFamily: 'Quicksand_700Bold' }}>Plan ready</Text> can generate a full evidence-based session plan directly from the article detail page.
                   </Text>
                 </View>
 
                 {/* Continue Searching */}
                 {suggestedAreas.length > 0 && (
                   <View style={styles.areaSection}>
-                    <Text allowFontScaling={false} style={styles.areaSectionLabel}>CONTINUE SEARCHING</Text>
-                    <Text allowFontScaling={false} style={styles.areaSectionHint}>Browse the full topic library for more articles</Text>
+                    <Text maxFontSizeMultiplier={1.35} style={styles.areaSectionLabel}>CONTINUE SEARCHING</Text>
+                    <Text maxFontSizeMultiplier={1.35} style={styles.areaSectionHint}>Browse the full topic library for more articles</Text>
                     <View style={styles.areaChipRow}>
                       {suggestedAreas.map((s) => (
                         <Pressable key={`${s.audience}|${s.area}`} style={styles.areaChip} onPress={() => handleAreaPress(s)}>
                           <Text allowFontScaling={false} style={styles.areaChipIcon}>{areaEmoji(s.area)}</Text>
-                          <Text allowFontScaling={false} style={styles.areaChipText}>
+                          <Text maxFontSizeMultiplier={1.35} style={styles.areaChipText}>
                             {s.area}{bothMode ? (s.audience === 'pediatric' ? ' · Pediatric' : ' · Adult') : ''}
                           </Text>
                         </Pressable>
@@ -622,17 +622,17 @@ export const PatientScenarioScreen: React.FC = () => {
                 they may have gotten results but not the ones they needed. */}
             <View style={styles.feedbackSection}>
               {feedbackSent ? (
-                <Text allowFontScaling={false} style={styles.feedbackSentText}>
+                <Text maxFontSizeMultiplier={1.35} style={styles.feedbackSentText}>
                   ✓ Thanks — your note was sent to EBP-SLP.
                 </Text>
               ) : (
                 <>
-                  <Text allowFontScaling={false} style={styles.feedbackLabel}>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.feedbackLabel}>
                     {results.length === 0
                       ? 'What kind of article were you looking for?'
                       : "Didn't find what you were looking for? Let us know!"}
                   </Text>
-                  <TextInput allowFontScaling={false}
+                  <TextInput maxFontSizeMultiplier={1.35}
                     style={styles.feedbackInput}
                     value={feedbackText}
                     onChangeText={setFeedbackText}
@@ -649,7 +649,7 @@ export const PatientScenarioScreen: React.FC = () => {
                     onPress={handleSendFeedback}
                     disabled={!feedbackText.trim()}
                   >
-                    <Text allowFontScaling={false} style={styles.feedbackSendBtnText}>✉️  Send to EBP-SLP</Text>
+                    <Text maxFontSizeMultiplier={1.35} style={styles.feedbackSendBtnText}>✉️  Send to EBP-SLP</Text>
                   </Pressable>
                 </>
               )}

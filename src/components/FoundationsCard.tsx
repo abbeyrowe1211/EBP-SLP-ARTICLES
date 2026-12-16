@@ -54,10 +54,10 @@ export const FoundationsCard: React.FC<Props> = ({ onPressArticle, audience = 'a
         <PillarsIcon color={colors.primaryDeep} size={22} />
       </View>
       <View style={{ flex: 1 }}>
-        <Text allowFontScaling={false} style={styles.title}>
+        <Text maxFontSizeMultiplier={1.35} style={styles.title}>
           The pillars behind every protocol{labelAudience ? (audience === 'pediatric' ? ' · Pediatrics' : ' · Adults') : ''}
         </Text>
-        <Text allowFontScaling={false} style={styles.sub}>Tap any article to read more</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.sub}>Tap any article to read more</Text>
       </View>
     </View>
 
@@ -67,10 +67,10 @@ export const FoundationsCard: React.FC<Props> = ({ onPressArticle, audience = 'a
         style={({ pressed }) => [styles.row, pressed && styles.rowPressed]}
         onPress={() => onPressArticle(article.id)}
       >
-        <Text allowFontScaling={false} style={styles.line} numberOfLines={1}>
-          · <Text allowFontScaling={false} style={styles.bold}>{article.authorShort} ({article.year})</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.line} numberOfLines={1}>
+          · <Text maxFontSizeMultiplier={1.35} style={styles.bold}>{article.authorShort} ({article.year})</Text>
           {'  '}
-          <Text allowFontScaling={false} style={styles.topic}>{article.shortTitle}</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.topic}>{article.shortTitle}</Text>
         </Text>
         <Text allowFontScaling={false} style={styles.arrow}>›</Text>
       </Pressable>

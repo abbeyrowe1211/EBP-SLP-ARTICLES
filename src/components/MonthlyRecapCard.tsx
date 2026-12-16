@@ -27,21 +27,21 @@ export const MonthlyRecapModal: React.FC<Props> = ({ recap, visible, onClose }) 
       <Pressable style={styles.backdrop} onPress={onClose} accessibilityLabel="Close monthly recap">
         <Pressable style={styles.card} onPress={() => {}}>
           <View style={styles.headerRow}>
-            <Text allowFontScaling={false} style={styles.label}>📊  YOUR {recap.monthName.toUpperCase()} IN EBP-SLP</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.label}>📊  YOUR {recap.monthName.toUpperCase()} IN EBP-SLP</Text>
             <Pressable hitSlop={12} accessibilityLabel="Close monthly recap" onPress={onClose}>
-              <Text allowFontScaling={false} style={styles.close}>✕</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.close}>✕</Text>
             </Pressable>
           </View>
           <View style={styles.statsRow}>
             {stats.map((s) => (
               <View key={s.label} style={[styles.stat, { backgroundColor: s.bg }]}>
                 <Text allowFontScaling={false} style={styles.statEmoji}>{s.emoji}</Text>
-                <Text allowFontScaling={false} style={[styles.statNum, { color: s.fg }]}>{s.n}</Text>
-                <Text allowFontScaling={false} style={[styles.statLabel, { color: s.fg }]}>{s.label}</Text>
+                <Text maxFontSizeMultiplier={1.35} style={[styles.statNum, { color: s.fg }]}>{s.n}</Text>
+                <Text maxFontSizeMultiplier={1.35} style={[styles.statLabel, { color: s.fg }]}>{s.label}</Text>
               </View>
             ))}
           </View>
-          <Text allowFontScaling={false} style={styles.footer}>
+          <Text maxFontSizeMultiplier={1.35} style={styles.footer}>
             Evidence-based practice, one month at a time. 💜
           </Text>
         </Pressable>

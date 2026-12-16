@@ -28,11 +28,11 @@ function timeAgo(ts?: number): string {
 export const ResumeCard: React.FC<Props> = ({ label, title, authors, lastOpenedAt, onPress }) => (
   <Pressable onPress={onPress}>
     <LinearGradient colors={[colors.primary, '#B794F6']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={styles.card}>
-      <Text allowFontScaling={false} style={styles.label}>{label}</Text>
-      <Text allowFontScaling={false} style={styles.title}>{title}</Text>
+      <Text maxFontSizeMultiplier={1.35} style={styles.label}>{label}</Text>
+      <Text maxFontSizeMultiplier={1.35} style={styles.title}>{title}</Text>
       <View style={styles.metaRow}>
-        <Text allowFontScaling={false} style={styles.meta}>{authors}</Text>
-        <Text allowFontScaling={false} style={styles.meta}>{timeAgo(lastOpenedAt)}</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.meta}>{authors}</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.meta}>{timeAgo(lastOpenedAt)}</Text>
       </View>
     </LinearGradient>
   </Pressable>

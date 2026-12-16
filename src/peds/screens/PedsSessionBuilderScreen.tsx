@@ -170,7 +170,7 @@ export const PedsSessionBuilderScreen: React.FC = () => {
   if (!article) {
     return (
       <SafeAreaView style={styles.container}>
-        <Text allowFontScaling={false} style={{ padding: 24, color: colors.textMuted }}>Article not found.</Text>
+        <Text maxFontSizeMultiplier={1.35} style={{ padding: 24, color: colors.textMuted }}>Article not found.</Text>
       </SafeAreaView>
     );
   }
@@ -181,9 +181,9 @@ export const PedsSessionBuilderScreen: React.FC = () => {
     <SafeAreaView edges={['top']} style={styles.container}>
       <View style={styles.topBar}>
         <Pressable onPress={() => router.back()}>
-          <Text allowFontScaling={false} style={styles.backText}>← Article</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.backText}>← Article</Text>
         </Pressable>
-        <Text allowFontScaling={false} style={styles.screenTitle}>Build session</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Build session</Text>
         <View style={{ width: 60 }} />
       </View>
       <FreePlanBanner />
@@ -197,8 +197,8 @@ export const PedsSessionBuilderScreen: React.FC = () => {
 
         {/* Citation banner */}
         <View style={styles.citationBanner}>
-          <Text allowFontScaling={false} style={styles.citationText}>
-            <Text allowFontScaling={false} style={styles.citationLabel}>Built on: </Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.citationText}>
+            <Text maxFontSizeMultiplier={1.35} style={styles.citationLabel}>Built on: </Text>
             {article.shortTitle} · {article.authorShort} ({article.year})
           </Text>
         </View>
@@ -207,8 +207,8 @@ export const PedsSessionBuilderScreen: React.FC = () => {
         <View style={styles.phiBanner}>
           <Text allowFontScaling={false} style={styles.phiIcon}>🛡</Text>
           <View style={{ flex: 1 }}>
-            <Text allowFontScaling={false} style={styles.phiBold}>Do not enter patient information.</Text>
-            <Text allowFontScaling={false} style={styles.phiBody}>
+            <Text maxFontSizeMultiplier={1.35} style={styles.phiBold}>Do not enter patient information.</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.phiBody}>
               No names, dates of birth, student IDs, school names or other identifiers. EBP-SLP is a clinical reference tool, not a documentation system.
             </Text>
           </View>
@@ -216,51 +216,51 @@ export const PedsSessionBuilderScreen: React.FC = () => {
 
         {/* Session length */}
         <View style={styles.formGroup}>
-          <Text allowFontScaling={false} style={styles.label}>Session length</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.label}>Session length</Text>
           <PillGroup options={PEDS_SESSION_LENGTHS} selected={sessionLength} onSelect={setSessionLength} />
         </View>
 
         {/* Severity */}
         <View style={styles.formGroup}>
-          <Text allowFontScaling={false} style={styles.label}>Patient severity</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.label}>Patient severity</Text>
           <PillGroup options={PEDS_SEVERITIES} selected={severity} onSelect={setSeverity} />
         </View>
 
         {/* Setting */}
         <View style={styles.formGroup}>
-          <Text allowFontScaling={false} style={styles.label}>Setting</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.label}>Setting</Text>
           <PillGroup options={PEDS_SETTINGS} selected={setting} onSelect={chooseSetting} />
         </View>
 
         {/* Service delivery */}
         <View style={styles.formGroup}>
-          <Text allowFontScaling={false} style={styles.label}>Service delivery</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.label}>Service delivery</Text>
           <PillGroup options={SERVICE_DELIVERY} selected={serviceDelivery} onSelect={setServiceDelivery} />
         </View>
 
         {/* Age range */}
         <View style={styles.formGroup}>
-          <Text allowFontScaling={false} style={styles.label}>Age range</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.label}>Age range</Text>
           <DropdownSelect options={AGE_RANGES.map((a) => a.label)} selected={ageLabelSel} onSelect={setAgeLabelSel} />
           {!!studiedAges && (
-            <Text allowFontScaling={false} style={styles.helperText}>Ages studied in this article: {studiedAges}</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.helperText}>Ages studied in this article: {studiedAges}</Text>
           )}
         </View>
 
         {/* Functional goal — multi-select, filtered by age */}
         <View style={styles.formGroup}>
-          <Text allowFontScaling={false} style={styles.label}>Your goal</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.label}>Your goal</Text>
           <SmartGoalBox
             value={clinicianGoal}
             onChange={setClinicianGoal}
             placeholder="e.g. Student will produce /s/ in initial position of words with 80% accuracy given min cues across 3 consecutive sessions by the end of the IEP period."
           />
-          <Text allowFontScaling={false} style={styles.label}>Functional goal targets</Text>
-          <Text allowFontScaling={false} style={[styles.helperText, { marginBottom: 10 }]}>
+          <Text maxFontSizeMultiplier={1.35} style={styles.label}>Functional goal targets</Text>
+          <Text maxFontSizeMultiplier={1.35} style={[styles.helperText, { marginBottom: 10 }]}>
             Select one or more goal areas for this session. These shape the plan, and update for the age range you pick.
           </Text>
           {goals.length === 0 ? (
-            <Text allowFontScaling={false} style={styles.helperText}>No suggested goals for this age in this area — try another age range.</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.helperText}>No suggested goals for this age in this area — try another age range.</Text>
           ) : (
             <CheckList options={goals.map((g) => ({ label: g }))} selected={selectedGoals} onToggle={(g) => setSelectedGoals((p) => toggle(p, g))} />
           )}
@@ -268,19 +268,19 @@ export const PedsSessionBuilderScreen: React.FC = () => {
 
         {/* Clinical context (the pediatric counterpart of time post-onset) */}
         <View style={styles.formGroup}>
-          <Text allowFontScaling={false} style={styles.label}>Clinical context</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.label}>Clinical context</Text>
           <DropdownSelect options={DIAGNOSIS_CONTEXTS} selected={diagnosisContext} onSelect={setDiagnosisContext} />
         </View>
 
         {/* Activity style */}
         <View style={styles.formGroup}>
-          <Text allowFontScaling={false} style={styles.label}>Activity style</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.label}>Activity style</Text>
           <PillGroup options={ACTIVITY_STYLES} selected={activityStyle} onSelect={setActivityStyle} />
         </View>
 
         {/* Cueing approach */}
         <View style={styles.formGroup}>
-          <Text allowFontScaling={false} style={styles.label}>Cueing approach</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.label}>Cueing approach</Text>
           <DropdownWithOther
             options={CUEING_APPROACHES}
             selected={cueingApproach}
@@ -293,8 +293,8 @@ export const PedsSessionBuilderScreen: React.FC = () => {
 
         {/* Cue types */}
         <View style={styles.formGroup}>
-          <Text allowFontScaling={false} style={styles.label}>Cue types to use</Text>
-          <Text allowFontScaling={false} style={[styles.helperText, { marginBottom: 10 }]}>
+          <Text maxFontSizeMultiplier={1.35} style={styles.label}>Cue types to use</Text>
+          <Text maxFontSizeMultiplier={1.35} style={[styles.helperText, { marginBottom: 10 }]}>
             Pick the cues you want to use, or add your own. The plan orders them into a cueing hierarchy and shows when to fade them.
           </Text>
           <CueTypePicker
@@ -309,7 +309,7 @@ export const PedsSessionBuilderScreen: React.FC = () => {
 
         {/* Materials */}
         <View style={styles.formGroup}>
-          <Text allowFontScaling={false} style={styles.label}>Materials available</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.label}>Materials available</Text>
           <MultiPillGroup
             options={[...PEDS_MATERIALS, ...customMaterials]}
             selected={materials}
@@ -317,9 +317,9 @@ export const PedsSessionBuilderScreen: React.FC = () => {
             deletable={customMaterials}
             onDelete={deleteCustomMaterial}
           />
-          <Text allowFontScaling={false} style={styles.helperText}>Press and hold a material you typed in to remove it.</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.helperText}>Press and hold a material you typed in to remove it.</Text>
           <View style={styles.customMaterialRow}>
-            <TextInput allowFontScaling={false}
+            <TextInput maxFontSizeMultiplier={1.35}
               style={styles.customMaterialInput}
               placeholder="Add your own (e.g. bubbles, Play-Doh)"
               placeholderTextColor={colors.textMuted}
@@ -333,7 +333,7 @@ export const PedsSessionBuilderScreen: React.FC = () => {
               onPress={addCustomMaterial}
               disabled={!customInput.trim()}
             >
-              <Text allowFontScaling={false} style={styles.addMaterialButtonText}>+ Add</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.addMaterialButtonText}>+ Add</Text>
             </Pressable>
           </View>
         </View>
@@ -341,7 +341,7 @@ export const PedsSessionBuilderScreen: React.FC = () => {
         {/* AI disclaimer */}
         <View style={styles.aiDisclaimerBanner}>
           <Text allowFontScaling={false} style={styles.aiDisclaimerIcon}>⚠️</Text>
-          <Text allowFontScaling={false} style={styles.aiDisclaimerText}>
+          <Text maxFontSizeMultiplier={1.35} style={styles.aiDisclaimerText}>
             AI can make mistakes. As the licensed SLP, you are responsible for all clinical decisions. Always review the generated plan before use.
           </Text>
         </View>
@@ -351,10 +351,10 @@ export const PedsSessionBuilderScreen: React.FC = () => {
           {loading ? (
             <View style={styles.loadingRow}>
               <ActivityIndicator color={colors.surface} size="small" />
-              <Text allowFontScaling={false} style={styles.generateBtnText}>Generating…</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.generateBtnText}>Generating…</Text>
             </View>
           ) : (
-            <Text allowFontScaling={false} style={styles.generateBtnText}>⚡  Generate session plan</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.generateBtnText}>⚡  Generate session plan</Text>
           )}
         </Pressable>
 

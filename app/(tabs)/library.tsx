@@ -25,7 +25,7 @@ function PlansLocked() {
   return (
     <SafeAreaView edges={['top']} style={styles.container}>
       <View style={styles.header}>
-        <Text allowFontScaling={false} style={styles.screenTitle}>Plans</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Plans</Text>
       </View>
 
       <ScrollView
@@ -34,8 +34,8 @@ function PlansLocked() {
       >
         <View style={styles.lockCard}>
           <Text allowFontScaling={false} style={styles.lockIcon}>🔒</Text>
-          <Text allowFontScaling={false} style={styles.lockTitle}>Pro feature</Text>
-          <Text allowFontScaling={false} style={styles.lockBody}>
+          <Text maxFontSizeMultiplier={1.35} style={styles.lockTitle}>Pro feature</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.lockBody}>
             For only $9.99/month, unlock session plans, live data collection, SOAP note builder, and more.
           </Text>
 
@@ -43,17 +43,17 @@ function PlansLocked() {
             style={styles.unlockBtn}
             onPress={() => router.push('/paywall')}
           >
-            <Text allowFontScaling={false} style={styles.unlockBtnText}>Unlock EBP-SLP Pro</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.unlockBtnText}>Unlock EBP-SLP Pro</Text>
           </Pressable>
         </View>
 
-        <Text allowFontScaling={false} style={styles.featuresLabel}>WHAT'S INCLUDED IN PRO</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.featuresLabel}>WHAT'S INCLUDED IN PRO</Text>
         {proFeatures.map((f) => (
           <View key={f.title} style={styles.featureRow}>
             <Text allowFontScaling={false} style={styles.featureIcon}>{f.icon}</Text>
             <View style={styles.featureText}>
-              <Text allowFontScaling={false} style={styles.featureTitle}>{f.title}</Text>
-              <Text allowFontScaling={false} style={styles.featureBody}>{f.body}</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.featureTitle}>{f.title}</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.featureBody}>{f.body}</Text>
             </View>
           </View>
         ))}

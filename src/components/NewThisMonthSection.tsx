@@ -70,13 +70,13 @@ export const NewThisMonthSection: React.FC<{
   return (
     <>
       <View style={styles.sectionLabel}>
-        <Text allowFontScaling={false} style={styles.sectionLabelText}>✨ {heading}</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabelText}>✨ {heading}</Text>
         {seeAll ? (
           <Pressable hitSlop={8} onPress={seeAll}>
-            <Text allowFontScaling={false} style={styles.count}>See all {items.length} ›</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.count}>See all {items.length} ›</Text>
           </Pressable>
         ) : (
-          <Text allowFontScaling={false} style={styles.countMuted}>{items.length} new</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.countMuted}>{items.length} new</Text>
         )}
       </View>
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.scroll}>
@@ -93,7 +93,7 @@ export const NewThisMonthSection: React.FC<{
                   </Text>
                 </View>
                 <View style={styles.newPill}>
-                  <Text allowFontScaling={false} style={styles.newPillText}>NEW</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.newPillText}>NEW</Text>
                 </View>
                 <View style={{ flex: 1 }} />
                 {a.isTreatmentFocused !== false && (
@@ -117,8 +117,8 @@ export const NewThisMonthSection: React.FC<{
                   <SavedIcon color={saved ? colors.surface : colors.primaryDeep} size={12} filled={saved} />
                 </Pressable>
               </View>
-              <Text allowFontScaling={false} style={styles.title} numberOfLines={2}>{a.shortTitle}</Text>
-              <Text allowFontScaling={false} style={styles.meta} numberOfLines={1}>
+              <Text maxFontSizeMultiplier={1.35} style={styles.title} numberOfLines={2}>{a.shortTitle}</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.meta} numberOfLines={1}>
                 {both ? (peds ? 'Pediatric · ' : 'Adult · ') : ''}{a.areas[0]} · {a.authorShort} {a.year}
               </Text>
             </Pressable>
