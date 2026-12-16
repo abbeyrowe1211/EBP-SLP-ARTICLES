@@ -34,6 +34,7 @@ import { getDraft, type SessionDraft } from '@/services/sessionDraftStorage';
 import { hapticMedium } from '@/utils/haptics';
 import { MonthlyRecapModal } from '@/components/MonthlyRecapCard';
 import { getTodaysFact, type ResearchFact, type FactArticle } from '@/services/researchFact';
+import { syncWidgetFacts } from '@/services/widgetSync';
 import { refreshFactNotifications } from '@/services/factNotifications';
 import { refreshAowNotifications } from '@/services/articleOfWeekService';
 import { canSearchPatient } from '@/config/freePlans';
@@ -461,6 +462,7 @@ export const HomeScreen = () => {
       .catch(() => {});
     refreshFactNotifications();
     refreshAowNotifications();
+    syncWidgetFacts(practiceMode, articles as unknown as FactArticle[], pedsArticles as unknown as FactArticle[]);
     return () => { cancelled = true; };
   }, [practiceMode, articles.length, pedsArticles.length]);
 

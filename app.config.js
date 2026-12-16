@@ -9,7 +9,13 @@ module.exports = ({ config }) => {
     ...config,
     name: 'EBP Peds',
     scheme: 'ebpslppeds',
-    ios: { ...config.ios, bundleIdentifier: 'com.abbeyrowe.ebpslp.peds' },
+    ios: {
+      ...config.ios,
+      bundleIdentifier: 'com.abbeyrowe.ebpslp.peds',
+      // Separate App Group so the beta's widget never reads the App Store app's data.
+      entitlements: { ...(config.ios?.entitlements ?? {}), 'com.apple.security.application-groups': ['group.com.abbeyrowe.ebpslp.peds'] },
+    },
+    extra: { ...config.extra, appGroup: 'group.com.abbeyrowe.ebpslp.peds' },
     android: config.android ? { ...config.android, package: 'com.abbeyrowe.ebpslp.peds' } : config.android,
   };
 };
