@@ -636,7 +636,7 @@ export const BrowseScreen: React.FC<{ showAudienceSwitch?: boolean }> = ({ showA
                 style={gpStyles.input}
                 value={newGroupName}
                 onChangeText={setNewGroupName}
-                placeholder="e.g. Aphasia, Fluency, Favourites…"
+                placeholder="e.g. Aphasia, Fluency, Favorites…"
                 placeholderTextColor={colors.textMuted}
                 autoFocus
                 returnKeyType="done"

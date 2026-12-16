@@ -32,7 +32,7 @@ const STEPS = [
   {
     icon: '🔖',
     title: 'Save & long-press to group',
-    body: 'Tap the bookmark to save an article. Long-press any article to add it directly to one of your groups — great for organising by caseload.',
+    body: 'Tap the bookmark to save an article. Long-press any article to add it directly to one of your groups — great for organizing by caseload.',
   },
   {
     icon: '📁',
