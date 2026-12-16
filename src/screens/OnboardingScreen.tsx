@@ -193,7 +193,7 @@ const EvidenceSlide: React.FC = () => (
 
     <Text allowFontScaling={false} style={styles.sectionHeading}>Sources</Text>
     <Text allowFontScaling={false} style={styles.slideBody}>
-      All articles are drawn from peer-reviewed journals indexed in PubMed, aligned with ASHA's scope of practice for ${PEDS_ENABLED ? 'adult and pediatric speech-language pathology — from medical settings and private practice to early intervention and schools' : 'adult speech-language pathology, from medical settings to private practice'}. Each article is selected for its direct clinical applicability — not just academic interest. Every article in the app has been personally reviewed by the creator, a licensed medical SLP, before being included.
+      All articles are drawn from peer-reviewed journals indexed in PubMed, aligned with ASHA's scope of practice for {PEDS_ENABLED ? 'adult and pediatric speech-language pathology — from medical settings and private practice to early intervention and schools' : 'adult speech-language pathology, from medical settings to private practice'}. Each article is selected for its direct clinical applicability — not just academic interest. Every article in the app has been personally reviewed by the creator, a licensed medical SLP, before being included.
     </Text>
 
     <View style={styles.accessNote}>
