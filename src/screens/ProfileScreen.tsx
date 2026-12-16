@@ -909,7 +909,7 @@ export const ProfileScreen: React.FC = () => {
               <Text maxFontSizeMultiplier={1.35} style={styles.rankingNum}>2</Text>
               <View style={{ flex: 1 }}>
                 <Text maxFontSizeMultiplier={1.35} style={styles.rankingTitle}>Evidence level (within the same year)</Text>
-                <Text maxFontSizeMultiplier={1.35} style={styles.rankingDesc}>Level 1a (systematic reviews) ranks above 1b (RCTs), then Level 2 (cohort studies), then Level 3 (case studies). Stronger evidence rises to the top.</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.rankingDesc}>Level 1a (systematic reviews) ranks above 1b (RCTs), then Level 2 (controlled, single-case and cohort studies), then Level 3 (tutorials, expert reviews and descriptive studies). Stronger evidence rises to the top.</Text>
               </View>
             </View>
             <Text maxFontSizeMultiplier={1.35} style={[styles.rankingBody, { marginTop: 8 }]}>

@@ -539,9 +539,9 @@ export const HomeScreen = () => {
             source={require('../../assets/ebp-slp-logo.png')}
             style={styles.logoImg}
           />
-          <View>
-            <Text maxFontSizeMultiplier={1.35} style={styles.greetTitle}>Hi{profileName ? `, ${profileName.split(' ')[0]}` : ''}</Text>
-            <Text maxFontSizeMultiplier={1.35} style={styles.greetSub}>{todayNudge}</Text>
+          <View style={styles.greetWrap}>
+            <Text maxFontSizeMultiplier={1.35} style={styles.greetTitle} numberOfLines={1}>Hi{profileName ? `, ${profileName.split(' ')[0]}` : ''}</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.greetSub} numberOfLines={2}>{todayNudge}</Text>
           </View>
         </View>
 
@@ -901,8 +901,11 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'space-between',
   },
-  brandInline: { flexDirection: 'row', alignItems: 'center', gap: 10 },
-  appBarRight: { flexDirection: 'row', alignItems: 'center', gap: 8 },
+  // brandInline shrinks (greeting wraps) so the right-hand buttons always
+  // stay fully on screen with breathing room from the edge.
+  brandInline: { flexDirection: 'row', alignItems: 'center', gap: 10, flex: 1, minWidth: 0, marginRight: 10 },
+  greetWrap: { flex: 1, minWidth: 0 },
+  appBarRight: { flexDirection: 'row', alignItems: 'center', gap: 8, flexShrink: 0, paddingRight: 4 },
   streakChip: {
     backgroundColor: '#FFF7ED',
     borderWidth: 1.5,
