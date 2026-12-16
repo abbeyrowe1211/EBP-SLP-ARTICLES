@@ -103,15 +103,15 @@ export const AnnualUpgradeCard: React.FC = () => {
   return (
     <View style={styles.card}>
       <View style={styles.headerRow}>
-        <Text allowFontScaling={false} style={styles.label}>💜  THANKS FOR {eligible.months} MONTHS</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.label}>💜  THANKS FOR {eligible.months} MONTHS</Text>
         <Pressable hitSlop={12} onPress={snooze} accessibilityLabel="Not now">
-          <Text allowFontScaling={false} style={styles.close}>✕</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.close}>✕</Text>
         </Pressable>
       </View>
-      <Text allowFontScaling={false} style={styles.title}>
+      <Text maxFontSizeMultiplier={1.35} style={styles.title}>
         Switch to annual{savingsPct && savingsPct > 0 ? ` and save ${savingsPct}%` : ''}
       </Text>
-      <Text allowFontScaling={false} style={styles.body}>
+      <Text maxFontSizeMultiplier={1.35} style={styles.body}>
         {annualPkg.product.priceString}/year for everything in Pro. The change takes effect at your next
         renewal, so you won't be charged twice.
       </Text>
@@ -120,11 +120,11 @@ export const AnnualUpgradeCard: React.FC = () => {
           {busy ? (
             <ActivityIndicator color="#fff" />
           ) : (
-            <Text allowFontScaling={false} style={styles.primaryText}>Switch to annual</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.primaryText}>Switch to annual</Text>
           )}
         </Pressable>
         <Pressable style={styles.secondaryBtn} onPress={snooze} disabled={busy}>
-          <Text allowFontScaling={false} style={styles.secondaryText}>Not now</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.secondaryText}>Not now</Text>
         </Pressable>
       </View>
     </View>

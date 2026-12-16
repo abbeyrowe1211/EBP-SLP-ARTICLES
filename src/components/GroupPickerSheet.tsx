@@ -57,10 +57,10 @@ export const GroupPickerSheet: React.FC<Props> = ({ visible, articleIds, title, 
       <Pressable style={styles.backdrop} onPress={onClose} accessibilityLabel="Close" />
       <View style={[styles.sheet, adding && styles.sheetTyping]}>
         <View style={styles.handle} />
-        <Text allowFontScaling={false} style={styles.title}>
+        <Text maxFontSizeMultiplier={1.35} style={styles.title}>
           {title ?? (count === 1 ? 'Add to a group?' : `Add ${count} articles to a group`)}
         </Text>
-        <Text allowFontScaling={false} style={styles.sub}>Optional. Groups help you organize by diagnosis, caseload or project.</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.sub}>Optional. Groups help you organize by diagnosis, caseload or project.</Text>
 
         <ScrollView style={{ maxHeight: adding ? 150 : 300 }} contentContainerStyle={{ gap: 8 }} keyboardShouldPersistTaps="handled">
           {groups.map((g) => {
@@ -76,13 +76,13 @@ export const GroupPickerSheet: React.FC<Props> = ({ visible, articleIds, title, 
                 <View style={[styles.check, on && styles.checkOn]}>
                   {on && <Text allowFontScaling={false} style={styles.checkMark}>✓</Text>}
                 </View>
-                <Text allowFontScaling={false} style={styles.rowText} numberOfLines={1}>{g.name}</Text>
-                <Text allowFontScaling={false} style={styles.rowCount}>{g.articleIds.length}</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.rowText} numberOfLines={1}>{g.name}</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.rowCount}>{g.articleIds.length}</Text>
               </Pressable>
             );
           })}
           {groups.length === 0 && !adding && (
-            <Text allowFontScaling={false} style={styles.empty}>You don't have any groups yet.</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.empty}>You don't have any groups yet.</Text>
           )}
         </ScrollView>
 
@@ -100,17 +100,17 @@ export const GroupPickerSheet: React.FC<Props> = ({ visible, articleIds, title, 
               onSubmitEditing={addGroup}
             />
             <Pressable style={[styles.addBtn, !newName.trim() && { opacity: 0.5 }]} onPress={addGroup} disabled={!newName.trim()}>
-              <Text allowFontScaling={false} style={styles.addBtnText}>Add</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.addBtnText}>Add</Text>
             </Pressable>
           </View>
         ) : (
           <Pressable style={styles.newBtn} onPress={() => setAdding(true)} accessibilityRole="button">
-            <Text allowFontScaling={false} style={styles.newBtnText}>＋ New group</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.newBtnText}>＋ New group</Text>
           </Pressable>
         )}
 
         <Pressable style={styles.doneBtn} onPress={onClose} accessibilityRole="button">
-          <Text allowFontScaling={false} style={styles.doneText}>Done</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.doneText}>Done</Text>
         </Pressable>
       </View>
       </KeyboardAvoidingView>

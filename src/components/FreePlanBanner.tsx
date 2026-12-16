@@ -16,9 +16,9 @@ export function FreePlanBanner() {
       : "You've used your free session plans.";
   return (
     <View style={styles.banner}>
-      <Text allowFontScaling={false} style={styles.text}>⚡ {label}</Text>
+      <Text maxFontSizeMultiplier={1.35} style={styles.text}>⚡ {label}</Text>
       <Pressable onPress={() => router.push('/paywall')} hitSlop={8} accessibilityRole="button">
-        <Text allowFontScaling={false} style={styles.link}>Go Pro</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.link}>Go Pro</Text>
       </Pressable>
     </View>
   );

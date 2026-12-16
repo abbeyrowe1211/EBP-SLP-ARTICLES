@@ -73,18 +73,18 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
       {asTab ? (
         <View style={styles.tabHeader}>
           <View style={styles.tabTitleRow}>
-            <Text allowFontScaling={false} style={styles.tabTitle}>Browse</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.tabTitle}>Browse</Text>
           </View>
-          <Text allowFontScaling={false} style={styles.meta}>
+          <Text maxFontSizeMultiplier={1.35} style={styles.meta}>
             Pediatric research · {shown.length} {shown.length === 1 ? 'article' : 'articles'}
           </Text>
         </View>
       ) : (
         <View style={styles.topBar}>
           <Pressable onPress={() => router.back()}>
-            <Text allowFontScaling={false} style={styles.back}>← Back</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.back}>← Back</Text>
           </Pressable>
-          <Text allowFontScaling={false} style={styles.title}>Pediatric research</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.title}>Pediatric research</Text>
           <View style={{ width: 50 }} />
         </View>
       )}
@@ -93,7 +93,7 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
 
       <View style={styles.searchBar}>
         <SearchIcon color={colors.textMuted} size={18} />
-        <TextInput allowFontScaling={false}
+        <TextInput maxFontSizeMultiplier={1.35}
           style={styles.searchInput}
           placeholder="Search pediatric articles, authors, tags…"
           placeholderTextColor={colors.textMuted}
@@ -108,7 +108,7 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chips} style={styles.chipScroll}>
         {[null, ...PEDS_AREAS.map((a) => a.area)].map((a) => (
           <Pressable key={a ?? 'all'} style={[styles.chip, area === a && styles.chipOn]} onPress={() => pickArea(a)}>
-            <Text allowFontScaling={false} style={[styles.chipText, area === a && styles.chipTextOn]}>
+            <Text maxFontSizeMultiplier={1.35} style={[styles.chipText, area === a && styles.chipTextOn]}>
               {a ? pedsAreaMeta(a).chip : 'All areas'}
             </Text>
           </Pressable>
@@ -120,7 +120,7 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
             const id = d?.id ?? null;
             return (
               <Pressable key={id ?? 'all'} style={[styles.chip, styles.subChip, domain === id && styles.subChipOn]} onPress={() => setDomain(id)}>
-                <Text allowFontScaling={false} style={[styles.chipText, domain === id && styles.subChipTextOn]}>{d ? d.label : 'All language'}</Text>
+                <Text maxFontSizeMultiplier={1.35} style={[styles.chipText, domain === id && styles.subChipTextOn]}>{d ? d.label : 'All language'}</Text>
               </Pressable>
             );
           })}
@@ -131,7 +131,7 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
           const id = r?.id ?? null;
           return (
             <Pressable key={id ?? 'all'} style={[styles.chip, age === id && styles.chipOn]} onPress={() => setAge(id)}>
-              <Text allowFontScaling={false} style={[styles.chipText, age === id && styles.chipTextOn]}>{r ? r.short : 'All ages'}</Text>
+              <Text maxFontSizeMultiplier={1.35} style={[styles.chipText, age === id && styles.chipTextOn]}>{r ? r.short : 'All ages'}</Text>
             </Pressable>
           );
         })}
@@ -141,10 +141,10 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
         {shown.length === 0 ? (
           <View style={styles.empty}>
             <Text allowFontScaling={false} style={styles.emptyIcon}>🧸</Text>
-            <Text allowFontScaling={false} style={styles.emptyTitle}>
+            <Text maxFontSizeMultiplier={1.35} style={styles.emptyTitle}>
               {articles.length === 0 ? 'Pediatric library coming soon' : 'No articles match these filters'}
             </Text>
-            <Text allowFontScaling={false} style={styles.emptyBody}>
+            <Text maxFontSizeMultiplier={1.35} style={styles.emptyBody}>
               {articles.length === 0
                 ? 'Peer-reviewed pediatric and school-based research is being reviewed and added.'
                 : 'Try another keyword, area, language domain or age range.'}
@@ -190,14 +190,14 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
                     </Pressable>
                   </View>
                 </View>
-                <Text allowFontScaling={false} style={styles.cardTitle} numberOfLines={2}>{a.shortTitle}</Text>
-                <Text allowFontScaling={false} style={styles.cardMeta}>
+                <Text maxFontSizeMultiplier={1.35} style={styles.cardTitle} numberOfLines={2}>{a.shortTitle}</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.cardMeta}>
                   {a.authorShort} · {a.journal.split(',')[0]} · {a.year}
                 </Text>
-                <Text allowFontScaling={false} style={styles.cardAges}>
+                <Text maxFontSizeMultiplier={1.35} style={styles.cardAges}>
                   Ages {a.ageRanges.map((r) => AGE_RANGES.find((x) => x.id === r)?.short ?? r).join(' · ')} · {a.areas.map((x) => pedsAreaMeta(x).chip).join(', ')}
                 </Text>
-                <Text allowFontScaling={false} style={styles.cardSummary} numberOfLines={3}>{a.summary}</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.cardSummary} numberOfLines={3}>{a.summary}</Text>
               </Pressable>
             );
           })

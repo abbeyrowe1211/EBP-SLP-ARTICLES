@@ -141,15 +141,15 @@ export const AskLibraryScreen: React.FC = () => {
     <SafeAreaView edges={['top']} style={styles.container}>
       <View style={styles.topBar}>
         <Pressable onPress={() => router.back()} hitSlop={8} accessibilityRole="button">
-          <Text allowFontScaling={false} style={styles.back}>← Back</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.back}>← Back</Text>
         </Pressable>
-        <Text allowFontScaling={false} style={styles.title}>Ask the Library</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.title}>Ask the Library</Text>
         <View style={{ width: 60 }} />
       </View>
 
       <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
         <ScrollView ref={scrollRef} contentContainerStyle={styles.scroll} keyboardShouldPersistTaps="handled">
-          <Text allowFontScaling={false} style={styles.intro}>
+          <Text maxFontSizeMultiplier={1.35} style={styles.intro}>
             Ask a clinical question. Answers come only from articles in EBP-SLP, with sources you can open.
           </Text>
           {rawMode === 'both' && <BrowseAudienceSwitch />}
@@ -177,7 +177,7 @@ export const AskLibraryScreen: React.FC = () => {
                 accessibilityRole="button"
                 accessibilityLabel="Clear question"
               >
-                <Text allowFontScaling={false} style={styles.clearBtnText}>✕</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.clearBtnText}>✕</Text>
               </Pressable>
             )}
             </View>
@@ -187,11 +187,11 @@ export const AskLibraryScreen: React.FC = () => {
               disabled={!question.trim() || loading}
               accessibilityRole="button"
             >
-              <Text allowFontScaling={false} style={styles.askBtnText}>Ask</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.askBtnText}>Ask</Text>
             </Pressable>
           </View>
           {!premium && (
-            <Text allowFontScaling={false} style={styles.quota}>
+            <Text maxFontSizeMultiplier={1.35} style={styles.quota}>
               {asksRemaining > 0
                 ? `${asksRemaining} free question${asksRemaining === 1 ? '' : 's'} left`
                 : 'Free questions used. Go Pro for unlimited.'}
@@ -201,24 +201,24 @@ export const AskLibraryScreen: React.FC = () => {
           {loading && (
             <View style={styles.loading}>
               <ActivityIndicator color={colors.primaryDark} />
-              <Text allowFontScaling={false} style={styles.loadingText}>Reading the research…</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.loadingText}>Reading the research…</Text>
             </View>
           )}
-          {error && <Text allowFontScaling={false} style={styles.error}>{error}</Text>}
+          {error && <Text maxFontSizeMultiplier={1.35} style={styles.error}>{error}</Text>}
 
           {!loading && result && (
             <View style={styles.card}>
-              <Text allowFontScaling={false} style={styles.qLabel}>YOU ASKED</Text>
-              <Text allowFontScaling={false} style={styles.qText}>{result.question}</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.qLabel}>YOU ASKED</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.qText}>{result.question}</Text>
               {result.kind === 'answer' ? (
                 <>
-                  <Text allowFontScaling={false} style={styles.answer}>{result.answer}</Text>
-                  <Text allowFontScaling={false} style={styles.note}>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.answer}>{result.answer}</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.note}>
                     Drawn only from the articles below. Open them to check the details before you apply it.
                   </Text>
                 </>
               ) : (
-                <Text allowFontScaling={false} style={styles.answer}>
+                <Text maxFontSizeMultiplier={1.35} style={styles.answer}>
                   {result.sources.length
                     ? "The articles in the library don't directly answer this. These are the closest matches:"
                     : "Nothing in the library matches this yet. Try asking with different words."}
@@ -230,12 +230,12 @@ export const AskLibraryScreen: React.FC = () => {
           {!loading && result && result.kind === 'notCovered' && (
             <View style={styles.requestBox}>
               {requestState === 'sent' ? (
-                <Text allowFontScaling={false} style={styles.requestSent}>
+                <Text maxFontSizeMultiplier={1.35} style={styles.requestSent}>
                   ✓ Thanks! Your question was sent to EBP-SLP.
                 </Text>
               ) : (
                 <>
-                  <Text allowFontScaling={false} style={styles.requestLabel}>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.requestLabel}>
                     Didn't answer your question? Send it to EBP-SLP and we'll try to add an article on it next month!
                   </Text>
                   <TextInput
@@ -247,14 +247,14 @@ export const AskLibraryScreen: React.FC = () => {
                     placeholderTextColor={colors.textMuted}
                     accessibilityLabel="Question to send"
                   />
-                  <Text allowFontScaling={false} style={styles.requestNote}>Please don't include names or other patient details.</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.requestNote}>Please don't include names or other patient details.</Text>
                   <Pressable
                     style={[styles.requestBtn, (!requestText.trim() || requestState === 'sending') && { opacity: 0.5 }]}
                     onPress={sendRequest}
                     disabled={!requestText.trim() || requestState === 'sending'}
                     accessibilityRole="button"
                   >
-                    <Text allowFontScaling={false} style={styles.requestBtnText}>
+                    <Text maxFontSizeMultiplier={1.35} style={styles.requestBtnText}>
                       {requestState === 'sending' ? 'Sending…' : '✉️  Send to EBP-SLP'}
                     </Text>
                   </Pressable>
@@ -265,7 +265,7 @@ export const AskLibraryScreen: React.FC = () => {
 
           {!loading && result && result.sources.length > 0 && (
             <View style={{ gap: 8 }}>
-              <Text allowFontScaling={false} style={styles.sectionLabel}>
+              <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>
                 {result.kind === 'answer' ? 'SOURCES' : 'CLOSEST ARTICLES'}
               </Text>
               {result.sources.map((s, i) => {
@@ -273,21 +273,21 @@ export const AskLibraryScreen: React.FC = () => {
                 const ev = EVIDENCE_COLORS[s.evidenceLevel as Article['evidenceLevel']];
                 return (
                   <Pressable key={s.id} style={styles.source} onPress={() => openArticle(s)} accessibilityRole="button">
-                    <Text allowFontScaling={false} style={styles.sourceNum}>[{i + 1}]</Text>
+                    <Text maxFontSizeMultiplier={1.35} style={styles.sourceNum}>[{i + 1}]</Text>
                     <View style={{ flex: 1, gap: 4 }}>
-                      <Text allowFontScaling={false} style={styles.sourceTitle} numberOfLines={2}>{s.shortTitle}</Text>
-                      <Text allowFontScaling={false} style={styles.sourceMeta}>
+                      <Text maxFontSizeMultiplier={1.35} style={styles.sourceTitle} numberOfLines={2}>{s.shortTitle}</Text>
+                      <Text maxFontSizeMultiplier={1.35} style={styles.sourceMeta}>
                         {s.authorShort}, {s.year} · {s.peds ? 'Pediatric' : 'Adult'}
                       </Text>
                       {ev && (
                         <View style={[styles.evBadge, { backgroundColor: ev.bg }]}>
-                          <Text allowFontScaling={false} style={[styles.evText, { color: ev.text }]}>
+                          <Text maxFontSizeMultiplier={1.35} style={[styles.evText, { color: ev.text }]}>
                             {EVIDENCE_LABELS[s.evidenceLevel as Article['evidenceLevel']]}
                           </Text>
                         </View>
                       )}
                     </View>
-                    <Text allowFontScaling={false} style={styles.chev}>›</Text>
+                    <Text maxFontSizeMultiplier={1.35} style={styles.chev}>›</Text>
                   </Pressable>
                 );
               })}
@@ -296,10 +296,10 @@ export const AskLibraryScreen: React.FC = () => {
 
           {!result && !loading && (
             <View style={{ gap: 8 }}>
-              <Text allowFontScaling={false} style={styles.sectionLabel}>TRY ASKING</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>TRY ASKING</Text>
               {examples.map((ex) => (
                 <Pressable key={ex} style={styles.example} onPress={() => { setQuestion(ex); ask(ex); }} accessibilityRole="button">
-                  <Text allowFontScaling={false} style={styles.exampleText}>{ex}</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.exampleText}>{ex}</Text>
                 </Pressable>
               ))}
             </View>

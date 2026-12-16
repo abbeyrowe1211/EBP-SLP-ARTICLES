@@ -14,7 +14,7 @@ export default function ArticleRoute() {
   if (!article) {
     return (
       <SafeAreaView style={styles.notFound}>
-        <Text allowFontScaling={false} style={styles.notFoundText}>Article not found.</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.notFoundText}>Article not found.</Text>
       </SafeAreaView>
     );
   }

@@ -92,20 +92,20 @@ export const WalkthroughModal: React.FC<Props> = ({ visible, onDone }) => {
           </View>
 
           <Text allowFontScaling={false} style={styles.stepIcon}>{current.icon}</Text>
-          <Text allowFontScaling={false} style={styles.title}>{current.title}</Text>
-          <Text allowFontScaling={false} style={styles.body}>{current.body}</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.title}>{current.title}</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.body}>{current.body}</Text>
 
           <View style={styles.actions}>
             {!isLast && (
               <Pressable style={styles.skipBtn} onPress={skip}>
-                <Text allowFontScaling={false} style={styles.skipText}>Skip</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.skipText}>Skip</Text>
               </Pressable>
             )}
             <Pressable
               style={[styles.nextBtn, isLast && { flex: 1 }]}
               onPress={next}
             >
-              <Text allowFontScaling={false} style={styles.nextText}>{isLast ? 'Get started →' : 'Next →'}</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.nextText}>{isLast ? 'Get started →' : 'Next →'}</Text>
             </Pressable>
           </View>
         </View>

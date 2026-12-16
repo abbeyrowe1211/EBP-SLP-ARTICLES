@@ -38,26 +38,26 @@ export const NewResearchScreen = () => {
     <SafeAreaView style={styles.container} edges={['top']}>
       <View style={styles.header}>
         <Pressable style={styles.backBtn} onPress={() => router.back()} hitSlop={10}>
-          <Text allowFontScaling={false} style={styles.backText}>‹ Back</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.backText}>‹ Back</Text>
         </Pressable>
       </View>
 
       <ScrollView contentContainerStyle={styles.scroll} showsVerticalScrollIndicator={false}>
-        <Text allowFontScaling={false} style={styles.eyebrow}>✨ MONTHLY RESEARCH DROP</Text>
-        <Text allowFontScaling={false} style={styles.title}>{drop ? drop.heading : 'New research'}</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.eyebrow}>✨ MONTHLY RESEARCH DROP</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.title}>{drop ? drop.heading : 'New research'}</Text>
 
         {!drop ? (
           <View style={styles.empty}>
-            <Text allowFontScaling={false} style={styles.emptyText}>
+            <Text maxFontSizeMultiplier={1.35} style={styles.emptyText}>
               New articles land on the 1st of every month. Check back soon!
             </Text>
             <Pressable style={styles.browseBtn} onPress={() => router.push('/(tabs)/browse')}>
-              <Text allowFontScaling={false} style={styles.browseText}>Browse the library</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.browseText}>Browse the library</Text>
             </Pressable>
           </View>
         ) : (
           <>
-            <Text allowFontScaling={false} style={styles.sub}>
+            <Text maxFontSizeMultiplier={1.35} style={styles.sub}>
               {drop.articles.length} new peer-reviewed article{drop.articles.length === 1 ? '' : 's'}, graded by evidence level. Tap any one to read it.
             </Text>
 
@@ -67,7 +67,7 @@ export const NewResearchScreen = () => {
                   const on = area === a;
                   return (
                     <Pressable key={a ?? 'all'} onPress={() => setArea(a)} style={[styles.chip, on && styles.chipOn]}>
-                      <Text allowFontScaling={false} style={[styles.chipText, on && styles.chipTextOn]}>
+                      <Text maxFontSizeMultiplier={1.35} style={[styles.chipText, on && styles.chipTextOn]}>
                         {a ?? `All (${drop.articles.length})`}
                       </Text>
                     </Pressable>
@@ -90,12 +90,12 @@ export const NewResearchScreen = () => {
                         {EVIDENCE_LABELS[a.evidenceLevel]}
                       </Text>
                     </View>
-                    <Text allowFontScaling={false} style={styles.area}>{a.areas.join(' · ')}</Text>
+                    <Text maxFontSizeMultiplier={1.35} style={styles.area}>{a.areas.join(' · ')}</Text>
                   </View>
-                  <Text allowFontScaling={false} style={styles.cardTitle}>{a.shortTitle}</Text>
-                  <Text allowFontScaling={false} style={styles.meta}>{a.authorShort} · {a.journal} · {a.year}</Text>
-                  <Text allowFontScaling={false} style={styles.summary} numberOfLines={3}>{firstSentence(a.summary)}</Text>
-                  <Text allowFontScaling={false} style={styles.read}>Read article →</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.cardTitle}>{a.shortTitle}</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.meta}>{a.authorShort} · {a.journal} · {a.year}</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.summary} numberOfLines={3}>{firstSentence(a.summary)}</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.read}>Read article →</Text>
                 </Pressable>
               );
             })}

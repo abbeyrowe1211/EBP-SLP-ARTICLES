@@ -61,8 +61,8 @@ export const TopicRequestCard: React.FC = () => {
       <Pressable style={styles.card} onPress={() => setOpen(true)}>
         <Text allowFontScaling={false} style={styles.icon}>🔎</Text>
         <View style={{ flex: 1 }}>
-          <Text allowFontScaling={false} style={styles.title}>Request a research topic</Text>
-          <Text allowFontScaling={false} style={styles.sub}>
+          <Text maxFontSizeMultiplier={1.35} style={styles.title}>Request a research topic</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.sub}>
             Tell us what you want evidence on — we search for it in the next monthly update.
           </Text>
         </View>
@@ -72,23 +72,23 @@ export const TopicRequestCard: React.FC = () => {
       <Modal visible={open} animationType="slide" presentationStyle="pageSheet" onRequestClose={close}>
         <KeyboardAvoidingView style={styles.sheet} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
           <View style={styles.sheetHeader}>
-            <Text allowFontScaling={false} style={styles.sheetTitle}>Request a topic</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.sheetTitle}>Request a topic</Text>
             <Pressable hitSlop={12} onPress={close}>
-              <Text allowFontScaling={false} style={styles.done}>{state === 'sent' ? 'Done' : 'Cancel'}</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.done}>{state === 'sent' ? 'Done' : 'Cancel'}</Text>
             </Pressable>
           </View>
 
           {state === 'sent' ? (
             <View style={styles.sentBox}>
               <Text allowFontScaling={false} style={styles.sentEmoji}>💜</Text>
-              <Text allowFontScaling={false} style={styles.sentTitle}>Request received!</Text>
-              <Text allowFontScaling={false} style={styles.sentBody}>
+              <Text maxFontSizeMultiplier={1.35} style={styles.sentTitle}>Request received!</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.sentBody}>
                 We'll look for strong research on this in the next monthly update. New articles land on the 1st.
               </Text>
             </View>
           ) : (
             <>
-              <Text allowFontScaling={false} style={styles.fieldLabel}>What do you want research on?</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.fieldLabel}>What do you want research on?</Text>
               <TextInput
                 allowFontScaling={false}
                 style={[styles.input, styles.inputTall]}
@@ -99,11 +99,11 @@ export const TopicRequestCard: React.FC = () => {
                 multiline
                 maxLength={500}
               />
-              <Text allowFontScaling={false} style={styles.hint}>
+              <Text maxFontSizeMultiplier={1.35} style={styles.hint}>
                 Please don't include any patient-identifying details.
               </Text>
 
-              <Text allowFontScaling={false} style={styles.fieldLabel}>Area (optional)</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.fieldLabel}>Area (optional)</Text>
               <View style={styles.chips}>
                 {AREAS.map((a) => (
                   <Pressable
@@ -111,12 +111,12 @@ export const TopicRequestCard: React.FC = () => {
                     onPress={() => setArea(area === a ? undefined : a)}
                     style={[styles.chip, area === a && styles.chipOn]}
                   >
-                    <Text allowFontScaling={false} style={[styles.chipText, area === a && styles.chipTextOn]}>{a}</Text>
+                    <Text maxFontSizeMultiplier={1.35} style={[styles.chipText, area === a && styles.chipTextOn]}>{a}</Text>
                   </Pressable>
                 ))}
               </View>
 
-              <Text allowFontScaling={false} style={styles.fieldLabel}>Your setting (optional)</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.fieldLabel}>Your setting (optional)</Text>
               <TextInput
                 allowFontScaling={false}
                 style={styles.input}
@@ -128,7 +128,7 @@ export const TopicRequestCard: React.FC = () => {
               />
 
               {state === 'error' && (
-                <Text allowFontScaling={false} style={styles.error}>
+                <Text maxFontSizeMultiplier={1.35} style={styles.error}>
                   Couldn't send right now.{' '}
                   <Text style={styles.link} onPress={emailFallback}>Send by email instead</Text>
                 </Text>
@@ -142,7 +142,7 @@ export const TopicRequestCard: React.FC = () => {
                 {state === 'sending' ? (
                   <ActivityIndicator color="#fff" />
                 ) : (
-                  <Text allowFontScaling={false} style={styles.sendText}>Send request</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.sendText}>Send request</Text>
                 )}
               </Pressable>
             </>

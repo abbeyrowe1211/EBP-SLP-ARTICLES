@@ -50,7 +50,7 @@ export const PillGroup: React.FC<{
         style={[styles.pill, selected === opt && styles.pillActive]}
         onPress={() => onSelect(opt)}
       >
-        <Text allowFontScaling={false} style={[styles.pillText, selected === opt && styles.pillTextActive]}>
+        <Text maxFontSizeMultiplier={1.35} style={[styles.pillText, selected === opt && styles.pillTextActive]}>
           {opt}
         </Text>
       </Pressable>
@@ -78,7 +78,7 @@ export const MultiPillGroup: React.FC<{
           onLongPress={canDelete ? () => onDelete?.(opt) : undefined}
           delayLongPress={400}
         >
-          <Text allowFontScaling={false} style={[styles.pillText, active && styles.pillTextActive]}>{opt}</Text>
+          <Text maxFontSizeMultiplier={1.35} style={[styles.pillText, active && styles.pillTextActive]}>{opt}</Text>
         </Pressable>
       );
     })}
@@ -129,7 +129,7 @@ export const CheckList: React.FC<{
           </View>
           <View style={{ flex: 1 }}>
             <Text allowFontScaling={false} style={[styles.dropdownText, active && styles.dropdownTextActive]}>{o.label}</Text>
-            {!!o.hint && <Text allowFontScaling={false} style={styles.checkHint}>{o.hint}</Text>}
+            {!!o.hint && <Text maxFontSizeMultiplier={1.35} style={styles.checkHint}>{o.hint}</Text>}
           </View>
         </Pressable>
       );
@@ -155,19 +155,19 @@ export const SmartGoalBox: React.FC<{
   placeholder: string;
 }> = ({ value, onChange, placeholder }) => (
   <View style={styles.smartBox}>
-    <Text allowFontScaling={false} style={styles.smartTitle}>Write it as a SMART goal</Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.smartTitle}>Write it as a SMART goal</Text>
     <View style={styles.smartRow}>
       {SMART_LETTERS.map(([l, w]) => (
         <View key={l} style={styles.smartItem}>
-          <Text allowFontScaling={false} style={styles.smartLetter}>{l}</Text>
-          <Text allowFontScaling={false} style={styles.smartWord}>{w}</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.smartLetter}>{l}</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.smartWord}>{w}</Text>
         </View>
       ))}
     </View>
     <Pressable onPress={() => Linking.openURL(ASHA_SMART_GOALS_URL)} hitSlop={6}>
-      <Text allowFontScaling={false} style={styles.smartLink}>ASHA: Writing SMART goals ↗</Text>
+      <Text maxFontSizeMultiplier={1.35} style={styles.smartLink}>ASHA: Writing SMART goals ↗</Text>
     </Pressable>
-    <TextInput allowFontScaling={false}
+    <TextInput maxFontSizeMultiplier={1.35}
       style={styles.smartInput}
       value={value}
       onChangeText={onChange}
@@ -176,7 +176,7 @@ export const SmartGoalBox: React.FC<{
       multiline
       textAlignVertical="top"
     />
-    <Text allowFontScaling={false} style={styles.helperText}>
+    <Text maxFontSizeMultiplier={1.35} style={styles.helperText}>
       Optional. Saved with this plan for your reference only. It isn't used to generate the plan. Don't include names or other identifiers.
     </Text>
   </View>
@@ -194,7 +194,7 @@ export const DropdownWithOther: React.FC<{
   <>
     <DropdownSelect options={[...options, 'Other']} selected={selected} onSelect={onSelect} />
     {selected === 'Other' && (
-      <TextInput allowFontScaling={false}
+      <TextInput maxFontSizeMultiplier={1.35}
         style={[styles.customMaterialInput, { flex: 0, marginTop: 10 }]}
         value={otherText}
         onChangeText={onOtherText}
@@ -261,14 +261,14 @@ export const CueTypePicker: React.FC<{
               </View>
               <View style={{ flex: 1 }}>
                 <Text allowFontScaling={false} style={[styles.dropdownText, active && styles.dropdownTextActive]}>{o.label}</Text>
-                {!!o.hint && <Text allowFontScaling={false} style={styles.checkHint}>{o.hint}</Text>}
+                {!!o.hint && <Text maxFontSizeMultiplier={1.35} style={styles.checkHint}>{o.hint}</Text>}
               </View>
             </Pressable>
           );
         })}
       </View>
       <View style={styles.customMaterialRow}>
-        <TextInput allowFontScaling={false}
+        <TextInput maxFontSizeMultiplier={1.35}
           style={styles.customMaterialInput}
           placeholder={placeholder}
           placeholderTextColor={colors.textMuted}
@@ -282,10 +282,10 @@ export const CueTypePicker: React.FC<{
           onPress={add}
           disabled={!input.trim()}
         >
-          <Text allowFontScaling={false} style={styles.addMaterialButtonText}>+ Add</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.addMaterialButtonText}>+ Add</Text>
         </Pressable>
       </View>
-      <Text allowFontScaling={false} style={styles.helperText}>
+      <Text maxFontSizeMultiplier={1.35} style={styles.helperText}>
         The cues you check here become your cue buttons in data collection, along with Independent and Dependent.
       </Text>
     </>
@@ -335,7 +335,7 @@ export const GeneratingBar: React.FC<{ visible: boolean }> = ({ visible }) => {
 
   return (
     <View style={styles.progressWrapper}>
-      <Text allowFontScaling={false} style={styles.progressMsg}>{LOADING_MESSAGES[msgIndex]}</Text>
+      <Text maxFontSizeMultiplier={1.35} style={styles.progressMsg}>{LOADING_MESSAGES[msgIndex]}</Text>
       <View style={styles.progressTrack}>
         <Animated.View
           style={[
@@ -505,7 +505,7 @@ export const SessionBuilderScreen: React.FC = () => {
   if (!article) {
     return (
       <SafeAreaView style={styles.container}>
-        <Text allowFontScaling={false} style={{ padding: 24, color: colors.textMuted }}>Article not found.</Text>
+        <Text maxFontSizeMultiplier={1.35} style={{ padding: 24, color: colors.textMuted }}>Article not found.</Text>
       </SafeAreaView>
     );
   }
@@ -515,9 +515,9 @@ export const SessionBuilderScreen: React.FC = () => {
       {/* Header */}
       <View style={styles.topBar}>
         <Pressable onPress={() => router.back()}>
-          <Text allowFontScaling={false} style={styles.backText}>← Article</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.backText}>← Article</Text>
         </Pressable>
-        <Text allowFontScaling={false} style={styles.screenTitle}>Build session</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Build session</Text>
         <View style={{ width: 60 }} />
       </View>
       <FreePlanBanner />
@@ -535,8 +535,8 @@ export const SessionBuilderScreen: React.FC = () => {
 
         {/* Citation banner */}
         <View style={styles.citationBanner}>
-          <Text allowFontScaling={false} style={styles.citationText}>
-            <Text allowFontScaling={false} style={styles.citationLabel}>Built on: </Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.citationText}>
+            <Text maxFontSizeMultiplier={1.35} style={styles.citationLabel}>Built on: </Text>
             {article.shortTitle} · {article.authorShort} ({article.year})
           </Text>
         </View>
@@ -545,8 +545,8 @@ export const SessionBuilderScreen: React.FC = () => {
         <View style={styles.phiBanner}>
           <Text allowFontScaling={false} style={styles.phiIcon}>🛡</Text>
           <View style={{ flex: 1 }}>
-            <Text allowFontScaling={false} style={styles.phiBold}>Do not enter patient information.</Text>
-            <Text allowFontScaling={false} style={styles.phiBody}>
+            <Text maxFontSizeMultiplier={1.35} style={styles.phiBold}>Do not enter patient information.</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.phiBody}>
               No names, dates of birth, MRNs, or identifiers. EBP-SLP is a clinical reference tool, not a documentation system.
             </Text>
           </View>
@@ -554,7 +554,7 @@ export const SessionBuilderScreen: React.FC = () => {
 
         {/* Session length */}
         <View style={styles.formGroup}>
-          <Text allowFontScaling={false} style={styles.label}>Session length</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.label}>Session length</Text>
           <PillGroup
             options={SESSION_LENGTHS}
             selected={sessionLength}
@@ -564,13 +564,13 @@ export const SessionBuilderScreen: React.FC = () => {
 
         {/* Severity */}
         <View style={styles.formGroup}>
-          <Text allowFontScaling={false} style={styles.label}>Patient severity</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.label}>Patient severity</Text>
           <PillGroup options={SEVERITIES} selected={severity} onSelect={setSeverity} />
         </View>
 
         {/* Setting */}
         <View style={styles.formGroup}>
-          <Text allowFontScaling={false} style={styles.label}>Setting</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.label}>Setting</Text>
           <PillGroup
             options={customSetting && !SETTINGS.includes(customSetting) ? [...SETTINGS, customSetting] : SETTINGS}
             selected={setting}
@@ -580,14 +580,14 @@ export const SessionBuilderScreen: React.FC = () => {
 
         {/* Functional goal — multi-select */}
         <View style={styles.formGroup}>
-          <Text allowFontScaling={false} style={styles.label}>Your goal</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.label}>Your goal</Text>
           <SmartGoalBox
             value={clinicianGoal}
             onChange={setClinicianGoal}
             placeholder="e.g. Patient will name 8/10 functional items with min verbal cues across 3 consecutive sessions within 8 weeks."
           />
-          <Text allowFontScaling={false} style={styles.label}>Functional goal targets</Text>
-          <Text allowFontScaling={false} style={[styles.helperText, { marginBottom: 10 }]}>
+          <Text maxFontSizeMultiplier={1.35} style={styles.label}>Functional goal targets</Text>
+          <Text maxFontSizeMultiplier={1.35} style={[styles.helperText, { marginBottom: 10 }]}>
             Select one or more goal areas for this session. These shape the plan.
           </Text>
           <View style={styles.dropdownWrap}>
@@ -617,7 +617,7 @@ export const SessionBuilderScreen: React.FC = () => {
 
         {/* Time post-onset */}
         <View style={styles.formGroup}>
-          <Text allowFontScaling={false} style={styles.label}>Time post-onset</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.label}>Time post-onset</Text>
           <DropdownSelect
             options={TIME_POST_ONSET}
             selected={timePostOnset}
@@ -627,7 +627,7 @@ export const SessionBuilderScreen: React.FC = () => {
 
         {/* Cueing approach */}
         <View style={styles.formGroup}>
-          <Text allowFontScaling={false} style={styles.label}>Cueing approach</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.label}>Cueing approach</Text>
           <DropdownWithOther
             options={CUEING_APPROACHES}
             selected={cueingApproach}
@@ -640,8 +640,8 @@ export const SessionBuilderScreen: React.FC = () => {
 
         {/* Cue types */}
         <View style={styles.formGroup}>
-          <Text allowFontScaling={false} style={styles.label}>Cue types to use</Text>
-          <Text allowFontScaling={false} style={[styles.helperText, { marginBottom: 10 }]}>
+          <Text maxFontSizeMultiplier={1.35} style={styles.label}>Cue types to use</Text>
+          <Text maxFontSizeMultiplier={1.35} style={[styles.helperText, { marginBottom: 10 }]}>
             Pick the cues you want to use, or add your own. The plan orders them into a cueing hierarchy and shows when to fade them.
           </Text>
           <CueTypePicker
@@ -656,7 +656,7 @@ export const SessionBuilderScreen: React.FC = () => {
 
         {/* Materials */}
         <View style={styles.formGroup}>
-          <Text allowFontScaling={false} style={styles.label}>Materials available</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.label}>Materials available</Text>
           <MultiPillGroup
             options={[...MATERIALS, ...customMaterials]}
             selected={materials}
@@ -664,9 +664,9 @@ export const SessionBuilderScreen: React.FC = () => {
             deletable={customMaterials}
             onDelete={deleteCustomMaterial}
           />
-          <Text allowFontScaling={false} style={styles.helperText}>Press and hold a material you typed in to remove it.</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.helperText}>Press and hold a material you typed in to remove it.</Text>
           <View style={styles.customMaterialRow}>
-            <TextInput allowFontScaling={false}
+            <TextInput maxFontSizeMultiplier={1.35}
               style={styles.customMaterialInput}
               placeholder="Add your own (e.g. kitchen utensils)"
               placeholderTextColor={colors.textMuted}
@@ -680,7 +680,7 @@ export const SessionBuilderScreen: React.FC = () => {
               onPress={addCustomMaterial}
               disabled={!customMaterialInput.trim()}
             >
-              <Text allowFontScaling={false} style={styles.addMaterialButtonText}>+ Add</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.addMaterialButtonText}>+ Add</Text>
             </Pressable>
           </View>
         </View>
@@ -688,7 +688,7 @@ export const SessionBuilderScreen: React.FC = () => {
         {/* AI disclaimer — always visible */}
         <View style={styles.aiDisclaimerBanner}>
           <Text allowFontScaling={false} style={styles.aiDisclaimerIcon}>⚠️</Text>
-          <Text allowFontScaling={false} style={styles.aiDisclaimerText}>
+          <Text maxFontSizeMultiplier={1.35} style={styles.aiDisclaimerText}>
             AI can make mistakes. As the licensed SLP, you are responsible for all clinical decisions. Always review the generated plan before use.
           </Text>
         </View>
@@ -702,10 +702,10 @@ export const SessionBuilderScreen: React.FC = () => {
           {loading ? (
             <View style={styles.loadingRow}>
               <ActivityIndicator color={colors.surface} size="small" />
-              <Text allowFontScaling={false} style={styles.generateBtnText}>Generating…</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.generateBtnText}>Generating…</Text>
             </View>
           ) : (
-            <Text allowFontScaling={false} style={styles.generateBtnText}>⚡  Generate session plan</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.generateBtnText}>⚡  Generate session plan</Text>
           )}
         </Pressable>
 

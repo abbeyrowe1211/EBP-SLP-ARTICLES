@@ -60,32 +60,32 @@ const StepCard: React.FC<{
   <View style={styles.stepCard}>
     <View style={styles.stepHeader}>
       <View style={styles.stepNumCircle}>
-        <Text allowFontScaling={false} style={styles.stepNum}>{number}</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.stepNum}>{number}</Text>
       </View>
       {editable ? (
-        <TextInput allowFontScaling={false}
+        <TextInput maxFontSizeMultiplier={1.35}
           style={[styles.stepTitle, styles.editableInput, { flex: 1 }]}
           value={title}
           onChangeText={onChangeTitle}
           multiline
         />
       ) : (
-        <Text allowFontScaling={false} style={styles.stepTitle}>{title}</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.stepTitle}>{title}</Text>
       )}
       <View style={styles.stepTimeBadge}>
         {editable ? (
-          <TextInput allowFontScaling={false}
+          <TextInput maxFontSizeMultiplier={1.35}
             style={styles.stepTimeInput}
             value={duration}
             onChangeText={onChangeDuration}
           />
         ) : (
-          <Text allowFontScaling={false} style={styles.stepTimeText}>{duration}</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.stepTimeText}>{duration}</Text>
         )}
       </View>
     </View>
     {editable ? (
-      <TextInput allowFontScaling={false}
+      <TextInput maxFontSizeMultiplier={1.35}
         style={[styles.stepInstructions, styles.editableInput]}
         value={instructions}
         onChangeText={onChangeInstructions}
@@ -93,13 +93,13 @@ const StepCard: React.FC<{
         textAlignVertical="top"
       />
     ) : (
-      <Text allowFontScaling={false} style={styles.stepInstructions}>{instructions}</Text>
+      <Text maxFontSizeMultiplier={1.35} style={styles.stepInstructions}>{instructions}</Text>
     )}
     {(showWhyNotes || editable) && (!!whyNote || editable) && (
       <View style={styles.whyRow}>
-        <Text allowFontScaling={false} style={styles.whyLabel}>Why: </Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.whyLabel}>Why: </Text>
         {editable ? (
-          <TextInput allowFontScaling={false}
+          <TextInput maxFontSizeMultiplier={1.35}
             style={[styles.whyText, styles.editableInput, { flex: 1 }]}
             value={whyNote}
             onChangeText={onChangeWhyNote}
@@ -108,7 +108,7 @@ const StepCard: React.FC<{
             placeholderTextColor={colors.textMuted}
           />
         ) : (
-          <Text allowFontScaling={false} style={styles.whyText}>{whyNote}</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.whyText}>{whyNote}</Text>
         )}
       </View>
     )}
@@ -122,9 +122,9 @@ const InfoPanel: React.FC<{
   onChangeBody?: (v: string) => void;
 }> = ({ title, body, editable, onChangeBody }) => (
   <View style={styles.infoPanel}>
-    <Text allowFontScaling={false} style={styles.infoPanelTitle}>{title}</Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.infoPanelTitle}>{title}</Text>
     {editable ? (
-      <TextInput allowFontScaling={false}
+      <TextInput maxFontSizeMultiplier={1.35}
         style={[styles.infoPanelBody, styles.editableInput]}
         value={body}
         onChangeText={onChangeBody}
@@ -134,7 +134,7 @@ const InfoPanel: React.FC<{
         placeholderTextColor={colors.textMuted}
       />
     ) : (
-      <Text allowFontScaling={false} style={styles.infoPanelBody}>{body}</Text>
+      <Text maxFontSizeMultiplier={1.35} style={styles.infoPanelBody}>{body}</Text>
     )}
   </View>
 );
@@ -187,15 +187,15 @@ const SaveModal: React.FC<SaveModalProps> = ({
         <View style={styles.modalSheet}>
           <View style={styles.modalHandle} />
 
-          <Text allowFontScaling={false} style={styles.modalTitle}>Save to Plans</Text>
-          <Text allowFontScaling={false} style={styles.modalSubtitle}>
+          <Text maxFontSizeMultiplier={1.35} style={styles.modalTitle}>Save to Plans</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.modalSubtitle}>
             Name your treatment approach or group — no patient names.
           </Text>
 
           {/* Existing label chips */}
           {existingLabels.length > 0 && (
             <View style={styles.existingSection}>
-              <Text allowFontScaling={false} style={styles.existingLabel}>EXISTING PLANS</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.existingLabel}>EXISTING PLANS</Text>
               <View style={styles.chipRow}>
                 {existingLabels.map((l) => (
                   <Pressable
@@ -206,7 +206,7 @@ const SaveModal: React.FC<SaveModalProps> = ({
                     ]}
                     onPress={() => setLabel(l)}
                   >
-                    <Text allowFontScaling={false}
+                    <Text maxFontSizeMultiplier={1.35}
                       style={[
                         styles.labelChipText,
                         label === l && styles.labelChipTextSelected,
@@ -221,7 +221,7 @@ const SaveModal: React.FC<SaveModalProps> = ({
           )}
 
           {/* New label input */}
-          <TextInput allowFontScaling={false}
+          <TextInput maxFontSizeMultiplier={1.35}
             style={styles.labelInput}
             value={label}
             onChangeText={(t) => setLabel(t)}
@@ -235,7 +235,7 @@ const SaveModal: React.FC<SaveModalProps> = ({
           {/* Actions */}
           <View style={styles.modalActions}>
             <Pressable style={styles.cancelBtn} onPress={onClose}>
-              <Text allowFontScaling={false} style={styles.cancelBtnText}>Cancel</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.cancelBtnText}>Cancel</Text>
             </Pressable>
             <Pressable
               style={[styles.confirmBtn, saving && styles.confirmBtnDisabled]}
@@ -245,7 +245,7 @@ const SaveModal: React.FC<SaveModalProps> = ({
               {saving ? (
                 <ActivityIndicator color={colors.surface} size="small" />
               ) : (
-                <Text allowFontScaling={false} style={styles.confirmBtnText}>Save</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.confirmBtnText}>Save</Text>
               )}
             </Pressable>
           </View>
@@ -729,12 +729,12 @@ export const SessionPlanScreen: React.FC = () => {
       <SafeAreaView style={styles.container}>
         <View style={styles.topBar}>
           <Pressable onPress={() => router.back()}>
-            <Text allowFontScaling={false} style={styles.backText}>← Back</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.backText}>← Back</Text>
           </Pressable>
         </View>
         <View style={styles.errorState}>
-          <Text allowFontScaling={false} style={styles.errorTitle}>Couldn't load plan</Text>
-          <Text allowFontScaling={false} style={styles.errorBody}>Something went wrong. Go back and try again.</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.errorTitle}>Couldn't load plan</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.errorBody}>Something went wrong. Go back and try again.</Text>
         </View>
       </SafeAreaView>
     );
@@ -751,11 +751,11 @@ export const SessionPlanScreen: React.FC = () => {
       {/* Header */}
       <View style={styles.topBar}>
         <Pressable onPress={() => router.back()}>
-          <Text allowFontScaling={false} style={styles.backText}>{backLabel}</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.backText}>{backLabel}</Text>
         </Pressable>
-        <Text allowFontScaling={false} style={styles.screenTitle}>Today's session</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Today's session</Text>
         <Pressable onPress={() => setEditMode((v) => !v)} hitSlop={8}>
-          <Text allowFontScaling={false} style={styles.editToggleText}>{editMode ? 'Done' : 'Edit'}</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.editToggleText}>{editMode ? 'Done' : 'Edit'}</Text>
         </Pressable>
       </View>
 
@@ -767,8 +767,8 @@ export const SessionPlanScreen: React.FC = () => {
 
         {/* Citation banner */}
         <View style={styles.citationBanner}>
-          <Text allowFontScaling={false} style={styles.citationText}>
-            <Text allowFontScaling={false} style={styles.citationLabel}>Protocol: </Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.citationText}>
+            <Text maxFontSizeMultiplier={1.35} style={styles.citationLabel}>Protocol: </Text>
             {plan.protocolFidelityNote}
           </Text>
         </View>
@@ -776,8 +776,8 @@ export const SessionPlanScreen: React.FC = () => {
         {/* PHI safe banner */}
         <View style={styles.phiBanner}>
           <Text allowFontScaling={false} style={styles.phiIcon}>🛡</Text>
-          <Text allowFontScaling={false} style={styles.phiText}>
-            <Text allowFontScaling={false} style={styles.phiBold}>PHI-safe by design. </Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.phiText}>
+            <Text maxFontSizeMultiplier={1.35} style={styles.phiBold}>PHI-safe by design. </Text>
             Counts only — no patient names, no notes, nothing leaves your device.
           </Text>
         </View>
@@ -785,19 +785,19 @@ export const SessionPlanScreen: React.FC = () => {
         {/* Session summary row */}
         <View style={styles.summaryRow}>
           <View style={styles.summaryChip}>
-            <Text allowFontScaling={false} style={styles.summaryChipText}>⏱ {plan.totalDuration}</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.summaryChipText}>⏱ {plan.totalDuration}</Text>
           </View>
           <View style={styles.summaryChip}>
-            <Text allowFontScaling={false} style={styles.summaryChipText}>📋 {plan.steps.length} steps</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.summaryChipText}>📋 {plan.steps.length} steps</Text>
           </View>
         </View>
 
         {/* Clinician's own SMART goal (from the builder; never sent to the AI) */}
         {(!!plan.clinicianGoal || editMode) && (
           <View style={styles.goalCard}>
-            <Text allowFontScaling={false} style={styles.goalLabel}>🎯  YOUR GOAL</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.goalLabel}>🎯  YOUR GOAL</Text>
             {editMode ? (
-              <TextInput allowFontScaling={false}
+              <TextInput maxFontSizeMultiplier={1.35}
                 style={styles.goalInput}
                 value={plan.clinicianGoal ?? ''}
                 onChangeText={(v) => updatePlanField('clinicianGoal', v)}
@@ -807,7 +807,7 @@ export const SessionPlanScreen: React.FC = () => {
                 textAlignVertical="top"
               />
             ) : (
-              <Text allowFontScaling={false} style={styles.goalText}>{plan.clinicianGoal}</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.goalText}>{plan.clinicianGoal}</Text>
             )}
           </View>
         )}
@@ -834,7 +834,7 @@ export const SessionPlanScreen: React.FC = () => {
         {(!!plan.cueingHierarchy || !!plan.homeProgram || !!plan.clinicianNotes || editMode) && (
           <View style={styles.sectionDivider}>
             <View style={styles.sectionDividerLine} />
-            <Text allowFontScaling={false} style={styles.sectionDividerLabel}>ADDITIONAL INFORMATION</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.sectionDividerLabel}>ADDITIONAL INFORMATION</Text>
             <View style={styles.sectionDividerLine} />
           </View>
         )}
@@ -872,12 +872,12 @@ export const SessionPlanScreen: React.FC = () => {
         {/* Home practice handout — offered right after a plan is made */}
         {article && (
           <View style={styles.handoutCard}>
-            <Text allowFontScaling={false} style={styles.handoutLabel}>🏠  HOME PRACTICE HANDOUT</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.handoutLabel}>🏠  HOME PRACTICE HANDOUT</Text>
             {plan.homeHandout ? (
               <>
-                <Text allowFontScaling={false} style={styles.handoutTitle}>{plan.homeHandout.title}</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.handoutTitle}>{plan.homeHandout.title}</Text>
                 {editMode ? (
-                  <TextInput allowFontScaling={false}
+                  <TextInput maxFontSizeMultiplier={1.35}
                     style={[styles.infoPanelBody, styles.editableInput]}
                     value={plan.homeHandout.body}
                     onChangeText={updateHandoutBody}
@@ -885,21 +885,21 @@ export const SessionPlanScreen: React.FC = () => {
                     textAlignVertical="top"
                   />
                 ) : (
-                  <Text allowFontScaling={false} style={styles.infoPanelBody}>{plan.homeHandout.body}</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.infoPanelBody}>{plan.homeHandout.body}</Text>
                 )}
-                <Text allowFontScaling={false} style={styles.handoutHint}>
+                <Text maxFontSizeMultiplier={1.35} style={styles.handoutHint}>
                   Review it before sharing. Tap Edit at the top to change any wording and fill in how often.
                 </Text>
                 <Pressable style={styles.exportBtn} onPress={handlePrintHandout} accessibilityRole="button">
-                  <Text allowFontScaling={false} style={styles.exportBtnText}>🖨  Print / share handout</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.exportBtnText}>🖨  Print / share handout</Text>
                 </Pressable>
                 <Pressable onPress={handleCreateHandout} disabled={handoutLoading} hitSlop={8} accessibilityRole="button" style={{ alignSelf: 'center', paddingVertical: 8 }}>
-                  <Text allowFontScaling={false} style={styles.handoutRedo}>{handoutLoading ? 'Making a new version…' : '↻ Make a new version'}</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.handoutRedo}>{handoutLoading ? 'Making a new version…' : '↻ Make a new version'}</Text>
                 </Pressable>
               </>
             ) : (
               <>
-                <Text allowFontScaling={false} style={styles.handoutDesc}>
+                <Text maxFontSizeMultiplier={1.35} style={styles.handoutDesc}>
                   Turn this plan into a plain-language sheet a family member or caregiver can use at home, based on this article.
                 </Text>
                 <Pressable
@@ -910,7 +910,7 @@ export const SessionPlanScreen: React.FC = () => {
                 >
                   {handoutLoading
                     ? <ActivityIndicator color="#fff" />
-                    : <Text allowFontScaling={false} style={styles.handoutBtnText}>Create home handout</Text>}
+                    : <Text maxFontSizeMultiplier={1.35} style={styles.handoutBtnText}>Create home handout</Text>}
                 </Pressable>
               </>
             )}
@@ -920,7 +920,7 @@ export const SessionPlanScreen: React.FC = () => {
         {/* Article credit */}
         {article && (
           <View style={styles.articleCredit}>
-            <Text allowFontScaling={false} style={styles.articleCreditText}>
+            <Text maxFontSizeMultiplier={1.35} style={styles.articleCreditText}>
               Generated from: {article.authorShort} ({article.year}) · {article.evidenceLevel.toUpperCase()} evidence
             </Text>
           </View>
@@ -931,7 +931,7 @@ export const SessionPlanScreen: React.FC = () => {
           <View style={styles.postSaveGroup}>
             <View style={styles.savedConfirmation}>
               <Text allowFontScaling={false} style={styles.savedIcon}>✓</Text>
-              <Text allowFontScaling={false} style={styles.savedText}>Saved to "{savedLabel}"</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.savedText}>Saved to "{savedLabel}"</Text>
             </View>
             <Pressable
               style={styles.dataBtn}
@@ -947,16 +947,16 @@ export const SessionPlanScreen: React.FC = () => {
                 })
               }
             >
-              <Text allowFontScaling={false} style={styles.dataBtnText}>📊  Start data collection</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.dataBtnText}>📊  Start data collection</Text>
             </Pressable>
             <Pressable style={styles.exportBtn} onPress={handleExportPress}>
-              <Text allowFontScaling={false} style={styles.exportBtnText}>🖨  Save / Print plan</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.exportBtnText}>🖨  Save / Print plan</Text>
             </Pressable>
             <Pressable
               style={styles.viewPlansBtn}
               onPress={() => router.replace('/(tabs)/library')}
             >
-              <Text allowFontScaling={false} style={styles.viewPlansBtnText}>View in Plans →</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.viewPlansBtnText}>View in Plans →</Text>
             </Pressable>
           </View>
         ) : source === 'library' && savedPlanIdParam ? (
@@ -976,22 +976,22 @@ export const SessionPlanScreen: React.FC = () => {
                 })
               }
             >
-              <Text allowFontScaling={false} style={styles.dataBtnText}>📊  Start data collection</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.dataBtnText}>📊  Start data collection</Text>
             </Pressable>
             <Pressable style={styles.exportBtn} onPress={handleExportPress}>
-              <Text allowFontScaling={false} style={styles.exportBtnText}>🖨  Save / Print plan</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.exportBtnText}>🖨  Save / Print plan</Text>
             </Pressable>
             <Pressable style={styles.deletePlanBtn} onPress={handleDeleteFromPlan}>
-              <Text allowFontScaling={false} style={styles.deletePlanBtnText}>🗑  Delete this plan</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.deletePlanBtnText}>🗑  Delete this plan</Text>
             </Pressable>
           </View>
         ) : (
           <View style={styles.postSaveGroup}>
             <Pressable style={styles.saveBtn} onPress={handleOpenSave}>
-              <Text allowFontScaling={false} style={styles.saveBtnText}>📋  Save to Plans</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.saveBtnText}>📋  Save to Plans</Text>
             </Pressable>
             <Pressable style={styles.exportBtn} onPress={handleExportPress}>
-              <Text allowFontScaling={false} style={styles.exportBtnText}>🖨  Save / Print plan</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.exportBtnText}>🖨  Save / Print plan</Text>
             </Pressable>
           </View>
         )}

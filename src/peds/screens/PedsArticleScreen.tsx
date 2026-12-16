@@ -11,6 +11,7 @@ import { usePlanAllowance } from '@/config/freePlans';
 import { SavedIcon } from '@/components/icons/NavIcons';
 import { toggleSavedArticle } from '@/store/savedArticlesStore';
 import { GroupPickerSheet } from '@/components/GroupPickerSheet';
+import { ArticleActions } from '@/components/ArticleActions';
 import { markNotifPromptEarned } from '@/services/notifPrompt';
 import { hapticLight } from '@/utils/haptics';
 import { useSavedIds } from '../useSavedIds';
@@ -19,7 +20,7 @@ import type { PedsArticle } from '../types';
 
 const Panel: React.FC<{ title: string; children: React.ReactNode }> = ({ title, children }) => (
   <View style={styles.panel}>
-    <Text allowFontScaling={false} style={styles.panelTitle}>{title}</Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.panelTitle}>{title}</Text>
     {children}
   </View>
 );
@@ -38,7 +39,7 @@ export const PedsArticleScreen: React.FC<{ article: PedsArticle }> = ({ article 
     <SafeAreaView edges={['top']} style={styles.container}>
       <View style={styles.topBar}>
         <Pressable onPress={() => router.back()}>
-          <Text allowFontScaling={false} style={styles.back}>← Back</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.back}>← Back</Text>
         </Pressable>
         <Pressable
           onPress={async () => {
@@ -56,55 +57,56 @@ export const PedsArticleScreen: React.FC<{ article: PedsArticle }> = ({ article 
       </View>
       <ScrollView contentContainerStyle={styles.scroll}>
         <View style={[styles.ev, { backgroundColor: ev.bg }]}>
-          <Text allowFontScaling={false} style={[styles.evText, { color: ev.text }]}>{EVIDENCE_LABELS[article.evidenceLevel]}</Text>
+          <Text maxFontSizeMultiplier={1.35} style={[styles.evText, { color: ev.text }]}>{EVIDENCE_LABELS[article.evidenceLevel]}</Text>
         </View>
-        <Text allowFontScaling={false} style={styles.title}>{article.title}</Text>
-        <Text allowFontScaling={false} style={styles.meta}>{article.authors}</Text>
-        <Text allowFontScaling={false} style={styles.meta}>{article.journal} · {article.year}</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.title}>{article.title}</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.meta}>{article.authors}</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.meta}>{article.journal} · {article.year}</Text>
 
         <View style={styles.tagRow}>
           {article.areas.map((a) => {
             const m = pedsAreaMeta(a);
             return (
               <View key={a} style={[styles.tag, { backgroundColor: m.bg }]}>
-                <Text allowFontScaling={false} style={[styles.tagText, { color: m.fg }]}>{m.emoji} {m.label}</Text>
+                <Text maxFontSizeMultiplier={1.35} style={[styles.tagText, { color: m.fg }]}>{m.emoji} {m.label}</Text>
               </View>
             );
           })}
           {article.ageRanges.map((r) => (
             <View key={r} style={styles.tag}>
-              <Text allowFontScaling={false} style={styles.tagText}>{AGE_RANGES.find((x) => x.id === r)?.label ?? r}</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.tagText}>{AGE_RANGES.find((x) => x.id === r)?.label ?? r}</Text>
             </View>
           ))}
         </View>
 
-        <Text allowFontScaling={false} style={styles.summary}>{article.summary}</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.summary}>{article.summary}</Text>
 
         {link && (
           <Pressable style={styles.linkBtn} onPress={() => Linking.openURL(link)}>
-            <Text allowFontScaling={false} style={styles.linkText}>🔗  See full article</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.linkText}>🔗  See full article</Text>
           </Pressable>
         )}
+        <ArticleActions article={article} />
         {article.access === 'asha' && (
-          <Text allowFontScaling={false} style={styles.ashaNote}>
+          <Text maxFontSizeMultiplier={1.35} style={styles.ashaNote}>
             Free with your ASHA member login. Sign in on ASHAWire to read the full text.
           </Text>
         )}
 
         <Panel title="What the research found">
           {article.researchFindings.map((f, i) => (
-            <Text allowFontScaling={false} key={i} style={styles.bullet}>•  {f}</Text>
+            <Text maxFontSizeMultiplier={1.35} key={i} style={styles.bullet}>•  {f}</Text>
           ))}
         </Panel>
 
         <Panel title="Clinical application">
-          <Text allowFontScaling={false} style={styles.body}>{article.clinicalApplication}</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.body}>{article.clinicalApplication}</Text>
         </Panel>
 
         {stats.length > 0 && (
           <Panel title="Dosage in the study">
             {stats.map(([k, v]) => (
-              <Text allowFontScaling={false} key={k} style={styles.bullet}><Text style={{ fontFamily: 'Quicksand_700Bold' }}>{statLabel[k] ?? k}: </Text>{v}</Text>
+              <Text maxFontSizeMultiplier={1.35} key={k} style={styles.bullet}><Text style={{ fontFamily: 'Quicksand_700Bold' }}>{statLabel[k] ?? k}: </Text>{v}</Text>
             ))}
           </Panel>
         )}
@@ -112,7 +114,7 @@ export const PedsArticleScreen: React.FC<{ article: PedsArticle }> = ({ article 
         {article.bestFitCriteria.length > 0 && (
           <Panel title="Best fit for">
             {article.bestFitCriteria.map((c, i) => (
-              <Text allowFontScaling={false} key={i} style={styles.bullet}>•  {c}</Text>
+              <Text maxFontSizeMultiplier={1.35} key={i} style={styles.bullet}>•  {c}</Text>
             ))}
           </Panel>
         )}
@@ -126,10 +128,10 @@ export const PedsArticleScreen: React.FC<{ article: PedsArticle }> = ({ article 
                 : router.push('/paywall')
             }
           >
-            <Text allowFontScaling={false} style={styles.ctaText}>⚡  Generate session plan from this article</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.ctaText}>⚡  Generate session plan from this article</Text>
           </Pressable>
         ) : (
-          <Text allowFontScaling={false} style={styles.noCta}>
+          <Text maxFontSizeMultiplier={1.35} style={styles.noCta}>
             This article is a framework, review or assessment guide. Session plans are available for treatment-focused articles.
           </Text>
         )}

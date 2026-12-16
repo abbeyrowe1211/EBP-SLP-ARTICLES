@@ -32,10 +32,10 @@ const StepResultCard: React.FC<{ summary: StepSummary }> = ({ summary }) => {
     <View style={styles.stepCard}>
       <View style={styles.stepCardHeader}>
         <View style={styles.stepNumCircle}>
-          <Text allowFontScaling={false} style={styles.stepNumText}>{summary.stepIndex + 1}</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.stepNumText}>{summary.stepIndex + 1}</Text>
         </View>
-        <Text allowFontScaling={false} style={styles.stepCardTitle} numberOfLines={2}>{summary.stepTitle}</Text>
-        <Text allowFontScaling={false} style={[styles.stepAccuracy, { color: summary.totalTrials === 0 ? colors.textMuted : barColor }]}>
+        <Text maxFontSizeMultiplier={1.35} style={styles.stepCardTitle} numberOfLines={2}>{summary.stepTitle}</Text>
+        <Text maxFontSizeMultiplier={1.35} style={[styles.stepAccuracy, { color: summary.totalTrials === 0 ? colors.textMuted : barColor }]}>
           {summary.totalTrials === 0 ? '—' : `${pct}%`}
         </Text>
       </View>
@@ -48,11 +48,11 @@ const StepResultCard: React.FC<{ summary: StepSummary }> = ({ summary }) => {
           </View>
 
           <View style={styles.stepMeta}>
-            <Text allowFontScaling={false} style={styles.stepMetaText}>
+            <Text maxFontSizeMultiplier={1.35} style={styles.stepMetaText}>
               {summary.correctTrials}/{summary.totalTrials} correct
             </Text>
             {summary.dominantCueLevel && (
-              <Text allowFontScaling={false} style={styles.stepMetaText}>
+              <Text maxFontSizeMultiplier={1.35} style={styles.stepMetaText}>
                 Most used: {CUE_LABELS[summary.dominantCueLevel as keyof typeof CUE_LABELS] ?? summary.dominantCueLevel}
               </Text>
             )}
@@ -64,7 +64,7 @@ const StepResultCard: React.FC<{ summary: StepSummary }> = ({ summary }) => {
               .filter(([, count]) => count > 0)
               .map(([level, count]) => (
                 <View key={level} style={styles.cuePill}>
-                  <Text allowFontScaling={false} style={styles.cuePillText}>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.cuePillText}>
                     {CUE_LABELS[level as keyof typeof CUE_LABELS] ?? level}: {count}
                   </Text>
                 </View>
@@ -74,7 +74,7 @@ const StepResultCard: React.FC<{ summary: StepSummary }> = ({ summary }) => {
       )}
 
       {summary.totalTrials === 0 && (
-        <Text allowFontScaling={false} style={styles.noDataText}>No trials recorded for this step</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.noDataText}>No trials recorded for this step</Text>
       )}
     </View>
   );
@@ -263,8 +263,8 @@ export const DataSummaryScreen: React.FC = () => {
   return (
     <SafeAreaView edges={['top']} style={styles.container}>
       <View style={styles.topBar}>
-        <Text allowFontScaling={false} style={styles.screenTitle}>Session summary</Text>
-        <Text allowFontScaling={false} style={styles.patientChip}>{patientLabel}</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Session summary</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.patientChip}>{patientLabel}</Text>
       </View>
 
       <KeyboardAvoidingView
@@ -279,29 +279,29 @@ export const DataSummaryScreen: React.FC = () => {
       >
         {/* Overall accuracy */}
         <View style={styles.overallCard}>
-          <Text allowFontScaling={false} style={[styles.overallPct, { color: overallColor }]}>
+          <Text maxFontSizeMultiplier={1.35} style={[styles.overallPct, { color: overallColor }]}>
             {summary ? `${summary.overallAccuracy}%` : '—'}
           </Text>
-          <Text allowFontScaling={false} style={styles.overallLabel}>Overall accuracy</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.overallLabel}>Overall accuracy</Text>
           {summary && (
-            <Text allowFontScaling={false} style={styles.overallSub}>{summary.totalTrials} total trials</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.overallSub}>{summary.totalTrials} total trials</Text>
           )}
         </View>
 
         {/* Session info */}
         <View style={styles.sessionInfoBanner}>
-          <Text allowFontScaling={false} style={styles.sessionInfoText}>
-            <Text allowFontScaling={false} style={styles.sessionInfoBold}>Session: </Text>{sessionTitle}
+          <Text maxFontSizeMultiplier={1.35} style={styles.sessionInfoText}>
+            <Text maxFontSizeMultiplier={1.35} style={styles.sessionInfoBold}>Session: </Text>{sessionTitle}
           </Text>
-          <Text allowFontScaling={false} style={styles.sessionInfoText}>
-            <Text allowFontScaling={false} style={styles.sessionInfoBold}>Saved to: </Text>{patientLabel} in Plans
+          <Text maxFontSizeMultiplier={1.35} style={styles.sessionInfoText}>
+            <Text maxFontSizeMultiplier={1.35} style={styles.sessionInfoBold}>Saved to: </Text>{patientLabel} in Plans
           </Text>
         </View>
 
         {/* Step breakdowns */}
         {summary && (
           <>
-            <Text allowFontScaling={false} style={styles.sectionLabel}>STEP BREAKDOWN</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>STEP BREAKDOWN</Text>
             {summary.stepSummaries.map((s) => (
               <StepResultCard key={s.stepIndex} summary={s} />
             ))}
@@ -311,7 +311,7 @@ export const DataSummaryScreen: React.FC = () => {
         {/* Documentation */}
         {summary && summary.totalTrials > 0 && (
           <View style={styles.docSection}>
-            <Text allowFontScaling={false} style={styles.sectionLabel}>DOCUMENTATION</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>DOCUMENTATION</Text>
 
             {/* SOAP note */}
             <Pressable
@@ -322,19 +322,19 @@ export const DataSummaryScreen: React.FC = () => {
               {printingSOAP ? (
                 <ActivityIndicator color={colors.primaryDark} size="small" />
               ) : (
-                <Text allowFontScaling={false} style={styles.soapBtnText}>📋  Print SOAP note</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.soapBtnText}>📋  Print SOAP note</Text>
               )}
             </Pressable>
 
             {/* Documentation phrase — same text used in the SOAP note's Assessment section, editable */}
             <View style={styles.docCard}>
               <View style={styles.docCardLabelRow}>
-                <Text allowFontScaling={false} style={styles.docCardLabel}>Documentation phrase</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.docCardLabel}>Documentation phrase</Text>
                 <Pressable onPress={handleResetDocPhrase} hitSlop={8}>
-                  <Text allowFontScaling={false} style={styles.resetLink}>Reset to auto-text</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.resetLink}>Reset to auto-text</Text>
                 </Pressable>
               </View>
-              <TextInput allowFontScaling={false}
+              <TextInput maxFontSizeMultiplier={1.35}
                 ref={docInputRef}
                 style={styles.docText}
                 value={docPhrase}
@@ -345,13 +345,13 @@ export const DataSummaryScreen: React.FC = () => {
                 placeholderTextColor={colors.textMuted}
               />
               <Pressable style={styles.regenerateBtn} onPress={handleEditDocPhrase}>
-                <Text allowFontScaling={false} style={styles.regenerateBtnText}>✏️  Edit</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.regenerateBtnText}>✏️  Edit</Text>
               </Pressable>
               <Pressable
                 style={[styles.copyBtn, copied && styles.copyBtnDone]}
                 onPress={handleCopy}
               >
-                <Text allowFontScaling={false} style={styles.copyBtnText}>
+                <Text maxFontSizeMultiplier={1.35} style={styles.copyBtnText}>
                   {copied ? '✓  Copied!' : 'Copy to clipboard'}
                 </Text>
               </Pressable>
@@ -366,7 +366,7 @@ export const DataSummaryScreen: React.FC = () => {
               style={styles.libraryBtn}
               onPress={() => router.back()}
             >
-              <Text allowFontScaling={false} style={styles.libraryBtnText}>← Back to Plans</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.libraryBtnText}>← Back to Plans</Text>
             </Pressable>
           ) : (
             <>
@@ -374,13 +374,13 @@ export const DataSummaryScreen: React.FC = () => {
                 style={styles.libraryBtn}
                 onPress={() => router.replace('/(tabs)/library')}
               >
-                <Text allowFontScaling={false} style={styles.libraryBtnText}>View in Plans →</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.libraryBtnText}>View in Plans →</Text>
               </Pressable>
               <Pressable
                 style={styles.homeBtn}
                 onPress={() => router.replace('/(tabs)')}
               >
-                <Text allowFontScaling={false} style={styles.homeBtnText}>Back to home</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.homeBtnText}>Back to home</Text>
               </Pressable>
             </>
           )}

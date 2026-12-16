@@ -12,8 +12,8 @@ interface Props {
 
 export const SettingCard: React.FC<Props> = ({ name, count, borderColor, onPress }) => (
   <Pressable style={[styles.card, { borderLeftColor: borderColor }]} onPress={onPress}>
-    <Text allowFontScaling={false} style={styles.name}>{name}</Text>
-    <Text allowFontScaling={false} style={styles.count}>{count}</Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.name}>{name}</Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.count}>{count}</Text>
   </Pressable>
 );
 

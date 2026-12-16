@@ -94,6 +94,8 @@ export default function TabLayout() {
         tabBarActiveTintColor: colors.primaryDark,
         tabBarInactiveTintColor: colors.textMuted,
         tabBarHideOnKeyboard: false,
+        // Tab bar height is fixed, so its labels stay at their designed size.
+        tabBarAllowFontScaling: false,
         tabBarLabelStyle: {
           fontFamily: 'Quicksand_600SemiBold',
           fontSize: 10,

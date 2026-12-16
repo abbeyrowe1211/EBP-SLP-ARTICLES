@@ -18,7 +18,6 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { colors } from '@/theme/colors';
 import { text } from '@/theme/typography';
 import { LinearGradient } from 'expo-linear-gradient';
-import { useArticles } from '@/context/ArticlesContext';
 import { PEDS_ENABLED } from '@/peds/flags';
 import { PracticeModePicker } from '@/peds/components/PracticeModePicker';
 import {
@@ -30,53 +29,23 @@ import {
 import { getFactNotifEnabled, setFactNotifEnabled } from '@/services/factNotifications';
 import { getAowEnabled, setAowEnabled } from '@/services/articleOfWeekService';
 
-// Rounded down to the nearest 10 so the onboarding copy stays accurate as
-// articles are added — computed from the live (remote-synced) article count
-// so this doesn't go stale between app builds. Falls back gracefully if the
-// live list hasn't loaded yet (context starts with the bundled count).
-function articleCountLabel(count: number): string {
-  return `${Math.floor(count / 10) * 10}+`;
-}
-
 export const ONBOARDING_DONE_KEY = 'ebp_slp_onboarding_done_v1';
 const { width: SCREEN_WIDTH } = Dimensions.get('window');
 
 // ─── Slide data ───────────────────────────────────────────────────────────────
 
-const EVIDENCE_LEVELS = [
-  {
-    label: 'Level 1a',
-    color: '#059669',
-    bg: '#D1FAE5',
-    title: 'Systematic reviews & meta-analyses',
-    desc: 'The highest level. Multiple RCTs pooled together. Strongest confidence in the finding.',
-  },
-  {
-    label: 'Level 1b',
-    color: '#1D4ED8',
-    bg: '#DBEAFE',
-    title: 'Randomized controlled trials (RCTs)',
-    desc: 'A single well-designed RCT. Random assignment, control group. High confidence.',
-  },
-  {
-    label: 'Level 2',
-    color: '#7E22CE',
-    bg: '#E9D5FF',
-    title: 'Cohort studies & expert tutorials',
-    desc: 'Strong observational studies or authoritative clinical reviews. Good evidence base.',
-  },
-  {
-    label: 'Level 3',
-    color: '#C2410C',
-    bg: '#FED7AA',
-    title: 'Case studies & expert opinion',
-    desc: 'Smaller or less controlled evidence. Still valuable — especially for rare conditions.',
-  },
-];
 
 // ─── Individual slides ────────────────────────────────────────────────────────
 
-const WelcomeSlide: React.FC<{ articleCount: number }> = ({ articleCount }) => (
+const HOW_TO_STEPS: { icon: string; title: string; body: string }[] = [
+  { icon: '🔍', title: 'Find research for your patient', body: "Tap My Patient on Home and describe who you're treating, or filter in Browse." },
+  { icon: '💬', title: 'Ask the Library', body: 'Ask a clinical question. Answers come only from the studies in the app.' },
+  { icon: '⚡', title: 'Build a session plan', body: 'Tap ⚡ on an article. Then collect data or make a home practice handout.' },
+  { icon: '📁', title: 'Save and organize', body: 'Save articles and sort them into groups in My Articles.' },
+];
+
+
+const WelcomeSlide: React.FC = () => (
   <ScrollView contentContainerStyle={styles.slideScroll} showsVerticalScrollIndicator={false}>
     <LinearGradient
       colors={[colors.pastelLavender, colors.primaryLight]}
@@ -84,52 +53,50 @@ const WelcomeSlide: React.FC<{ articleCount: number }> = ({ articleCount }) => (
     >
       <Text allowFontScaling={false} style={styles.iconEmoji}>🧠</Text>
     </LinearGradient>
-    <Text allowFontScaling={false} style={styles.slideTitle}>Welcome to EBP-SLP</Text>
-    <Text allowFontScaling={false} style={styles.slideSubtitle}>
-      {PEDS_ENABLED ? 'Evidence-based practice for adult and pediatric SLPs' : 'Evidence-based practice for SLPs who work with adults'}
+    <Text maxFontSizeMultiplier={1.35} style={styles.slideTitle}>Welcome to EBP-SLP</Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.slideSubtitle}>
+      {PEDS_ENABLED ? 'Research for adult and pediatric SLPs, ready for your next session' : 'Research for SLPs who work with adults, ready for your next session'}
     </Text>
-    <Text allowFontScaling={false} style={styles.slideBody}>
-      EBP-SLP puts peer-reviewed research directly into your clinical workflow. Browse articles by area, generate evidence-based session plans with AI, and track real session data — all in one place.
-    </Text>
-    <View style={styles.featureList}>
-      {[
-        PEDS_ENABLED
-          ? ['📚', 'Browse peer-reviewed adult and pediatric research across ASHA areas']
-          : ['📚', `Browse ${articleCountLabel(articleCount)} peer-reviewed articles across ASHA areas`],
-        ...(PEDS_ENABLED ? [['🔀', 'Switch between Adult, Pediatric or Both anytime']] : []),
-        ['⚡', 'Generate session plans grounded in the research you select'],
-        ['📊', 'Collect trial-by-trial data with cue tracking'],
-        ['📁', 'Organize your plans and review session history'],
-      ].map(([icon, desc]) => (
-        <View key={desc} style={styles.featureRow}>
-          <Text allowFontScaling={false} style={styles.featureIcon}>{icon}</Text>
-          <Text allowFontScaling={false} style={styles.featureText}>{desc}</Text>
+
+    <View style={styles.tipList}>
+      {HOW_TO_STEPS.map((step, i) => (
+        <View key={step.title} style={styles.tipCard}>
+          <Text allowFontScaling={false} style={styles.tipIcon}>{step.icon}</Text>
+          <View style={{ flex: 1 }}>
+            <Text maxFontSizeMultiplier={1.35} style={styles.tipTitle}>{i + 1}. {step.title}</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.tipBody}>{step.body}</Text>
+          </View>
         </View>
       ))}
     </View>
+
+    <Text maxFontSizeMultiplier={1.35} style={styles.slideFootnote}>
+      Every article comes from peer-reviewed research. To see how articles are chosen and graded, go to Profile → About the articles.
+    </Text>
   </ScrollView>
 );
 
-const PhiSlide: React.FC<{ acknowledged: boolean; onAcknowledge: () => void }> = ({
+const PhiSlide: React.FC<{ acknowledged: boolean; onAcknowledge: () => void; onOpenDisclaimer: () => void }> = ({
   acknowledged,
   onAcknowledge,
+  onOpenDisclaimer,
 }) => (
   <ScrollView contentContainerStyle={styles.slideScroll} showsVerticalScrollIndicator={false}>
     <View style={styles.warningCircle}>
       <Text allowFontScaling={false} style={styles.iconEmoji}>🛡</Text>
     </View>
-    <Text allowFontScaling={false} style={styles.slideTitle}>Important: PHI & Privacy</Text>
-    <Text allowFontScaling={false} style={styles.slideSubtitle}>Please read carefully before using this app</Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.slideTitle}>Privacy & disclaimers</Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.slideSubtitle}>Please read carefully before using this app</Text>
 
     <View style={styles.alertBox}>
-      <Text allowFontScaling={false} style={styles.alertTitle}>This app is NOT HIPAA-compliant software</Text>
-      <Text allowFontScaling={false} style={styles.alertBody}>
+      <Text maxFontSizeMultiplier={1.35} style={styles.alertTitle}>This app is NOT HIPAA-compliant software</Text>
+      <Text maxFontSizeMultiplier={1.35} style={styles.alertBody}>
         EBP-SLP does not meet the technical, administrative, or physical safeguard requirements of HIPAA. It is a clinical reference and session planning tool — not a medical record system or covered entity software.
       </Text>
     </View>
 
-    <Text allowFontScaling={false} style={styles.sectionHeading}>What this means for you</Text>
-    <Text allowFontScaling={false} style={styles.slideBody}>
+    <Text maxFontSizeMultiplier={1.35} style={styles.sectionHeading}>What this means for you</Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.slideBody}>
       You must never enter any Protected Health Information (PHI) into this app. This includes:
     </Text>
 
@@ -144,123 +111,49 @@ const PhiSlide: React.FC<{ acknowledged: boolean; onAcknowledge: () => void }> =
       ].map((item) => (
         <View key={item} style={styles.phiRow}>
           <View style={styles.phiBullet} />
-          <Text allowFontScaling={false} style={styles.phiRowText}>{item}</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.phiRowText}>{item}</Text>
         </View>
       ))}
     </View>
 
-    <Text allowFontScaling={false} style={styles.sectionHeading}>Your responsibility</Text>
-    <Text allowFontScaling={false} style={styles.slideBody}>
+    <Text maxFontSizeMultiplier={1.35} style={styles.sectionHeading}>Your responsibility</Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.slideBody}>
       EBP-SLP is not responsible for any PHI inadvertently entered into the app. It is solely your responsibility as the clinician to ensure no patient-identifying information is entered at any time. If PHI is entered, it remains on your device only — but compliance and risk remain with you.
     </Text>
 
-    <Text allowFontScaling={false} style={styles.sectionHeading}>Naming your plans</Text>
-    <Text allowFontScaling={false} style={styles.slideBody}>
+    <Text maxFontSizeMultiplier={1.35} style={styles.sectionHeading}>Naming your plans</Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.slideBody}>
       When saving a session plan, you will be asked to name it. Use a treatment approach, group name, or case code — do not use any patient identifiers. Keep any cross-reference between your plan labels and your actual patients in a separate, secure system.
     </Text>
 
-    <Text allowFontScaling={false} style={styles.sectionHeading}>What stays on your device</Text>
-    <Text allowFontScaling={false} style={styles.slideBody}>
+    <Text maxFontSizeMultiplier={1.35} style={styles.sectionHeading}>What stays on your device</Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.slideBody}>
       Your saved articles, notes, plans and session data are stored only on this device. They aren't sent to us or backed up to the cloud. My Patient searches also run on your device.
     </Text>
 
-    <Text allowFontScaling={false} style={styles.sectionHeading}>What's sent to AI</Text>
-    <Text allowFontScaling={false} style={styles.slideBody}>
+    <Text maxFontSizeMultiplier={1.35} style={styles.sectionHeading}>What's sent to AI</Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.slideBody}>
       When you generate a session plan, SOAP note phrases or a home practice handout, or ask the library a question, what you entered and the related article information are sent securely to Anthropic's Claude AI to create the response. Never include patient-identifying information in anything you type.
     </Text>
+
+    <Text maxFontSizeMultiplier={1.35} style={styles.sectionHeading}>Clinical disclaimer</Text>
+    <View style={styles.aiDisclaimer}>
+      <Text maxFontSizeMultiplier={1.35} style={styles.aiDisclaimerBody}>
+        EBP-SLP is a professional reference and planning tool, not a medical device or a substitute for your clinical judgment. AI-generated content (session plans, SOAP note phrases, home handouts and Ask the Library answers) can contain mistakes. You are the licensed clinician: always review and adapt it before using it with a patient.
+      </Text>
+      <Pressable onPress={onOpenDisclaimer} accessibilityRole="link" hitSlop={8}>
+        <Text maxFontSizeMultiplier={1.35} style={styles.disclaimerLink}>Read the full clinical disclaimer →</Text>
+      </Pressable>
+    </View>
 
     <Pressable
       style={[styles.acknowledgeBtn, acknowledged && styles.acknowledgeBtnDone]}
       onPress={onAcknowledge}
     >
-      <Text allowFontScaling={false} style={styles.acknowledgeBtnText}>
+      <Text maxFontSizeMultiplier={1.35} style={styles.acknowledgeBtnText}>
         {acknowledged ? '✓  I understand and agree' : 'Tap to acknowledge'}
       </Text>
     </Pressable>
-  </ScrollView>
-);
-
-const EvidenceSlide: React.FC = () => (
-  <ScrollView contentContainerStyle={styles.slideScroll} showsVerticalScrollIndicator={false}>
-    <LinearGradient
-      colors={[colors.pastelBlue, colors.pastelLavender]}
-      style={styles.iconCircle}
-    >
-      <Text allowFontScaling={false} style={styles.iconEmoji}>📖</Text>
-    </LinearGradient>
-    <Text allowFontScaling={false} style={styles.slideTitle}>About the articles</Text>
-    <Text allowFontScaling={false} style={styles.slideSubtitle}>Where they come from and how to read them</Text>
-
-    <Text allowFontScaling={false} style={styles.sectionHeading}>Sources</Text>
-    <Text allowFontScaling={false} style={styles.slideBody}>
-      All articles are drawn from peer-reviewed journals indexed in PubMed, aligned with ASHA's scope of practice for {PEDS_ENABLED ? 'adult and pediatric speech-language pathology — from medical settings and private practice to early intervention and schools' : 'adult speech-language pathology, from medical settings to private practice'}. Each article is selected for its direct clinical applicability — not just academic interest. Every article in the app has been personally reviewed by the creator, a licensed medical SLP, before being included.
-    </Text>
-
-    <View style={styles.accessNote}>
-      <Text allowFontScaling={false} style={styles.accessNoteTitle}>ℹ️  A note on access</Text>
-      <Text allowFontScaling={false} style={styles.accessNoteBody}>
-        The creator does not have access to paid institutional journal subscriptions, so articles are limited to those with free full text, free abstracts, or free access with an ASHA membership. Some relevant paywalled research may not be represented here.
-      </Text>
-    </View>
-
-    <Text allowFontScaling={false} style={styles.sectionHeading}>How summaries are written</Text>
-    <Text allowFontScaling={false} style={styles.slideBody}>
-      Every article includes a plain-language summary, key research findings, clinical application notes, and session parameters drawn directly from the source study. Summaries are written to reflect what the authors actually found — not generalized clinical advice.
-    </Text>
-
-    <Text allowFontScaling={false} style={styles.sectionHeading}>Evidence levels</Text>
-    <Text allowFontScaling={false} style={styles.slideBody}>
-      Articles are graded using a standard evidence hierarchy. Higher levels mean more confidence in the finding — but lower-level evidence is still valuable, especially in areas where RCTs are rare or impractical.
-    </Text>
-
-    <View style={styles.evidenceGrid}>
-      {EVIDENCE_LEVELS.map((level) => (
-        <View key={level.label} style={[styles.evidenceCard, { borderColor: level.color + '40' }]}>
-          <View style={[styles.evidenceBadge, { backgroundColor: level.bg }]}>
-            <Text allowFontScaling={false} style={[styles.evidenceBadgeText, { color: level.color }]}>{level.label}</Text>
-          </View>
-          <Text allowFontScaling={false} style={styles.evidenceCardTitle}>{level.title}</Text>
-          <Text allowFontScaling={false} style={styles.evidenceCardDesc}>{level.desc}</Text>
-        </View>
-      ))}
-    </View>
-
-    <Text allowFontScaling={false} style={styles.sectionHeading}>How articles are sorted</Text>
-    <Text allowFontScaling={false} style={styles.slideBody}>
-      In Browse, articles default to newest publication year first, with stronger evidence ranked higher within the same year. You can filter by ASHA area or search by author, keyword, diagnosis, or treatment name.
-    </Text>
-  </ScrollView>
-);
-
-const HOW_TO_STEPS: { icon: string; title: string; body: string }[] = [
-  { icon: '🔍', title: 'Find research for your patient', body: "Tap My Patient on Home and describe who you're treating, or filter in Browse." },
-  { icon: '💬', title: 'Ask the Library', body: 'Ask a clinical question. Answers come only from the studies in the app.' },
-  { icon: '⚡', title: 'Build a session plan', body: 'Tap ⚡ on an article. Then collect data or make a home practice handout.' },
-  { icon: '📁', title: 'Save and organize', body: 'Save articles and sort them into groups in My Articles.' },
-];
-
-const HowToSlide: React.FC = () => (
-  <ScrollView contentContainerStyle={styles.slideScroll} showsVerticalScrollIndicator={false}>
-    <LinearGradient
-      colors={[colors.pastelLavender, colors.pastelMint]}
-      style={styles.iconCircle}
-    >
-      <Text allowFontScaling={false} style={styles.iconEmoji}>✨</Text>
-    </LinearGradient>
-    <Text allowFontScaling={false} style={styles.slideTitle}>How it works</Text>
-    <Text allowFontScaling={false} style={styles.slideSubtitle}>From research to your next session</Text>
-
-    <View style={styles.tipList}>
-      {HOW_TO_STEPS.map((step, i) => (
-        <View key={step.title} style={styles.tipCard}>
-          <Text allowFontScaling={false} style={styles.tipIcon}>{step.icon}</Text>
-          <View style={{ flex: 1 }}>
-            <Text allowFontScaling={false} style={styles.tipTitle}>{i + 1}. {step.title}</Text>
-            <Text allowFontScaling={false} style={styles.tipBody}>{step.body}</Text>
-          </View>
-        </View>
-      ))}
-    </View>
   </ScrollView>
 );
 
@@ -272,7 +165,7 @@ const NOTIF_OPTIONS: { value: NotifKey; icon: string; title: string; desc: strin
   { value: 'newArticles', icon: '📚', title: 'New articles added', desc: 'Only when new research lands in the app.' },
 ];
 
-const NotificationsSlide: React.FC<{
+const AllSetSlide: React.FC<{
   value: Record<NotifKey, boolean>;
   saving: NotifKey | null;
   onToggle: (key: NotifKey) => void;
@@ -282,10 +175,14 @@ const NotificationsSlide: React.FC<{
       colors={[colors.pastelBlue, colors.pastelMint]}
       style={styles.iconCircle}
     >
-      <Text allowFontScaling={false} style={styles.iconEmoji}>🔔</Text>
+      <Text allowFontScaling={false} style={styles.iconEmoji}>🚀</Text>
     </LinearGradient>
-    <Text allowFontScaling={false} style={styles.slideTitle}>Stay in the loop</Text>
-    <Text allowFontScaling={false} style={styles.slideSubtitle}>Pick any you'd like. You can set times and change these anytime in Profile</Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.slideTitle}>You're all set</Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.slideSubtitle}>
+      Try it now: tap 🔍 My Patient on Home and describe someone on your caseload.
+    </Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.sectionHeading}>Want reminders?</Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.slideBody}>Pick any you'd like. You can set times or change these anytime in Profile.</Text>
 
     <View style={styles.notifOptionList}>
       {NOTIF_OPTIONS.map((opt) => {
@@ -301,8 +198,8 @@ const NotificationsSlide: React.FC<{
           >
             <Text allowFontScaling={false} style={styles.notifOptionIcon}>{opt.icon}</Text>
             <View style={styles.notifOptionTextWrap}>
-              <Text allowFontScaling={false} style={[styles.notifOptionTitle, active && styles.notifOptionTitleActive]}>{opt.title}</Text>
-              <Text allowFontScaling={false} style={styles.notifOptionDesc}>{opt.desc}</Text>
+              <Text maxFontSizeMultiplier={1.35} style={[styles.notifOptionTitle, active && styles.notifOptionTitleActive]}>{opt.title}</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.notifOptionDesc}>{opt.desc}</Text>
             </View>
             {saving === opt.value ? (
               <ActivityIndicator size="small" color={colors.primaryDark} />
@@ -323,43 +220,17 @@ const PracticeModeSlide: React.FC = () => (
     <LinearGradient colors={[colors.pastelYellow, colors.pastelPink]} style={styles.iconCircle}>
       <Text allowFontScaling={false} style={styles.iconEmoji}>🔀</Text>
     </LinearGradient>
-    <Text allowFontScaling={false} style={styles.slideTitle}>Adult, pediatric, or both?</Text>
-    <Text allowFontScaling={false} style={styles.slideSubtitle}>Pick who you work with — you can change it anytime</Text>
-    <Text allowFontScaling={false} style={styles.slideBody}>
+    <Text maxFontSizeMultiplier={1.35} style={styles.slideTitle}>Adult, pediatric, or both?</Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.slideSubtitle}>Pick who you work with — you can change it anytime</Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.slideBody}>
       Adult mode covers medical and private-practice adult care. Pediatric mode covers birth to 21 — early intervention, preschool, schools, clinics and hospitals — with ASHA's Big Nine areas, age-range filters and pediatric cueing. Both shows everything side by side.
     </Text>
     <View style={{ width: '100%', marginTop: 16 }}>
       <PracticeModePicker />
     </View>
-    <Text allowFontScaling={false} style={styles.slideBody}>
+    <Text maxFontSizeMultiplier={1.35} style={styles.slideBody}>
       To switch later: Profile tab → "Who do you work with?"
     </Text>
-  </ScrollView>
-);
-
-const GetStartedSlide: React.FC = () => (
-  <ScrollView contentContainerStyle={styles.slideScroll} showsVerticalScrollIndicator={false}>
-    <LinearGradient
-      colors={[colors.pastelMint, colors.pastelBlue]}
-      style={styles.iconCircle}
-    >
-      <Text allowFontScaling={false} style={styles.iconEmoji}>🚀</Text>
-    </LinearGradient>
-    <Text allowFontScaling={false} style={styles.slideTitle}>You're all set</Text>
-    <Text allowFontScaling={false} style={styles.slideSubtitle}>
-      Try it now: tap 🔍 My Patient on Home and describe someone on your caseload.
-    </Text>
-    <Text allowFontScaling={false} style={styles.slideBody}>
-      Add your name and credentials anytime in the Profile tab.
-    </Text>
-
-    {/* AI disclaimer */}
-    <View style={styles.aiDisclaimer}>
-      <Text allowFontScaling={false} style={styles.aiDisclaimerTitle}>⚠️  AI-generated content</Text>
-      <Text allowFontScaling={false} style={styles.aiDisclaimerBody}>
-        Session plans are generated by AI. AI can make mistakes. You are the licensed clinician — always review and adapt every plan before using it with a patient.
-      </Text>
-    </View>
   </ScrollView>
 );
 
@@ -369,7 +240,6 @@ export const OnboardingScreen: React.FC = () => {
   const router = useRouter();
   const { review } = useLocalSearchParams<{ review?: string }>();
   const isReviewMode = review === 'true';
-  const { articles } = useArticles();
 
   const flatListRef = useRef<FlatList>(null);
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -416,10 +286,10 @@ export const OnboardingScreen: React.FC = () => {
   };
 
   const slides = PEDS_ENABLED
-    ? ['welcome', 'phi', 'mode', 'evidence', 'howto', 'notifications', 'getstarted']
-    : ['welcome', 'phi', 'evidence', 'howto', 'notifications', 'getstarted'];
+    ? ['welcome', 'phi', 'mode', 'allset']
+    : ['welcome', 'phi', 'allset'];
   const isLast = currentIndex === slides.length - 1;
-  const isPhiSlide = currentIndex === 1;
+  const isPhiSlide = slides[currentIndex] === 'phi';
   const canAdvance = !isPhiSlide || phiAcknowledged;
 
   const onViewableItemsChanged = useRef(({ viewableItems }: { viewableItems: ViewToken[] }) => {
@@ -442,19 +312,16 @@ export const OnboardingScreen: React.FC = () => {
   const renderSlide = ({ item }: { item: string }) => {
     const inner = (() => {
       switch (item) {
-        case 'welcome':    return <WelcomeSlide articleCount={articles.length} />;
-        case 'phi':        return <PhiSlide acknowledged={phiAcknowledged} onAcknowledge={() => setPhiAcknowledged(true)} />;
+        case 'welcome':    return <WelcomeSlide />;
+        case 'phi':        return <PhiSlide acknowledged={phiAcknowledged} onAcknowledge={() => setPhiAcknowledged(true)} onOpenDisclaimer={() => router.push('/disclaimer')} />;
         case 'mode':       return <PracticeModeSlide />;
-        case 'evidence':   return <EvidenceSlide />;
-        case 'howto':      return <HowToSlide />;
-        case 'notifications': return (
-          <NotificationsSlide
+        case 'allset': return (
+          <AllSetSlide
             value={notifOn}
             saving={notifSaving}
             onToggle={handleToggleNotif}
           />
         );
-        case 'getstarted': return <GetStartedSlide />;
         default: return null;
       }
     })();
@@ -491,7 +358,7 @@ export const OnboardingScreen: React.FC = () => {
           style={[styles.nextBtn, !canAdvance && styles.nextBtnDisabled]}
           onPress={canAdvance ? goNext : undefined}
         >
-          <Text allowFontScaling={false} style={styles.nextBtnText}>
+          <Text maxFontSizeMultiplier={1.35} style={styles.nextBtnText}>
             {isLast
               ? isReviewMode ? 'Done →' : 'Get started →'
               : isPhiSlide && !phiAcknowledged
@@ -508,14 +375,14 @@ export const OnboardingScreen: React.FC = () => {
               router.replace('/(tabs)');
             }}
           >
-            <Text allowFontScaling={false} style={styles.skipText}>Skip</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.skipText}>Skip</Text>
           </Pressable>
         )}
 
         {/* Close — review mode header-less dismiss */}
         {isReviewMode && isLast && (
           <Pressable onPress={() => router.back()}>
-            <Text allowFontScaling={false} style={styles.skipText}>Close</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.skipText}>Close</Text>
           </Pressable>
         )}
       </View>
@@ -556,6 +423,8 @@ const styles = StyleSheet.create({
   // ── Text ──
   slideTitle: { ...text.h2, color: colors.text, textAlign: 'center', marginBottom: 6 },
   slideSubtitle: { ...text.body, color: colors.textMuted, textAlign: 'center', marginBottom: 20, lineHeight: 22 },
+  slideFootnote: { ...text.caption, color: colors.textMuted, textAlign: 'center', marginTop: 16, lineHeight: 18 },
+  disclaimerLink: { ...text.bodySmall, color: colors.primaryDark, fontFamily: 'Quicksand_700Bold', marginTop: 10 },
   slideBody: { ...text.bodySmall, color: colors.text, lineHeight: 21, marginBottom: 16 },
   sectionHeading: {
     ...text.label,
@@ -619,23 +488,12 @@ const styles = StyleSheet.create({
   },
 
   // ── Evidence levels ──
-  evidenceGrid: { gap: 10, marginBottom: 16 },
-  evidenceCard: {
-    backgroundColor: colors.surface,
-    borderWidth: 1.5,
-    borderRadius: 12,
-    padding: 12,
-  },
-  evidenceBadge: {
-    alignSelf: 'flex-start',
-    paddingHorizontal: 8,
-    paddingVertical: 3,
-    borderRadius: 6,
-    marginBottom: 6,
-  },
-  evidenceBadgeText: { ...text.badge, fontSize: 11, fontFamily: 'Quicksand_700Bold' },
-  evidenceCardTitle: { ...text.bodySmall, color: colors.text, fontFamily: 'Quicksand_700Bold', marginBottom: 4 },
-  evidenceCardDesc: { ...text.caption, color: colors.textMuted, lineHeight: 17 },
+
+
+
+
+
+
 
   // ── Get started tips ──
   tipList: { gap: 14, marginBottom: 20 },
@@ -654,25 +512,9 @@ const styles = StyleSheet.create({
   tipBody: { ...text.caption, color: colors.textMuted, lineHeight: 17 },
 
   // ── Access note (Evidence slide) ──
-  accessNote: {
-    backgroundColor: colors.primaryLighter,
-    borderWidth: 1.5,
-    borderColor: colors.primary,
-    borderRadius: 14,
-    padding: 14,
-    marginBottom: 16,
-  },
-  accessNoteTitle: {
-    ...text.bodySmall,
-    color: colors.primaryDeep,
-    fontFamily: 'Quicksand_700Bold',
-    marginBottom: 6,
-  },
-  accessNoteBody: {
-    ...text.caption,
-    color: colors.primaryDeep,
-    lineHeight: 17,
-  },
+
+
+
 
   // ── AI disclaimer ──
   aiDisclaimer: {

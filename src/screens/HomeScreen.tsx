@@ -241,7 +241,7 @@ const SwipeableArticleRow: React.FC<{
       {/* Green reveal — only visible once swiping starts */}
       <Animated.View style={[styles.swipeActionBg, { opacity: actionOpacity }]}>
         <Text allowFontScaling={false} style={styles.swipeActionIcon}>✓</Text>
-        <Text allowFontScaling={false} style={styles.swipeActionLabel}>Done</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.swipeActionLabel}>Done</Text>
       </Animated.View>
 
       <Animated.View
@@ -256,10 +256,10 @@ const SwipeableArticleRow: React.FC<{
             </Text>
           </View>
           <View style={styles.articleRowBody}>
-            <Text allowFontScaling={false} style={styles.articleRowTitle} numberOfLines={2}>
+            <Text maxFontSizeMultiplier={1.35} style={styles.articleRowTitle} numberOfLines={2}>
               {article.shortTitle}
             </Text>
-            <Text allowFontScaling={false} style={styles.articleRowMeta}>
+            <Text maxFontSizeMultiplier={1.35} style={styles.articleRowMeta}>
               {article.authorShort} · {article.year} · {article.areas[0]}
             </Text>
           </View>
@@ -298,15 +298,15 @@ const NewArticlesPanel: React.FC<{
       <View style={styles.panel}>
         <View style={styles.panelHandle} />
         <View style={styles.panelHeader}>
-          <Text allowFontScaling={false} style={styles.panelTitle}>Recently added</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.panelTitle}>Recently added</Text>
           <View style={styles.panelHeaderRight}>
             {visibleArticles.length > 0 && (
               <Pressable onPress={onClearAll} hitSlop={8}>
-                <Text allowFontScaling={false} style={styles.panelClearAll}>Clear all</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.panelClearAll}>Clear all</Text>
               </Pressable>
             )}
             {visibleArticles.length > 0 && (
-              <Text allowFontScaling={false} style={styles.panelCount}>{visibleArticles.length} new</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.panelCount}>{visibleArticles.length} new</Text>
             )}
           </View>
         </View>
@@ -314,7 +314,7 @@ const NewArticlesPanel: React.FC<{
         {visibleArticles.length === 0 ? (
           <View style={styles.panelEmpty}>
             <Text allowFontScaling={false} style={styles.panelEmptyIcon}>✓</Text>
-            <Text allowFontScaling={false} style={styles.panelEmptyText}>All caught up!</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.panelEmptyText}>All caught up!</Text>
           </View>
         ) : (
           <ScrollView showsVerticalScrollIndicator={false} style={styles.panelScroll}>
@@ -540,8 +540,8 @@ export const HomeScreen = () => {
             style={styles.logoImg}
           />
           <View>
-            <Text allowFontScaling={false} style={styles.greetTitle}>Hi{profileName ? `, ${profileName.split(' ')[0]}` : ''}</Text>
-            <Text allowFontScaling={false} style={styles.greetSub}>{todayNudge}</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.greetTitle}>Hi{profileName ? `, ${profileName.split(' ')[0]}` : ''}</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.greetSub}>{todayNudge}</Text>
           </View>
         </View>
 
@@ -554,13 +554,13 @@ export const HomeScreen = () => {
               accessibilityLabel={`Your ${recap.monthName} recap`}
               accessibilityRole="button"
             >
-              <Text allowFontScaling={false} style={styles.recapText}>📊</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.recapText}>📊</Text>
               {recapUnseen && <View style={[styles.unreadDot, styles.recapDot]} />}
             </Pressable>
           )}
           {daysActive > 0 && (
             <Pressable style={styles.streakChip} onPress={handleStreakPress} hitSlop={6}>
-              <Text allowFontScaling={false} style={styles.streakText}>🔥 {daysActive}</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.streakText}>🔥 {daysActive}</Text>
             </Pressable>
           )}
           {/* Bell with unseen dot */}
@@ -580,7 +580,7 @@ export const HomeScreen = () => {
         {/* Search */}
         <Pressable style={styles.searchBar} onPress={() => searchText.trim() && handleSearch()}>
           <SearchIcon color={colors.textMuted} size={18} />
-          <TextInput allowFontScaling={false}
+          <TextInput maxFontSizeMultiplier={1.35}
             placeholder="Search treatments, conditions, authors…"
             placeholderTextColor={colors.textMuted}
             style={styles.searchInput}
@@ -608,8 +608,8 @@ export const HomeScreen = () => {
           >
             <Text allowFontScaling={false} style={styles.draftBannerIcon}>💾</Text>
             <View style={styles.draftBannerBody}>
-              <Text allowFontScaling={false} style={styles.draftBannerTitle}>Unsaved session — tap to resume</Text>
-              <Text allowFontScaling={false} style={styles.draftBannerSub}>
+              <Text maxFontSizeMultiplier={1.35} style={styles.draftBannerTitle}>Unsaved session — tap to resume</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.draftBannerSub}>
                 {draftSession.trials.length} trial{draftSession.trials.length !== 1 ? 's' : ''} for "{draftSession.patientLabel}" wasn't saved
               </Text>
             </View>
@@ -629,8 +629,8 @@ export const HomeScreen = () => {
             accessibilityLabel="My Patient: find research for a patient"
           >
             <Text allowFontScaling={false} style={styles.toolEmoji}>🔍</Text>
-            <Text allowFontScaling={false} style={styles.toolTitle}>My Patient</Text>
-            <Text allowFontScaling={false} style={styles.toolDesc}>Describe a patient, get matching research</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.toolTitle}>My Patient</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.toolDesc}>Describe a patient, get matching research</Text>
           </Pressable>
           <Pressable
             style={styles.toolCard}
@@ -639,8 +639,8 @@ export const HomeScreen = () => {
             accessibilityLabel="Ask the Library: ask a clinical question"
           >
             <Text allowFontScaling={false} style={styles.toolEmoji}>💬</Text>
-            <Text allowFontScaling={false} style={styles.toolTitle}>Ask the Library</Text>
-            <Text allowFontScaling={false} style={styles.toolDesc}>Ask a question, get answers with sources</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.toolTitle}>Ask the Library</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.toolDesc}>Ask a question, get answers with sources</Text>
           </Pressable>
         </View>
 
@@ -666,18 +666,18 @@ export const HomeScreen = () => {
                   end={{ x: 1, y: 1 }}
                   style={styles.weekGradient}
                 >
-                  <Text allowFontScaling={false} style={styles.weekLabel}>⭐  {label}</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.weekLabel}>⭐  {label}</Text>
                   <View style={[styles.weekEvBadge, { backgroundColor: evColor.bg }]}>
-                    <Text allowFontScaling={false} style={[styles.weekEvText, { color: evColor.text }]}>
+                    <Text maxFontSizeMultiplier={1.35} style={[styles.weekEvText, { color: evColor.text }]}>
                       {EVIDENCE_LABELS[a.evidenceLevel]}
                     </Text>
                   </View>
-                  <Text allowFontScaling={false} style={styles.weekTitle} numberOfLines={2}>{a.shortTitle}</Text>
-                  <Text allowFontScaling={false} style={styles.weekMeta}>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.weekTitle} numberOfLines={2}>{a.shortTitle}</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.weekMeta}>
                     {a.authorShort} · {a.year} · {a.areas[0]}
                   </Text>
                   <View style={styles.weekReadBtn}>
-                    <Text allowFontScaling={false} style={styles.weekReadText}>Read article →</Text>
+                    <Text maxFontSizeMultiplier={1.35} style={styles.weekReadText}>Read article →</Text>
                   </View>
                 </LinearGradient>
               </Pressable>
@@ -694,12 +694,12 @@ export const HomeScreen = () => {
             accessibilityRole="button"
             accessibilityLabel={`1-minute research fact from ${todaysFact.shortTitle}. Opens the article.`}
           >
-            <Text allowFontScaling={false} style={styles.factLabel}>🧠  1-MINUTE RESEARCH</Text>
-            <Text allowFontScaling={false} style={styles.factText}>{todaysFact.fact}</Text>
-            <Text allowFontScaling={false} style={styles.factSource} numberOfLines={2}>
+            <Text maxFontSizeMultiplier={1.35} style={styles.factLabel}>🧠  1-MINUTE RESEARCH</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.factText}>{todaysFact.fact}</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.factSource} numberOfLines={2}>
               From: {todaysFact.shortTitle} · {todaysFact.authorShort}, {todaysFact.year}
             </Text>
-            <Text allowFontScaling={false} style={styles.factLink}>Read the article →</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.factLink}>Read the article →</Text>
           </Pressable>
         )}
 
@@ -715,7 +715,7 @@ export const HomeScreen = () => {
         {lastArticle && (
           <>
             <View style={styles.sectionLabel}>
-              <Text allowFontScaling={false} style={styles.sectionLabelText}>Continue reading</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabelText}>Continue reading</Text>
             </View>
             <ResumeCard
               label="Last opened"
@@ -731,9 +731,9 @@ export const HomeScreen = () => {
         {recentIds.length > 1 && (
           <>
             <View style={styles.sectionLabel}>
-              <Text allowFontScaling={false} style={styles.sectionLabelText}>Recently viewed</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabelText}>Recently viewed</Text>
               <Pressable onPress={() => goToBrowse()}>
-                <Text allowFontScaling={false} style={styles.sectionLink}>Browse all</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.sectionLink}>Browse all</Text>
               </Pressable>
             </View>
             <ScrollView
@@ -756,8 +756,8 @@ export const HomeScreen = () => {
                         {EVIDENCE_LABELS[a.evidenceLevel]}
                       </Text>
                     </View>
-                    <Text allowFontScaling={false} style={styles.recentTitle} numberOfLines={2}>{a.shortTitle}</Text>
-                    <Text allowFontScaling={false} style={styles.recentMeta}>{a.authorShort} · {a.year}</Text>
+                    <Text maxFontSizeMultiplier={1.35} style={styles.recentTitle} numberOfLines={2}>{a.shortTitle}</Text>
+                    <Text maxFontSizeMultiplier={1.35} style={styles.recentMeta}>{a.authorShort} · {a.year}</Text>
                   </Pressable>
                 );
               })}
@@ -778,9 +778,9 @@ export const HomeScreen = () => {
           return (
             <>
               <View style={styles.sectionLabel}>
-                <Text allowFontScaling={false} style={styles.sectionLabelText}>Browse by area</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabelText}>Browse by area</Text>
                 <Pressable onPress={() => (showPedsGrid ? router.push('/peds/browse') : goToBrowse())}>
-                  <Text allowFontScaling={false} style={styles.sectionLink}>See all</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.sectionLink}>See all</Text>
                 </Pressable>
               </View>
               {both && (
@@ -791,7 +791,7 @@ export const HomeScreen = () => {
                       style={[styles.audienceOption, areaAudience === opt && styles.audienceOptionOn]}
                       onPress={() => chooseAreaAudience(opt)}
                     >
-                      <Text allowFontScaling={false} style={[styles.audienceText, areaAudience === opt && styles.audienceTextOn]}>
+                      <Text maxFontSizeMultiplier={1.35} style={[styles.audienceText, areaAudience === opt && styles.audienceTextOn]}>
                         {opt === 'adult' ? 'Adult' : 'Pediatric'}
                       </Text>
                     </Pressable>
@@ -833,8 +833,8 @@ export const HomeScreen = () => {
         {notedArticles.length > 0 && (
           <>
             <View style={styles.sectionLabel}>
-              <Text allowFontScaling={false} style={styles.sectionLabelText}>My notes</Text>
-              <Text allowFontScaling={false} style={styles.sectionLink}>{notedArticles.length} annotated</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabelText}>My notes</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.sectionLink}>{notedArticles.length} annotated</Text>
             </View>
             <ScrollView
               horizontal
@@ -848,8 +848,8 @@ export const HomeScreen = () => {
                   onPress={() => router.push({ pathname: '/article/[id]', params: { id: a.id } })}
                 >
                   <Text allowFontScaling={false} style={styles.noteCardEmoji}>📝</Text>
-                  <Text allowFontScaling={false} style={styles.noteCardTitle} numberOfLines={2}>{a.shortTitle}</Text>
-                  <Text allowFontScaling={false} style={styles.noteCardPreview} numberOfLines={3}>{note}</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.noteCardTitle} numberOfLines={2}>{a.shortTitle}</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.noteCardPreview} numberOfLines={3}>{note}</Text>
                 </Pressable>
               ))}
             </ScrollView>
@@ -865,7 +865,7 @@ export const HomeScreen = () => {
         {showsAdult(practiceMode) && (
           <>
             <View style={styles.sectionLabel}>
-              <Text allowFontScaling={false} style={styles.sectionLabelText}>Foundations of practice</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabelText}>Foundations of practice</Text>
             </View>
             <FoundationsCard
               onPressArticle={(id) => router.push({ pathname: '/article/[id]', params: { id } })}

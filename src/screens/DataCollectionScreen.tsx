@@ -103,10 +103,10 @@ const AccuracyDisplay: React.FC<{ correct: number; total: number }> = ({ correct
 
   return (
     <View style={styles.accuracyBox}>
-      <Text allowFontScaling={false} style={[styles.accuracyPct, { color: pct === null ? colors.textMuted : color }]}>
+      <Text maxFontSizeMultiplier={1.35} style={[styles.accuracyPct, { color: pct === null ? colors.textMuted : color }]}>
         {pct === null ? '—' : `${pct}%`}
       </Text>
-      <Text allowFontScaling={false} style={styles.accuracyLabel}>
+      <Text maxFontSizeMultiplier={1.35} style={styles.accuracyLabel}>
         {total === 0 ? 'No trials yet' : `${correct} / ${total} correct`}
       </Text>
     </View>
@@ -125,7 +125,7 @@ const CueChip: React.FC<{
     style={[styles.cueChip, selected && styles.cueChipActive, style]}
     onPress={onPress}
   >
-    <Text allowFontScaling={false} style={[styles.cueChipLabel, selected && styles.cueChipLabelActive]}>
+    <Text maxFontSizeMultiplier={1.35} style={[styles.cueChipLabel, selected && styles.cueChipLabelActive]}>
       {label}
     </Text>
   </Pressable>
@@ -409,12 +409,12 @@ export const DataCollectionScreen: React.FC = () => {
       <SafeAreaView style={styles.container}>
         <View style={styles.topBar}>
           <Pressable onPress={() => router.back()}>
-            <Text allowFontScaling={false} style={styles.backText}>← Back</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.backText}>← Back</Text>
           </Pressable>
         </View>
         <View style={styles.errorState}>
-          <Text allowFontScaling={false} style={styles.errorTitle}>Couldn't load session</Text>
-          <Text allowFontScaling={false} style={styles.errorBody}>Go back and try again.</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.errorTitle}>Couldn't load session</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.errorBody}>Go back and try again.</Text>
         </View>
       </SafeAreaView>
     );
@@ -435,10 +435,10 @@ export const DataCollectionScreen: React.FC = () => {
               router.back();
             }
           }}>
-            <Text allowFontScaling={false} style={styles.backText}>← Plan</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.backText}>← Plan</Text>
           </Pressable>
-          <Text allowFontScaling={false} style={styles.screenTitle}>Data collection</Text>
-          <Text allowFontScaling={false} style={styles.patientChip}>{patientLabel}</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Data collection</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.patientChip}>{patientLabel}</Text>
         </View>
 
         <ScrollView
@@ -448,7 +448,7 @@ export const DataCollectionScreen: React.FC = () => {
         >
           {/* ── Step selector ── */}
           <View style={styles.section}>
-            <Text allowFontScaling={false} style={[styles.sectionLabel, { textAlign: 'center' }]}>CURRENT STEP</Text>
+            <Text maxFontSizeMultiplier={1.35} style={[styles.sectionLabel, { textAlign: 'center' }]}>CURRENT STEP</Text>
             <ScrollView horizontal showsHorizontalScrollIndicator={false}>
               {stepTitles.map((title, idx) => {
                 const hasData = trials.some((t) => t.stepIndex === idx);
@@ -476,10 +476,10 @@ export const DataCollectionScreen: React.FC = () => {
 
           {/* ── Current step name ── */}
           <View style={styles.currentStepBanner}>
-            <Text allowFontScaling={false} style={styles.currentStepNum}>Step {currentStep + 1} of {stepTitles.length} · {plan.steps[currentStep]?.duration}</Text>
-            <Text allowFontScaling={false} style={styles.currentStepTitle}>{stepTitles[currentStep]}</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.currentStepNum}>Step {currentStep + 1} of {stepTitles.length} · {plan.steps[currentStep]?.duration}</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.currentStepTitle}>{stepTitles[currentStep]}</Text>
             {plan.steps[currentStep]?.instructions ? (
-              <Text allowFontScaling={false} style={styles.currentStepInstructions} numberOfLines={3}>
+              <Text maxFontSizeMultiplier={1.35} style={styles.currentStepInstructions} numberOfLines={3}>
                 {plan.steps[currentStep].instructions}
               </Text>
             ) : null}
@@ -488,7 +488,7 @@ export const DataCollectionScreen: React.FC = () => {
           {/* ── Clinician's goal (from the builder) ── */}
           {!!plan.clinicianGoal && (
             <View style={styles.goalStrip}>
-              <Text allowFontScaling={false} style={styles.goalStripText} numberOfLines={3}>🎯  {plan.clinicianGoal}</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.goalStripText} numberOfLines={3}>🎯  {plan.clinicianGoal}</Text>
             </View>
           )}
 
@@ -497,7 +497,7 @@ export const DataCollectionScreen: React.FC = () => {
 
           {/* ── Cueing level ── */}
           <View style={styles.section}>
-            <Text allowFontScaling={false} style={styles.sectionLabel}>CUEING LEVEL</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>CUEING LEVEL</Text>
 
             {/* Independent + Dependent row */}
             {(isCueEnabled('Independent') || isCueEnabled('Dependent')) && (
@@ -530,7 +530,7 @@ export const DataCollectionScreen: React.FC = () => {
             {/* Cues chosen in the session builder */}
             {usePlanCues && (
               <>
-                <Text allowFontScaling={false} style={styles.cueGroupLabel}>Cues in this plan</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.cueGroupLabel}>Cues in this plan</Text>
                 <View style={styles.cueRowWrapped}>
                   {planCues.map((label) => (
                     <Pressable
@@ -538,7 +538,7 @@ export const DataCollectionScreen: React.FC = () => {
                       style={[styles.cueChip, selectedCustomCues.has(label) && styles.cueChipActive, styles.cueChipCustom]}
                       onPress={() => toggleCustomCue(label)}
                     >
-                      <Text allowFontScaling={false} style={[styles.cueChipLabel, selectedCustomCues.has(label) && styles.cueChipLabelActive]}>
+                      <Text maxFontSizeMultiplier={1.35} style={[styles.cueChipLabel, selectedCustomCues.has(label) && styles.cueChipLabelActive]}>
                         {label}
                       </Text>
                     </Pressable>
@@ -550,7 +550,7 @@ export const DataCollectionScreen: React.FC = () => {
             {/* Verbal cue group */}
             {!usePlanCues && VERBAL_LEVELS.filter(isCueEnabled).length > 0 && (
               <>
-                <Text allowFontScaling={false} style={styles.cueGroupLabel}>Verbal Cue</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.cueGroupLabel}>Verbal Cue</Text>
                 <View style={styles.cueRow}>
                   {VERBAL_LEVELS.filter(isCueEnabled).map((level) => (
                     <CueChip
@@ -568,7 +568,7 @@ export const DataCollectionScreen: React.FC = () => {
             {/* Additional cues */}
             {!usePlanCues && ADDITIONAL_LEVELS.filter(isCueEnabled).length > 0 && (
               <>
-                <Text allowFontScaling={false} style={styles.cueGroupLabel}>Additional</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.cueGroupLabel}>Additional</Text>
                 <View style={styles.cueRow}>
                   {ADDITIONAL_LEVELS.filter(isCueEnabled).map((level) => (
                     <CueChip
@@ -586,7 +586,7 @@ export const DataCollectionScreen: React.FC = () => {
             {/* Custom cues — wraps to new lines; respects visibility toggle from Profile */}
             {customCues.filter((c) => isCueEnabled(c) && !planCues.includes(c)).length > 0 && (
               <>
-                <Text allowFontScaling={false} style={styles.cueGroupLabel}>My Cues</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.cueGroupLabel}>My Cues</Text>
                 <View style={styles.cueRowWrapped}>
                   {customCues.filter((c) => isCueEnabled(c) && !planCues.includes(c)).map((label) => (
                     <Pressable
@@ -595,7 +595,7 @@ export const DataCollectionScreen: React.FC = () => {
                       onPress={() => toggleCustomCue(label)}
                       onLongPress={() => removeCustomCue(label)}
                     >
-                      <Text allowFontScaling={false} style={[styles.cueChipLabel, selectedCustomCues.has(label) && styles.cueChipLabelActive]}>
+                      <Text maxFontSizeMultiplier={1.35} style={[styles.cueChipLabel, selectedCustomCues.has(label) && styles.cueChipLabelActive]}>
                         {label}
                       </Text>
                     </Pressable>
@@ -604,26 +604,26 @@ export const DataCollectionScreen: React.FC = () => {
               </>
             )}
             <Pressable style={styles.addCustomCueBtn} onPress={addCustomCue}>
-              <Text allowFontScaling={false} style={styles.addCustomCueBtnText}>+ Add custom cue</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.addCustomCueBtnText}>+ Add custom cue</Text>
             </Pressable>
           </View>
 
           {/* ── Trial buttons ── */}
           <View style={styles.section}>
-            <Text allowFontScaling={false} style={styles.sectionLabel}>RECORD TRIAL</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>RECORD TRIAL</Text>
             <View style={styles.trialBtns}>
               <Pressable style={styles.incorrectBtn} onPress={() => recordTrial(false)}>
                 <Text allowFontScaling={false} style={styles.trialBtnIcon}>✕</Text>
-                <Text allowFontScaling={false} style={styles.trialBtnLabel}>Incorrect</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.trialBtnLabel}>Incorrect</Text>
               </Pressable>
               <Pressable style={styles.correctBtn} onPress={() => recordTrial(true)}>
                 <Text allowFontScaling={false} style={styles.trialBtnIcon}>✓</Text>
-                <Text allowFontScaling={false} style={styles.trialBtnLabel}>Correct</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.trialBtnLabel}>Correct</Text>
               </Pressable>
             </View>
             {stepTrials.length > 0 && (
               <Pressable style={styles.undoBtn} onPress={undoLast}>
-                <Text allowFontScaling={false} style={styles.undoBtnText}>↩  Undo last trial</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.undoBtnText}>↩  Undo last trial</Text>
               </Pressable>
             )}
           </View>
@@ -631,7 +631,7 @@ export const DataCollectionScreen: React.FC = () => {
           {/* ── Recent trial dots ── */}
           {stepTrials.length > 0 && (
             <View style={styles.recentPanel}>
-              <Text allowFontScaling={false} style={styles.sectionLabel}>THIS STEP — RECENT TRIALS</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>THIS STEP — RECENT TRIALS</Text>
               <View style={styles.trialDots}>
                 {[...stepTrials].slice(-12).map((t, i) => (
                   <View key={i} style={[styles.trialDot, { backgroundColor: t.correct ? '#16A34A' : '#DC2626' }]}>
@@ -653,7 +653,7 @@ export const DataCollectionScreen: React.FC = () => {
                   }, {})
                 ).map(([label, count]) => (
                   <View key={label} style={styles.cueTallyPill}>
-                    <Text allowFontScaling={false} style={styles.cueTallyText}>{label}: {count}</Text>
+                    <Text maxFontSizeMultiplier={1.35} style={styles.cueTallyText}>{label}: {count}</Text>
                   </View>
                 ))}
               </View>
@@ -663,23 +663,23 @@ export const DataCollectionScreen: React.FC = () => {
           {/* ── Session totals ── */}
           {trials.length > 0 && (
             <View style={styles.section}>
-              <Text allowFontScaling={false} style={styles.sectionLabel}>SESSION TOTALS</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>SESSION TOTALS</Text>
               <View style={styles.totalsRow}>
                 <View style={styles.totalChip}>
-                  <Text allowFontScaling={false} style={styles.totalChipValue}>{trials.length}</Text>
-                  <Text allowFontScaling={false} style={styles.totalChipLabel}>Trials</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.totalChipValue}>{trials.length}</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.totalChipLabel}>Trials</Text>
                 </View>
                 <View style={styles.totalChip}>
-                  <Text allowFontScaling={false} style={[styles.totalChipValue, { color: '#16A34A' }]}>
+                  <Text maxFontSizeMultiplier={1.35} style={[styles.totalChipValue, { color: '#16A34A' }]}>
                     {computeOverallAccuracy(trials)}%
                   </Text>
-                  <Text allowFontScaling={false} style={styles.totalChipLabel}>Accuracy</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.totalChipLabel}>Accuracy</Text>
                 </View>
                 <View style={styles.totalChip}>
-                  <Text allowFontScaling={false} style={styles.totalChipValue}>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.totalChipValue}>
                     {new Set(trials.map((t) => t.stepIndex)).size}
                   </Text>
-                  <Text allowFontScaling={false} style={styles.totalChipLabel}>Steps</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.totalChipLabel}>Steps</Text>
                 </View>
               </View>
             </View>
@@ -691,7 +691,7 @@ export const DataCollectionScreen: React.FC = () => {
               style={styles.nextStepBtn}
               onPress={() => setCurrentStep((prev) => prev + 1)}
             >
-              <Text allowFontScaling={false} style={styles.nextStepBtnText}>Next step →</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.nextStepBtnText}>Next step →</Text>
             </Pressable>
           )}
 
@@ -701,7 +701,7 @@ export const DataCollectionScreen: React.FC = () => {
             onPress={handleEndSession}
             disabled={saving}
           >
-            <Text allowFontScaling={false} style={styles.endBtnText}>
+            <Text maxFontSizeMultiplier={1.35} style={styles.endBtnText}>
               {saving ? 'Saving…' : '📊  End session & save data'}
             </Text>
           </Pressable>
@@ -714,17 +714,17 @@ export const DataCollectionScreen: React.FC = () => {
       <Modal visible={endSessionVisible} transparent animationType="fade" onRequestClose={() => setEndSessionVisible(false)}>
         <View style={mStyles.overlay}>
           <View style={mStyles.card}>
-            <Text allowFontScaling={false} style={mStyles.icon}>📊</Text>
-            <Text allowFontScaling={false} style={mStyles.title}>End session?</Text>
-            <Text allowFontScaling={false} style={mStyles.body}>
+            <Text maxFontSizeMultiplier={1.35} style={mStyles.icon}>📊</Text>
+            <Text maxFontSizeMultiplier={1.35} style={mStyles.title}>End session?</Text>
+            <Text maxFontSizeMultiplier={1.35} style={mStyles.body}>
               Save {trials.length} trial{trials.length !== 1 ? 's' : ''} to "{patientLabel}"?
             </Text>
             <View style={mStyles.actions}>
               <Pressable style={mStyles.cancelBtn} onPress={() => setEndSessionVisible(false)}>
-                <Text allowFontScaling={false} style={mStyles.cancelText}>Keep going</Text>
+                <Text maxFontSizeMultiplier={1.35} style={mStyles.cancelText}>Keep going</Text>
               </Pressable>
               <Pressable style={mStyles.confirmBtn} onPress={confirmEndSession}>
-                <Text allowFontScaling={false} style={mStyles.confirmText}>Save & end</Text>
+                <Text maxFontSizeMultiplier={1.35} style={mStyles.confirmText}>Save & end</Text>
               </Pressable>
             </View>
           </View>
@@ -735,18 +735,18 @@ export const DataCollectionScreen: React.FC = () => {
       <Modal visible={leaveVisible} transparent animationType="fade" onRequestClose={() => setLeaveVisible(false)}>
         <View style={mStyles.overlay}>
           <View style={mStyles.card}>
-            <Text allowFontScaling={false} style={mStyles.icon}>⚠️</Text>
-            <Text allowFontScaling={false} style={mStyles.title}>Leave session?</Text>
-            <Text allowFontScaling={false} style={mStyles.body}>Unsaved trial data will be lost.</Text>
+            <Text maxFontSizeMultiplier={1.35} style={mStyles.icon}>⚠️</Text>
+            <Text maxFontSizeMultiplier={1.35} style={mStyles.title}>Leave session?</Text>
+            <Text maxFontSizeMultiplier={1.35} style={mStyles.body}>Unsaved trial data will be lost.</Text>
             <View style={mStyles.actions}>
               <Pressable style={mStyles.cancelBtn} onPress={() => setLeaveVisible(false)}>
-                <Text allowFontScaling={false} style={mStyles.cancelText}>Stay</Text>
+                <Text maxFontSizeMultiplier={1.35} style={mStyles.cancelText}>Stay</Text>
               </Pressable>
               <Pressable
                 style={[mStyles.confirmBtn, mStyles.destructiveBtn]}
                 onPress={() => { clearDraft(); router.back(); }}
               >
-                <Text allowFontScaling={false} style={mStyles.confirmText}>Leave</Text>
+                <Text maxFontSizeMultiplier={1.35} style={mStyles.confirmText}>Leave</Text>
               </Pressable>
             </View>
           </View>
@@ -757,9 +757,9 @@ export const DataCollectionScreen: React.FC = () => {
       <Modal visible={addCueVisible} transparent animationType="fade" onRequestClose={() => setAddCueVisible(false)}>
         <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={mStyles.overlay}>
           <View style={mStyles.card}>
-            <Text allowFontScaling={false} style={mStyles.title}>Add custom cue</Text>
-            <Text allowFontScaling={false} style={mStyles.body}>Give it a short label (e.g. "Written cue", "Repetition").</Text>
-            <TextInput allowFontScaling={false}
+            <Text maxFontSizeMultiplier={1.35} style={mStyles.title}>Add custom cue</Text>
+            <Text maxFontSizeMultiplier={1.35} style={mStyles.body}>Give it a short label (e.g. "Written cue", "Repetition").</Text>
+            <TextInput maxFontSizeMultiplier={1.35}
               style={mStyles.input}
               value={newCueText}
               onChangeText={setNewCueText}
@@ -771,10 +771,10 @@ export const DataCollectionScreen: React.FC = () => {
             />
             <View style={mStyles.actions}>
               <Pressable style={mStyles.cancelBtn} onPress={() => setAddCueVisible(false)}>
-                <Text allowFontScaling={false} style={mStyles.cancelText}>Cancel</Text>
+                <Text maxFontSizeMultiplier={1.35} style={mStyles.cancelText}>Cancel</Text>
               </Pressable>
               <Pressable style={mStyles.confirmBtn} onPress={confirmAddCustomCue}>
-                <Text allowFontScaling={false} style={mStyles.confirmText}>Add</Text>
+                <Text maxFontSizeMultiplier={1.35} style={mStyles.confirmText}>Add</Text>
               </Pressable>
             </View>
           </View>
@@ -785,14 +785,14 @@ export const DataCollectionScreen: React.FC = () => {
       <Modal visible={!!removeCueLabel} transparent animationType="fade" onRequestClose={() => setRemoveCueLabel(null)}>
         <View style={mStyles.overlay}>
           <View style={mStyles.card}>
-            <Text allowFontScaling={false} style={mStyles.title}>Remove "{removeCueLabel}"?</Text>
-            <Text allowFontScaling={false} style={mStyles.body}>This cue will be removed from your custom list.</Text>
+            <Text maxFontSizeMultiplier={1.35} style={mStyles.title}>Remove "{removeCueLabel}"?</Text>
+            <Text maxFontSizeMultiplier={1.35} style={mStyles.body}>This cue will be removed from your custom list.</Text>
             <View style={mStyles.actions}>
               <Pressable style={mStyles.cancelBtn} onPress={() => setRemoveCueLabel(null)}>
-                <Text allowFontScaling={false} style={mStyles.cancelText}>Cancel</Text>
+                <Text maxFontSizeMultiplier={1.35} style={mStyles.cancelText}>Cancel</Text>
               </Pressable>
               <Pressable style={[mStyles.confirmBtn, mStyles.destructiveBtn]} onPress={confirmRemoveCustomCue}>
-                <Text allowFontScaling={false} style={mStyles.confirmText}>Remove</Text>
+                <Text maxFontSizeMultiplier={1.35} style={mStyles.confirmText}>Remove</Text>
               </Pressable>
             </View>
           </View>
@@ -803,10 +803,10 @@ export const DataCollectionScreen: React.FC = () => {
       <Modal visible={!!warningText} transparent animationType="fade" onRequestClose={() => setWarningText(null)}>
         <View style={mStyles.overlay}>
           <View style={mStyles.card}>
-            <Text allowFontScaling={false} style={mStyles.title}>Heads up</Text>
-            <Text allowFontScaling={false} style={mStyles.body}>{warningText}</Text>
+            <Text maxFontSizeMultiplier={1.35} style={mStyles.title}>Heads up</Text>
+            <Text maxFontSizeMultiplier={1.35} style={mStyles.body}>{warningText}</Text>
             <Pressable style={[mStyles.confirmBtn, { flex: 0, alignSelf: 'stretch' }]} onPress={() => setWarningText(null)}>
-              <Text allowFontScaling={false} style={mStyles.confirmText}>Got it</Text>
+              <Text maxFontSizeMultiplier={1.35} style={mStyles.confirmText}>Got it</Text>
             </Pressable>
           </View>
         </View>
@@ -821,9 +821,9 @@ export const DataCollectionScreen: React.FC = () => {
       >
         <View style={mStyles.overlay}>
           <View style={mStyles.card}>
-            <Text allowFontScaling={false} style={mStyles.icon}>🤔</Text>
-            <Text allowFontScaling={false} style={mStyles.title}>Mark as incorrect?</Text>
-            <Text allowFontScaling={false} style={mStyles.body}>
+            <Text maxFontSizeMultiplier={1.35} style={mStyles.icon}>🤔</Text>
+            <Text maxFontSizeMultiplier={1.35} style={mStyles.title}>Mark as incorrect?</Text>
+            <Text maxFontSizeMultiplier={1.35} style={mStyles.body}>
               "Dependent" usually means you assisted with 100% of the task. Are you sure you want to mark this trial as incorrect?
             </Text>
             {/* "Do not ask again" — resets each new session */}
@@ -832,13 +832,13 @@ export const DataCollectionScreen: React.FC = () => {
               onPress={() => setSkipDependentWarning((prev) => !prev)}
             >
               <View style={[mStyles.checkbox, skipDependentWarning && mStyles.checkboxOn]}>
-                {skipDependentWarning && <Text allowFontScaling={false} style={mStyles.checkmark}>✓</Text>}
+                {skipDependentWarning && <Text maxFontSizeMultiplier={1.35} style={mStyles.checkmark}>✓</Text>}
               </View>
-              <Text allowFontScaling={false} style={mStyles.checkLabel}>Don't ask again this session</Text>
+              <Text maxFontSizeMultiplier={1.35} style={mStyles.checkLabel}>Don't ask again this session</Text>
             </Pressable>
             <View style={mStyles.actions}>
               <Pressable style={mStyles.cancelBtn} onPress={() => setDependentIncorrectVisible(false)}>
-                <Text allowFontScaling={false} style={mStyles.cancelText}>No</Text>
+                <Text maxFontSizeMultiplier={1.35} style={mStyles.cancelText}>No</Text>
               </Pressable>
               <Pressable
                 style={[mStyles.confirmBtn, mStyles.destructiveBtn]}
@@ -847,7 +847,7 @@ export const DataCollectionScreen: React.FC = () => {
                   doRecordTrial(false);
                 }}
               >
-                <Text allowFontScaling={false} style={mStyles.confirmText}>Yes, mark incorrect</Text>
+                <Text maxFontSizeMultiplier={1.35} style={mStyles.confirmText}>Yes, mark incorrect</Text>
               </Pressable>
             </View>
           </View>
@@ -863,18 +863,18 @@ export const DataCollectionScreen: React.FC = () => {
       >
         <View style={mStyles.overlay}>
           <View style={mStyles.card}>
-            <Text allowFontScaling={false} style={mStyles.icon}>💾</Text>
-            <Text allowFontScaling={false} style={mStyles.title}>Unsaved session found</Text>
-            <Text allowFontScaling={false} style={mStyles.body}>
+            <Text maxFontSizeMultiplier={1.35} style={mStyles.icon}>💾</Text>
+            <Text maxFontSizeMultiplier={1.35} style={mStyles.title}>Unsaved session found</Text>
+            <Text maxFontSizeMultiplier={1.35} style={mStyles.body}>
               {pendingDraft?.trials.length} trial{(pendingDraft?.trials.length ?? 0) !== 1 ? 's' : ''} recorded for "{pendingDraft?.patientLabel}"{pendingDraft?.sessionTitle ? ` (${pendingDraft.sessionTitle})` : ''} — last updated {formatRelativeTime(pendingDraft?.updatedAt ?? '')}.
               {'\n\n'}This wasn't saved before the app closed. Resume it, or discard it and continue with this session.
             </Text>
             <View style={mStyles.actions}>
               <Pressable style={mStyles.cancelBtn} onPress={discardPendingDraft}>
-                <Text allowFontScaling={false} style={mStyles.cancelText}>Discard</Text>
+                <Text maxFontSizeMultiplier={1.35} style={mStyles.cancelText}>Discard</Text>
               </Pressable>
               <Pressable style={mStyles.confirmBtn} onPress={resumePendingDraft}>
-                <Text allowFontScaling={false} style={mStyles.confirmText}>Resume session</Text>
+                <Text maxFontSizeMultiplier={1.35} style={mStyles.confirmText}>Resume session</Text>
               </Pressable>
             </View>
           </View>

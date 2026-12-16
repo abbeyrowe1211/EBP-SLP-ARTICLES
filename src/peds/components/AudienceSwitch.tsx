@@ -28,7 +28,7 @@ export const BrowseAudienceSwitch: React.FC = () => {
             accessibilityState={{ selected: on }}
             accessibilityLabel={`Show ${o.label.toLowerCase()} articles`}
           >
-            <Text allowFontScaling={false} style={[styles.text, on && styles.textOn]}>{o.label}</Text>
+            <Text maxFontSizeMultiplier={1.35} style={[styles.text, on && styles.textOn]}>{o.label}</Text>
           </Pressable>
         );
       })}

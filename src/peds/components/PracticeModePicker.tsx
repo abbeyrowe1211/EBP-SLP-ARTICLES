@@ -19,19 +19,19 @@ export const PracticeModePicker: React.FC = () => {
   if (!PEDS_ENABLED) return null;
   return (
     <View style={styles.wrap}>
-      <Text allowFontScaling={false} style={styles.label}>Who do you work with?</Text>
+      <Text maxFontSizeMultiplier={1.35} style={styles.label}>Who do you work with?</Text>
       <View style={styles.row}>
         {OPTIONS.map((o) => {
           const on = o.mode === mode;
           return (
             <Pressable key={o.mode} style={[styles.opt, on && styles.optOn]} onPress={() => setPracticeMode(o.mode)}>
-              <Text allowFontScaling={false} style={[styles.optLabel, on && styles.optLabelOn]}>{o.label}</Text>
-              <Text allowFontScaling={false} style={[styles.optSub, on && styles.optSubOn]}>{o.sub}</Text>
+              <Text maxFontSizeMultiplier={1.35} style={[styles.optLabel, on && styles.optLabelOn]}>{o.label}</Text>
+              <Text maxFontSizeMultiplier={1.35} style={[styles.optSub, on && styles.optSubOn]}>{o.sub}</Text>
             </Pressable>
           );
         })}
       </View>
-      <Text allowFontScaling={false} style={styles.note}>
+      <Text maxFontSizeMultiplier={1.35} style={styles.note}>
         {mode === 'adult' ? 'Home shows adult areas and research.'
           : mode === 'pediatric' ? 'Home shows pediatric areas and research.'
           : 'Home shows pediatric and adult areas — scroll for both.'}

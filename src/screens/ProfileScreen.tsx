@@ -98,7 +98,7 @@ const Section: React.FC<{
   if (!collapsible) {
     return (
       <View style={styles.section}>
-        <Text allowFontScaling={false} style={[styles.sectionTitle, { marginBottom: 8 }]}>{title}</Text>
+        <Text maxFontSizeMultiplier={1.35} style={[styles.sectionTitle, { marginBottom: 8 }]}>{title}</Text>
         <View style={styles.sectionCard}>{children}</View>
       </View>
     );
@@ -107,7 +107,7 @@ const Section: React.FC<{
   return (
     <View style={styles.section}>
       <Pressable style={styles.collapsibleHeader} onPress={() => setExpanded((v) => !v)}>
-        <Text allowFontScaling={false} style={styles.sectionTitle}>{title}</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.sectionTitle}>{title}</Text>
         <Text allowFontScaling={false} style={styles.collapseChevron}>{expanded ? '▴' : '▾'}</Text>
       </Pressable>
       {expanded && <View style={styles.sectionCard}>{children}</View>}
@@ -122,7 +122,7 @@ const Row: React.FC<{
   last?: boolean;
 }> = ({ label, children, last }) => (
   <View style={[styles.row, !last && styles.rowBorder]}>
-    <Text allowFontScaling={false} style={styles.rowLabel}>{label}</Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.rowLabel}>{label}</Text>
     <View style={styles.rowValue}>{children}</View>
   </View>
 );
@@ -130,8 +130,8 @@ const Row: React.FC<{
 // ─── Stat box ─────────────────────────────────────────────────────────────────
 const StatBox: React.FC<{ value: string | number; label: string }> = ({ value, label }) => (
   <View style={styles.statBox}>
-    <Text allowFontScaling={false} style={styles.statValue}>{value}</Text>
-    <Text allowFontScaling={false} style={styles.statLabel}>{label}</Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.statValue}>{value}</Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.statLabel}>{label}</Text>
   </View>
 );
 
@@ -576,7 +576,7 @@ export const ProfileScreen: React.FC = () => {
   return (
     <SafeAreaView edges={['top']} style={styles.container}>
       <View style={styles.header}>
-        <Text allowFontScaling={false} style={styles.screenTitle}>Profile</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Profile</Text>
       </View>
 
       <KeyboardAvoidingView
@@ -610,17 +610,17 @@ export const ProfileScreen: React.FC = () => {
             )}
           </View>
           <Pressable style={styles.editBtn} onPress={openEditProfile}>
-            <Text allowFontScaling={false} style={styles.editBtnText}>Edit</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.editBtnText}>Edit</Text>
           </Pressable>
         </View>
 
         {/* ── Edit profile form ── */}
         {editingProfile && (
           <View style={styles.editForm}>
-            <Text allowFontScaling={false} style={styles.editFormTitle}>Your information</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.editFormTitle}>Your information</Text>
 
-            <Text allowFontScaling={false} style={styles.fieldLabel}>Name</Text>
-            <TextInput allowFontScaling={false}
+            <Text maxFontSizeMultiplier={1.35} style={styles.fieldLabel}>Name</Text>
+            <TextInput maxFontSizeMultiplier={1.35}
               style={styles.fieldInput}
               value={draftProfile.name}
               onChangeText={(v) => setDraftProfile((p) => ({ ...p, name: v }))}
@@ -629,8 +629,8 @@ export const ProfileScreen: React.FC = () => {
               autoCapitalize="words"
             />
 
-            <Text allowFontScaling={false} style={styles.fieldLabel}>Credentials</Text>
-            <TextInput allowFontScaling={false}
+            <Text maxFontSizeMultiplier={1.35} style={styles.fieldLabel}>Credentials</Text>
+            <TextInput maxFontSizeMultiplier={1.35}
               style={styles.fieldInput}
               value={draftProfile.credentials}
               onChangeText={(v) => setDraftProfile((p) => ({ ...p, credentials: v }))}
@@ -639,7 +639,7 @@ export const ProfileScreen: React.FC = () => {
               autoCapitalize="characters"
             />
 
-            <Text allowFontScaling={false} style={styles.fieldLabel}>Primary work setting</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.fieldLabel}>Primary work setting</Text>
             <View style={styles.chipGrid}>
               {WORK_SETTINGS.map((s) => {
                 const active = s === 'Other' ? customSettingMode : (!customSettingMode && draftProfile.setting === s);
@@ -657,7 +657,7 @@ export const ProfileScreen: React.FC = () => {
                       }
                     }}
                   >
-                    <Text allowFontScaling={false} style={[styles.chipText, active && styles.chipTextActive]}>
+                    <Text maxFontSizeMultiplier={1.35} style={[styles.chipText, active && styles.chipTextActive]}>
                       {s}
                     </Text>
                   </Pressable>
@@ -665,7 +665,7 @@ export const ProfileScreen: React.FC = () => {
               })}
             </View>
             {customSettingMode && (
-              <TextInput allowFontScaling={false}
+              <TextInput maxFontSizeMultiplier={1.35}
                 style={[styles.fieldInput, { marginTop: 10 }]}
                 value={draftProfile.setting}
                 onChangeText={(v) => setDraftProfile((p) => ({ ...p, setting: v }))}
@@ -677,10 +677,10 @@ export const ProfileScreen: React.FC = () => {
 
             <View style={styles.editActions}>
               <Pressable style={styles.cancelBtn} onPress={() => setEditingProfile(false)}>
-                <Text allowFontScaling={false} style={styles.cancelBtnText}>Cancel</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.cancelBtnText}>Cancel</Text>
               </Pressable>
               <Pressable style={styles.saveBtn} onPress={saveProfile}>
-                <Text allowFontScaling={false} style={styles.saveBtnText}>Save</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.saveBtnText}>Save</Text>
               </Pressable>
             </View>
           </View>
@@ -702,7 +702,7 @@ export const ProfileScreen: React.FC = () => {
         {/* ── Data backup ── */}
         <Section title="DATA BACKUP">
           <View style={styles.backupCard}>
-            <Text allowFontScaling={false} style={styles.backupBody}>
+            <Text maxFontSizeMultiplier={1.35} style={styles.backupBody}>
               Your saved articles, plans, session data, and notes live only on this device — there's no account
               or server sync. Back them up so you don't lose anything if you lose your phone or reinstall the app.
             </Text>
@@ -714,7 +714,7 @@ export const ProfileScreen: React.FC = () => {
               {backingUp ? (
                 <ActivityIndicator color={colors.surface} size="small" />
               ) : (
-                <Text allowFontScaling={false} style={styles.backupBtnText}>Export backup</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.backupBtnText}>Export backup</Text>
               )}
             </Pressable>
             <Pressable
@@ -725,7 +725,7 @@ export const ProfileScreen: React.FC = () => {
               {restoring ? (
                 <ActivityIndicator color={colors.primaryDark} size="small" />
               ) : (
-                <Text allowFontScaling={false} style={styles.backupBtnSecondaryText}>Restore from backup</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.backupBtnSecondaryText}>Restore from backup</Text>
               )}
             </Pressable>
           </View>
@@ -744,7 +744,7 @@ export const ProfileScreen: React.FC = () => {
                   style={[styles.segment, settings.defaultSessionLength === l && styles.segmentActive]}
                   onPress={() => saveSetting({ defaultSessionLength: l })}
                 >
-                  <Text allowFontScaling={false} style={[styles.segmentText, settings.defaultSessionLength === l && styles.segmentTextActive]}>
+                  <Text maxFontSizeMultiplier={1.35} style={[styles.segmentText, settings.defaultSessionLength === l && styles.segmentTextActive]}>
                     {l.replace(' min', '')}
                   </Text>
                 </Pressable>
@@ -768,7 +768,7 @@ export const ProfileScreen: React.FC = () => {
             style={styles.collapsibleHeader}
             onPress={() => setNotifExpanded((v) => !v)}
           >
-            <Text allowFontScaling={false} style={styles.sectionTitle}>NOTIFICATIONS</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.sectionTitle}>NOTIFICATIONS</Text>
             <Text allowFontScaling={false} style={styles.collapseChevron}>{notifExpanded ? '▴' : '▾'}</Text>
           </Pressable>
 
@@ -777,7 +777,7 @@ export const ProfileScreen: React.FC = () => {
               {/* Card 1 — 1-minute research fact */}
               <View style={[styles.sectionCard, { marginBottom: 10 }]}>
                 <View style={styles.notifCardHeader}>
-                  <Text allowFontScaling={false} style={styles.notifCardTitle}>🧠  1-Minute Research Fact</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.notifCardTitle}>🧠  1-Minute Research Fact</Text>
                   <Switch
                     value={factEnabled}
                     onValueChange={handleFactToggle}
@@ -785,20 +785,20 @@ export const ProfileScreen: React.FC = () => {
                     thumbColor={colors.surface}
                   />
                 </View>
-                <Text allowFontScaling={false} style={styles.notifCardCaption}>
+                <Text maxFontSizeMultiplier={1.35} style={styles.notifCardCaption}>
                   One finding a day, straight from a study in the library. Tap it to open the article.
                 </Text>
                 {factEnabled && (
                   <View style={[styles.notifCardBody, { borderTopWidth: 1, borderTopColor: colors.border }]}>
                     <View style={styles.notifPickerRow}>
                       <View style={styles.notifPickerGroup}>
-                        <Text allowFontScaling={false} style={styles.notifPickerLabel}>Time</Text>
+                        <Text maxFontSizeMultiplier={1.35} style={styles.notifPickerLabel}>Time</Text>
                         <Pressable onPress={handlePickFactTime} style={styles.pickerChip}>
-                          <Text allowFontScaling={false} style={styles.pickerChipText}>{formatHour(factHour)} ▾</Text>
+                          <Text maxFontSizeMultiplier={1.35} style={styles.pickerChipText}>{formatHour(factHour)} ▾</Text>
                         </Pressable>
                       </View>
                     </View>
-                    <Text allowFontScaling={false} style={styles.notifSummary}>
+                    <Text maxFontSizeMultiplier={1.35} style={styles.notifSummary}>
                       🧠{'  '}Every day at {formatHour(factHour)}
                     </Text>
                   </View>
@@ -808,7 +808,7 @@ export const ProfileScreen: React.FC = () => {
               {/* Card 2 — Daily nudge */}
               <View style={[styles.sectionCard, { marginBottom: 10 }]}>
                 <View style={styles.notifCardHeader}>
-                  <Text allowFontScaling={false} style={styles.notifCardTitle}>💜  Daily Nudge</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.notifCardTitle}>💜  Daily Nudge</Text>
                   <Switch
                     value={motivationEnabled}
                     onValueChange={handleMotivationToggle}
@@ -816,20 +816,20 @@ export const ProfileScreen: React.FC = () => {
                     thumbColor={colors.surface}
                   />
                 </View>
-                <Text allowFontScaling={false} style={styles.notifCardCaption}>
+                <Text maxFontSizeMultiplier={1.35} style={styles.notifCardCaption}>
                   A quick reminder and a little encouragement to keep checking the evidence.
                 </Text>
                 {motivationEnabled && (
                   <View style={[styles.notifCardBody, { borderTopWidth: 1, borderTopColor: colors.border }]}>
                     <View style={styles.notifPickerRow}>
                       <View style={styles.notifPickerGroup}>
-                        <Text allowFontScaling={false} style={styles.notifPickerLabel}>Time</Text>
+                        <Text maxFontSizeMultiplier={1.35} style={styles.notifPickerLabel}>Time</Text>
                         <Pressable onPress={handlePickMotivTime} style={styles.pickerChip}>
-                          <Text allowFontScaling={false} style={styles.pickerChipText}>{formatHour(motivHour)} ▾</Text>
+                          <Text maxFontSizeMultiplier={1.35} style={styles.pickerChipText}>{formatHour(motivHour)} ▾</Text>
                         </Pressable>
                       </View>
                     </View>
-                    <Text allowFontScaling={false} style={styles.notifSummary}>
+                    <Text maxFontSizeMultiplier={1.35} style={styles.notifSummary}>
                       🔔{'  '}Every day at {formatHour(motivHour)}
                     </Text>
                   </View>
@@ -839,7 +839,7 @@ export const ProfileScreen: React.FC = () => {
               {/* Card 3 — Article of the Week */}
               <View style={[styles.sectionCard, { marginBottom: 10 }]}>
                 <View style={styles.notifCardHeader}>
-                  <Text allowFontScaling={false} style={styles.notifCardTitle}>📖  Article of the Week</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.notifCardTitle}>📖  Article of the Week</Text>
                   <Switch
                     value={aowEnabled}
                     onValueChange={handleAowToggle}
@@ -847,26 +847,26 @@ export const ProfileScreen: React.FC = () => {
                     thumbColor={colors.surface}
                   />
                 </View>
-                <Text allowFontScaling={false} style={styles.notifCardCaption}>
+                <Text maxFontSizeMultiplier={1.35} style={styles.notifCardCaption}>
                   Get alerted when a new article is selected as the focus of the week.
                 </Text>
                 {aowEnabled && (
                   <View style={[styles.notifCardBody, { borderTopWidth: 1, borderTopColor: colors.border }]}>
                     <View style={styles.notifPickerRow}>
                       <View style={styles.notifPickerGroup}>
-                        <Text allowFontScaling={false} style={styles.notifPickerLabel}>Day</Text>
+                        <Text maxFontSizeMultiplier={1.35} style={styles.notifPickerLabel}>Day</Text>
                         <Pressable onPress={handlePickAowDay} style={styles.pickerChip}>
-                          <Text allowFontScaling={false} style={styles.pickerChipText}>{DAY_FULL_LABELS[aowDay - 1]} ▾</Text>
+                          <Text maxFontSizeMultiplier={1.35} style={styles.pickerChipText}>{DAY_FULL_LABELS[aowDay - 1]} ▾</Text>
                         </Pressable>
                       </View>
                       <View style={styles.notifPickerGroup}>
-                        <Text allowFontScaling={false} style={styles.notifPickerLabel}>Time</Text>
+                        <Text maxFontSizeMultiplier={1.35} style={styles.notifPickerLabel}>Time</Text>
                         <Pressable onPress={handlePickAowTime} style={styles.pickerChip}>
-                          <Text allowFontScaling={false} style={styles.pickerChipText}>{formatHour(aowHour)} ▾</Text>
+                          <Text maxFontSizeMultiplier={1.35} style={styles.pickerChipText}>{formatHour(aowHour)} ▾</Text>
                         </Pressable>
                       </View>
                     </View>
-                    <Text allowFontScaling={false} style={styles.notifSummary}>
+                    <Text maxFontSizeMultiplier={1.35} style={styles.notifSummary}>
                       📖{'  '}Every {DAY_FULL_LABELS[aowDay - 1]} at {formatHour(aowHour)}
                     </Text>
                   </View>
@@ -876,7 +876,7 @@ export const ProfileScreen: React.FC = () => {
               {/* Card 4 — New articles */}
               <View style={styles.sectionCard}>
                 <View style={styles.notifCardHeader}>
-                  <Text allowFontScaling={false} style={styles.notifCardTitle}>📚  New Articles Added</Text>
+                  <Text maxFontSizeMultiplier={1.35} style={styles.notifCardTitle}>📚  New Articles Added</Text>
                   <Switch
                     value={notifFreq !== 'off'}
                     onValueChange={handleNotifToggle}
@@ -884,7 +884,7 @@ export const ProfileScreen: React.FC = () => {
                     thumbColor={colors.surface}
                   />
                 </View>
-                <Text allowFontScaling={false} style={styles.notifCardCaption}>
+                <Text maxFontSizeMultiplier={1.35} style={styles.notifCardCaption}>
                   Get a heads-up as soon as new research articles are added to EBP-SLP.
                 </Text>
               </View>
@@ -895,24 +895,24 @@ export const ProfileScreen: React.FC = () => {
         {/* ── Article ranking ── */}
         <Section title="HOW ARTICLES ARE RANKED">
           <View style={styles.rankingCard}>
-            <Text allowFontScaling={false} style={styles.rankingBody}>
+            <Text maxFontSizeMultiplier={1.35} style={styles.rankingBody}>
               Articles in the Browse tab are sorted by two factors:
             </Text>
             <View style={styles.rankingItem}>
-              <Text allowFontScaling={false} style={styles.rankingNum}>1</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.rankingNum}>1</Text>
               <View style={{ flex: 1 }}>
-                <Text allowFontScaling={false} style={styles.rankingTitle}>Publication year</Text>
-                <Text allowFontScaling={false} style={styles.rankingDesc}>Newer research appears first. More recent evidence better reflects current clinical practice.</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.rankingTitle}>Publication year</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.rankingDesc}>Newer research appears first. More recent evidence better reflects current clinical practice.</Text>
               </View>
             </View>
             <View style={styles.rankingItem}>
-              <Text allowFontScaling={false} style={styles.rankingNum}>2</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.rankingNum}>2</Text>
               <View style={{ flex: 1 }}>
-                <Text allowFontScaling={false} style={styles.rankingTitle}>Evidence level (within the same year)</Text>
-                <Text allowFontScaling={false} style={styles.rankingDesc}>Level 1a (systematic reviews) ranks above 1b (RCTs), then Level 2 (cohort studies), then Level 3 (case studies). Stronger evidence rises to the top.</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.rankingTitle}>Evidence level (within the same year)</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.rankingDesc}>Level 1a (systematic reviews) ranks above 1b (RCTs), then Level 2 (cohort studies), then Level 3 (case studies). Stronger evidence rises to the top.</Text>
               </View>
             </View>
-            <Text allowFontScaling={false} style={[styles.rankingBody, { marginTop: 8 }]}>
+            <Text maxFontSizeMultiplier={1.35} style={[styles.rankingBody, { marginTop: 8 }]}>
               You can filter by ASHA area and search by author, keyword, diagnosis, or treatment name to narrow results further.
             </Text>
           </View>
@@ -921,34 +921,39 @@ export const ProfileScreen: React.FC = () => {
         {/* ── About ── */}
         <Section title="ABOUT">
           <Row label="App version">
-            <Text allowFontScaling={false} style={styles.metaText}>1.0.0 (beta)</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.metaText}>1.0.0 (beta)</Text>
           </Row>
           <Row label="Evidence base">
-            <Text allowFontScaling={false} style={styles.metaText}>ASHA · PubMed</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.metaText}>ASHA · PubMed</Text>
           </Row>
           <Row label="PHI policy">
-            <Text allowFontScaling={false} style={styles.metaText}>No PHI stored</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.metaText}>No PHI stored</Text>
           </Row>
           <Pressable onPress={() => router.push('/onboarding?review=true')}>
             <Row label="Review intro slides">
-              <Text allowFontScaling={false} style={styles.linkText}>View →</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.linkText}>View →</Text>
+            </Row>
+          </Pressable>
+          <Pressable onPress={() => router.push('/about-articles')}>
+            <Row label="About the articles">
+              <Text maxFontSizeMultiplier={1.35} style={styles.linkText}>View →</Text>
             </Row>
           </Pressable>
           <Pressable onPress={() => router.push('/disclaimer')}>
             <Row label="Clinical disclaimer">
-              <Text allowFontScaling={false} style={styles.linkText}>View →</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.linkText}>View →</Text>
             </Row>
           </Pressable>
           <Pressable onPress={() => Linking.openURL('https://ebpslp.app')}>
             <Row label="For more info" last>
-              <Text allowFontScaling={false} style={styles.linkText}>ebpslp.app →</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.linkText}>ebpslp.app →</Text>
             </Row>
           </Pressable>
         </Section>
 
         {/* ── PHI disclaimer ── */}
         <View style={styles.phiDisclaimer}>
-          <Text allowFontScaling={false} style={styles.phiDisclaimerText}>
+          <Text maxFontSizeMultiplier={1.35} style={styles.phiDisclaimerText}>
             🛡  EBP-SLP is designed to be PHI-free. Patient labels are non-identifying descriptors chosen by you. No clinical notes, names, or identifying data are ever stored or transmitted.
           </Text>
         </View>
@@ -1300,7 +1305,7 @@ const styles = StyleSheet.create({
   },
   rankingNum: {
     width: 22,
-    height: 22,
+    minHeight: 22,
     borderRadius: 11,
     backgroundColor: colors.primary,
     color: colors.surface,

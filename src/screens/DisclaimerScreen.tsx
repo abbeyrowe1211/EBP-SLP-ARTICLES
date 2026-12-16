@@ -15,8 +15,8 @@ import { text } from '@/theme/typography';
 
 const Block: React.FC<{ title: string; body: string }> = ({ title, body }) => (
   <View style={styles.block}>
-    <Text allowFontScaling={false} style={styles.blockTitle}>{title}</Text>
-    <Text allowFontScaling={false} style={styles.blockBody}>{body}</Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.blockTitle}>{title}</Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.blockBody}>{body}</Text>
   </View>
 );
 
@@ -30,9 +30,9 @@ export const DisclaimerScreen: React.FC = () => {
       {/* Header */}
       <View style={styles.topBar}>
         <Pressable onPress={() => router.back()}>
-          <Text allowFontScaling={false} style={styles.backText}>← Back</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.backText}>← Back</Text>
         </Pressable>
-        <Text allowFontScaling={false} style={styles.screenTitle}>Clinical Disclaimer</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Clinical Disclaimer</Text>
         <View style={{ width: 60 }} />
       </View>
 
@@ -41,7 +41,7 @@ export const DisclaimerScreen: React.FC = () => {
         {/* Banner */}
         <View style={styles.banner}>
           <Text allowFontScaling={false} style={styles.bannerIcon}>⚠️</Text>
-          <Text allowFontScaling={false} style={styles.bannerText}>
+          <Text maxFontSizeMultiplier={1.35} style={styles.bannerText}>
             EBP-SLP is a professional reference and planning tool — not a medical device, diagnostic system, or substitute for clinical judgment.
           </Text>
         </View>
@@ -93,8 +93,8 @@ export const DisclaimerScreen: React.FC = () => {
 
         {/* Footer */}
         <View style={styles.footer}>
-          <Text allowFontScaling={false} style={styles.footerText}>EBP-SLP · Version 1.0</Text>
-          <Text allowFontScaling={false} style={styles.footerText}>For licensed SLPs and SLP students only</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.footerText}>EBP-SLP · Version 1.0</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.footerText}>For licensed SLPs and SLP students only</Text>
         </View>
 
         <View style={{ height: 40 }} />

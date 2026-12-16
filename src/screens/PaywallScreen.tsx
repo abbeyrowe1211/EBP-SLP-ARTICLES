@@ -126,7 +126,7 @@ export const PaywallScreen: React.FC = () => {
           accessibilityLabel="Close"
           accessibilityRole="button"
         >
-          <Text allowFontScaling={false} style={styles.closeBtnText}>✕</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.closeBtnText}>✕</Text>
         </Pressable>
 
         {/* Header */}
@@ -136,8 +136,8 @@ export const PaywallScreen: React.FC = () => {
             style={styles.logo}
             resizeMode="contain"
           />
-          <Text allowFontScaling={false} style={styles.headline}>Unlock EBP-SLP Pro</Text>
-          <Text allowFontScaling={false} style={styles.subheadline}>
+          <Text maxFontSizeMultiplier={1.35} style={styles.headline}>Unlock EBP-SLP Pro</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.subheadline}>
             For only {monthlyPrice}/month, get the full clinical toolkit — evidence search, session plans, data collection, and more.
           </Text>
         </View>
@@ -149,15 +149,15 @@ export const PaywallScreen: React.FC = () => {
             onPress={() => setSelectedPlan('annual')}
           >
             <View style={styles.bestValueBadge}>
-              <Text allowFontScaling={false} style={styles.bestValueText}>BEST VALUE</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.bestValueText}>BEST VALUE</Text>
             </View>
-            <Text allowFontScaling={false} style={[styles.planPrice, selectedPlan === 'annual' && styles.planPriceSelected]}>
+            <Text maxFontSizeMultiplier={1.35} style={[styles.planPrice, selectedPlan === 'annual' && styles.planPriceSelected]}>
               {annualPrice}
             </Text>
-            <Text allowFontScaling={false} style={[styles.planLabel, selectedPlan === 'annual' && styles.planLabelSelected]}>
+            <Text maxFontSizeMultiplier={1.35} style={[styles.planLabel, selectedPlan === 'annual' && styles.planLabelSelected]}>
               per year
             </Text>
-            <Text allowFontScaling={false} style={[styles.planSub, selectedPlan === 'annual' && styles.planSubSelected]}>
+            <Text maxFontSizeMultiplier={1.35} style={[styles.planSub, selectedPlan === 'annual' && styles.planSubSelected]}>
               {annualPerMonth} · save {savingsPct}%
             </Text>
           </Pressable>
@@ -166,13 +166,13 @@ export const PaywallScreen: React.FC = () => {
             style={[styles.planCard, selectedPlan === 'monthly' && styles.planCardSelected]}
             onPress={() => setSelectedPlan('monthly')}
           >
-            <Text allowFontScaling={false} style={[styles.planPrice, selectedPlan === 'monthly' && styles.planPriceSelected]}>
+            <Text maxFontSizeMultiplier={1.35} style={[styles.planPrice, selectedPlan === 'monthly' && styles.planPriceSelected]}>
               {monthlyPrice}
             </Text>
-            <Text allowFontScaling={false} style={[styles.planLabel, selectedPlan === 'monthly' && styles.planLabelSelected]}>
+            <Text maxFontSizeMultiplier={1.35} style={[styles.planLabel, selectedPlan === 'monthly' && styles.planLabelSelected]}>
               per month
             </Text>
-            <Text allowFontScaling={false} style={[styles.planSub, selectedPlan === 'monthly' && styles.planSubSelected]}>
+            <Text maxFontSizeMultiplier={1.35} style={[styles.planSub, selectedPlan === 'monthly' && styles.planSubSelected]}>
               billed monthly
             </Text>
           </Pressable>
@@ -187,23 +187,23 @@ export const PaywallScreen: React.FC = () => {
           {loading || packagesLoading ? (
             <ActivityIndicator color="#fff" />
           ) : (
-            <Text allowFontScaling={false} style={styles.subscribeBtnText}>
+            <Text maxFontSizeMultiplier={1.35} style={styles.subscribeBtnText}>
               {selectedPlan === 'annual' ? `Start for ${annualPrice}/year` : `Start for ${monthlyPrice}/month`}
             </Text>
           )}
         </Pressable>
 
-        <Text allowFontScaling={false} style={styles.cancelNote}>Cancel anytime. No commitment.</Text>
+        <Text maxFontSizeMultiplier={1.35} style={styles.cancelNote}>Cancel anytime. No commitment.</Text>
 
         {/* Pro features */}
         <View style={styles.section}>
-          <Text allowFontScaling={false} style={styles.sectionLabel}>EVERYTHING IN PRO</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>EVERYTHING IN PRO</Text>
           {PREMIUM_FEATURES.map((f) => (
             <View key={f.title} style={styles.featureRow}>
               <Text allowFontScaling={false} style={styles.featureIcon}>{f.icon}</Text>
               <View style={styles.featureText}>
-                <Text allowFontScaling={false} style={styles.featureTitle}>{f.title}</Text>
-                <Text allowFontScaling={false} style={styles.featureBody}>{f.body}</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.featureTitle}>{f.title}</Text>
+                <Text maxFontSizeMultiplier={1.35} style={styles.featureBody}>{f.body}</Text>
               </View>
             </View>
           ))}
@@ -211,21 +211,21 @@ export const PaywallScreen: React.FC = () => {
 
         {/* Free features */}
         <View style={styles.freeSection}>
-          <Text allowFontScaling={false} style={styles.sectionLabel}>ALWAYS FREE</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>ALWAYS FREE</Text>
           {FREE_FEATURES.map((f) => (
             <View key={f} style={styles.freeRow}>
-              <Text allowFontScaling={false} style={styles.freeCheck}>✓</Text>
-              <Text allowFontScaling={false} style={styles.freeText}>{f}</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.freeCheck}>✓</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.freeText}>{f}</Text>
             </View>
           ))}
         </View>
 
         {/* Restore */}
         <Pressable onPress={handleRestore} style={styles.skipBtn} disabled={loading}>
-          <Text allowFontScaling={false} style={styles.skipText}>Restore purchases</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.skipText}>Restore purchases</Text>
         </Pressable>
 
-        <Text allowFontScaling={false} style={styles.legalText}>
+        <Text maxFontSizeMultiplier={1.35} style={styles.legalText}>
           Subscriptions auto-renew unless cancelled at least 24 hours before the end of the current period. Manage subscriptions in your Apple ID settings.
         </Text>
 
@@ -234,14 +234,14 @@ export const PaywallScreen: React.FC = () => {
             onPress={() => Linking.openURL('https://www.apple.com/legal/internet-services/itunes/dev/stdeula/')}
             accessibilityRole="link"
           >
-            <Text allowFontScaling={false} style={styles.legalLink}>Terms of Use (EULA)</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.legalLink}>Terms of Use (EULA)</Text>
           </Pressable>
-          <Text allowFontScaling={false} style={styles.legalLinkDivider}>·</Text>
+          <Text maxFontSizeMultiplier={1.35} style={styles.legalLinkDivider}>·</Text>
           <Pressable
             onPress={() => Linking.openURL('https://ebpslp.app/privacy.html')}
             accessibilityRole="link"
           >
-            <Text allowFontScaling={false} style={styles.legalLink}>Privacy Policy</Text>
+            <Text maxFontSizeMultiplier={1.35} style={styles.legalLink}>Privacy Policy</Text>
           </Pressable>
         </View>
       </ScrollView>
