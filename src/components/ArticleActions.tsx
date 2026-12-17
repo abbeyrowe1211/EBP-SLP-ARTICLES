@@ -5,7 +5,7 @@
 // share sheet. "Copy citation" copies an APA 7 reference to the clipboard.
 
 import React, { useRef, useState } from 'react';
-import { View, Text, Image, Pressable, StyleSheet, Alert, ActivityIndicator } from 'react-native';
+import { View, Text, Image, Pressable, StyleSheet, Alert, ActivityIndicator, Linking } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { captureRef } from 'react-native-view-shot';
 import * as Sharing from 'expo-sharing';
@@ -106,6 +106,19 @@ export const ArticleActions: React.FC<{ article: ShareableArticle }> = ({ articl
     }
   };
 
+  const reportIssue = () => {
+    hapticLight();
+    const subject = encodeURIComponent(`Article issue: ${article.authorShort} (${article.year})`);
+    const body = encodeURIComponent(
+      `Article: ${article.title}\n${article.authorShort} (${article.year}), ${article.journal}` +
+      `${article.pmid ? `\nPMID: ${article.pmid}` : ''}` +
+      `\n\nWhat looks wrong (and where in the paper, if you know):\n\n`,
+    );
+    Linking.openURL(`mailto:info@ebpslpapp.com?subject=${subject}&body=${body}`).catch(() => {
+      Alert.alert('Couldn’t open Mail', 'Please email info@ebpslpapp.com with the article name and what looks wrong.');
+    });
+  };
+
   return (
     <>
       <View style={styles.row}>
@@ -120,6 +133,9 @@ export const ArticleActions: React.FC<{ article: ShareableArticle }> = ({ articl
           )}
         </Pressable>
       </View>
+      <Pressable onPress={reportIssue} hitSlop={8} accessibilityRole="button" style={styles.reportBtn}>
+        <Text style={styles.reportText} maxFontSizeMultiplier={1.4}>⚠️  Report an issue with this summary</Text>
+      </Pressable>
       {/* Off-screen, fixed-size card used only for the image */}
       <View style={styles.offscreen} pointerEvents="none">
         <ShareCard ref={cardRef} article={article} />
@@ -135,6 +151,8 @@ const styles = StyleSheet.create({
     borderWidth: 1.5, borderColor: colors.primary, alignItems: 'center', justifyContent: 'center',
   },
   btnText: { ...text.bodySmall, color: colors.primaryDark, fontFamily: 'Quicksand_600SemiBold' },
+  reportBtn: { alignSelf: 'center', paddingVertical: 10 },
+  reportText: { ...text.caption, color: colors.textMuted, textDecorationLine: 'underline' },
   offscreen: { position: 'absolute', left: -10000, top: 0 },
 
   card: { width: CARD_W, height: CARD_H, padding: 22, overflow: 'hidden', backgroundColor: '#F5EEFF' },
