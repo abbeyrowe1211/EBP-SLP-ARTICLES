@@ -76,6 +76,12 @@ export const AboutArticlesScreen: React.FC = () => {
     <Text maxFontSizeMultiplier={1.35} style={styles.slideBody}>
       Every article includes a plain-language summary, key research findings, clinical application notes, and session parameters drawn directly from the source study. Summaries are written to reflect what the authors actually found — not generalized clinical advice.
     </Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.slideBody}>
+      Summaries are drafted with the help of AI, working only from each article's own text. The findings stick to what the authors reported, every number is checked against the paper, and each card is reviewed by the creator, a licensed SLP, before it's added. Every card links to the original article so you can check it yourself.
+    </Text>
+    <Text maxFontSizeMultiplier={1.35} style={styles.slideBody}>
+      Spot something that doesn't match the paper? Tap "Report an issue" on any article and it will be corrected.
+    </Text>
 
     <Text maxFontSizeMultiplier={1.35} style={styles.sectionHeading}>Evidence levels</Text>
     <Text maxFontSizeMultiplier={1.35} style={styles.slideBody}>
