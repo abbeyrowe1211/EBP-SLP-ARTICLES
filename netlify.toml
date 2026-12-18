@@ -2,4 +2,7 @@
 # Article updates (articles.json) are read by the app and site straight from GitHub,
 # so they don't need a Netlify deploy (each deploy costs 15 credits on the free plan).
 [build]
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- website/ netlify.toml"
+  # If Netlify has no record of the last build (e.g. after its cache is cleared),
+  # CACHED_COMMIT_REF equals COMMIT_REF and the diff would wrongly say "no changes",
+  # so in that case always build.
+  ignore = "[ \"$CACHED_COMMIT_REF\" != \"$COMMIT_REF\" ] && git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- website/ netlify.toml"
