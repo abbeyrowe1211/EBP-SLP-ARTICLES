@@ -6331,59 +6331,6 @@
     "addedMonth": "2026-12"
   },
   {
-    "id": "crosson-2019-robust-vocabulary-emergent-bilingual",
-    "title": "Key Elements of Robust Vocabulary Instruction for Emergent Bilingual Adolescents",
-    "shortTitle": "Robust vocabulary instruction with Latin roots for bilingual adolescents",
-    "authors": "Crosson, A. C., McKeown, M. G., Robbins, K. P., & Brown, K. J.",
-    "authorShort": "Crosson et al.",
-    "journal": "Language, Speech, and Hearing Services in Schools",
-    "year": 2019,
-    "pmid": "31600466",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8765193/",
-    "evidenceLevel": "3",
-    "evidenceType": "Clinical focus article",
-    "areas": [
-      "Language"
-    ],
-    "ageRanges": [
-      "middle",
-      "high"
-    ],
-    "languageDomains": [
-      "semantics",
-      "morphology"
-    ],
-    "tags": [
-      "robust vocabulary",
-      "tier 2",
-      "academic vocabulary",
-      "morphology",
-      "Latin roots",
-      "emergent bilingual",
-      "adolescents"
-    ],
-    "summary": "Clinical focus article arguing for robust vocabulary instruction with emergent bilingual adolescents, focused on high-utility academic words and morphological analysis of Latin roots. It presents five design principles, synthesizes findings from implementation trials of the authors' program, and applies the approach to SLP practice.",
-    "researchFindings": [
-      "Robust vocabulary instruction targets useful academic words that have abstract meanings and show up in texts across subjects (for example, diminish or ambiguous).",
-      "The author advises clinicians to target high-utility academic words and to teach students how to use word parts (morphology) to figure out new words on their own.",
-      "Clinicians should draw on emergent bilingual students' home language to build these morphological problem-solving skills.",
-      "Pointing out morphological connections can help even when a student's home language isn't Latin-based."
-    ],
-    "clinicalApplication": "For bilingual adolescents at intermediate and advanced English proficiency, target high-utility academic (tier 2) words and teach students to break down Latin roots to work out unfamiliar words. Connect new words to the student's home language where possible.",
-    "sessionStats": {
-      "bestFit": "Emergent bilingual adolescents, including those with language and literacy disorders"
-    },
-    "bestFitCriteria": [
-      "Adolescent learning English",
-      "Academic vocabulary goals",
-      "Intermediate to advanced English proficiency"
-    ],
-    "population": "pediatric",
-    "isTreatmentFocused": true,
-    "aowWeek": "2029-05-07",
-    "addedMonth": "2026-12"
-  },
-  {
     "id": "joseph-2019-self-questioning-star-reading",
     "title": "Stop to Ask and Respond: Effects of a Small-Group Self-Questioning Intervention on Reading Comprehension Performance",
     "shortTitle": "Stop to Ask and Respond: small-group self-questioning",
@@ -7778,59 +7725,6 @@
     "isTreatmentFocused": false,
     "access": "asha",
     "aowWeek": "2029-11-05",
-    "addedMonth": "2026-12"
-  },
-  {
-    "id": "nelson-2022-tele-tills-equivalence",
-    "title": "Evaluating the Equivalence of Telepractice and Traditional Administration of the Test of Integrated Language and Literacy Skills",
-    "shortTitle": "TILLS by telepractice vs in person",
-    "authors": "Nelson, N. W., & Plante, E.",
-    "authorShort": "Nelson & Plante",
-    "journal": "Language, Speech, and Hearing Services in Schools",
-    "year": 2022,
-    "pmid": "35333543",
-    "url": "https://pubs.asha.org/doi/full/10.1044/2022_LSHSS-21-00056",
-    "evidenceLevel": "3",
-    "evidenceType": "Counterbalanced comparison (51 students)",
-    "areas": [
-      "Language"
-    ],
-    "ageRanges": [
-      "k-2",
-      "grades-3-5",
-      "middle",
-      "high"
-    ],
-    "tags": [
-      "TILLS",
-      "assessment",
-      "telepractice",
-      "standardized tests",
-      "language and literacy",
-      "nonword repetition"
-    ],
-    "summary": "51 students aged 6\u201318 took the TILLS twice, by telepractice and face to face, in counterbalanced order. Disorder decisions agreed 96% of the time (49 of 51), and scores agreed moderately to highly except Nonword Repetition, which differed for students without headsets.",
-    "researchFindings": [
-      "The 51 participants were in three age bands, 6\u20137 (n = 9), 8\u201311 (n = 21) and 12\u201318 years (n = 21), and each was tested twice within 2\u20134 weeks, with the order of methods counterbalanced.",
-      "The two methods agreed on 49 of 51 disorder decisions (96%); in the two disagreements, Tele-TILLS said 'disorder' and in-person testing said 'no disorder'.",
-      "Scores agreed moderately to highly across all composites and subtests except Nonword Repetition.",
-      "Nonword Repetition scores didn't differ for students who used headsets (n = 12), but did differ for students who didn't (n = 34).",
-      "The authors urge caution with 6- to 7-year-olds, whose Identification Core score includes Nonword Repetition, and note that the small, similar sample limits how far the results apply.",
-      "An adult facilitator had to help on the student's end during telepractice testing."
-    ],
-    "clinicalApplication": "The TILLS can be given by telepractice with results close to in-person testing. Have the student wear a headset, prepare an on-site adult facilitator, and be cautious interpreting Nonword Repetition for 6\u20137-year-olds.",
-    "sessionStats": {
-      "bestFit": "Students 6\u201318 assessed with the TILLS via telepractice"
-    },
-    "bestFitCriteria": [
-      "Language/literacy evaluation",
-      "Telepractice assessment",
-      "Using the TILLS"
-    ],
-    "population": "pediatric",
-    "isTreatmentFocused": false,
-    "access": "asha",
-    "aowWeek": "2029-11-12",
     "addedMonth": "2026-12"
   },
   {
