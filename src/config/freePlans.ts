@@ -2,11 +2,14 @@
 // Non-subscribers can generate FREE_PLAN_LIMIT session plans so they see the
 // generator's value before the paywall. Subscribers are never counted.
 //
-// Kept on-device (AsyncStorage). A reinstall resets it, which is acceptable
-// for a 2-plan taste.
+// Kept on-device. Counts are mirrored into the iOS keychain (expo-secure-store),
+// which survives deleting and reinstalling the app, so free tries don't reset on
+// a reinstall. Only the numbers are stored: no account, name or password.
 
 import { useEffect, useState } from 'react';
+import { Platform } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import * as SecureStore from 'expo-secure-store';
 import { isPremium, subscribePremium } from '@/config/premium';
 
 export const FREE_PLAN_LIMIT = 2;
@@ -27,15 +30,36 @@ let _loaded = false;
 const listeners = new Set<() => void>();
 const notify = () => listeners.forEach((l) => l());
 
+const useKeychain = Platform.OS === 'ios' || Platform.OS === 'android';
+const KEYCHAIN_OPTS = { keychainAccessible: SecureStore.AFTER_FIRST_UNLOCK };
+
+const parseCount = (raw: string | null) => (raw ? Math.max(0, parseInt(raw, 10) || 0) : 0);
+
+// Reads a count from app storage and the keychain and keeps the higher one,
+// so a reinstall (which clears app storage) can't reset it.
+async function readCount(key: string): Promise<number> {
+  let local = 0;
+  let kept = 0;
+  try { local = parseCount(await AsyncStorage.getItem(key)); } catch {}
+  if (useKeychain) {
+    try { kept = parseCount(await SecureStore.getItemAsync(key, KEYCHAIN_OPTS)); } catch {}
+  }
+  const n = Math.max(local, kept);
+  if (n > 0 && (n !== local || (useKeychain && n !== kept))) await writeCount(key, n);
+  return n;
+}
+
+async function writeCount(key: string, n: number): Promise<void> {
+  try { await AsyncStorage.setItem(key, String(n)); } catch {}
+  if (useKeychain) {
+    try { await SecureStore.setItemAsync(key, String(n), KEYCHAIN_OPTS); } catch {}
+  }
+}
+
 export async function loadFreePlans(): Promise<void> {
-  try {
-    const raw = await AsyncStorage.getItem(KEY);
-    _used = raw ? Math.max(0, parseInt(raw, 10) || 0) : 0;
-    const rawP = await AsyncStorage.getItem(KEY_PATIENT);
-    _patientUsed = rawP ? Math.max(0, parseInt(rawP, 10) || 0) : 0;
-    const rawA = await AsyncStorage.getItem(KEY_ASK);
-    _askUsed = rawA ? Math.max(0, parseInt(rawA, 10) || 0) : 0;
-  } catch {}
+  _used = await readCount(KEY);
+  _patientUsed = await readCount(KEY_PATIENT);
+  _askUsed = await readCount(KEY_ASK);
   _loaded = true;
   notify();
 }
@@ -54,7 +78,7 @@ export async function recordPlanGenerated(): Promise<void> {
   if (isPremium()) return;
   _used += 1;
   notify();
-  try { await AsyncStorage.setItem(KEY, String(_used)); } catch {}
+  await writeCount(KEY, _used);
 }
 
 export function freePatientSearchesRemaining(): number {
@@ -71,7 +95,7 @@ export async function recordPatientSearch(): Promise<void> {
   if (isPremium()) return;
   _patientUsed += 1;
   notify();
-  try { await AsyncStorage.setItem(KEY_PATIENT, String(_patientUsed)); } catch {}
+  await writeCount(KEY_PATIENT, _patientUsed);
 }
 
 export function freeAsksRemaining(): number {
@@ -87,7 +111,7 @@ export async function recordLibraryQuestion(): Promise<void> {
   if (isPremium()) return;
   _askUsed += 1;
   notify();
-  try { await AsyncStorage.setItem(KEY_ASK, String(_askUsed)); } catch {}
+  await writeCount(KEY_ASK, _askUsed);
 }
 
 /** Reactive { canBuild, remaining, premium } for screens. */
