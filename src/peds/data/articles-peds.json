@@ -7779,5 +7779,637 @@
     "access": "asha",
     "aowWeek": "2029-11-19",
     "addedMonth": "2026-12"
+  },
+  {
+    "id": "hill-2026-adhd-discourse-sr",
+    "title": "Narrative and Non-Narrative Discourse Skills in ADHD Across the Lifespan: A Systematic Review of the Literature",
+    "shortTitle": "Narrative and non-narrative discourse in ADHD: systematic review",
+    "authors": "Hill, E., Wells, R., & Chen, W.",
+    "authorShort": "Hill et al.",
+    "journal": "Journal of Attention Disorders",
+    "year": 2026,
+    "pmid": "41250857",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13033048/",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review (39 studies)",
+    "areas": [
+      "Cognitive-Communication",
+      "Language"
+    ],
+    "ageRanges": [
+      "preschool",
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "languageDomains": [
+      "narrative",
+      "pragmatics",
+      "syntax"
+    ],
+    "tags": [
+      "ADHD",
+      "discourse",
+      "narrative",
+      "expository",
+      "conversation",
+      "coherence",
+      "assessment"
+    ],
+    "summary": "Systematic review of 39 studies on how people with ADHD tell stories and produce other kinds of discourse (explaining, conversing, giving procedures). Most studies were of children. ADHD affected discourse at every level, from word choice and grammar to overall coherence and structure.",
+    "researchFindings": [
+      "39 studies were included; 36 of them looked at children and adolescents, and most examined narrative skills.",
+      "Output was atypically brief or atypically wordy, with more dysfluency, less complex syntax and more grammatical errors.",
+      "Speakers with ADHD used fewer pronouns and conjunctions.",
+      "Discourse was less coherent, changed topic more often and left out key parts of each genre.",
+      "Effects showed up in both narrative and non-narrative discourse and differed between children and adults."
+    ],
+    "clinicalApplication": "Assess both narrative and non-narrative discourse (such as explaining or conversation) as a routine part of evaluating a child with ADHD, looking at structure and content. The authors note that research on how to support these skills is still a major gap.",
+    "sessionStats": {
+      "bestFit": "Children and teens with ADHD who struggle to tell stories, explain or stay on topic"
+    },
+    "bestFitCriteria": [
+      "Child or teen with ADHD",
+      "Concerns about storytelling, explaining or conversation",
+      "Planning a discourse-level language assessment"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": false,
+    "aowWeek": "2029-11-26",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "redmond-2016-language-impairment-adhd-context",
+    "title": "Language Impairment in the Attention-Deficit/Hyperactivity Disorder Context",
+    "shortTitle": "Language impairment in the ADHD context: what SLPs should know",
+    "authors": "Redmond, S. M.",
+    "authorShort": "Redmond",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2016,
+    "pmid": "26502026",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4867926/",
+    "evidenceLevel": "3",
+    "evidenceType": "Expert review",
+    "areas": [
+      "Language",
+      "Cognitive-Communication"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5",
+      "middle"
+    ],
+    "languageDomains": [
+      "morphology",
+      "syntax"
+    ],
+    "tags": [
+      "ADHD",
+      "DLD",
+      "differential diagnosis",
+      "assessment",
+      "sentence recall",
+      "tense marking",
+      "nonword repetition",
+      "comorbidity"
+    ],
+    "summary": "Review of how ADHD affects identifying, assessing, treating and studying language impairment in children. Targeted tests of tense marking, nonword repetition and sentence recall, plus adjusted parent ADHD ratings, help tell language impairment apart from ADHD and spot children who have both.",
+    "researchFindings": [
+      "The review covers four areas: telling language impairment apart from ADHD, how co-occurring ADHD affects language impairment, comparisons of nonlinguistic skills in ADHD and specific language impairment, and ADHD's role in service disparities.",
+      "Tests of tense marking, nonword repetition and sentence recall, along with parent ADHD ratings adjusted to remove language items, support differential diagnosis.",
+      "According to the review, co-occurring ADHD does not make children's language impairment worse.",
+      "Children with both ADHD and language impairment received speech-language services at a higher rate than children with language impairment alone.",
+      "The ADHD context brings both opportunities and obstacles for identifying and treating language impairment."
+    ],
+    "clinicalApplication": "When a child has ADHD or attention concerns, don't let the label explain away language difficulties. Include targeted measures such as tense marking, nonword repetition and sentence recall to check for a co-occurring language impairment.",
+    "sessionStats": {
+      "bestFit": "Evaluating language in a child with ADHD or attention concerns"
+    },
+    "bestFitCriteria": [
+      "Child with ADHD or suspected ADHD",
+      "Question of a co-occurring language disorder",
+      "Choosing assessment measures"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": false,
+    "aowWeek": "2029-12-03",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "parks-2023-dld-adhd-language-scoping",
+    "title": "Language abilities in children and adolescents with DLD and ADHD: A scoping review",
+    "shortTitle": "Language in DLD vs. ADHD: scoping review",
+    "authors": "Parks, K. M. A., Hannah, K. E., Moreau, C. N., Brainin, L., & Joanisse, M. F.",
+    "authorShort": "Parks et al.",
+    "journal": "Journal of Communication Disorders",
+    "year": 2023,
+    "pmid": "37797400",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0021992423000813",
+    "evidenceLevel": "3",
+    "evidenceType": "Scoping review (18 studies)",
+    "areas": [
+      "Language",
+      "Cognitive-Communication"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "languageDomains": [
+      "morphology",
+      "syntax",
+      "semantics",
+      "narrative",
+      "phonology"
+    ],
+    "tags": [
+      "ADHD",
+      "DLD",
+      "differential diagnosis",
+      "language profile",
+      "comorbidity"
+    ],
+    "summary": "Scoping review of 18 studies comparing language in children and teens with developmental language disorder (DLD) and with ADHD. Children with ADHD generally did better than those with DLD on grammar, general, receptive and expressive language. Other areas were similar or varied by sample.",
+    "researchFindings": [
+      "18 studies met the criteria and were summarized by language area.",
+      "Children and teens with ADHD scored better than those with DLD on morphosyntax and grammar, general language, receptive language and expressive language.",
+      "Semantic and figurative language performance was comparable between the two groups.",
+      "Results for phonological processing, syntax, narrative language and vocabulary varied from sample to sample.",
+      "The authors note few studies and inconsistent ways of identifying the two disorders."
+    ],
+    "clinicalApplication": "Children with DLD tend to have greater language difficulties than children with ADHD, but some areas overlap. In a child with ADHD, check semantics, figurative language and narrative directly instead of assuming language is intact.",
+    "sessionStats": {
+      "bestFit": "Comparing language profiles in DLD and ADHD"
+    },
+    "bestFitCriteria": [
+      "Child or teen with ADHD, DLD or both",
+      "Differential diagnosis questions",
+      "Deciding which language areas to assess"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": false,
+    "aowWeek": "2029-12-10",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "arango-tobon-2023-adhd-social-cognition-sr",
+    "title": "Social Cognition and Prosocial Behavior in Children with Attention Deficit Hyperactivity Disorder: A Systematic Review",
+    "shortTitle": "Social cognition and prosocial behavior in ADHD: systematic review",
+    "authors": "Arango-Tob\u00f3n, O. E., Guevara Sol\u00f3rzano, A., Orejarena Serrano, S. J., & Olivera-La Rosa, A.",
+    "authorShort": "Arango-Tob\u00f3n et al.",
+    "journal": "Healthcare",
+    "year": 2023,
+    "pmid": "37239652",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10218260/",
+    "evidenceLevel": "2",
+    "evidenceType": "Systematic review (51 studies)",
+    "areas": [
+      "Social Communication",
+      "Cognitive-Communication"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "languageDomains": [
+      "pragmatics"
+    ],
+    "tags": [
+      "ADHD",
+      "social cognition",
+      "theory of mind",
+      "emotion recognition",
+      "empathy",
+      "prosocial behavior",
+      "peer relationships"
+    ],
+    "summary": "Systematic review of 51 studies on social cognition and prosocial behavior in children and teens with ADHD. They showed deficits in theory of mind, emotional self-regulation, emotion recognition and empathy, which affected prosocial behavior and peer relationships.",
+    "researchFindings": [
+      "51 studies from PubMed and Scopus were included, following PRISMA guidelines.",
+      "Children and adolescents with ADHD had deficits in social cognition and prosocial behavior.",
+      "Difficulties showed up in theory of mind, emotional self-regulation, emotion recognition and empathy.",
+      "These deficits affected prosocial behavior, personal relationships and forming emotional bonds with peers.",
+      "Pragmatic language was one of the less often studied areas."
+    ],
+    "clinicalApplication": "Social difficulties in ADHD go beyond attention. The authors recommend assessing theory of mind and emotional self-regulation and using what you find to plan support for social behavior at home and school, with family and teachers involved.",
+    "sessionStats": {
+      "bestFit": "Children with ADHD who have peer or social difficulties"
+    },
+    "bestFitCriteria": [
+      "Child or teen with ADHD",
+      "Peer relationship or social concerns",
+      "Considering theory of mind or emotion recognition goals"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": false,
+    "aowWeek": "2029-12-17",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "derefinko-2014-story-mapping-adhd",
+    "title": "A Story Mapping Intervention to Improve Narrative Comprehension Deficits in Adolescents with ADHD",
+    "shortTitle": "Story mapping for narrative comprehension in teens with ADHD",
+    "authors": "Derefinko, K. J., Hayden, A., Sibley, M. H., Duvall, J., Milich, R., & Lorch, E. P.",
+    "authorShort": "Derefinko et al.",
+    "journal": "School Mental Health",
+    "year": 2014,
+    "pmid": "25436018",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4244711/",
+    "evidenceLevel": "3",
+    "evidenceType": "Pre-post study, no control group (n = 30)",
+    "areas": [
+      "Language",
+      "Cognitive-Communication"
+    ],
+    "ageRanges": [
+      "middle",
+      "high"
+    ],
+    "languageDomains": [
+      "narrative"
+    ],
+    "tags": [
+      "ADHD",
+      "story mapping",
+      "story grammar",
+      "narrative comprehension",
+      "inferencing",
+      "visual supports",
+      "adolescents"
+    ],
+    "summary": "30 adolescents (12\u201316) with ADHD in an 8-week summer treatment program received a Story Mapping Intervention with 10 lessons and 10 homework story maps. Afterward, their story retells included more of the most important events, were more coherent and had more inferences. Their own written stories got longer, but goal-based story structure didn't improve.",
+    "researchFindings": [
+      "A single group of 30 adolescents with ADHD (ages 12\u201316) was tested before and after the intervention; there was no control group.",
+      "The visual story map covered setting, characters and goal structure: the main goal, problem, attempts and outcomes.",
+      "Instruction ran 10 times, with 10 homework story maps that were graded and discussed in class.",
+      "Retells of the most important events rose from about 22% to 42%, and coherence and inferences also improved.",
+      "Homework scores accounted for gains in recalling important events and making inferences, pointing to practice with feedback.",
+      "In the students' own written stories, goal-based elements and coherence did not improve."
+    ],
+    "clinicalApplication": "A visual story map with repeated practice and feedback may help teens with ADHD retell the key events of a story and make inferences. Gains didn't carry over to writing their own stories, so the authors suggest also using the map as a planning tool before writing. This is preliminary evidence without a control group.",
+    "sessionStats": {
+      "dose": "10 lessons plus 10 homework story maps over 8 weeks",
+      "format": "Classroom (writing class) with teacher feedback",
+      "bestFit": "Adolescents with ADHD and narrative comprehension difficulties"
+    },
+    "bestFitCriteria": [
+      "Teen with ADHD (about 12\u201316)",
+      "Misses main events or inferences when retelling",
+      "Can complete practice homework"
+    ],
+    "population": "pediatric",
+    "isFoundation": false,
+    "isTreatmentFocused": true,
+    "aowWeek": "2029-12-24",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "staikova-2013-adhd-pragmatics-social",
+    "title": "Pragmatic deficits and social impairment in children with ADHD",
+    "shortTitle": "Pragmatic deficits and social impairment in ADHD",
+    "authors": "Staikova, E., Gomes, H., Tartter, V., McCabe, A., & Halperin, J. M.",
+    "authorShort": "Staikova et al.",
+    "journal": "Journal of Child Psychology and Psychiatry",
+    "year": 2013,
+    "pmid": "23682627",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3648855/",
+    "evidenceLevel": "3",
+    "evidenceType": "Group comparison (28 ADHD, 35 typically developing)",
+    "areas": [
+      "Social Communication",
+      "Cognitive-Communication"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5"
+    ],
+    "languageDomains": [
+      "pragmatics",
+      "narrative"
+    ],
+    "tags": [
+      "ADHD",
+      "pragmatics",
+      "social skills",
+      "discourse management",
+      "presupposition",
+      "narrative",
+      "CCC-2"
+    ],
+    "summary": "63 children aged 7\u201311 (28 with ADHD) completed parent ratings, standardized tests and a narrative task of pragmatic language. Children with ADHD had weaker pragmatic skills on every measure, even after accounting for general language. Parent-rated pragmatic skills explained the link between ADHD and poorer social skills.",
+    "researchFindings": [
+      "63 children aged 7\u201311 took part: 28 with ADHD and 35 typically developing.",
+      "Pragmatics were measured with parent ratings (CCC-2), standardized tests and a wordless picture-book narrative.",
+      "Children with ADHD scored lower on all pragmatic measures, even after controlling for general language.",
+      "Parent-rated discourse management fully accounted for the relationship between ADHD and social skills.",
+      "The test-based and narrative pragmatic measures did not explain the link to social skills."
+    ],
+    "clinicalApplication": "Pragmatic language difficulties are common in ADHD and may help explain social problems. The authors suggest social skills programs may work better if they also target each child's pragmatic skills. Note that pragmatics and social skills were both rated by parents.",
+    "sessionStats": {
+      "bestFit": "School-age children with ADHD and social or conversational difficulties"
+    },
+    "bestFitCriteria": [
+      "Child with ADHD (about 7\u201311)",
+      "Social or peer difficulties",
+      "Conversation concerns such as topic shifts or turn-taking"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": false,
+    "aowWeek": "2029-12-31",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "redmond-2011-psycholinguistic-sli-adhd",
+    "title": "Psycholinguistic profiling differentiates specific language impairment from typical development and from attention-deficit/hyperactivity disorder",
+    "shortTitle": "Which language measures tell DLD apart from ADHD?",
+    "authors": "Redmond, S. M., Thompson, H. L., & Goldstein, S.",
+    "authorShort": "Redmond et al.",
+    "journal": "Journal of Speech, Language, and Hearing Research",
+    "year": 2011,
+    "pmid": "20719871",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4493886/",
+    "evidenceLevel": "3",
+    "evidenceType": "Diagnostic accuracy study (60 children)",
+    "areas": [
+      "Language",
+      "Cognitive-Communication"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5"
+    ],
+    "languageDomains": [
+      "morphology",
+      "syntax",
+      "narrative",
+      "phonology"
+    ],
+    "tags": [
+      "ADHD",
+      "DLD",
+      "specific language impairment",
+      "differential diagnosis",
+      "sentence recall",
+      "TEGI",
+      "nonword repetition",
+      "TNL",
+      "assessment"
+    ],
+    "summary": "60 children aged 7\u20138 (20 with specific language impairment, 20 with ADHD, 20 typically developing) took four language measures. All four told language impairment apart from both ADHD and typical development. Sentence recall was the strongest at separating language impairment from ADHD, and children with ADHD scored like typical peers.",
+    "researchFindings": [
+      "Groups of 20 children each (language impairment, ADHD, typical development), aged 7\u20138, completed a tense-marking test (TEGI), nonword repetition, sentence recall and the Test of Narrative Language (TNL).",
+      "All four measures separated language impairment from typical development and from ADHD.",
+      "Sentence recall was the best at telling language impairment apart from ADHD (90% sensitivity, 95% specificity).",
+      "The ADHD group scored at about the level of typically developing peers on all four measures.",
+      "The tense-marking test plus sentence recall (about 15 minutes) classified children as well as all four measures together.",
+      "The narrative test overlapped most between groups, so a low narrative score alone wasn't enough to identify language impairment."
+    ],
+    "clinicalApplication": "To check for language impairment in a child with ADHD, sentence recall and tense-marking measures are efficient and accurate. Attention problems alone didn't produce this pattern of language impairment, so low scores on these measures point to a true language disorder.",
+    "sessionStats": {
+      "bestFit": "Differential diagnosis of language impairment vs. ADHD, ages 7\u20138"
+    },
+    "bestFitCriteria": [
+      "Child with ADHD or attention concerns",
+      "Question of a co-occurring language impairment",
+      "Choosing efficient diagnostic measures"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": false,
+    "aowWeek": "2030-01-07",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "bergman-2021-picture-support-retell-adhd",
+    "title": "The effect of picture support on narrative retells in Swedish adolescents with ADHD",
+    "shortTitle": "Picture support and narrative retells in teens with ADHD",
+    "authors": "Bergman, A., & Hallin, A. E.",
+    "authorShort": "Bergman & Hallin",
+    "journal": "Clinical Linguistics & Phonetics",
+    "year": 2021,
+    "pmid": "32985272",
+    "url": "https://doi.org/10.1080/02699206.2020.1825816",
+    "evidenceLevel": "3",
+    "evidenceType": "Group comparison (15 ADHD, 31 typically developing)",
+    "areas": [
+      "Language",
+      "Cognitive-Communication"
+    ],
+    "ageRanges": [
+      "middle",
+      "high"
+    ],
+    "languageDomains": [
+      "narrative",
+      "syntax",
+      "morphology"
+    ],
+    "tags": [
+      "ADHD",
+      "narrative retell",
+      "picture support",
+      "executive function",
+      "language sample",
+      "assessment",
+      "adolescents"
+    ],
+    "summary": "15 Swedish adolescents with ADHD and 31 typically developing peers retold two stories, one with picture support and one without. Without pictures, the ADHD group's retells were shorter and had more grammatical errors than their peers'. The task without pictures, which places higher demands on executive function, showed a language weakness the picture task didn't.",
+    "researchFindings": [
+      "15 adolescents with ADHD and 31 typically developing peers (grades 6\u20139) retold two matched stories, one with picture support and one without.",
+      "Typically developing teens produced shorter retells with more complex syntax when pictures were provided.",
+      "Without picture support, retells from the ADHD group were significantly shorter and had a higher proportion of grammatical errors than peers'.",
+      "The task without pictures, which places higher demands on executive function, captured a language vulnerability in the ADHD group.",
+      "The two groups showed different patterns of strengths and weaknesses."
+    ],
+    "clinicalApplication": "When assessing narrative skills in a teen with ADHD, include a retell without picture support. Pictures can mask language weaknesses that appear when executive function demands are higher.",
+    "sessionStats": {
+      "bestFit": "Narrative language assessment in adolescents with ADHD"
+    },
+    "bestFitCriteria": [
+      "Teen with ADHD",
+      "Planning a narrative or language sample",
+      "Deciding whether to use picture support"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": false,
+    "aowWeek": "2030-01-14",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "zenaro-2019-adhd-narrative-coherence",
+    "title": "Oral narrative structure and coherence of children with attention deficit hyperactivity disorder",
+    "shortTitle": "Story structure and coherence in children with ADHD",
+    "authors": "Zenaro, M. P., Rossi, N. F., Souza, A. L. D. M., & Giacheti, C. M.",
+    "authorShort": "Zenaro et al.",
+    "journal": "CoDAS",
+    "year": 2019,
+    "pmid": "31778423",
+    "url": "https://doi.org/10.1590/2317-1782/20192018197",
+    "evidenceLevel": "3",
+    "evidenceType": "Group comparison (20 ADHD, 20 typically developing)",
+    "areas": [
+      "Language",
+      "Cognitive-Communication"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5"
+    ],
+    "languageDomains": [
+      "narrative"
+    ],
+    "tags": [
+      "ADHD",
+      "narrative",
+      "story grammar",
+      "coherence",
+      "Frog Where Are You",
+      "assessment"
+    ],
+    "summary": "40 children aged 5\u201310 (20 with ADHD, 20 typically developing) told the story from the wordless picture book Frog, Where Are You? Children with ADHD scored lower on the story's theme and outcome and told less coherent stories.",
+    "researchFindings": [
+      "40 elementary students aged 5\u201310 took part: 20 with ADHD and 20 typically developing, matched on sex, age, schooling and socioeconomic status.",
+      "Children told the story of the wordless picture book Frog, Where Are You?",
+      "Narratives were scored for main story elements (character, theme, plot and outcome) and rated for overall coherence.",
+      "The ADHD group scored lower on theme and outcome.",
+      "Their narratives showed a lower level of global coherence."
+    ],
+    "clinicalApplication": "Children with ADHD may have particular trouble keeping to the central theme of a story and including its outcome. Check for these elements when analyzing narratives, since the authors note they are key to overall story coherence.",
+    "sessionStats": {
+      "bestFit": "Narrative assessment in elementary-age children with ADHD"
+    },
+    "bestFitCriteria": [
+      "Child with ADHD (about 5\u201310)",
+      "Stories that wander or lack an ending",
+      "Planning narrative goals"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": false,
+    "aowWeek": "2030-01-21",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "hawkins-2016-language-adhd-symptoms",
+    "title": "Language Problems and ADHD Symptoms: How Specific Are the Links?",
+    "shortTitle": "Language problems and ADHD symptoms: pragmatics vs. structure",
+    "authors": "Hawkins, E., Gathercole, S., Astle, D., The CALM Team, & Holmes, J.",
+    "authorShort": "Hawkins et al.",
+    "journal": "Brain Sciences",
+    "year": 2016,
+    "pmid": "27775648",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5187564/",
+    "evidenceLevel": "3",
+    "evidenceType": "Cross-sectional study (254 children)",
+    "areas": [
+      "Social Communication",
+      "Language",
+      "Cognitive-Communication"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5",
+      "middle",
+      "high"
+    ],
+    "languageDomains": [
+      "pragmatics"
+    ],
+    "tags": [
+      "ADHD",
+      "inattention",
+      "hyperactivity",
+      "pragmatics",
+      "structural language",
+      "literacy",
+      "executive function"
+    ],
+    "summary": "254 children aged 5\u201315 referred for attention, learning or memory problems were studied. Inattention and hyperactivity were strongly linked to weaker pragmatic communication, but only weakly linked to structural language and not linked to directly measured literacy.",
+    "researchFindings": [
+      "254 children aged 5\u201315, identified by education and health professionals as having attention, learning or memory problems, took part.",
+      "Parents rated pragmatic and structural communication and behavior; children completed tests of reading, spelling, vocabulary and phonological awareness.",
+      "Hyperactivity and inattention formed a single dimension of behavior difficulties.",
+      "Behavior difficulties were strongly linked to weaker pragmatic communication skills.",
+      "Links to structural language were weaker, and there were no links to direct measures of literacy."
+    ],
+    "clinicalApplication": "In children with attention and hyperactivity concerns, pragmatic communication is the area most closely tied to their behavior, so screen pragmatics. Structural language and literacy problems are less tied to ADHD symptoms and may reflect other cognitive difficulties, so assess them separately.",
+    "sessionStats": {
+      "bestFit": "Children with attention or hyperactivity concerns and communication difficulties"
+    },
+    "bestFitCriteria": [
+      "Child with inattention or hyperactivity",
+      "Social communication concerns",
+      "Deciding what to screen"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": false,
+    "aowWeek": "2029-05-07",
+    "addedMonth": "2026-12"
+  },
+  {
+    "id": "lavigne-2020-adhd-theory-of-mind-wm",
+    "title": "Theory of Mind in ADHD. A Proposal to Improve Working Memory through the Stimulation of the Theory of Mind",
+    "shortTitle": "Theory of mind, working memory and verbal comprehension in ADHD",
+    "authors": "Lavigne, R., Gonz\u00e1lez-Cuenca, A., Romero-Gonz\u00e1lez, M., & S\u00e1nchez, M.",
+    "authorShort": "Lavigne et al.",
+    "journal": "International Journal of Environmental Research and Public Health",
+    "year": 2020,
+    "pmid": "33322517",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7764628/",
+    "evidenceLevel": "3",
+    "evidenceType": "Correlational study (44 children)",
+    "areas": [
+      "Social Communication",
+      "Cognitive-Communication"
+    ],
+    "ageRanges": [
+      "k-2",
+      "grades-3-5",
+      "middle"
+    ],
+    "languageDomains": [
+      "pragmatics"
+    ],
+    "tags": [
+      "ADHD",
+      "theory of mind",
+      "working memory",
+      "verbal comprehension",
+      "NEPSY-II",
+      "social cognition"
+    ],
+    "summary": "44 elementary students aged 6\u201312 with ADHD were tested on theory of mind, working memory and verbal comprehension. Half scored below the 25th percentile in theory of mind, regardless of age. Working memory, not verbal comprehension, explained their theory of mind performance.",
+    "researchFindings": [
+      "44 elementary students aged 6\u201312 with ADHD were tested with the NEPSY-II and the WISC-IV.",
+      "50% scored below the 25th percentile in theory of mind, and low scores weren't related to age.",
+      "Working memory, verbal comprehension and theory of mind were significantly related.",
+      "Only working memory explained differences in theory of mind performance."
+    ],
+    "clinicalApplication": "Many children with ADHD may have weak theory of mind, so consider assessing it. The authors propose including theory of mind in ADHD treatment programs alongside social skills, and suggest this may also exercise working memory. That idea wasn't tested in this study.",
+    "sessionStats": {
+      "bestFit": "Children with ADHD with perspective-taking or social difficulties"
+    },
+    "bestFitCriteria": [
+      "Child with ADHD (about 6\u201312)",
+      "Trouble with perspective-taking or inferring others' thoughts",
+      "Considering theory of mind goals"
+    ],
+    "population": "pediatric",
+    "isFoundation": true,
+    "isTreatmentFocused": false,
+    "aowWeek": "2029-11-12",
+    "addedMonth": "2026-12"
   }
 ]
