@@ -5,15 +5,16 @@ export const fontFamily = {
   bold: 'Quicksand_700Bold',
 };
 
+// Reading sizes were raised 1pt (Dec 2026, tester feedback that text felt small).
 export const text = {
   // Card titles, button labels
   h1: { fontFamily: fontFamily.bold, fontSize: 28, letterSpacing: -0.5 },
   h2: { fontFamily: fontFamily.bold, fontSize: 22, letterSpacing: -0.4 },
   h3: { fontFamily: fontFamily.semibold, fontSize: 17 },
-  h4: { fontFamily: fontFamily.semibold, fontSize: 14 },
-  body: { fontFamily: fontFamily.medium, fontSize: 14 },
-  bodySmall: { fontFamily: fontFamily.medium, fontSize: 12 },
-  caption: { fontFamily: fontFamily.medium, fontSize: 11 },
+  h4: { fontFamily: fontFamily.semibold, fontSize: 15 },
+  body: { fontFamily: fontFamily.medium, fontSize: 15 },
+  bodySmall: { fontFamily: fontFamily.medium, fontSize: 13 },
+  caption: { fontFamily: fontFamily.medium, fontSize: 12 },
   label: {
     fontFamily: fontFamily.bold,
     fontSize: 11,

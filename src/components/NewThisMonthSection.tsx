@@ -87,15 +87,17 @@ export const NewThisMonthSection: React.FC<{
           return (
             <Pressable key={(peds ? 'p:' : 'a:') + a.id} style={styles.card} onPress={() => open(item)}>
               <View style={styles.badgeRow}>
-                <View style={[styles.badge, { backgroundColor: ev.bg }]}>
-                  <Text allowFontScaling={false} style={[styles.badgeText, { color: ev.text }]}>
-                    {EVIDENCE_LABELS[a.evidenceLevel]}
-                  </Text>
+                {/* Badges wrap onto a second line instead of running past the card's edge */}
+                <View style={styles.badgeWrap}>
+                  <View style={[styles.badge, { backgroundColor: ev.bg }]}>
+                    <Text allowFontScaling={false} style={[styles.badgeText, { color: ev.text }]}>
+                      {EVIDENCE_LABELS[a.evidenceLevel]}
+                    </Text>
+                  </View>
+                  <View style={styles.newPill}>
+                    <Text allowFontScaling={false} style={styles.newPillText}>NEW</Text>
+                  </View>
                 </View>
-                <View style={styles.newPill}>
-                  <Text maxFontSizeMultiplier={1.35} style={styles.newPillText}>NEW</Text>
-                </View>
-                <View style={{ flex: 1 }} />
                 {a.isTreatmentFocused !== false && (
                   <Pressable
                     onPress={(e) => { e.stopPropagation(); generate(item); }}
@@ -149,14 +151,15 @@ const styles = StyleSheet.create({
   saveBtnOn: { backgroundColor: colors.primary },
   scroll: { gap: 10, paddingRight: 20 },
   card: {
-    width: 210,
+    width: 230,
     backgroundColor: colors.surface,
     borderRadius: 16,
     borderWidth: 1.5,
     borderColor: colors.border,
     padding: 12,
   },
-  badgeRow: { flexDirection: 'row', gap: 6, alignItems: 'center' },
+  badgeRow: { flexDirection: 'row', gap: 6, alignItems: 'flex-start' },
+  badgeWrap: { flex: 1, flexDirection: 'row', flexWrap: 'wrap', gap: 6, minWidth: 0 },
   badge: { borderRadius: 999, paddingHorizontal: 8, paddingVertical: 3 },
   badgeText: { ...text.badge },
   newPill: { borderRadius: 999, paddingHorizontal: 7, paddingVertical: 3, backgroundColor: colors.pastelYellow },

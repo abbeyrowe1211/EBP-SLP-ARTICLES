@@ -17,6 +17,8 @@ export interface SavedPlan {
   articleShortTitle: string;
   articleAuthorShort: string;
   articleYear: number;
+  /** Which library the article came from, recorded at save time. Older plans don't have it. */
+  population?: 'adult' | 'pediatric';
   plan: GeneratedPlan;
 }
 

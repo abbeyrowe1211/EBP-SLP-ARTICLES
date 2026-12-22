@@ -969,10 +969,12 @@ export const SavedArticlesScreen: React.FC = () => {
             <Text maxFontSizeMultiplier={1.35} style={styles.dragHint}>Tip: press and hold an article, then drag it onto a group.</Text>
           )}
 
-          {/* Adult header — shown whenever the pediatric side is on, matching the PEDIATRIC header below */}
-          {(showsPeds(practiceMode) || savedPeds.length > 0) && savedArticles.length > 0 && (
+          {/* Groups can mix adult and pediatric articles, so they get their own
+              header when the pediatric side is on; ADULT and PEDIATRIC label
+              only the ungrouped lists below. */}
+          {(showsPeds(practiceMode) || savedPeds.length > 0) && groups.length > 0 && (
             <Text maxFontSizeMultiplier={1.35} style={[styles.ungroupedLabel, styles.audienceHeader]}>
-              ADULT · {savedArticles.length}
+              GROUPS · {groups.length}
             </Text>
           )}
 
@@ -1010,7 +1012,9 @@ export const SavedArticlesScreen: React.FC = () => {
           {ungrouped.length > 0 && (
             <View style={styles.ungroupedSection}>
               <Text maxFontSizeMultiplier={1.35} style={styles.ungroupedLabel}>
-                UNGROUPED · {ungrouped.length}
+                {(showsPeds(practiceMode) || savedPeds.length > 0)
+                  ? `ADULT${groups.length > 0 ? ' · UNGROUPED' : ''} · ${ungrouped.length}`
+                  : `UNGROUPED · ${ungrouped.length}`}
               </Text>
               {ungrouped.map((article) => {
                 const evColor = EVIDENCE_COLORS[article.evidenceLevel];

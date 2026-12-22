@@ -175,6 +175,9 @@ export const SmartGoalBox: React.FC<{
       placeholderTextColor={colors.textMuted}
       multiline
       textAlignVertical="top"
+      // A goal is one paragraph: Done closes the keyboard instead of adding a new line.
+      returnKeyType="done"
+      submitBehavior="blurAndSubmit"
     />
     <Text maxFontSizeMultiplier={1.35} style={styles.helperText}>
       Optional. Saved with this plan for your reference only. It isn't used to generate the plan. Don't include names or other identifiers.
@@ -531,6 +534,7 @@ export const SessionBuilderScreen: React.FC = () => {
         contentContainerStyle={styles.scroll}
         showsVerticalScrollIndicator={false}
         keyboardShouldPersistTaps="handled"
+        keyboardDismissMode="interactive"
       >
 
         {/* Citation banner */}
