@@ -148,7 +148,7 @@ export const AskLibraryScreen: React.FC = () => {
       </View>
 
       <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
-        <ScrollView ref={scrollRef} contentContainerStyle={styles.scroll} keyboardShouldPersistTaps="handled">
+        <ScrollView ref={scrollRef} contentContainerStyle={styles.scroll} keyboardShouldPersistTaps="handled" keyboardDismissMode="interactive">
           <Text maxFontSizeMultiplier={1.35} style={styles.intro}>
             Ask a clinical question. Answers come only from articles in EBP-SLP, with sources you can open.
           </Text>

@@ -35,6 +35,8 @@ import {
 } from '@/services/sessionDataStorage';
 import { type SessionDataRecord } from '@/types/sessionData';
 import { usePedsArticles } from '@/peds/pedsArticles';
+import { getArticleById } from '@/data/articles';
+import { getArticleByIdFromCache } from '@/context/ArticlesContext';
 import { usePracticeMode, showsPeds } from '@/peds/practiceMode';
 
 // ─── Accuracy trend chart ─────────────────────────────────────────────────────
@@ -186,7 +188,8 @@ const PlanCard: React.FC<{
   onOpenSession: (s: SessionDataRecord) => void;
   onDeleteSession: (s: SessionDataRecord) => void;
   onStartSession: () => void;
-}> = ({ item, sessions, onOpen, onDelete, onOpenSession, onDeleteSession, onStartSession }) => {
+  onOpenArticle?: () => void;
+}> = ({ item, sessions, onOpen, onDelete, onOpenSession, onDeleteSession, onStartSession, onOpenArticle }) => {
   const [showSessions, setShowSessions] = useState(false);
 
   const APP_STORE_URL = 'https://apps.apple.com/us/app/ebp-slp/id6785711543';
@@ -208,9 +211,22 @@ const PlanCard: React.FC<{
           <Text maxFontSizeMultiplier={1.35} style={styles.planCardTitle} numberOfLines={2}>
             {item.plan.sessionTitle}
           </Text>
-          <Text maxFontSizeMultiplier={1.35} style={styles.planCardMeta}>
-            {item.articleAuthorShort} · {item.articleYear}
-          </Text>
+          {onOpenArticle ? (
+            <Pressable
+              onPress={onOpenArticle}
+              hitSlop={6}
+              accessibilityRole="link"
+              accessibilityLabel={`Open the article, ${item.articleAuthorShort}, ${item.articleYear}`}
+            >
+              <Text maxFontSizeMultiplier={1.35} style={styles.planCardMeta}>
+                {item.articleAuthorShort} · {item.articleYear} · <Text style={styles.planCardArticleLink}>View article ›</Text>
+              </Text>
+            </Pressable>
+          ) : (
+            <Text maxFontSizeMultiplier={1.35} style={styles.planCardMeta}>
+              {item.articleAuthorShort} · {item.articleYear}
+            </Text>
+          )}
           <Text maxFontSizeMultiplier={1.35} style={styles.planCardDate}>{formatSavedDate(item.savedAt)}</Text>
         </View>
         <Pressable
@@ -281,13 +297,14 @@ const PatientGroupCard: React.FC<{
   expanded: boolean;
   onToggle: () => void;
   onOpenPlan: (plan: SavedPlan) => void;
+  articleOpener?: (plan: SavedPlan) => (() => void) | undefined;
   onDeletePlan: (plan: SavedPlan) => void;
   onOpenSession: (s: SessionDataRecord) => void;
   onDeleteSession: (s: SessionDataRecord) => void;
   onStartSession: (plan: SavedPlan) => void;
   onRenameGroup: () => void;
   onDeleteGroup: () => void;
-}> = ({ group, sessionsByPlan, expanded, onToggle, onOpenPlan, onDeletePlan, onOpenSession, onDeleteSession, onStartSession, onRenameGroup, onDeleteGroup }) => {
+}> = ({ group, sessionsByPlan, expanded, onToggle, onOpenPlan, articleOpener, onDeletePlan, onOpenSession, onDeleteSession, onStartSession, onRenameGroup, onDeleteGroup }) => {
   // Aggregate session count across all plans for this patient
   const totalSessions = group.plans.reduce(
     (sum, p) => sum + (sessionsByPlan[p.id]?.length ?? 0),
@@ -350,6 +367,7 @@ const PatientGroupCard: React.FC<{
                   onOpenSession={onOpenSession}
                   onDeleteSession={onDeleteSession}
                   onStartSession={() => onStartSession(plan)}
+                  onOpenArticle={articleOpener?.(plan)}
                 />
               ))}
             </View>
@@ -396,6 +414,27 @@ export const LibraryScreen: React.FC = () => {
   React.useEffect(() => {
     setPlanAudience(practiceMode === 'pediatric' ? 'pediatric' : 'all');
   }, [practiceMode]);
+
+  // Which library a plan's article belongs to. Uses what was recorded when the
+  // plan was saved, then the current libraries. A plan whose article has since
+  // been removed from both shows under "All plans" only, not mislabeled.
+  const planAudienceOf = (p: SavedPlan): 'adult' | 'pediatric' | null => {
+    if (p.population) return p.population;
+    if (pedsIds.has(p.articleId)) return 'pediatric';
+    if (getArticleByIdFromCache(p.articleId) || getArticleById(p.articleId)) return 'adult';
+    return null;
+  };
+
+  // Tapping the article line on a plan opens that article, if it's still in the app.
+  const articleOpener = (p: SavedPlan): (() => void) | undefined => {
+    if (pedsIds.has(p.articleId)) {
+      return () => router.push({ pathname: '/peds/article/[id]', params: { id: p.articleId } });
+    }
+    if (getArticleByIdFromCache(p.articleId) || getArticleById(p.articleId)) {
+      return () => router.push({ pathname: '/article/[id]', params: { id: p.articleId } });
+    }
+    return undefined;
+  };
 
   // Rename group modal
   const [renameModalGroup, setRenameModalGroup] = useState<string | null>(null);
@@ -571,7 +610,7 @@ export const LibraryScreen: React.FC = () => {
     : groups
         .map((g) => ({
           ...g,
-          plans: g.plans.filter((p) => (pedsIds.has(p.articleId) ? 'pediatric' : 'adult') === planAudience),
+          plans: g.plans.filter((p) => planAudienceOf(p) === planAudience),
         }))
         .filter((g) => g.plans.length > 0);
   const filteredGroups = q
@@ -656,6 +695,7 @@ export const LibraryScreen: React.FC = () => {
               expanded={expandedLabels.has(group.label)}
               onToggle={() => toggleGroup(group.label)}
               onOpenPlan={handleOpenPlan}
+              articleOpener={articleOpener}
               onDeletePlan={handleDeletePlan}
               onOpenSession={handleOpenSession}
               onDeleteSession={handleDeleteSession}
@@ -827,6 +867,10 @@ const styles = StyleSheet.create({
   planCardInner: { flex: 1 },
   planCardTitle: { ...text.h4, color: colors.text, marginBottom: 3, lineHeight: 20 },
   planCardMeta: { ...text.caption, color: colors.primaryDark, marginBottom: 2 },
+  planCardArticleLink: {
+    color: colors.primary,
+    fontWeight: '700',
+  },
   planCardDate: { ...text.caption, color: colors.textMuted },
 
   // ── Plan action row ──

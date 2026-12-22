@@ -598,6 +598,7 @@ export const SessionPlanScreen: React.FC = () => {
         articleShortTitle: article.shortTitle,
         articleAuthorShort: article.authorShort,
         articleYear: article.year,
+        population: (article as unknown as { population?: string }).population === 'pediatric' ? 'pediatric' : 'adult',
         plan,
       });
       setSavedLabel(label);
@@ -760,6 +761,7 @@ export const SessionPlanScreen: React.FC = () => {
       </View>
 
       <ScrollView
+        keyboardDismissMode="interactive"
         contentContainerStyle={styles.scroll}
         showsVerticalScrollIndicator={false}
         keyboardShouldPersistTaps="handled"

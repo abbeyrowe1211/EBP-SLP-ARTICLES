@@ -442,6 +442,7 @@ export const DataCollectionScreen: React.FC = () => {
         </View>
 
         <ScrollView
+          keyboardDismissMode="interactive"
           contentContainerStyle={styles.scroll}
           showsVerticalScrollIndicator={false}
           keyboardShouldPersistTaps="handled"
