@@ -758,7 +758,8 @@ export const HomeScreen = () => {
                         {EVIDENCE_LABELS[a.evidenceLevel]}
                       </Text>
                     </View>
-                    <Text maxFontSizeMultiplier={1.35} style={styles.recentTitle} numberOfLines={2}>{a.shortTitle}</Text>
+                    {/* Full article title, never cut off (tester feedback) */}
+                    <Text maxFontSizeMultiplier={1.35} style={styles.recentTitle}>{a.title || a.shortTitle}</Text>
                     <Text maxFontSizeMultiplier={1.35} style={styles.recentMeta}>{a.authorShort} · {a.year}</Text>
                   </Pressable>
                 );
@@ -1168,7 +1169,7 @@ const styles = StyleSheet.create({
     paddingRight: 4,
   },
   recentCard: {
-    width: 160,
+    width: 230,
     backgroundColor: colors.surface,
     borderWidth: 1.5,
     borderColor: colors.border,
@@ -1191,7 +1192,7 @@ const styles = StyleSheet.create({
     ...text.bodySmall,
     color: colors.text,
     fontFamily: 'Quicksand_600SemiBold',
-    lineHeight: 17,
+    lineHeight: 18,
     marginBottom: 5,
   },
   recentMeta: {
