@@ -119,8 +119,8 @@ export const NewThisMonthSection: React.FC<{
                   <SavedIcon color={saved ? colors.surface : colors.primaryDeep} size={12} filled={saved} />
                 </Pressable>
               </View>
-              <Text maxFontSizeMultiplier={1.35} style={styles.title} numberOfLines={2}>{a.shortTitle}</Text>
-              <Text maxFontSizeMultiplier={1.35} style={styles.meta} numberOfLines={1}>
+              <Text maxFontSizeMultiplier={1.35} style={styles.title}>{a.shortTitle}</Text>
+              <Text maxFontSizeMultiplier={1.35} style={styles.meta}>
                 {both ? (peds ? 'Pediatric · ' : 'Adult · ') : ''}{a.areas[0]} · {a.authorShort} {a.year}
               </Text>
             </Pressable>
