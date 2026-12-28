@@ -2321,11 +2321,11 @@
     "researchFindings": [
       "10 studies (5 RCTs, 5 observational) with 1,360 participants were included; five databases were searched to January 2024.",
       "Treatments studied included diet modification (thickened liquids, softened food), posture (chin-down, upright or semi-reclined positioning), environmental and feeding modifications, rehabilitative exercises, stimulation and pharmacological treatments.",
-      "In one large RCT, thickened liquids reduced aspiration more than chin-tuck posture, and honey-thick more than nectar-thick; another found no difference in 3-month pneumonia incidence between chin-down and thickened liquids. The authors conclude neither approach can be called superior.",
-      "Adherence to chin-down posture was lower in people with dementia than in people with Parkinson's disease, and participants reported disliking thickened liquids.",
-      "The authors found limited evidence overall and call for larger RCTs with long-term outcomes."
+      "In one large RCT, thickened liquids reduced aspiration during the swallow study more than chin-tuck posture, and honey-thick more than nectar-thick; another found no difference in 3-month pneumonia incidence between chin-down and thickened liquids.",
+      "Adherence to chin-down posture was lower in people with dementia than in people with Parkinson's disease, while adherence to honey-thickened liquids was higher in people with dementia.",
+      "The authors found limited evidence overall, say no definitive conclusions can be drawn about which treatments are more effective, and call for larger RCTs with long-term outcomes."
     ],
-    "clinicalApplication": "There isn't strong evidence that any one dysphagia treatment works best for people living with dementia, so individualize: test strategies instrumentally where possible, and weigh how well the person can follow them. In the included trials, people with dementia had more trouble sticking with chin-down posture, and thickened liquids were often disliked. Revisit choices as the dementia progresses, and be cautious about assuming that thicker is always safer.",
+    "clinicalApplication": "There isn't strong evidence that any one dysphagia treatment works best for people living with dementia, so individualize: test strategies instrumentally where possible, and weigh how well the person can follow them. In the included trials, people with dementia had more trouble sticking with chin-down posture, which depends on following instructions. Lower aspiration on the swallow study didn't translate into fewer pneumonias over 3 months in the trial that measured it. Revisit choices as the dementia progresses.",
     "sessionStats": {
       "bestFit": "People living with dementia who have dysphagia"
     },
@@ -2543,9 +2543,9 @@
       "PAS scores improved with thickened liquids (mean difference \u22121.99, 95% CI \u22122.59 to \u22121.38).",
       "Penetration events were not significantly reduced (OR 0.40, 95% CI 0.13\u20131.22, p = 0.11).",
       "Residue increased with thickened liquids, both in the pharynx (OR 1.57) and the oral cavity (OR 2.87).",
-      "The authors note the evidence is based mainly on non-randomized studies, and that adherence, dehydration risk and quality of life are known challenges with thickened liquids."
+      "The authors note the evidence is based mainly on non-randomized studies, and that some studies have reported adverse effects of thickened liquids, such as dehydration."
     ],
-    "clinicalApplication": "Thickened liquids can make swallowing safer for adults with neurogenic dysphagia by reducing aspiration, but they come with a trade-off: more oral and pharyngeal residue, and no significant effect on penetration. Base the decision on instrumental findings for the individual, watch for residue, and keep adherence, hydration and quality of life in mind. Most of this evidence comes from non-randomized studies.",
+    "clinicalApplication": "Thickened liquids can reduce aspiration on instrumental testing in adults with neurogenic dysphagia, but they come with a trade-off: more oral and pharyngeal residue, and no significant effect on penetration. Base the decision on instrumental findings for the individual, watch for residue, and monitor hydration, since some studies reported dehydration. Most of this evidence comes from non-randomized studies, and the authors call it weak.",
     "sessionStats": {
       "frequency": "Ongoing (compensatory diet modification)",
       "bestFit": "Neurogenic dysphagia with aspiration on thin liquids"
@@ -5298,7 +5298,7 @@
     ],
     "researchFindings": [
       "10,147 articles were screened and 488 full texts reviewed; 36 compared oral processing or swallowing across at least two consistencies or textures.",
-      "Thickening liquids lowers the risk of penetration-aspiration.",
+      "Thickening liquids lowers the risk of penetration-aspiration in swallowing studies.",
       "Thicker liquids also increase the risk of post-swallow pharyngeal residue.",
       "The literature didn't support defining specific viscosity boundaries tied to clinical outcomes.",
       "For foods, hardness, cohesiveness and slipperiness were relevant to swallowing physiology and bolus flow."
@@ -5309,7 +5309,7 @@
       "Background for IDDSI-style texture decisions."
     ],
     "summary": "Systematic review (36 of 488 full-text articles) of how liquid consistency and food texture affect swallowing. Thicker liquids reduce penetration-aspiration risk but increase pharyngeal residue; evidence was insufficient to set specific viscosity boundaries. Hardness, cohesiveness and slipperiness were the food properties most relevant to swallowing. This review laid groundwork for a common texture taxonomy (an updated review was published in 2026).",
-    "clinicalApplication": "When you thicken liquids to reduce aspiration, check for increased pharyngeal residue on instrumental assessment. Consider food hardness, cohesiveness and slipperiness when choosing textures.",
+    "clinicalApplication": "When you thicken liquids to reduce aspiration, check for increased pharyngeal residue on instrumental assessment. These findings describe swallowing behavior during studies, not pneumonia or other health outcomes. Consider food hardness, cohesiveness and slipperiness when choosing textures.",
     "sessionStats": {
       "bestFit": "Adults with dysphagia on modified diets"
     },
@@ -5338,7 +5338,7 @@
       "Pharyngeal residue",
       "Diet modification"
     ],
-    "summary": "IDDSI's update of its 2015 systematic review, covering 2012\u20132024. Of 465 eligible studies, 70 published from 2017 on gave non-overlapping data that could be mapped to IDDSI levels. In all 25 studies that reported safety, thicker liquids made swallowing safer. With thickened liquids, smaller sips or bites helped keep residue down. Foods rarely caused penetration-aspiration but were linked to more residue in patients.",
+    "summary": "IDDSI's update of its 2015 systematic review, covering 2012\u20132024. Of 465 eligible studies, 70 published from 2017 on gave non-overlapping data that could be mapped to IDDSI levels. In all 25 studies that reported safety (penetration-aspiration on instrumental exams), thicker liquids made swallowing safer. With thickened liquids, smaller sips or bites helped keep residue down. Foods rarely caused penetration-aspiration but were linked to more residue in patients.",
     "isFoundation": false,
     "isTreatmentFocused": false,
     "researchFindings": [
@@ -5347,9 +5347,10 @@
       "Videofluoroscopy was the most common instrumental method, followed by endoscopy and high-resolution manometry.",
       "In every one of the 25 studies that reported safety, thicker liquids made swallowing safer than thinner ones.",
       "In studies that measured efficiency, smaller bolus volumes helped reduce residue when liquids were thickened.",
-      "Foods rarely led to penetration-aspiration, but in patient groups they were linked to more residue."
+      "Foods rarely led to penetration-aspiration, but in patient groups they were linked to more residue.",
+      "The review excluded downstream health outcomes such as pneumonia or malnutrition, so it doesn't show whether thicker liquids change those outcomes."
     ],
-    "clinicalApplication": "Thicker liquids consistently improve swallowing safety, but watch for residue \u2014 smaller sips can help. Solid textures rarely cause aspiration but can leave residue. Base texture decisions on individual instrumental assessment rather than defaults.",
+    "clinicalApplication": "Thicker liquids consistently reduced penetration-aspiration on instrumental exams, but watch for residue, where smaller sips can help. Solid textures rarely cause aspiration but can leave residue. This review didn't look at pneumonia, hydration or other health outcomes, so base texture decisions on individual instrumental assessment and the whole patient rather than defaults.",
     "sessionStats": {
       "bestFit": "Adults with oropharyngeal dysphagia on or considered for modified diets"
     },
@@ -7767,7 +7768,7 @@
       "Compared with chin-down posture, thickened liquids came with more dehydration (6% vs 2%), urinary tract infections (6% vs 3%) and fever (4% vs 2%).",
       "Limitations: no untreated control group, 3-month follow-up, unblinded care providers, wide confidence intervals; no definitive conclusion about superiority."
     ],
-    "clinicalApplication": "For people with dementia or Parkinson disease who aspirate thin liquids, neither chin-down posture nor thickened liquids was shown to be superior for preventing pneumonia. Watch for dehydration and other complications with thickened liquids, and be cautious about honey-thick liquids.",
+    "clinicalApplication": "For people with dementia or Parkinson disease who aspirate thin liquids, neither chin-down posture nor thickened liquids was shown to be superior for preventing pneumonia over 3 months. Thickened liquids were linked to more dehydration, urinary tract infections and fever, and honey-thick liquids trended toward more pneumonia than nectar-thick (not statistically significant), so monitor closely when you recommend them.",
     "sessionStats": {
       "bestFit": "Adults 50+ with dementia or Parkinson disease who aspirate thin liquids"
     },
@@ -8634,7 +8635,7 @@
       "Did not reduce penetration-aspiration scores (SMD \u22120.37, P = 0.05; low quality).",
       "The authors call for high-quality trials of specific interventions."
     ],
-    "clinicalApplication": "Swallowing therapy after stroke may reduce dysphagia, pneumonia and length of stay, though the evidence quality is low to moderate and spans many different interventions. This review has since been updated (Cochrane 2026, CD000323.pub4).",
+    "clinicalApplication": "Swallowing therapy after stroke may reduce dysphagia, pneumonia and length of stay, though the evidence quality is low to moderate and spans many different interventions.",
     "sessionStats": {
       "bestFit": "Adults with dysphagia within 6 months of stroke"
     },
