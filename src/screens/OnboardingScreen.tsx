@@ -51,7 +51,7 @@ const WelcomeSlide: React.FC = () => (
       colors={[colors.pastelLavender, colors.primaryLight]}
       style={styles.iconCircle}
     >
-      <Text allowFontScaling={false} style={styles.iconEmoji}>🧠</Text>
+      <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.iconEmoji}>🧠</Text>
     </LinearGradient>
     <Text maxFontSizeMultiplier={1.35} style={styles.slideTitle}>Welcome to EBP-SLP</Text>
     <Text maxFontSizeMultiplier={1.35} style={styles.slideSubtitle}>
@@ -83,7 +83,7 @@ const PhiSlide: React.FC<{ acknowledged: boolean; onAcknowledge: () => void; onO
 }) => (
   <ScrollView contentContainerStyle={styles.slideScroll} showsVerticalScrollIndicator={false}>
     <View style={styles.warningCircle}>
-      <Text allowFontScaling={false} style={styles.iconEmoji}>🛡</Text>
+      <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.iconEmoji}>🛡</Text>
     </View>
     <Text maxFontSizeMultiplier={1.35} style={styles.slideTitle}>Privacy & disclaimers</Text>
     <Text maxFontSizeMultiplier={1.35} style={styles.slideSubtitle}>Please read carefully before using this app</Text>
@@ -146,7 +146,7 @@ const PhiSlide: React.FC<{ acknowledged: boolean; onAcknowledge: () => void; onO
       </Pressable>
     </View>
 
-    <Pressable
+    <Pressable accessibilityRole="button"
       style={[styles.acknowledgeBtn, acknowledged && styles.acknowledgeBtnDone]}
       onPress={onAcknowledge}
     >
@@ -175,7 +175,7 @@ const AllSetSlide: React.FC<{
       colors={[colors.pastelBlue, colors.pastelMint]}
       style={styles.iconCircle}
     >
-      <Text allowFontScaling={false} style={styles.iconEmoji}>🚀</Text>
+      <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.iconEmoji}>🚀</Text>
     </LinearGradient>
     <Text maxFontSizeMultiplier={1.35} style={styles.slideTitle}>You're all set</Text>
     <Text maxFontSizeMultiplier={1.35} style={styles.slideSubtitle}>
@@ -205,7 +205,7 @@ const AllSetSlide: React.FC<{
               <ActivityIndicator size="small" color={colors.primaryDark} />
             ) : (
               <View style={[styles.notifRadio, { borderRadius: 6 }, active && styles.notifRadioActive, active && { backgroundColor: colors.primary }]}>
-                {active && <Text allowFontScaling={false} style={{ color: colors.surface, fontSize: 12, fontFamily: 'Quicksand_700Bold' }}>✓</Text>}
+                {active && <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={{ color: colors.surface, fontSize: 12, fontFamily: 'Quicksand_700Bold' }}>✓</Text>}
               </View>
             )}
           </Pressable>
@@ -218,7 +218,7 @@ const AllSetSlide: React.FC<{
 const PracticeModeSlide: React.FC = () => (
   <ScrollView contentContainerStyle={styles.slideScroll} showsVerticalScrollIndicator={false}>
     <LinearGradient colors={[colors.pastelYellow, colors.pastelPink]} style={styles.iconCircle}>
-      <Text allowFontScaling={false} style={styles.iconEmoji}>🔀</Text>
+      <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.iconEmoji}>🔀</Text>
     </LinearGradient>
     <Text maxFontSizeMultiplier={1.35} style={styles.slideTitle}>Adult, pediatric, or both?</Text>
     <Text maxFontSizeMultiplier={1.35} style={styles.slideSubtitle}>Pick who you work with — you can change it anytime</Text>
@@ -354,7 +354,7 @@ export const OnboardingScreen: React.FC = () => {
         </View>
 
         {/* Next / Done / Get started button */}
-        <Pressable
+        <Pressable accessibilityRole="button"
           style={[styles.nextBtn, !canAdvance && styles.nextBtnDisabled]}
           onPress={canAdvance ? goNext : undefined}
         >
@@ -369,7 +369,7 @@ export const OnboardingScreen: React.FC = () => {
 
         {/* Skip — only on non-PHI slides, not in review mode */}
         {!isReviewMode && !isPhiSlide && !isLast && (
-          <Pressable
+          <Pressable accessibilityRole="button"
             onPress={async () => {
               await AsyncStorage.setItem(ONBOARDING_DONE_KEY, 'true');
               router.replace('/(tabs)');
@@ -381,7 +381,7 @@ export const OnboardingScreen: React.FC = () => {
 
         {/* Close — review mode header-less dismiss */}
         {isReviewMode && isLast && (
-          <Pressable onPress={() => router.back()}>
+          <Pressable accessibilityRole="button" onPress={() => router.back()}>
             <Text maxFontSizeMultiplier={1.35} style={styles.skipText}>Close</Text>
           </Pressable>
         )}

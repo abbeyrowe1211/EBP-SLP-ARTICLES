@@ -13,7 +13,7 @@ interface Props {
 }
 
 export const AreaCard: React.FC<Props> = ({ title, subtitle, iconBg, iconColor, Icon, onPress }) => (
-  <Pressable style={styles.card} onPress={onPress}>
+  <Pressable accessibilityRole="button" style={styles.card} onPress={onPress}>
     <View style={[styles.iconWrap, { backgroundColor: iconBg }]}>
       <Icon color={iconColor} size={24} />
     </View>

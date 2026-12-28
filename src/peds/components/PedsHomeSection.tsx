@@ -35,7 +35,7 @@ export const PedsHomeSection: React.FC<Props> = ({ embedded = false }) => {
       {!embedded && (
       <View style={styles.header}>
         <Text maxFontSizeMultiplier={1.35} style={styles.headerText}>Browse by area</Text>
-        <Pressable onPress={() => go()}>
+        <Pressable accessibilityRole="button" onPress={() => go()}>
           <Text maxFontSizeMultiplier={1.35} style={styles.link}>See all</Text>
         </Pressable>
       </View>

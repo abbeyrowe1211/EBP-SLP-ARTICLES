@@ -58,29 +58,29 @@ export const TopicRequestCard: React.FC = () => {
 
   return (
     <>
-      <Pressable style={styles.card} onPress={() => setOpen(true)}>
-        <Text allowFontScaling={false} style={styles.icon}>🔎</Text>
+      <Pressable accessibilityRole="button" style={styles.card} onPress={() => setOpen(true)}>
+        <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.icon}>🔎</Text>
         <View style={{ flex: 1 }}>
           <Text maxFontSizeMultiplier={1.35} style={styles.title}>Request a research topic</Text>
           <Text maxFontSizeMultiplier={1.35} style={styles.sub}>
             Tell us what you want evidence on — we search for it in the next monthly update.
           </Text>
         </View>
-        <Text allowFontScaling={false} style={styles.arrow}>›</Text>
+        <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.arrow}>›</Text>
       </Pressable>
 
       <Modal visible={open} animationType="slide" presentationStyle="pageSheet" onRequestClose={close}>
         <KeyboardAvoidingView style={styles.sheet} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
           <View style={styles.sheetHeader}>
             <Text maxFontSizeMultiplier={1.35} style={styles.sheetTitle}>Request a topic</Text>
-            <Pressable hitSlop={12} onPress={close}>
+            <Pressable accessibilityRole="button" hitSlop={12} onPress={close}>
               <Text maxFontSizeMultiplier={1.35} style={styles.done}>{state === 'sent' ? 'Done' : 'Cancel'}</Text>
             </Pressable>
           </View>
 
           {state === 'sent' ? (
             <View style={styles.sentBox}>
-              <Text allowFontScaling={false} style={styles.sentEmoji}>💜</Text>
+              <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.sentEmoji}>💜</Text>
               <Text maxFontSizeMultiplier={1.35} style={styles.sentTitle}>Request received!</Text>
               <Text maxFontSizeMultiplier={1.35} style={styles.sentBody}>
                 We'll look for strong research on this in the next monthly update. New articles land on the 1st.
@@ -106,7 +106,7 @@ export const TopicRequestCard: React.FC = () => {
               <Text maxFontSizeMultiplier={1.35} style={styles.fieldLabel}>Area (optional)</Text>
               <View style={styles.chips}>
                 {AREAS.map((a) => (
-                  <Pressable
+                  <Pressable accessibilityState={{ selected: !!(area === a) }} accessibilityRole="button"
                     key={a}
                     onPress={() => setArea(area === a ? undefined : a)}
                     style={[styles.chip, area === a && styles.chipOn]}
@@ -134,7 +134,7 @@ export const TopicRequestCard: React.FC = () => {
                 </Text>
               )}
 
-              <Pressable
+              <Pressable accessibilityRole="button"
                 style={[styles.sendBtn, topic.trim().length < 3 && styles.sendBtnDisabled]}
                 onPress={send}
                 disabled={topic.trim().length < 3 || state === 'sending'}

@@ -34,7 +34,7 @@ export function NotifPromptModal({ visible, onClose }: { visible: boolean; onClo
     <Modal visible={visible} transparent animationType="fade" onRequestClose={close}>
       <View style={styles.backdrop}>
         <View style={styles.card}>
-          <Text allowFontScaling={false} style={styles.emoji}>🧠</Text>
+          <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.emoji}>🧠</Text>
           <Text style={styles.title}>Want a 1-minute research fact each day?</Text>
           <Text style={styles.body}>
             One real finding from a study in your library, every day at {hourLabel(hour)}. Tap it to open the article.

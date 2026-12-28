@@ -38,7 +38,7 @@ const ShareCard = React.forwardRef<View, { article: ShareableArticle }>(({ artic
     <View ref={ref} collapsable={false} style={styles.card}>
       <LinearGradient colors={['#F5EEFF', '#E9D5FF']} style={StyleSheet.absoluteFill} />
       <View style={styles.cardHeader}>
-        <Image source={require('../../assets/icon.png')} style={styles.cardLogo} />
+        <Image accessibilityIgnoresInvertColors accessible={false} source={require('../../assets/icon.png')} style={styles.cardLogo} />
         <Text allowFontScaling={false} style={styles.cardBrand}>EBP-SLP</Text>
         <View style={[styles.cardBadge, { backgroundColor: ev.bg }]}>
           <Text allowFontScaling={false} style={[styles.cardBadgeText, { color: ev.text }]}>

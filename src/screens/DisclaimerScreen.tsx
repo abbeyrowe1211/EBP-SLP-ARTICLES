@@ -29,10 +29,10 @@ export const DisclaimerScreen: React.FC = () => {
     <SafeAreaView edges={['top']} style={styles.container}>
       {/* Header */}
       <View style={styles.topBar}>
-        <Pressable onPress={() => router.back()}>
+        <Pressable accessibilityRole="button" onPress={() => router.back()}>
           <Text maxFontSizeMultiplier={1.35} style={styles.backText}>← Back</Text>
         </Pressable>
-        <Text maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Clinical Disclaimer</Text>
+        <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Clinical Disclaimer</Text>
         <View style={{ width: 60 }} />
       </View>
 
@@ -40,7 +40,7 @@ export const DisclaimerScreen: React.FC = () => {
 
         {/* Banner */}
         <View style={styles.banner}>
-          <Text allowFontScaling={false} style={styles.bannerIcon}>⚠️</Text>
+          <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.bannerIcon}>⚠️</Text>
           <Text maxFontSizeMultiplier={1.35} style={styles.bannerText}>
             EBP-SLP is a professional reference and planning tool — not a medical device, diagnostic system, or substitute for clinical judgment.
           </Text>

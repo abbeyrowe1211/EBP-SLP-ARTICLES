@@ -183,7 +183,7 @@ const SaveModal: React.FC<SaveModalProps> = ({
         behavior={Platform.OS === 'ios' ? 'padding' : undefined}
         style={styles.modalOverlay}
       >
-        <Pressable style={styles.modalBackdrop} onPress={onClose} />
+        <Pressable accessibilityRole="button" accessibilityLabel="Close" style={styles.modalBackdrop} onPress={onClose} />
         <View style={styles.modalSheet}>
           <View style={styles.modalHandle} />
 
@@ -198,7 +198,7 @@ const SaveModal: React.FC<SaveModalProps> = ({
               <Text maxFontSizeMultiplier={1.35} style={styles.existingLabel}>EXISTING PLANS</Text>
               <View style={styles.chipRow}>
                 {existingLabels.map((l) => (
-                  <Pressable
+                  <Pressable accessibilityRole="button"
                     key={l}
                     style={[
                       styles.labelChip,
@@ -234,10 +234,10 @@ const SaveModal: React.FC<SaveModalProps> = ({
 
           {/* Actions */}
           <View style={styles.modalActions}>
-            <Pressable style={styles.cancelBtn} onPress={onClose}>
+            <Pressable accessibilityRole="button" style={styles.cancelBtn} onPress={onClose}>
               <Text maxFontSizeMultiplier={1.35} style={styles.cancelBtnText}>Cancel</Text>
             </Pressable>
-            <Pressable
+            <Pressable accessibilityRole="button"
               style={[styles.confirmBtn, saving && styles.confirmBtnDisabled]}
               onPress={handleSave}
               disabled={saving}
@@ -729,7 +729,7 @@ export const SessionPlanScreen: React.FC = () => {
     return (
       <SafeAreaView style={styles.container}>
         <View style={styles.topBar}>
-          <Pressable onPress={() => router.back()}>
+          <Pressable accessibilityRole="button" onPress={() => router.back()}>
             <Text maxFontSizeMultiplier={1.35} style={styles.backText}>← Back</Text>
           </Pressable>
         </View>
@@ -751,11 +751,11 @@ export const SessionPlanScreen: React.FC = () => {
     <SafeAreaView edges={['top']} style={styles.container}>
       {/* Header */}
       <View style={styles.topBar}>
-        <Pressable onPress={() => router.back()}>
+        <Pressable accessibilityRole="button" onPress={() => router.back()}>
           <Text maxFontSizeMultiplier={1.35} style={styles.backText}>{backLabel}</Text>
         </Pressable>
-        <Text maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Today's session</Text>
-        <Pressable onPress={() => setEditMode((v) => !v)} hitSlop={8}>
+        <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Today's session</Text>
+        <Pressable accessibilityRole="button" onPress={() => setEditMode((v) => !v)} hitSlop={8}>
           <Text maxFontSizeMultiplier={1.35} style={styles.editToggleText}>{editMode ? 'Done' : 'Edit'}</Text>
         </Pressable>
       </View>
@@ -777,7 +777,7 @@ export const SessionPlanScreen: React.FC = () => {
 
         {/* PHI safe banner */}
         <View style={styles.phiBanner}>
-          <Text allowFontScaling={false} style={styles.phiIcon}>🛡</Text>
+          <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.phiIcon}>🛡</Text>
           <Text maxFontSizeMultiplier={1.35} style={styles.phiText}>
             <Text maxFontSizeMultiplier={1.35} style={styles.phiBold}>PHI-safe by design. </Text>
             Counts only — no patient names, no notes, nothing leaves your device.
@@ -932,10 +932,10 @@ export const SessionPlanScreen: React.FC = () => {
         {savedLabel && savedPlanId ? (
           <View style={styles.postSaveGroup}>
             <View style={styles.savedConfirmation}>
-              <Text allowFontScaling={false} style={styles.savedIcon}>✓</Text>
+              <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.savedIcon}>✓</Text>
               <Text maxFontSizeMultiplier={1.35} style={styles.savedText}>Saved to "{savedLabel}"</Text>
             </View>
-            <Pressable
+            <Pressable accessibilityRole="button"
               style={styles.dataBtn}
               onPress={() =>
                 router.push({
@@ -951,10 +951,10 @@ export const SessionPlanScreen: React.FC = () => {
             >
               <Text maxFontSizeMultiplier={1.35} style={styles.dataBtnText}>📊  Start data collection</Text>
             </Pressable>
-            <Pressable style={styles.exportBtn} onPress={handleExportPress}>
+            <Pressable accessibilityRole="button" style={styles.exportBtn} onPress={handleExportPress}>
               <Text maxFontSizeMultiplier={1.35} style={styles.exportBtnText}>🖨  Save / Print plan</Text>
             </Pressable>
-            <Pressable
+            <Pressable accessibilityRole="button"
               style={styles.viewPlansBtn}
               onPress={() => router.replace('/(tabs)/library')}
             >
@@ -964,7 +964,7 @@ export const SessionPlanScreen: React.FC = () => {
         ) : source === 'library' && savedPlanIdParam ? (
           // Opened from library — show data + print + delete
           <View style={styles.postSaveGroup}>
-            <Pressable
+            <Pressable accessibilityRole="button"
               style={styles.dataBtn}
               onPress={() =>
                 router.push({
@@ -980,19 +980,19 @@ export const SessionPlanScreen: React.FC = () => {
             >
               <Text maxFontSizeMultiplier={1.35} style={styles.dataBtnText}>📊  Start data collection</Text>
             </Pressable>
-            <Pressable style={styles.exportBtn} onPress={handleExportPress}>
+            <Pressable accessibilityRole="button" style={styles.exportBtn} onPress={handleExportPress}>
               <Text maxFontSizeMultiplier={1.35} style={styles.exportBtnText}>🖨  Save / Print plan</Text>
             </Pressable>
-            <Pressable style={styles.deletePlanBtn} onPress={handleDeleteFromPlan}>
+            <Pressable accessibilityRole="button" style={styles.deletePlanBtn} onPress={handleDeleteFromPlan}>
               <Text maxFontSizeMultiplier={1.35} style={styles.deletePlanBtnText}>🗑  Delete this plan</Text>
             </Pressable>
           </View>
         ) : (
           <View style={styles.postSaveGroup}>
-            <Pressable style={styles.saveBtn} onPress={handleOpenSave}>
+            <Pressable accessibilityRole="button" style={styles.saveBtn} onPress={handleOpenSave}>
               <Text maxFontSizeMultiplier={1.35} style={styles.saveBtnText}>📋  Save to Plans</Text>
             </Pressable>
-            <Pressable style={styles.exportBtn} onPress={handleExportPress}>
+            <Pressable accessibilityRole="button" style={styles.exportBtn} onPress={handleExportPress}>
               <Text maxFontSizeMultiplier={1.35} style={styles.exportBtnText}>🖨  Save / Print plan</Text>
             </Pressable>
           </View>

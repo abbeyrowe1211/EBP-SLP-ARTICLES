@@ -263,7 +263,7 @@ export const DataSummaryScreen: React.FC = () => {
   return (
     <SafeAreaView edges={['top']} style={styles.container}>
       <View style={styles.topBar}>
-        <Text maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Session summary</Text>
+        <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Session summary</Text>
         <Text maxFontSizeMultiplier={1.35} style={styles.patientChip}>{patientLabel}</Text>
       </View>
 
@@ -301,7 +301,7 @@ export const DataSummaryScreen: React.FC = () => {
         {/* Step breakdowns */}
         {summary && (
           <>
-            <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>STEP BREAKDOWN</Text>
+            <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>STEP BREAKDOWN</Text>
             {summary.stepSummaries.map((s) => (
               <StepResultCard key={s.stepIndex} summary={s} />
             ))}
@@ -311,10 +311,10 @@ export const DataSummaryScreen: React.FC = () => {
         {/* Documentation */}
         {summary && summary.totalTrials > 0 && (
           <View style={styles.docSection}>
-            <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>DOCUMENTATION</Text>
+            <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>DOCUMENTATION</Text>
 
             {/* SOAP note */}
-            <Pressable
+            <Pressable accessibilityRole="button"
               style={[styles.soapBtn, printingSOAP && styles.docBtnDisabled]}
               onPress={handlePrintSOAP}
               disabled={printingSOAP}
@@ -330,7 +330,7 @@ export const DataSummaryScreen: React.FC = () => {
             <View style={styles.docCard}>
               <View style={styles.docCardLabelRow}>
                 <Text maxFontSizeMultiplier={1.35} style={styles.docCardLabel}>Documentation phrase</Text>
-                <Pressable onPress={handleResetDocPhrase} hitSlop={8}>
+                <Pressable accessibilityRole="button" onPress={handleResetDocPhrase} hitSlop={8}>
                   <Text maxFontSizeMultiplier={1.35} style={styles.resetLink}>Reset to auto-text</Text>
                 </Pressable>
               </View>
@@ -344,10 +344,10 @@ export const DataSummaryScreen: React.FC = () => {
                 placeholder="Documentation phrase"
                 placeholderTextColor={colors.textMuted}
               />
-              <Pressable style={styles.regenerateBtn} onPress={handleEditDocPhrase}>
+              <Pressable accessibilityRole="button" style={styles.regenerateBtn} onPress={handleEditDocPhrase}>
                 <Text maxFontSizeMultiplier={1.35} style={styles.regenerateBtnText}>✏️  Edit</Text>
               </Pressable>
-              <Pressable
+              <Pressable accessibilityRole="button"
                 style={[styles.copyBtn, copied && styles.copyBtnDone]}
                 onPress={handleCopy}
               >
@@ -362,7 +362,7 @@ export const DataSummaryScreen: React.FC = () => {
         {/* Actions */}
         <View style={styles.actions}>
           {fromLibrary === 'true' ? (
-            <Pressable
+            <Pressable accessibilityRole="button"
               style={styles.libraryBtn}
               onPress={() => router.back()}
             >
@@ -370,13 +370,13 @@ export const DataSummaryScreen: React.FC = () => {
             </Pressable>
           ) : (
             <>
-              <Pressable
+              <Pressable accessibilityRole="button"
                 style={styles.libraryBtn}
                 onPress={() => router.replace('/(tabs)/library')}
               >
                 <Text maxFontSizeMultiplier={1.35} style={styles.libraryBtnText}>View in Plans →</Text>
               </Pressable>
-              <Pressable
+              <Pressable accessibilityRole="button"
                 style={styles.homeBtn}
                 onPress={() => router.replace('/(tabs)')}
               >

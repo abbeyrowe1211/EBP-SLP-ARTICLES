@@ -70,9 +70,9 @@ export const NewThisMonthSection: React.FC<{
   return (
     <>
       <View style={styles.sectionLabel}>
-        <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabelText}>✨ {heading}</Text>
+        <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.sectionLabelText}>✨ {heading}</Text>
         {seeAll ? (
-          <Pressable hitSlop={8} onPress={seeAll}>
+          <Pressable accessibilityRole="button" hitSlop={8} onPress={seeAll}>
             <Text maxFontSizeMultiplier={1.35} style={styles.count}>See all {items.length} ›</Text>
           </Pressable>
         ) : (
@@ -85,7 +85,7 @@ export const NewThisMonthSection: React.FC<{
           const ev = EVIDENCE_COLORS[a.evidenceLevel];
           const saved = savedIds.has(a.id);
           return (
-            <Pressable key={(peds ? 'p:' : 'a:') + a.id} style={styles.card} onPress={() => open(item)}>
+            <Pressable accessibilityRole="button" key={(peds ? 'p:' : 'a:') + a.id} style={styles.card} onPress={() => open(item)}>
               <View style={styles.badgeRow}>
                 {/* Badges wrap onto a second line instead of running past the card's edge */}
                 <View style={styles.badgeWrap}>
@@ -106,10 +106,10 @@ export const NewThisMonthSection: React.FC<{
                     accessibilityLabel="Generate session plan"
                     accessibilityRole="button"
                   >
-                    <Text allowFontScaling={false} style={styles.boltIcon}>⚡</Text>
+                    <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.boltIcon}>⚡</Text>
                   </Pressable>
                 )}
-                <Pressable
+                <Pressable accessibilityState={{ selected: !!(saved) }}
                   onPress={(e) => { e.stopPropagation(); hapticLight(); toggleSavedArticle(a.id); }}
                   hitSlop={8}
                   style={[styles.saveBtn, saved && styles.saveBtnOn]}

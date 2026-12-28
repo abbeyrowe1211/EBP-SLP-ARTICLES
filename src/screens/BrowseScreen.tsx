@@ -78,7 +78,7 @@ const ArticleCard: React.FC<{
 }> = ({ article, onPress, isSaved, onToggleSave, onGeneratePress, onLongPress, hasNote }) => {
   const evColor = EVIDENCE_COLORS[article.evidenceLevel];
   return (
-    <Pressable style={styles.card} onPress={onPress} onLongPress={onLongPress} delayLongPress={400}>
+    <Pressable accessibilityRole="button" style={styles.card} onPress={onPress} onLongPress={onLongPress} delayLongPress={400}>
       {/* Badge row + action icons */}
       <View style={styles.cardTopRow}>
         <View style={styles.badgeRow}>
@@ -107,10 +107,10 @@ const ArticleCard: React.FC<{
               accessibilityLabel="Generate session plan"
               accessibilityRole="button"
             >
-              <Text allowFontScaling={false} style={styles.cardBoltIcon}>⚡</Text>
+              <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.cardBoltIcon}>⚡</Text>
             </Pressable>
           )}
-          <Pressable
+          <Pressable accessibilityState={{ selected: !!(isSaved) }}
             onPress={(e) => { e.stopPropagation(); onToggleSave(); }}
             hitSlop={8}
             style={[styles.cardSaveBtn, isSaved && styles.cardSaveBtnActive]}
@@ -150,7 +150,7 @@ const AreaSection: React.FC<{
 }> = ({ area, articles, savedIds, onPress, onToggleSave, onGeneratePress, onLongPress }) => (
   <View style={styles.section}>
     <View style={styles.sectionHeader}>
-      <Text maxFontSizeMultiplier={1.35} style={styles.sectionTitle}>{area}</Text>
+      <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.sectionTitle}>{area}</Text>
       <View style={styles.sectionCount}>
         <Text maxFontSizeMultiplier={1.35} style={styles.sectionCountText}>{articles.length}</Text>
       </View>
@@ -421,14 +421,14 @@ export const BrowseScreen: React.FC<{ showAudienceSwitch?: boolean }> = ({ showA
               returnKeyType="search"
               onSubmitEditing={Keyboard.dismiss}
             />
-            <Pressable onPress={closeSearch} style={styles.cancelBtn}>
+            <Pressable accessibilityRole="button" onPress={closeSearch} style={styles.cancelBtn}>
               <Text maxFontSizeMultiplier={1.35} style={styles.cancelText}>Cancel</Text>
             </Pressable>
           </View>
         ) : (
           // ── Normal header ──
           <>
-            <Text maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Browse</Text>
+            <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Browse</Text>
             <View style={styles.headerRight}>
               <Pressable
                 style={styles.searchBtn}
@@ -456,7 +456,7 @@ export const BrowseScreen: React.FC<{ showAudienceSwitch?: boolean }> = ({ showA
           keyboardShouldPersistTaps="handled"
         >
           {AREAS.filter((a) => a.value !== 'Social Communication' || ARTICLES.some((x) => x.areas.includes('Social Communication'))).map((a) => (
-            <Pressable
+            <Pressable accessibilityState={{ selected: !!(selectedArea === a.value) }} accessibilityRole="button"
               key={a.value}
               style={[styles.chip, selectedArea === a.value && styles.chipActive]}
               onPress={() => selectArea(a.value as AshaArea | 'All')}
@@ -493,7 +493,7 @@ export const BrowseScreen: React.FC<{ showAudienceSwitch?: boolean }> = ({ showA
               ? evidenceFilters.size === 0
               : evidenceFilters.has(opt.value);
             return (
-            <Pressable
+            <Pressable accessibilityState={{ selected: !!(isActive) }} accessibilityRole="button"
               key={opt.value ?? 'all-ev'}
               style={[styles.chip, styles.evChip, isActive && styles.evChipActive]}
               onPress={() => toggleEvidenceFilter(opt.value)}
@@ -520,7 +520,7 @@ export const BrowseScreen: React.FC<{ showAudienceSwitch?: boolean }> = ({ showA
               <Text maxFontSizeMultiplier={1.35} style={styles.refreshText}>Updating…</Text>
             </View>
           )}
-          <Pressable
+          <Pressable accessibilityState={{ selected: !!(sortBy === 'evidence') }} accessibilityRole="button"
             style={[styles.sortToggle, sortBy === 'evidence' && styles.sortToggleActive]}
             onPress={() => setSortBy(sortBy === 'newest' ? 'evidence' : 'newest')}
           >
@@ -541,7 +541,7 @@ export const BrowseScreen: React.FC<{ showAudienceSwitch?: boolean }> = ({ showA
             accessibilityLabel="Dismiss"
             accessibilityRole="button"
           >
-            <Text maxFontSizeMultiplier={1.35} style={styles.errorDismiss}>✕</Text>
+            <Text accessibilityElementsHidden importantForAccessibility="no" maxFontSizeMultiplier={1.35} style={styles.errorDismiss}>✕</Text>
           </Pressable>
         </View>
       )}
@@ -587,7 +587,7 @@ export const BrowseScreen: React.FC<{ showAudienceSwitch?: boolean }> = ({ showA
         onRequestClose={dismissModal}
       >
         <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={gpStyles.overlay}>
-          <Pressable style={gpStyles.backdrop} onPress={dismissModal} />
+          <Pressable accessibilityRole="button" accessibilityLabel="Close" style={gpStyles.backdrop} onPress={dismissModal} />
 
           {/* ── View A: group list ── */}
           {!newGroupInputVisible && (
@@ -604,7 +604,7 @@ export const BrowseScreen: React.FC<{ showAudienceSwitch?: boolean }> = ({ showA
               {groups.length > 0 && (
                 <ScrollView style={{ maxHeight: 220 }} showsVerticalScrollIndicator={false}>
                   {groups.map((g) => (
-                    <Pressable key={g.id} style={gpStyles.groupRow} onPress={() => handleGroupSelected(g.id)}>
+                    <Pressable accessibilityRole="button" key={g.id} style={gpStyles.groupRow} onPress={() => handleGroupSelected(g.id)}>
                       <Text maxFontSizeMultiplier={1.35} style={gpStyles.groupName}>{g.name}</Text>
                       <Text maxFontSizeMultiplier={1.35} style={gpStyles.groupCount}>{g.articleIds.length} articles</Text>
                     </Pressable>
@@ -612,15 +612,15 @@ export const BrowseScreen: React.FC<{ showAudienceSwitch?: boolean }> = ({ showA
                 </ScrollView>
               )}
 
-              <Pressable style={gpStyles.newGroupRow} onPress={() => { setNewGroupName(''); setNewGroupInputVisible(true); }}>
+              <Pressable accessibilityRole="button" style={gpStyles.newGroupRow} onPress={() => { setNewGroupName(''); setNewGroupInputVisible(true); }}>
                 <Text maxFontSizeMultiplier={1.35} style={gpStyles.newGroupText}>+ New group</Text>
               </Pressable>
 
               <View style={gpStyles.bottomRow}>
-                <Pressable style={gpStyles.skipBtn} onPress={() => { setGroupPickerVisible(false); setPendingArticleId(null); }}>
+                <Pressable accessibilityRole="button" style={gpStyles.skipBtn} onPress={() => { setGroupPickerVisible(false); setPendingArticleId(null); }}>
                   <Text maxFontSizeMultiplier={1.35} style={gpStyles.skipText}>No group</Text>
                 </Pressable>
-                <Pressable style={gpStyles.undoBtn} onPress={handleUndoSave}>
+                <Pressable accessibilityRole="button" style={gpStyles.undoBtn} onPress={handleUndoSave}>
                   <Text maxFontSizeMultiplier={1.35} style={gpStyles.undoText}>Undo save</Text>
                 </Pressable>
               </View>
@@ -643,10 +643,10 @@ export const BrowseScreen: React.FC<{ showAudienceSwitch?: boolean }> = ({ showA
                 onSubmitEditing={handleNewGroupSave}
               />
               <View style={gpStyles.inputActions}>
-                <Pressable style={gpStyles.cancelBtn} onPress={() => setNewGroupInputVisible(false)}>
+                <Pressable accessibilityRole="button" style={gpStyles.cancelBtn} onPress={() => setNewGroupInputVisible(false)}>
                   <Text maxFontSizeMultiplier={1.35} style={gpStyles.cancelBtnText}>Back</Text>
                 </Pressable>
-                <Pressable style={gpStyles.createBtn} onPress={handleNewGroupSave}>
+                <Pressable accessibilityRole="button" style={gpStyles.createBtn} onPress={handleNewGroupSave}>
                   <Text maxFontSizeMultiplier={1.35} style={gpStyles.createBtnText}>Create</Text>
                 </Pressable>
               </View>

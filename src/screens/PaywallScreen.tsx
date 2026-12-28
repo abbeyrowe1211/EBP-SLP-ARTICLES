@@ -126,12 +126,13 @@ export const PaywallScreen: React.FC = () => {
           accessibilityLabel="Close"
           accessibilityRole="button"
         >
-          <Text maxFontSizeMultiplier={1.35} style={styles.closeBtnText}>✕</Text>
+          <Text accessibilityElementsHidden importantForAccessibility="no" maxFontSizeMultiplier={1.35} style={styles.closeBtnText}>✕</Text>
         </Pressable>
 
         {/* Header */}
         <View style={styles.header}>
           <Image
+            accessibilityLabel="EBP-SLP logo"
             source={require('../../assets/icon.png')}
             style={styles.logo}
             resizeMode="contain"
@@ -144,7 +145,7 @@ export const PaywallScreen: React.FC = () => {
 
         {/* Plan selector */}
         <View style={styles.planRow}>
-          <Pressable
+          <Pressable accessibilityState={{ selected: !!(selectedPlan === 'annual') }} accessibilityRole="button"
             style={[styles.planCard, selectedPlan === 'annual' && styles.planCardSelected]}
             onPress={() => setSelectedPlan('annual')}
           >
@@ -162,7 +163,7 @@ export const PaywallScreen: React.FC = () => {
             </Text>
           </Pressable>
 
-          <Pressable
+          <Pressable accessibilityState={{ selected: !!(selectedPlan === 'monthly') }} accessibilityRole="button"
             style={[styles.planCard, selectedPlan === 'monthly' && styles.planCardSelected]}
             onPress={() => setSelectedPlan('monthly')}
           >
@@ -179,7 +180,7 @@ export const PaywallScreen: React.FC = () => {
         </View>
 
         {/* Subscribe button */}
-        <Pressable
+        <Pressable accessibilityRole="button"
           style={[styles.subscribeBtn, (loading || packagesLoading) && { opacity: 0.7 }]}
           onPress={handleSubscribe}
           disabled={loading || packagesLoading}
@@ -197,7 +198,7 @@ export const PaywallScreen: React.FC = () => {
 
         {/* Pro features */}
         <View style={styles.section}>
-          <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>EVERYTHING IN PRO</Text>
+          <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>EVERYTHING IN PRO</Text>
           {PREMIUM_FEATURES.map((f) => (
             <View key={f.title} style={styles.featureRow}>
               <Text allowFontScaling={false} style={styles.featureIcon}>{f.icon}</Text>
@@ -211,17 +212,17 @@ export const PaywallScreen: React.FC = () => {
 
         {/* Free features */}
         <View style={styles.freeSection}>
-          <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>ALWAYS FREE</Text>
+          <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>ALWAYS FREE</Text>
           {FREE_FEATURES.map((f) => (
             <View key={f} style={styles.freeRow}>
-              <Text maxFontSizeMultiplier={1.35} style={styles.freeCheck}>✓</Text>
+              <Text accessibilityElementsHidden importantForAccessibility="no" maxFontSizeMultiplier={1.35} style={styles.freeCheck}>✓</Text>
               <Text maxFontSizeMultiplier={1.35} style={styles.freeText}>{f}</Text>
             </View>
           ))}
         </View>
 
         {/* Restore */}
-        <Pressable onPress={handleRestore} style={styles.skipBtn} disabled={loading}>
+        <Pressable accessibilityRole="button" onPress={handleRestore} style={styles.skipBtn} disabled={loading}>
           <Text maxFontSizeMultiplier={1.35} style={styles.skipText}>Restore purchases</Text>
         </Pressable>
 

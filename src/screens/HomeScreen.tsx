@@ -241,7 +241,7 @@ const SwipeableArticleRow: React.FC<{
     <View style={{ overflow: 'hidden' }}>
       {/* Green reveal — only visible once swiping starts */}
       <Animated.View style={[styles.swipeActionBg, { opacity: actionOpacity }]}>
-        <Text allowFontScaling={false} style={styles.swipeActionIcon}>✓</Text>
+        <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.swipeActionIcon}>✓</Text>
         <Text maxFontSizeMultiplier={1.35} style={styles.swipeActionLabel}>Done</Text>
       </Animated.View>
 
@@ -249,7 +249,7 @@ const SwipeableArticleRow: React.FC<{
         style={[styles.articleRow, { transform: [{ translateX }] }]}
         {...panResponder.panHandlers}
       >
-        <Pressable style={styles.articleRowInner} onPress={onPress}>
+        <Pressable accessibilityRole="button" style={styles.articleRowInner} onPress={onPress}>
           <View style={styles.unreadArticleDot} />
           <View style={[styles.evBadge, { backgroundColor: evColor.bg }]}>
             <Text allowFontScaling={false} style={[styles.evBadgeText, { color: evColor.text }]}>
@@ -264,7 +264,7 @@ const SwipeableArticleRow: React.FC<{
               {article.authorShort} · {article.year} · {article.areas[0]}
             </Text>
           </View>
-          <Text allowFontScaling={false} style={styles.articleRowArrow}>›</Text>
+          <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.articleRowArrow}>›</Text>
         </Pressable>
       </Animated.View>
     </View>
@@ -295,14 +295,14 @@ const NewArticlesPanel: React.FC<{
       animationType="slide"
       onRequestClose={onClose}
     >
-      <Pressable style={styles.modalBackdrop} onPress={onClose} />
+      <Pressable accessibilityRole="button" accessibilityLabel="Close" style={styles.modalBackdrop} onPress={onClose} />
       <View style={styles.panel}>
         <View style={styles.panelHandle} />
         <View style={styles.panelHeader}>
           <Text maxFontSizeMultiplier={1.35} style={styles.panelTitle}>Recently added</Text>
           <View style={styles.panelHeaderRight}>
             {visibleArticles.length > 0 && (
-              <Pressable onPress={onClearAll} hitSlop={8}>
+              <Pressable accessibilityRole="button" onPress={onClearAll} hitSlop={8}>
                 <Text maxFontSizeMultiplier={1.35} style={styles.panelClearAll}>Clear all</Text>
               </Pressable>
             )}
@@ -314,7 +314,7 @@ const NewArticlesPanel: React.FC<{
 
         {visibleArticles.length === 0 ? (
           <View style={styles.panelEmpty}>
-            <Text allowFontScaling={false} style={styles.panelEmptyIcon}>✓</Text>
+            <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.panelEmptyIcon}>✓</Text>
             <Text maxFontSizeMultiplier={1.35} style={styles.panelEmptyText}>All caught up!</Text>
           </View>
         ) : (
@@ -538,6 +538,7 @@ export const HomeScreen = () => {
       <View style={styles.appBar}>
         <View style={styles.brandInline}>
           <Image
+            accessibilityLabel="EBP-SLP logo"
             source={require('../../assets/ebp-slp-logo.png')}
             style={styles.logoImg}
           />
@@ -556,12 +557,12 @@ export const HomeScreen = () => {
               accessibilityLabel={`Your ${recap.monthName} recap`}
               accessibilityRole="button"
             >
-              <Text maxFontSizeMultiplier={1.35} style={styles.recapText}>📊</Text>
+              <Text accessibilityElementsHidden importantForAccessibility="no" maxFontSizeMultiplier={1.35} style={styles.recapText}>📊</Text>
               {recapUnseen && <View style={[styles.unreadDot, styles.recapDot]} />}
             </Pressable>
           )}
           {daysActive > 0 && (
-            <Pressable style={styles.streakChip} onPress={handleStreakPress} hitSlop={6}>
+            <Pressable accessibilityRole="button" style={styles.streakChip} onPress={handleStreakPress} hitSlop={6}>
               <Text maxFontSizeMultiplier={1.35} style={styles.streakText}>🔥 {daysActive}</Text>
             </Pressable>
           )}
@@ -580,7 +581,7 @@ export const HomeScreen = () => {
 
       <ScrollView contentContainerStyle={styles.scroll} showsVerticalScrollIndicator={false}>
         {/* Search */}
-        <Pressable style={styles.searchBar} onPress={() => searchText.trim() && handleSearch()}>
+        <Pressable accessibilityRole="search" accessibilityLabel="Search the library" style={styles.searchBar} onPress={() => searchText.trim() && handleSearch()}>
           <SearchIcon color={colors.textMuted} size={18} />
           <TextInput maxFontSizeMultiplier={1.35}
             placeholder="Search treatments, conditions, authors…"
@@ -596,7 +597,7 @@ export const HomeScreen = () => {
 
         {/* Unsaved data-collection session */}
         {draftSession && (
-          <Pressable
+          <Pressable accessibilityRole="button"
             style={styles.draftBanner}
             onPress={() => router.push({
               pathname: '/session/data',
@@ -608,14 +609,14 @@ export const HomeScreen = () => {
               },
             })}
           >
-            <Text allowFontScaling={false} style={styles.draftBannerIcon}>💾</Text>
+            <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.draftBannerIcon}>💾</Text>
             <View style={styles.draftBannerBody}>
               <Text maxFontSizeMultiplier={1.35} style={styles.draftBannerTitle}>Unsaved session — tap to resume</Text>
               <Text maxFontSizeMultiplier={1.35} style={styles.draftBannerSub}>
                 {draftSession.trials.length} trial{draftSession.trials.length !== 1 ? 's' : ''} for "{draftSession.patientLabel}" wasn't saved
               </Text>
             </View>
-            <Text allowFontScaling={false} style={styles.draftBannerArrow}>›</Text>
+            <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.draftBannerArrow}>›</Text>
           </Pressable>
         )}
 
@@ -630,7 +631,7 @@ export const HomeScreen = () => {
             accessibilityRole="button"
             accessibilityLabel="My Patient: find research for a patient"
           >
-            <Text allowFontScaling={false} style={styles.toolEmoji}>🔍</Text>
+            <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.toolEmoji}>🔍</Text>
             <Text maxFontSizeMultiplier={1.35} style={styles.toolTitle}>My Patient</Text>
             <Text maxFontSizeMultiplier={1.35} style={styles.toolDesc}>Describe a patient, get matching research</Text>
           </Pressable>
@@ -640,7 +641,7 @@ export const HomeScreen = () => {
             accessibilityRole="button"
             accessibilityLabel="Ask the Library: ask a clinical question"
           >
-            <Text allowFontScaling={false} style={styles.toolEmoji}>💬</Text>
+            <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.toolEmoji}>💬</Text>
             <Text maxFontSizeMultiplier={1.35} style={styles.toolTitle}>Ask the Library</Text>
             <Text maxFontSizeMultiplier={1.35} style={styles.toolDesc}>Ask a question, get answers with sources</Text>
           </Pressable>
@@ -661,7 +662,7 @@ export const HomeScreen = () => {
           .map(({ key, label, a, go }) => {
             const evColor = EVIDENCE_COLORS[a.evidenceLevel];
             return (
-              <Pressable key={key} onPress={go} style={styles.weekCard}>
+              <Pressable accessibilityRole="button" key={key} onPress={go} style={styles.weekCard}>
                 <LinearGradient
                   colors={key === 'peds' ? [colors.pastelMint, '#e0f7ef'] : [colors.primaryLighter, '#ede9fe']}
                   start={{ x: 0, y: 0 }}
@@ -717,7 +718,7 @@ export const HomeScreen = () => {
         {lastArticle && (
           <>
             <View style={styles.sectionLabel}>
-              <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabelText}>Continue reading</Text>
+              <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.sectionLabelText}>Continue reading</Text>
             </View>
             <ResumeCard
               label="Last opened"
@@ -733,8 +734,8 @@ export const HomeScreen = () => {
         {recentIds.length > 1 && (
           <>
             <View style={styles.sectionLabel}>
-              <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabelText}>Recently viewed</Text>
-              <Pressable onPress={() => goToBrowse()}>
+              <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.sectionLabelText}>Recently viewed</Text>
+              <Pressable accessibilityRole="button" onPress={() => goToBrowse()}>
                 <Text maxFontSizeMultiplier={1.35} style={styles.sectionLink}>Browse all</Text>
               </Pressable>
             </View>
@@ -748,7 +749,7 @@ export const HomeScreen = () => {
                 if (!a) return null;
                 const evColor = EVIDENCE_COLORS[a.evidenceLevel];
                 return (
-                  <Pressable
+                  <Pressable accessibilityRole="button"
                     key={id}
                     style={styles.recentCard}
                     onPress={() => router.push({ pathname: '/article/[id]', params: { id } })}
@@ -781,15 +782,15 @@ export const HomeScreen = () => {
           return (
             <>
               <View style={styles.sectionLabel}>
-                <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabelText}>Browse by area</Text>
-                <Pressable onPress={() => (showPedsGrid ? router.push('/peds/browse') : goToBrowse())}>
+                <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.sectionLabelText}>Browse by area</Text>
+                <Pressable accessibilityRole="button" onPress={() => (showPedsGrid ? router.push('/peds/browse') : goToBrowse())}>
                   <Text maxFontSizeMultiplier={1.35} style={styles.sectionLink}>See all</Text>
                 </Pressable>
               </View>
               {both && (
                 <View style={styles.audienceSwitch}>
                   {(['adult', 'pediatric'] as const).map((opt) => (
-                    <Pressable
+                    <Pressable accessibilityState={{ selected: !!(areaAudience === opt) }} accessibilityRole="button"
                       key={opt}
                       style={[styles.audienceOption, areaAudience === opt && styles.audienceOptionOn]}
                       onPress={() => chooseAreaAudience(opt)}
@@ -836,7 +837,7 @@ export const HomeScreen = () => {
         {notedArticles.length > 0 && (
           <>
             <View style={styles.sectionLabel}>
-              <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabelText}>My notes</Text>
+              <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.sectionLabelText}>My notes</Text>
               <Text maxFontSizeMultiplier={1.35} style={styles.sectionLink}>{notedArticles.length} annotated</Text>
             </View>
             <ScrollView
@@ -845,12 +846,12 @@ export const HomeScreen = () => {
               contentContainerStyle={styles.recentScroll}
             >
               {notedArticles.map(({ article: a, note }) => (
-                <Pressable
+                <Pressable accessibilityRole="button"
                   key={a.id}
                   style={styles.noteCard}
                   onPress={() => router.push({ pathname: '/article/[id]', params: { id: a.id } })}
                 >
-                  <Text allowFontScaling={false} style={styles.noteCardEmoji}>📝</Text>
+                  <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.noteCardEmoji}>📝</Text>
                   <Text maxFontSizeMultiplier={1.35} style={styles.noteCardTitle} numberOfLines={2}>{a.shortTitle}</Text>
                   <Text maxFontSizeMultiplier={1.35} style={styles.noteCardPreview} numberOfLines={3}>{note}</Text>
                 </Pressable>
@@ -868,7 +869,7 @@ export const HomeScreen = () => {
         {showsAdult(practiceMode) && (
           <>
             <View style={styles.sectionLabel}>
-              <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabelText}>Foundations of practice</Text>
+              <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.sectionLabelText}>Foundations of practice</Text>
             </View>
             <FoundationsCard
               onPressArticle={(id) => router.push({ pathname: '/article/[id]', params: { id } })}

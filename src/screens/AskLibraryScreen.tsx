@@ -177,7 +177,7 @@ export const AskLibraryScreen: React.FC = () => {
                 accessibilityRole="button"
                 accessibilityLabel="Clear question"
               >
-                <Text maxFontSizeMultiplier={1.35} style={styles.clearBtnText}>✕</Text>
+                <Text accessibilityElementsHidden importantForAccessibility="no" maxFontSizeMultiplier={1.35} style={styles.clearBtnText}>✕</Text>
               </Pressable>
             )}
             </View>
@@ -265,7 +265,7 @@ export const AskLibraryScreen: React.FC = () => {
 
           {!loading && result && result.sources.length > 0 && (
             <View style={{ gap: 8 }}>
-              <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>
+              <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>
                 {result.kind === 'answer' ? 'SOURCES' : 'CLOSEST ARTICLES'}
               </Text>
               {result.sources.map((s, i) => {
@@ -287,7 +287,7 @@ export const AskLibraryScreen: React.FC = () => {
                         </View>
                       )}
                     </View>
-                    <Text maxFontSizeMultiplier={1.35} style={styles.chev}>›</Text>
+                    <Text accessibilityElementsHidden importantForAccessibility="no" maxFontSizeMultiplier={1.35} style={styles.chev}>›</Text>
                   </Pressable>
                 );
               })}
@@ -296,7 +296,7 @@ export const AskLibraryScreen: React.FC = () => {
 
           {!result && !loading && (
             <View style={{ gap: 8 }}>
-              <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>TRY ASKING</Text>
+              <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>TRY ASKING</Text>
               {examples.map((ex) => (
                 <Pressable key={ex} style={styles.example} onPress={() => { setQuestion(ex); ask(ex); }} accessibilityRole="button">
                   <Text maxFontSizeMultiplier={1.35} style={styles.exampleText}>{ex}</Text>

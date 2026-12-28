@@ -253,7 +253,7 @@ const ResultCard: React.FC<{
   const evColor = EVIDENCE_COLORS[article.evidenceLevel] ?? EVIDENCE_COLORS['3'];
 
   return (
-    <Pressable style={styles.card} onPress={onPress}>
+    <Pressable accessibilityRole="button" style={styles.card} onPress={onPress}>
       <View style={styles.cardTopRow}>
         <View style={styles.badgeRow}>
           <View style={[styles.badge, { backgroundColor: evColor.bg }]}>
@@ -274,7 +274,7 @@ const ResultCard: React.FC<{
             </View>
           )}
         </View>
-        <Text maxFontSizeMultiplier={1.35} style={styles.cardArrow}>›</Text>
+        <Text accessibilityElementsHidden importantForAccessibility="no" maxFontSizeMultiplier={1.35} style={styles.cardArrow}>›</Text>
       </View>
 
       <Text maxFontSizeMultiplier={1.35} style={styles.cardTitle} numberOfLines={2}>{article.shortTitle}</Text>
@@ -473,7 +473,7 @@ export const PatientScenarioScreen: React.FC = () => {
     <SafeAreaView edges={['top']} style={styles.container}>
       {/* Header */}
       <View style={styles.topBar}>
-        <Pressable onPress={() => router.navigate('/(tabs)')} style={styles.backBtn}>
+        <Pressable accessibilityRole="button" onPress={() => router.navigate('/(tabs)')} style={styles.backBtn}>
           <Text maxFontSizeMultiplier={1.35} style={styles.backText}>← Home</Text>
         </Pressable>
         <Text maxFontSizeMultiplier={1.35} style={[styles.screenTitle, { flex: 1, textAlign: 'center' }]}>
@@ -496,7 +496,7 @@ export const PatientScenarioScreen: React.FC = () => {
           onSubmitEditing={() => submitSearch(query)}
           blurOnSubmit
         />
-        <Pressable
+        <Pressable accessibilityRole="button"
           style={[styles.searchBtn, !query.trim() && styles.searchBtnDisabled]}
           onPress={() => submitSearch(query)}
           disabled={!query.trim() || isSearching}
@@ -530,11 +530,11 @@ export const PatientScenarioScreen: React.FC = () => {
         {/* Examples */}
         {!hasSearched && (
           <>
-            <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>TRY AN EXAMPLE</Text>
+            <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>TRY AN EXAMPLE</Text>
             {EXAMPLES.map((ex) => (
-              <Pressable key={ex} style={styles.exampleBtn} onPress={() => handleExample(ex)}>
+              <Pressable accessibilityRole="button" key={ex} style={styles.exampleBtn} onPress={() => handleExample(ex)}>
                 <Text maxFontSizeMultiplier={1.35} style={styles.exampleText}>{ex}</Text>
-                <Text allowFontScaling={false} style={styles.exampleArrow}>→</Text>
+                <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.exampleArrow}>→</Text>
               </Pressable>
             ))}
           </>
@@ -544,12 +544,12 @@ export const PatientScenarioScreen: React.FC = () => {
         {hasSearched && (
           <>
             <View style={styles.resultsHeader}>
-              <Text maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>
+              <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.sectionLabel}>
                 {results.length > 0
                   ? `${results.length} ARTICLE${results.length !== 1 ? 'S' : ''} MATCHED`
                   : 'NO MATCHES'}
               </Text>
-              <Pressable
+              <Pressable accessibilityRole="button"
                 onPress={() => { setQuery(''); setResults([]); setSuggestedAreas([]); setHasSearched(false); }}
                 style={styles.clearBtn}
               >
@@ -559,7 +559,7 @@ export const PatientScenarioScreen: React.FC = () => {
 
             {results.length === 0 ? (
               <View style={styles.emptyState}>
-                <Text allowFontScaling={false} style={styles.emptyIcon}>🔍</Text>
+                <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.emptyIcon}>🔍</Text>
                 <Text maxFontSizeMultiplier={1.35} style={styles.emptyTitle}>No articles matched</Text>
                 <Text maxFontSizeMultiplier={1.35} style={styles.emptyBody}>
                   Try different clinical terms — diagnosis names, deficit types, or treatment approaches work well.
@@ -569,7 +569,7 @@ export const PatientScenarioScreen: React.FC = () => {
                     <Text maxFontSizeMultiplier={1.35} style={styles.areaSectionLabel}>BROWSE BY TOPIC</Text>
                     <View style={styles.areaChipRow}>
                       {suggestedAreas.map((s) => (
-                        <Pressable key={`${s.audience}|${s.area}`} style={styles.areaChip} onPress={() => handleAreaPress(s)}>
+                        <Pressable accessibilityRole="button" key={`${s.audience}|${s.area}`} style={styles.areaChip} onPress={() => handleAreaPress(s)}>
                           <Text allowFontScaling={false} style={styles.areaChipIcon}>{areaEmoji(s.area)}</Text>
                           <Text maxFontSizeMultiplier={1.35} style={styles.areaChipText}>
                             {s.area}{bothMode ? (s.audience === 'pediatric' ? ' · Pediatric' : ' · Adult') : ''}
@@ -604,7 +604,7 @@ export const PatientScenarioScreen: React.FC = () => {
                     <Text maxFontSizeMultiplier={1.35} style={styles.areaSectionHint}>Browse the full topic library for more articles</Text>
                     <View style={styles.areaChipRow}>
                       {suggestedAreas.map((s) => (
-                        <Pressable key={`${s.audience}|${s.area}`} style={styles.areaChip} onPress={() => handleAreaPress(s)}>
+                        <Pressable accessibilityRole="button" key={`${s.audience}|${s.area}`} style={styles.areaChip} onPress={() => handleAreaPress(s)}>
                           <Text allowFontScaling={false} style={styles.areaChipIcon}>{areaEmoji(s.area)}</Text>
                           <Text maxFontSizeMultiplier={1.35} style={styles.areaChipText}>
                             {s.area}{bothMode ? (s.audience === 'pediatric' ? ' · Pediatric' : ' · Adult') : ''}
@@ -644,7 +644,7 @@ export const PatientScenarioScreen: React.FC = () => {
                     onSubmitEditing={handleSendFeedback}
                     onFocus={scrollFeedbackIntoView}
                   />
-                  <Pressable
+                  <Pressable accessibilityRole="button"
                     style={[styles.feedbackSendBtn, !feedbackText.trim() && styles.feedbackSendBtnDisabled]}
                     onPress={handleSendFeedback}
                     disabled={!feedbackText.trim()}
