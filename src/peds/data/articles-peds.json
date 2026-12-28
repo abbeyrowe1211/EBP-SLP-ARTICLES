@@ -7505,7 +7505,6 @@
     ],
     "population": "pediatric",
     "isTreatmentFocused": true,
-    "access": "asha",
     "aowWeek": "2029-10-08",
     "addedMonth": "2026-12"
   },
@@ -7558,7 +7557,6 @@
     ],
     "population": "pediatric",
     "isTreatmentFocused": false,
-    "access": "asha",
     "aowWeek": "2029-10-15",
     "addedMonth": "2026-12"
   },

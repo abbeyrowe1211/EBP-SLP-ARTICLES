@@ -5,6 +5,7 @@ import { View, Text, ScrollView, Pressable, StyleSheet, Linking } from 'react-na
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 import { colors } from '@/theme/colors';
+import { AccessBadge, AccessNote } from '@/components/AccessBadge';
 import { text } from '@/theme/typography';
 import { EVIDENCE_COLORS, EVIDENCE_LABELS } from '@/data/articles';
 import { usePlanAllowance } from '@/config/freePlans';
@@ -59,6 +60,9 @@ export const PedsArticleScreen: React.FC<{ article: PedsArticle }> = ({ article 
         <View style={[styles.ev, { backgroundColor: ev.bg }]}>
           <Text maxFontSizeMultiplier={1.35} style={[styles.evText, { color: ev.text }]}>{EVIDENCE_LABELS[article.evidenceLevel]}</Text>
         </View>
+        {article.access && (
+          <View style={styles.accessRow}><AccessBadge access={article.access} /></View>
+        )}
         <Text maxFontSizeMultiplier={1.35} style={styles.title}>{article.title}</Text>
         <Text maxFontSizeMultiplier={1.35} style={styles.meta}>{article.authors}</Text>
         <Text maxFontSizeMultiplier={1.35} style={styles.meta}>{article.journal} · {article.year}</Text>
@@ -87,11 +91,7 @@ export const PedsArticleScreen: React.FC<{ article: PedsArticle }> = ({ article 
           </Pressable>
         )}
         <ArticleActions article={article} />
-        {article.access === 'asha' && (
-          <Text maxFontSizeMultiplier={1.35} style={styles.ashaNote}>
-            Free with your ASHA member login. Sign in on ASHAWire to read the full text.
-          </Text>
-        )}
+        <AccessNote access={article.access} />
 
         <Panel title="What the research found">
           {article.researchFindings.map((f, i) => (
@@ -157,7 +157,7 @@ const styles = StyleSheet.create({
   tag: { paddingHorizontal: 10, paddingVertical: 4, borderRadius: 999, backgroundColor: colors.primaryLighter },
   tagText: { ...text.caption, color: colors.primaryDeep, fontFamily: 'Quicksand_600SemiBold' },
   summary: { ...text.body, color: colors.text, lineHeight: 21 },
-  ashaNote: { ...text.caption, color: colors.textMuted, marginTop: 6 },
+  accessRow: { flexDirection: 'row', marginTop: 6 },
   linkBtn: { alignSelf: 'flex-start', paddingHorizontal: 14, paddingVertical: 8, borderRadius: 999, borderWidth: 1.5, borderColor: colors.primary },
   linkText: { ...text.bodySmall, color: colors.primaryDark, fontFamily: 'Quicksand_600SemiBold' },
   panel: { backgroundColor: colors.surface, borderRadius: 16, borderWidth: 1.5, borderColor: colors.border, padding: 14, gap: 6 },

@@ -36,6 +36,9 @@ export interface Article {
   summary: string; // 1–2 sentence overview shown on the article card
   isFoundation: boolean;
   isTreatmentFocused?: boolean; // if false, hides "Generate session plan" CTA
+  // 'asha' = full text free with an ASHA member login; 'paywalled' = no free full text.
+  // Omitted = free full text for everyone.
+  access?: 'asha' | 'paywalled';
   researchFindings: string[];
   clinicalApplication: string; // paragraph describing how to apply
   sessionStats: {
