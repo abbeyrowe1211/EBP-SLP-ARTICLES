@@ -546,7 +546,7 @@
       "High-intensity and high-dose groups had significantly higher dropout.",
       "Trials were generally small and varied in participants, interventions and outcomes."
     ],
-    "clinicalApplication": "Speech and language therapy works for aphasia after stroke, improving functional communication and language. Provide as much therapy as the person can tolerate \u2014 higher intensity and dose helped more \u2014 while watching for fatigue and dropout.",
+    "clinicalApplication": "Speech and language therapy works for aphasia after stroke, improving functional communication and language compared with no therapy, though based on smaller numbers the benefits weren't evident at follow-up. Higher intensity, higher dose or longer therapy helped functional communication more, but more people dropped out of high-intensity and high-dose therapy, so match intensity to what the person can tolerate.",
     "sessionStats": {
       "bestFit": "Adults with aphasia after stroke"
     },
@@ -3123,7 +3123,7 @@
       "Cognitive gains were larger with more frequent group sessions (twice weekly or more vs. once weekly) and in mild rather than moderate dementia; group vs. individual delivery made no difference. No negative effects were reported.",
       "Only 8 studies assessed whether effects were maintained after treatment."
     ],
-    "clinicalApplication": "Cognitive stimulation is a well-supported option for people with mild-to-moderate dementia, with small short-term cognitive benefits and clinically relevant gains in communication and social interaction, which are directly relevant to SLP goals. In this review, more frequent group sessions (twice a week or more) and starting at a milder stage were associated with larger cognitive gains, and individual delivery worked as well as groups. Little is known about how long benefits last, so plan for ongoing or maintenance sessions and re-measure.",
+    "clinicalApplication": "Cognitive stimulation is a well-supported option for people with mild-to-moderate dementia, with small short-term cognitive benefits and clinically relevant gains in communication and social interaction, which are directly relevant to SLP goals. The authors found that how often group sessions run and how severe the dementia is may influence results, and that there are relatively few studies of individual (one-to-one) cognitive stimulation. Little is known about how long benefits last, so plan for ongoing or maintenance sessions and re-measure.",
     "sessionStats": {
       "frequency": "Twice weekly or more associated with larger cognitive gains",
       "dose": "Median 10-week programs (range 4\u201352 weeks)",
@@ -5448,7 +5448,7 @@
       "Comparing MIT timing (subacute vs chronic)."
     ],
     "summary": "Pilot waiting-list RCT of Melodic Intonation Therapy in 17 people with chronic (>1 year) post-stroke aphasia: 6 weeks of MIT vs 6 weeks of no treatment. MIT improved repetition of trained items, but the effect didn't last at follow-up and didn't generalize to untrained items or functional communication.",
-    "clinicalApplication": "In chronic non-fluent aphasia, MIT may help practiced phrases in the short term, but don't expect lasting or generalized gains from 6 weeks alone. Effects appear larger in earlier stages after stroke.",
+    "clinicalApplication": "In chronic non-fluent aphasia, MIT may help practiced phrases in the short term, but don't expect lasting or generalized gains from 6 weeks alone. The authors suggest MIT's effect may be larger in earlier stages after stroke. The trial was underpowered, so interpret it cautiously.",
     "sessionStats": {
       "dose": "6 weeks",
       "bestFit": "Chronic severe non-fluent aphasia"
