@@ -20,6 +20,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useRouter, useFocusEffect } from 'expo-router';
 import { colors } from '@/theme/colors';
+import { AccessBadge } from '@/components/AccessBadge';
 import { text } from '@/theme/typography';
 import { SearchIcon } from '@/components/icons/NavIcons';
 import {
@@ -92,6 +93,7 @@ const ArticleCard: React.FC<{
               <Text allowFontScaling={false} style={[styles.badgeText, { color: colors.primaryDeep }]}>Foundation</Text>
             </View>
           )}
+          <AccessBadge access={article.access} />
           {hasNote && (
             <View style={[styles.badge, { backgroundColor: '#FFFBEB' }]}>
               <Text allowFontScaling={false} style={[styles.badgeText, { color: '#B45309' }]}>📝 Note</Text>

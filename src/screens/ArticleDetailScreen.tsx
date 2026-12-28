@@ -18,6 +18,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 import * as Print from 'expo-print';
 import { colors } from '@/theme/colors';
+import { AccessBadge, AccessNote } from '@/components/AccessBadge';
 import { text } from '@/theme/typography';
 import {
   type Article,
@@ -407,6 +408,7 @@ export const ArticleDetailScreen: React.FC<Props> = ({ article }) => {
               <Text allowFontScaling={false} style={[styles.badgeText, { color: colors.primaryDeep }]}>Foundation</Text>
             </View>
           )}
+          <AccessBadge access={article.access} />
         </View>
 
         {/* Title */}
@@ -439,6 +441,7 @@ export const ArticleDetailScreen: React.FC<Props> = ({ article }) => {
         >
           <Text maxFontSizeMultiplier={1.35} style={styles.fullArticleBtnText}>🔗  See full article</Text>
         </Pressable>
+        <AccessNote access={article.access} />
 
         <View style={{ marginBottom: 14 }}><ArticleActions article={article} /></View>
 

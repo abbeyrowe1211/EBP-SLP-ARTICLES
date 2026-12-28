@@ -23,6 +23,7 @@
     "summary": "Tutorial reviewing principles of motor learning from the nonspeech motor learning literature, grouped into practice conditions and feedback conditions, and examining how far they apply to treating motor speech disorders. Few studies had tested them directly in speech, but the authors conclude they hold promise.",
     "isFoundation": true,
     "isTreatmentFocused": false,
+    "access": "asha",
     "researchFindings": [
       "Principles are grouped into practice conditions (practice amount, distribution, variability and schedule, attentional focus, and target complexity) and feedback conditions (feedback type, frequency and timing).",
       "The tutorial reviews these principles in nonspeech motor learning and then the evidence from treatment of speech disorders.",
@@ -67,6 +68,7 @@
     "summary": "Review of 10 principles of experience-dependent neural plasticity from basic neuroscience, and how they might apply to rehabilitation after brain damage. The authors are optimistic this knowledge can improve rehabilitation but note that some topics need much more research before translation to practice.",
     "isFoundation": true,
     "isTreatmentFocused": false,
+    "access": "asha",
     "researchFindings": [
       "Reviews 10 principles of experience-dependent plasticity: use it or lose it; use it and improve it; specificity; repetition matters; intensity matters; time matters; salience matters; age matters; transference; interference.",
       "Neural plasticity is thought to underlie both learning in a healthy brain and relearning in an injured brain during rehabilitation.",
@@ -149,6 +151,7 @@
     "summary": "Dollaghan, Paul H. Brookes, 2007: The Handbook for Evidence-Based Practice in Communication Disorders. This is a book or clinical program, not a research article, so the app can't summarize specific findings from it.",
     "isFoundation": true,
     "isTreatmentFocused": false,
+    "access": "paywalled",
     "researchFindings": [
       "Clinical reference: The Handbook for Evidence-Based Practice in Communication Disorders (Dollaghan, Paul H. Brookes, 2007).",
       "Specific content isn't summarized here because the text isn't freely available to verify."
@@ -289,7 +292,8 @@
       "Goals focused on conveying meaning in conversation.",
       "Clinicians able to deliver a structured conversation-based treatment."
     ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/41557843/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41557843/",
+    "access": "asha"
   },
   {
     "id": "constant-therapy-2025",
@@ -426,7 +430,8 @@
       "Choosing between direct voice therapy and vocal hygiene education.",
       "Clients who can commit to practice and a self-study phase."
     ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/18367682/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18367682/",
+    "access": "asha"
   },
   {
     "id": "pulvermuller-2001",
@@ -497,6 +502,7 @@
     "summary": "Meta-analysis of 55 reports on outcomes of aphasia treatment. It confirmed the conclusion of an earlier meta-analysis that aphasia treatment in general leads to good clinical outcomes, and it looked at effects by how much treatment was given, what kind, and the severity and type of aphasia.",
     "isFoundation": false,
     "isTreatmentFocused": false,
+    "access": "asha",
     "researchFindings": [
       "55 reports of clinical outcomes met the inclusion criteria.",
       "The results confirmed an earlier meta-analysis showing that aphasia treatment, considered generally, brings about desirable clinical outcomes.",
@@ -810,7 +816,8 @@
     },
     "bestFitCriteria": [
       "Clinicians wanting the classic or foundational reference on this topic."
-    ]
+    ],
+    "access": "paywalled"
   },
   {
     "id": "cicerone-2011",
@@ -852,7 +859,8 @@
       "Adults with cognitive-communication impairments after TBI.",
       "Adults with aphasia, apraxia or visuospatial deficits after stroke.",
       "Justifying cognitive rehabilitation services."
-    ]
+    ],
+    "access": "paywalled"
   },
   {
     "id": "bothe-2006-stuttering",
@@ -895,7 +903,8 @@
       "Goals for both fluency and social-emotional outcomes."
     ],
     "pmid": "17102144",
-    "url": "https://doi.org/10.1044/1058-0360(2006/031)"
+    "url": "https://doi.org/10.1044/1058-0360(2006/031)",
+    "access": "asha"
   },
   {
     "id": "light-mcnaughton-2014",
@@ -973,7 +982,8 @@
     },
     "bestFitCriteria": [
       "Clinicians wanting the classic or foundational reference on this topic."
-    ]
+    ],
+    "access": "paywalled"
   },
   {
     "id": "kagan-2001-sca",
@@ -1015,7 +1025,8 @@
       "Volunteers, staff or family who communicate with people with aphasia.",
       "Goals focused on conversation and participation."
     ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/11407567/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11407567/",
+    "access": "asha"
   },
   {
     "id": "boyle-2004-sfa",
@@ -1059,7 +1070,8 @@
       "Treatment goals for confrontation naming.",
       "Clinicians planning to measure generalization to discourse."
     ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/15339233/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15339233/",
+    "access": "asha"
   },
   {
     "id": "cherney-2010-orla",
@@ -1142,7 +1154,8 @@
     },
     "bestFitCriteria": [
       "Clinicians wanting the classic or foundational reference on this topic."
-    ]
+    ],
+    "access": "paywalled"
   },
   {
     "id": "logemann-2008-thin-liquids",
@@ -1346,6 +1359,7 @@
     "summary": "The 1988 paper that introduced fiberoptic endoscopic examination of swallowing safety (FEES) as a new procedure. No abstract is available and the full text isn't free, so details of the paper's content can't be summarized here.",
     "isFoundation": false,
     "isTreatmentFocused": false,
+    "access": "paywalled",
     "researchFindings": [
       "Introduced fiberoptic endoscopic examination of swallowing safety as a new procedure (Langmore, Schatz & Olsen, Dysphagia, 1988).",
       "No abstract is available and the full text is not freely accessible, so specific findings are not listed."
@@ -1429,6 +1443,7 @@
     "summary": "Jacobson et al., Am J Speech Lang Pathol, 1997: The Voice Handicap Index (VHI): Development and Validation. No freely available abstract or full text could be found to verify its content, so specific findings aren't summarized here.",
     "isFoundation": false,
     "isTreatmentFocused": false,
+    "access": "asha",
     "researchFindings": [
       "Citation: The Voice Handicap Index (VHI): Development and Validation (Jacobson et al., Am J Speech Lang Pathol, 1997).",
       "No abstract or free full text was available to verify specific findings, so none are listed."
@@ -1556,6 +1571,7 @@
     "summary": "The classic 1969 paper by Darley, Aronson and Brown on differential diagnostic patterns of dysarthria. No abstract is available and the full text isn't free, so details of its content can't be summarized here.",
     "isFoundation": false,
     "isTreatmentFocused": false,
+    "access": "asha",
     "researchFindings": [
       "Darley, Aronson & Brown (1969), Journal of Speech and Hearing Research, 12(2):246\u2013269.",
       "No abstract is available and the full text is not freely accessible, so specific findings are not listed."
@@ -1692,7 +1708,8 @@
     },
     "bestFitCriteria": [
       "Clinicians wanting the classic or foundational reference on this topic."
-    ]
+    ],
+    "access": "paywalled"
   },
   {
     "id": "obrian-2003-camperdown",
@@ -1735,7 +1752,8 @@
       "Adults who stutter seeking a speech-restructuring program.",
       "Services with limited clinician hours.",
       "Clients able to commit to a maintenance phase."
-    ]
+    ],
+    "access": "asha"
   },
   {
     "id": "carey-2010-camperdown-rct",
@@ -1849,6 +1867,7 @@
     "summary": "Review of whether research on stuttering and anxiety has addressed five methodological problems identified in a 1999 review. Later studies gave much stronger evidence that stuttering and anxiety are related, and focused more on social anxiety, expecting social harm, and fear of being judged negatively.",
     "isFoundation": false,
     "isTreatmentFocused": false,
+    "access": "asha",
     "researchFindings": [
       "Evaluated literature published since the Menzies et al. (1999) review against five methodological issues: the construct of anxiety, trait anxiety measures, participant numbers, treatment status of participants and speaking tasks.",
       "Some findings are still unclear, but research since 1999 gives much stronger evidence that stuttering and anxiety are linked.",
@@ -1893,6 +1912,7 @@
     "summary": "Overview of where the science stands on AAC for adults with acquired neurogenic communication disorders: advances in technology, acceptance, use, limits and future needs. It covers six groups: ALS, TBI, brainstem impairment, severe chronic aphasia with apraxia of speech, primary progressive aphasia, and dementia. Only the abstract can be read for free.",
     "isFoundation": false,
     "isTreatmentFocused": false,
+    "access": "paywalled",
     "researchFindings": [
       "Describes recent AAC advances for six groups with degenerative and chronic acquired neurological conditions.",
       "The six groups covered were ALS, traumatic brain injury, brainstem impairment, severe chronic aphasia with apraxia of speech, primary progressive aphasia, and dementia.",
@@ -2021,6 +2041,7 @@
     "summary": "Lasker & Bedrosian, Augment Altern Commun, 2001: Promoting acceptance of AAC by adolescents and adults with acquired communication disorders. No freely available abstract or full text could be found to verify its content, so specific findings aren't summarized here.",
     "isFoundation": false,
     "isTreatmentFocused": false,
+    "access": "paywalled",
     "researchFindings": [
       "Citation: Promoting acceptance of AAC by adolescents and adults with acquired communication disorders (Lasker & Bedrosian, Augment Altern Commun, 2001).",
       "No abstract or free full text was available to verify specific findings, so none are listed."
@@ -2102,6 +2123,7 @@
     "summary": "Brush & Camp, Clinical Gerontologist, 1998: Using spaced retrieval as an intervention during speech-language therapy. No freely available abstract or full text could be found to verify its content, so specific findings aren't summarized here.",
     "isFoundation": false,
     "isTreatmentFocused": true,
+    "access": "paywalled",
     "researchFindings": [
       "Citation: Using spaced retrieval as an intervention during speech-language therapy (Brush & Camp, Clinical Gerontologist, 1998).",
       "No abstract or free full text was available to verify specific findings, so none are listed."
@@ -2821,7 +2843,8 @@
       "Adults who stutter with significant psychosocial impact (low self-efficacy, avoidance).",
       "Clinicians wanting to integrate ACT with fluency work.",
       "Clients able to attend eight longer sessions."
-    ]
+    ],
+    "access": "asha"
   },
   {
     "id": "saccente-kennedy-2024-presbyphonia",
@@ -3207,6 +3230,7 @@
     "summary": "Systematic review of 31 studies on managing velopharyngeal impairment (VPI) in adults with dysarthria, updating ANCDS practice guidelines. No single approach had strong evidence, but there was converging moderate evidence for prosthetic treatment in moderate-severe flaccid/spastic dysarthria and for behavioral treatment across a range of nonprogressive dysarthrias.",
     "isFoundation": false,
     "isTreatmentFocused": true,
+    "access": "asha",
     "researchFindings": [
       "31 of 1,347 articles met inclusion criteria (searched through September 2022).",
       "Approaches studied: prosthetic treatment (13 studies), prosthetic plus another therapy (7), behavioral exercise (7) and unconventional approaches such as medication (4).",
@@ -3250,6 +3274,7 @@
     "summary": "Appraisal of six systematic reviews of constraint-induced language therapy (CILT) for post-stroke aphasia. Descriptive reviews reported positive effects, but meta-analyses showed CILT often didn't outperform comparison treatments, and effects were similar to intensive multimodality treatment, suggesting intensity may be the key ingredient.",
     "isFoundation": false,
     "isTreatmentFocused": true,
+    "access": "asha",
     "researchFindings": [
       "Six systematic reviews of CILT for post-stroke aphasia were identified (three qualitative, three with meta-analysis) and rated with AMSTAR 2.",
       "The reviews were generally conducted with satisfactory rigor, but each lacked two or more critical domains.",
@@ -3700,6 +3725,7 @@
     "summary": "Systematic review of 23 studies on what the effortful swallow does, physiologically and functionally, in adults with and without dysphagia. It raised pressures from the tongue-to-palate region down through the pharynx, UES and esophagus. Its effects on hyolaryngeal movement and on swallowing function were inconsistent, and the instructions given to patients differed a lot.",
     "isFoundation": false,
     "isTreatmentFocused": false,
+    "access": "asha",
     "researchFindings": [
       "23 studies were included; 2 were judged high quality and the rest medium quality.",
       "Pressures were higher with the effortful swallow in the tongue-to-palate, pharyngeal, upper esophageal sphincter and esophageal regions.",
@@ -3791,6 +3817,7 @@
     "summary": "Systematic review of 27 studies (2013\u20132020) on treatment for acquired apraxia of speech. Most used articulatory kinematic approaches (22), followed by intersystemic facilitation/reorganization (4). Study quality and clinical phase have improved, but most studies were Class III\u2013IV and Phase I\u2013II.",
     "isFoundation": false,
     "isTreatmentFocused": false,
+    "access": "asha",
     "researchFindings": [
       "27 studies (from 3,070 records) published 2013\u20132020 were included.",
       "22 used articulatory kinematic approaches, 4 used intersystemic facilitation/reorganization, and 1 used another approach.",
@@ -4108,6 +4135,7 @@
     "summary": "ANCDS systematic review of 26 treatment studies (2004\u20132012) of acquired apraxia of speech. Every study used a within-participant design (median sample size 1), and most tested articulatory-kinematic treatments. Taken together, the authors judge the evidence to show strong effects for articulatory-kinematic treatments and for rate/rhythm treatments.",
     "isFoundation": true,
     "isTreatmentFocused": false,
+    "access": "asha",
     "researchFindings": [
       "26 of 215 articles met inclusion criteria (searched 11 databases), updating the 2006 ANCDS review.",
       "Every study used a within-participant experimental design; samples ranged from 1 to 44 people (median 1).",
@@ -4293,6 +4321,7 @@
     "summary": "Clinical trial of TBIconneCT social communication skills training for adults with moderate-to-severe TBI and their usual communication partners, delivered in person (n=17) or by telehealth (n=19), vs. a historical control group (n=15). Trained participants improved their participation in casual conversation and partners improved their support, and telehealth produced outcomes similar to in-person delivery.",
     "isFoundation": false,
     "isTreatmentFocused": true,
+    "access": "asha",
     "researchFindings": [
       "Adults at least 6 months after moderate-to-severe TBI with social communication deficits, and their usual communication partners: in-person group (17), telehealth group (19) and historical control group (15).",
       "A blinded assessor rated conversations with the Adapted Measure of Participation in Conversation and the Adapted Measure of Support in Conversation.",
@@ -4436,6 +4465,7 @@
     "summary": "RCT of 64 teachers with voice disorders assigned to voice amplification (portable amplifier), resonance therapy or respiratory muscle training for 6 weeks. Only amplification and resonance therapy significantly reduced Voice Handicap Index scores and self-rated severity; the amplification group reported the most overall improvement.",
     "isFoundation": false,
     "isTreatmentFocused": true,
+    "access": "asha",
     "researchFindings": [
       "64 teachers with voice disorders were randomized to voice amplification with the ChatterVox portable amplifier (n=25), resonance therapy (n=19) or respiratory muscle training (n=20) for 6 weeks.",
       "Outcomes: Voice Handicap Index and a voice severity self-rating before and after treatment.",
@@ -4576,6 +4606,7 @@
     "summary": "19 adults who stutter completed a 3-week intensive stuttering modification program (Successful Stuttering Management Program). Only 4 of 14 measures improved significantly after treatment and 4 at 6 months; the program reduced some anxiety and negative perceptions but didn't produce lasting reductions in stuttering frequency or severity.",
     "isFoundation": false,
     "isTreatmentFocused": true,
+    "access": "asha",
     "researchFindings": [
       "19 adults who stutter completed the 3-week Successful Stuttering Management Program (SSMP).",
       "14 fluency and affective measures were taken before, immediately after and 6 months after treatment (including stuttering frequency, SSI-3, Perceptions of Stuttering Inventory and anxiety and depression measures).",
@@ -4934,6 +4965,7 @@
     "year": 1973,
     "isFoundation": true,
     "isTreatmentFocused": true,
+    "access": "asha",
     "url": "https://doi.org/10.1044/jshd.3804.462",
     "areas": [
       "Motor Speech"
@@ -4973,6 +5005,7 @@
     "year": 1996,
     "isFoundation": true,
     "isTreatmentFocused": false,
+    "access": "asha",
     "pmid": "8898266",
     "areas": [
       "Motor Speech"
@@ -5061,6 +5094,7 @@
     "year": 1983,
     "isFoundation": true,
     "isTreatmentFocused": false,
+    "access": "asha",
     "pmid": "6353066",
     "url": "https://pubs.asha.org/doi/10.1044/jshd.4803.226",
     "areas": [
@@ -5149,6 +5183,7 @@
     "year": 1993,
     "isFoundation": true,
     "isTreatmentFocused": true,
+    "access": "paywalled",
     "areas": [
       "Swallowing"
     ],
@@ -5236,6 +5271,7 @@
     "year": 2014,
     "isFoundation": false,
     "isTreatmentFocused": true,
+    "access": "asha",
     "pmid": "24687125",
     "url": "https://pubs.asha.org/doi/10.1044/2014_AJSLP-13-0098",
     "areas": [
@@ -5511,6 +5547,7 @@
     "year": 1999,
     "isFoundation": false,
     "isTreatmentFocused": true,
+    "access": "asha",
     "pmid": "10229456",
     "url": "https://pubs.asha.org/doi/10.1044/jslhr.4202.411",
     "areas": [
@@ -5557,6 +5594,7 @@
     "year": 2011,
     "isFoundation": false,
     "isTreatmentFocused": false,
+    "access": "paywalled",
     "areas": [
       "Language"
     ],
@@ -5597,6 +5635,7 @@
     "year": 2003,
     "isFoundation": false,
     "isTreatmentFocused": true,
+    "access": "asha",
     "pmid": "14575342",
     "areas": [
       "Language"
@@ -5846,6 +5885,7 @@
     ],
     "isFoundation": true,
     "isTreatmentFocused": false,
+    "access": "paywalled",
     "summary": "Clinical paper on managing oral and pharyngeal dysphagia in ALS, which results from progressive loss of bulbar and respiratory muscle function. Clinicians should know the common clinical findings and usual pattern of progression, and monitor function carefully to intervene in time to prevent complications such as malnutrition and dehydration.",
     "researchFindings": [
       "Oral and pharyngeal dysphagia is common in ALS and results from progressive loss of bulbar and respiratory muscle function.",
@@ -6158,6 +6198,7 @@
     "summary": "Survey of 47 SLPs (32 with detailed responses) on how they use and modify standardized restorative aphasia treatments. Semantic Feature Analysis and VNeST were used most, because they're easy to administer, enjoyable and seen as effective. Most clinicians often modify protocols \u2014 to fit patients' linguistic profiles and to meet time and productivity demands \u2014 mainly guided by personal experience.",
     "isFoundation": false,
     "isTreatmentFocused": false,
+    "access": "asha",
     "researchFindings": [
       "47 SLPs responded to an online survey (January\u2013June 2023); 32 gave detailed responses about current treatment practices.",
       "The restitutive aphasia treatments clinicians used most were Semantic Feature Analysis and Verb Network Strengthening Treatment.",
@@ -6915,6 +6956,7 @@
     "summary": "Six adults with Parkinson's disease completed 12 individual SPEAK OUT! sessions over 4 weeks, then 5 weeks of LOUD Crowd group sessions, mostly by telehealth. Communicative participation improved significantly; two participants slowed their speaking rate, but intelligibility and naturalness didn't change significantly.",
     "isFoundation": false,
     "isTreatmentFocused": true,
+    "access": "asha",
     "researchFindings": [
       "The 6 adults with PD did 12 one-on-one SPEAK OUT! sessions across 4 weeks in a row, followed by 5 weeks of LOUD Crowd group sessions.",
       "Most sessions were by telehealth; two participants did the SPEAK OUT! portion in person.",
@@ -7239,6 +7281,7 @@
     "summary": "Systematic review of 22 studies (14 single-case, 8 group; 256 participants) of treatments aimed at expressive communication in autistic adults. Results were positive overall but very uneven: most single-case studies found medium-to-large effects that were maintained and generalized, while group studies ranged from almost no effect to large effects.",
     "isFoundation": false,
     "isTreatmentFocused": true,
+    "access": "asha",
     "researchFindings": [
       "22 experimental or quasi-experimental studies (14 single-case, 8 group design) with 256 adults with autism met inclusion criteria (from 7,196 articles).",
       "Treatment effects were positive overall, with great variability between studies.",

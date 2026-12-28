@@ -8,6 +8,7 @@ import { View, Text, ScrollView, Pressable, TextInput, Alert, StyleSheet } from 
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter, useLocalSearchParams } from 'expo-router';
 import { colors } from '@/theme/colors';
+import { AccessBadge } from '@/components/AccessBadge';
 import { text } from '@/theme/typography';
 import { EVIDENCE_COLORS, EVIDENCE_LABELS } from '@/data/articles';
 import { SearchIcon, SavedIcon } from '@/components/icons/NavIcons';
@@ -161,11 +162,7 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
                     <View style={[styles.badge, { backgroundColor: ev.bg }]}>
                       <Text allowFontScaling={false} style={[styles.badgeText, { color: ev.text }]}>{EVIDENCE_LABELS[a.evidenceLevel]}</Text>
                     </View>
-                    {a.access === 'asha' && (
-                      <View style={[styles.badge, { backgroundColor: colors.pastelBlue }]}>
-                        <Text allowFontScaling={false} style={[styles.badgeText, { color: colors.pastelBlueDeep }]}>Free with ASHA login</Text>
-                      </View>
-                    )}
+                    <AccessBadge access={a.access} />
                   </View>
                   <View style={styles.cardActions}>
                     {a.isTreatmentFocused !== false && (

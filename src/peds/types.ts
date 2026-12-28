@@ -53,8 +53,8 @@ export interface PedsArticle {
   summary: string;
   isFoundation: boolean;
   isTreatmentFocused?: boolean;
-  /** 'asha' = full text is free to ASHA members (log in on pubs.asha.org). Omitted = free full text for everyone. */
-  access?: 'asha';
+  /** 'asha' = full text is free to ASHA members (log in on pubs.asha.org); 'paywalled' = no free full text. Omitted = free full text for everyone. */
+  access?: 'asha' | 'paywalled';
   researchFindings: string[];
   clinicalApplication: string;
   sessionStats: {
