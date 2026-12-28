@@ -81,7 +81,7 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
         </View>
       ) : (
         <View style={styles.topBar}>
-          <Pressable onPress={() => router.back()}>
+          <Pressable accessibilityRole="button" onPress={() => router.back()}>
             <Text maxFontSizeMultiplier={1.35} style={styles.back}>← Back</Text>
           </Pressable>
           <Text maxFontSizeMultiplier={1.35} style={styles.title}>Pediatric research</Text>
@@ -107,7 +107,7 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
 
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chips} style={styles.chipScroll}>
         {[null, ...PEDS_AREAS.map((a) => a.area)].map((a) => (
-          <Pressable key={a ?? 'all'} style={[styles.chip, area === a && styles.chipOn]} onPress={() => pickArea(a)}>
+          <Pressable accessibilityState={{ selected: !!(area === a) }} accessibilityRole="button" key={a ?? 'all'} style={[styles.chip, area === a && styles.chipOn]} onPress={() => pickArea(a)}>
             <Text maxFontSizeMultiplier={1.35} style={[styles.chipText, area === a && styles.chipTextOn]}>
               {a ? pedsAreaMeta(a).chip : 'All areas'}
             </Text>
@@ -119,7 +119,7 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
           {[null, ...LANGUAGE_DOMAINS].map((d) => {
             const id = d?.id ?? null;
             return (
-              <Pressable key={id ?? 'all'} style={[styles.chip, styles.subChip, domain === id && styles.subChipOn]} onPress={() => setDomain(id)}>
+              <Pressable accessibilityState={{ selected: !!(domain === id) }} accessibilityRole="button" key={id ?? 'all'} style={[styles.chip, styles.subChip, domain === id && styles.subChipOn]} onPress={() => setDomain(id)}>
                 <Text maxFontSizeMultiplier={1.35} style={[styles.chipText, domain === id && styles.subChipTextOn]}>{d ? d.label : 'All language'}</Text>
               </Pressable>
             );
@@ -130,7 +130,7 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
         {[null, ...AGE_RANGES].map((r) => {
           const id = r?.id ?? null;
           return (
-            <Pressable key={id ?? 'all'} style={[styles.chip, age === id && styles.chipOn]} onPress={() => setAge(id)}>
+            <Pressable accessibilityState={{ selected: !!(age === id) }} accessibilityRole="button" key={id ?? 'all'} style={[styles.chip, age === id && styles.chipOn]} onPress={() => setAge(id)}>
               <Text maxFontSizeMultiplier={1.35} style={[styles.chipText, age === id && styles.chipTextOn]}>{r ? r.short : 'All ages'}</Text>
             </Pressable>
           );
@@ -140,7 +140,7 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
       <ScrollView contentContainerStyle={styles.list}>
         {shown.length === 0 ? (
           <View style={styles.empty}>
-            <Text allowFontScaling={false} style={styles.emptyIcon}>🧸</Text>
+            <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.emptyIcon}>🧸</Text>
             <Text maxFontSizeMultiplier={1.35} style={styles.emptyTitle}>
               {articles.length === 0 ? 'Pediatric library coming soon' : 'No articles match these filters'}
             </Text>
@@ -154,7 +154,7 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
           shown.map((a) => {
             const ev = EVIDENCE_COLORS[a.evidenceLevel];
             return (
-              <Pressable key={a.id} style={styles.card} onPress={() => router.push({ pathname: '/peds/article/[id]', params: { id: a.id } })}>
+              <Pressable accessibilityRole="button" key={a.id} style={styles.card} onPress={() => router.push({ pathname: '/peds/article/[id]', params: { id: a.id } })}>
                 {/* Same layout and type sizes as the adult Browse card */}
                 <View style={styles.cardTopRow}>
                   <View style={styles.badgeRow}>
@@ -176,7 +176,7 @@ export const PedsBrowseScreen: React.FC<{ asTab?: boolean; showAudienceSwitch?: 
                         accessibilityLabel="Generate session plan"
                         accessibilityRole="button"
                       >
-                        <Text allowFontScaling={false} style={styles.boltIcon}>⚡</Text>
+                        <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.boltIcon}>⚡</Text>
                       </Pressable>
                     )}
                     <Pressable

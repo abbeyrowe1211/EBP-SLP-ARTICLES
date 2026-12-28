@@ -25,7 +25,7 @@ function PlansLocked() {
   return (
     <SafeAreaView edges={['top']} style={styles.container}>
       <View style={styles.header}>
-        <Text maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Plans</Text>
+        <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Plans</Text>
       </View>
 
       <ScrollView
@@ -33,13 +33,13 @@ function PlansLocked() {
         showsVerticalScrollIndicator={false}
       >
         <View style={styles.lockCard}>
-          <Text allowFontScaling={false} style={styles.lockIcon}>🔒</Text>
+          <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.lockIcon}>🔒</Text>
           <Text maxFontSizeMultiplier={1.35} style={styles.lockTitle}>Pro feature</Text>
           <Text maxFontSizeMultiplier={1.35} style={styles.lockBody}>
             For only $9.99/month, unlock session plans, live data collection, SOAP note builder, and more.
           </Text>
 
-          <Pressable
+          <Pressable accessibilityRole="button"
             style={styles.unlockBtn}
             onPress={() => router.push('/paywall')}
           >

@@ -104,8 +104,8 @@ export const AnnualUpgradeCard: React.FC = () => {
     <View style={styles.card}>
       <View style={styles.headerRow}>
         <Text maxFontSizeMultiplier={1.35} style={styles.label}>💜  THANKS FOR {eligible.months} MONTHS</Text>
-        <Pressable hitSlop={12} onPress={snooze} accessibilityLabel="Not now">
-          <Text maxFontSizeMultiplier={1.35} style={styles.close}>✕</Text>
+        <Pressable accessibilityRole="button" hitSlop={12} onPress={snooze} accessibilityLabel="Not now">
+          <Text accessibilityElementsHidden importantForAccessibility="no" maxFontSizeMultiplier={1.35} style={styles.close}>✕</Text>
         </Pressable>
       </View>
       <Text maxFontSizeMultiplier={1.35} style={styles.title}>
@@ -116,14 +116,14 @@ export const AnnualUpgradeCard: React.FC = () => {
         renewal, so you won't be charged twice.
       </Text>
       <View style={styles.btnRow}>
-        <Pressable style={styles.primaryBtn} onPress={switchToAnnual} disabled={busy}>
+        <Pressable accessibilityRole="button" style={styles.primaryBtn} onPress={switchToAnnual} disabled={busy}>
           {busy ? (
             <ActivityIndicator color="#fff" />
           ) : (
             <Text maxFontSizeMultiplier={1.35} style={styles.primaryText}>Switch to annual</Text>
           )}
         </Pressable>
-        <Pressable style={styles.secondaryBtn} onPress={snooze} disabled={busy}>
+        <Pressable accessibilityRole="button" style={styles.secondaryBtn} onPress={snooze} disabled={busy}>
           <Text maxFontSizeMultiplier={1.35} style={styles.secondaryText}>Not now</Text>
         </Pressable>
       </View>

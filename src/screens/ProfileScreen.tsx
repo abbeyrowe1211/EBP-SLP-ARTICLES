@@ -106,8 +106,8 @@ const Section: React.FC<{
 
   return (
     <View style={styles.section}>
-      <Pressable style={styles.collapsibleHeader} onPress={() => setExpanded((v) => !v)}>
-        <Text maxFontSizeMultiplier={1.35} style={styles.sectionTitle}>{title}</Text>
+      <Pressable accessibilityRole="button" style={styles.collapsibleHeader} onPress={() => setExpanded((v) => !v)}>
+        <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.sectionTitle}>{title}</Text>
         <Text allowFontScaling={false} style={styles.collapseChevron}>{expanded ? '▴' : '▾'}</Text>
       </Pressable>
       {expanded && <View style={styles.sectionCard}>{children}</View>}
@@ -576,7 +576,7 @@ export const ProfileScreen: React.FC = () => {
   return (
     <SafeAreaView edges={['top']} style={styles.container}>
       <View style={styles.header}>
-        <Text maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Profile</Text>
+        <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Profile</Text>
       </View>
 
       <KeyboardAvoidingView
@@ -609,7 +609,7 @@ export const ProfileScreen: React.FC = () => {
               <Text allowFontScaling={false} style={styles.avatarSubMuted}>Tap Edit to fill in your details</Text>
             )}
           </View>
-          <Pressable style={styles.editBtn} onPress={openEditProfile}>
+          <Pressable accessibilityRole="button" style={styles.editBtn} onPress={openEditProfile}>
             <Text maxFontSizeMultiplier={1.35} style={styles.editBtnText}>Edit</Text>
           </Pressable>
         </View>
@@ -644,7 +644,7 @@ export const ProfileScreen: React.FC = () => {
               {WORK_SETTINGS.map((s) => {
                 const active = s === 'Other' ? customSettingMode : (!customSettingMode && draftProfile.setting === s);
                 return (
-                  <Pressable
+                  <Pressable accessibilityState={{ selected: !!(active) }} accessibilityRole="button"
                     key={s}
                     style={[styles.chip, active && styles.chipActive]}
                     onPress={() => {
@@ -676,10 +676,10 @@ export const ProfileScreen: React.FC = () => {
             )}
 
             <View style={styles.editActions}>
-              <Pressable style={styles.cancelBtn} onPress={() => setEditingProfile(false)}>
+              <Pressable accessibilityRole="button" style={styles.cancelBtn} onPress={() => setEditingProfile(false)}>
                 <Text maxFontSizeMultiplier={1.35} style={styles.cancelBtnText}>Cancel</Text>
               </Pressable>
-              <Pressable style={styles.saveBtn} onPress={saveProfile}>
+              <Pressable accessibilityRole="button" style={styles.saveBtn} onPress={saveProfile}>
                 <Text maxFontSizeMultiplier={1.35} style={styles.saveBtnText}>Save</Text>
               </Pressable>
             </View>
@@ -706,7 +706,7 @@ export const ProfileScreen: React.FC = () => {
               Your saved articles, plans, session data, and notes live only on this device — there's no account
               or server sync. Back them up so you don't lose anything if you lose your phone or reinstall the app.
             </Text>
-            <Pressable
+            <Pressable accessibilityRole="button"
               style={[styles.backupBtn, (backingUp || restoring) && styles.backupBtnDisabled]}
               onPress={handleExportBackup}
               disabled={backingUp || restoring}
@@ -717,7 +717,7 @@ export const ProfileScreen: React.FC = () => {
                 <Text maxFontSizeMultiplier={1.35} style={styles.backupBtnText}>Export backup</Text>
               )}
             </Pressable>
-            <Pressable
+            <Pressable accessibilityRole="button"
               style={[styles.backupBtnSecondary, (backingUp || restoring) && styles.backupBtnDisabled]}
               onPress={handleRestoreBackup}
               disabled={backingUp || restoring}
@@ -739,7 +739,7 @@ export const ProfileScreen: React.FC = () => {
           <Row label="Default session length">
             <View style={styles.segmentRow}>
               {SESSION_LENGTHS.map((l) => (
-                <Pressable
+                <Pressable accessibilityState={{ selected: !!(settings.defaultSessionLength === l) }} accessibilityRole="button"
                   key={l}
                   style={[styles.segment, settings.defaultSessionLength === l && styles.segmentActive]}
                   onPress={() => saveSetting({ defaultSessionLength: l })}
@@ -764,11 +764,11 @@ export const ProfileScreen: React.FC = () => {
 
         {/* ── Notification settings ── */}
         <View style={styles.section}>
-          <Pressable
+          <Pressable accessibilityRole="button"
             style={styles.collapsibleHeader}
             onPress={() => setNotifExpanded((v) => !v)}
           >
-            <Text maxFontSizeMultiplier={1.35} style={styles.sectionTitle}>NOTIFICATIONS</Text>
+            <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.sectionTitle}>NOTIFICATIONS</Text>
             <Text allowFontScaling={false} style={styles.collapseChevron}>{notifExpanded ? '▴' : '▾'}</Text>
           </Pressable>
 
@@ -793,7 +793,7 @@ export const ProfileScreen: React.FC = () => {
                     <View style={styles.notifPickerRow}>
                       <View style={styles.notifPickerGroup}>
                         <Text maxFontSizeMultiplier={1.35} style={styles.notifPickerLabel}>Time</Text>
-                        <Pressable onPress={handlePickFactTime} style={styles.pickerChip}>
+                        <Pressable accessibilityRole="button" onPress={handlePickFactTime} style={styles.pickerChip}>
                           <Text maxFontSizeMultiplier={1.35} style={styles.pickerChipText}>{formatHour(factHour)} ▾</Text>
                         </Pressable>
                       </View>
@@ -824,7 +824,7 @@ export const ProfileScreen: React.FC = () => {
                     <View style={styles.notifPickerRow}>
                       <View style={styles.notifPickerGroup}>
                         <Text maxFontSizeMultiplier={1.35} style={styles.notifPickerLabel}>Time</Text>
-                        <Pressable onPress={handlePickMotivTime} style={styles.pickerChip}>
+                        <Pressable accessibilityRole="button" onPress={handlePickMotivTime} style={styles.pickerChip}>
                           <Text maxFontSizeMultiplier={1.35} style={styles.pickerChipText}>{formatHour(motivHour)} ▾</Text>
                         </Pressable>
                       </View>
@@ -855,13 +855,13 @@ export const ProfileScreen: React.FC = () => {
                     <View style={styles.notifPickerRow}>
                       <View style={styles.notifPickerGroup}>
                         <Text maxFontSizeMultiplier={1.35} style={styles.notifPickerLabel}>Day</Text>
-                        <Pressable onPress={handlePickAowDay} style={styles.pickerChip}>
+                        <Pressable accessibilityRole="button" onPress={handlePickAowDay} style={styles.pickerChip}>
                           <Text maxFontSizeMultiplier={1.35} style={styles.pickerChipText}>{DAY_FULL_LABELS[aowDay - 1]} ▾</Text>
                         </Pressable>
                       </View>
                       <View style={styles.notifPickerGroup}>
                         <Text maxFontSizeMultiplier={1.35} style={styles.notifPickerLabel}>Time</Text>
-                        <Pressable onPress={handlePickAowTime} style={styles.pickerChip}>
+                        <Pressable accessibilityRole="button" onPress={handlePickAowTime} style={styles.pickerChip}>
                           <Text maxFontSizeMultiplier={1.35} style={styles.pickerChipText}>{formatHour(aowHour)} ▾</Text>
                         </Pressable>
                       </View>
@@ -929,22 +929,22 @@ export const ProfileScreen: React.FC = () => {
           <Row label="PHI policy">
             <Text maxFontSizeMultiplier={1.35} style={styles.metaText}>No PHI stored</Text>
           </Row>
-          <Pressable onPress={() => router.push('/onboarding?review=true')}>
+          <Pressable accessibilityRole="button" onPress={() => router.push('/onboarding?review=true')}>
             <Row label="Review intro slides">
               <Text maxFontSizeMultiplier={1.35} style={styles.linkText}>View →</Text>
             </Row>
           </Pressable>
-          <Pressable onPress={() => router.push('/about-articles')}>
+          <Pressable accessibilityRole="button" onPress={() => router.push('/about-articles')}>
             <Row label="About the articles">
               <Text maxFontSizeMultiplier={1.35} style={styles.linkText}>View →</Text>
             </Row>
           </Pressable>
-          <Pressable onPress={() => router.push('/disclaimer')}>
+          <Pressable accessibilityRole="button" onPress={() => router.push('/disclaimer')}>
             <Row label="Clinical disclaimer">
               <Text maxFontSizeMultiplier={1.35} style={styles.linkText}>View →</Text>
             </Row>
           </Pressable>
-          <Pressable onPress={() => Linking.openURL('https://ebpslp.app')}>
+          <Pressable accessibilityRole="button" onPress={() => Linking.openURL('https://ebpslp.app')}>
             <Row label="For more info" last>
               <Text maxFontSizeMultiplier={1.35} style={styles.linkText}>ebpslp.app →</Text>
             </Row>

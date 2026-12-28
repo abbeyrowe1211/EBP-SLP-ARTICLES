@@ -62,7 +62,7 @@ export const FoundationsCard: React.FC<Props> = ({ onPressArticle, audience = 'a
     </View>
 
     {foundationArticles.map((article) => (
-      <Pressable
+      <Pressable accessibilityRole="button"
         key={article.id}
         style={({ pressed }) => [styles.row, pressed && styles.rowPressed]}
         onPress={() => onPressArticle(article.id)}
@@ -72,7 +72,7 @@ export const FoundationsCard: React.FC<Props> = ({ onPressArticle, audience = 'a
           {'  '}
           <Text maxFontSizeMultiplier={1.35} style={styles.topic}>{article.shortTitle}</Text>
         </Text>
-        <Text allowFontScaling={false} style={styles.arrow}>›</Text>
+        <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.arrow}>›</Text>
       </Pressable>
     ))}
   </LinearGradient>

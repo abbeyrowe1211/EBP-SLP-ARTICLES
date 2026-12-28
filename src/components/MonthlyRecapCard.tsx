@@ -24,12 +24,12 @@ export const MonthlyRecapModal: React.FC<Props> = ({ recap, visible, onClose }) 
 
   return (
     <Modal visible={visible} transparent animationType="fade" onRequestClose={onClose}>
-      <Pressable style={styles.backdrop} onPress={onClose} accessibilityLabel="Close monthly recap">
-        <Pressable style={styles.card} onPress={() => {}}>
+      <Pressable accessibilityRole="button" style={styles.backdrop} onPress={onClose} accessibilityLabel="Close monthly recap">
+        <Pressable accessibilityRole="button" style={styles.card} onPress={() => {}}>
           <View style={styles.headerRow}>
             <Text maxFontSizeMultiplier={1.35} style={styles.label}>📊  YOUR {recap.monthName.toUpperCase()} IN EBP-SLP</Text>
-            <Pressable hitSlop={12} accessibilityLabel="Close monthly recap" onPress={onClose}>
-              <Text maxFontSizeMultiplier={1.35} style={styles.close}>✕</Text>
+            <Pressable accessibilityRole="button" hitSlop={12} accessibilityLabel="Close monthly recap" onPress={onClose}>
+              <Text accessibilityElementsHidden importantForAccessibility="no" maxFontSizeMultiplier={1.35} style={styles.close}>✕</Text>
             </Pressable>
           </View>
           <View style={styles.statsRow}>

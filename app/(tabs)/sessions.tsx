@@ -24,12 +24,12 @@ export default function Sessions() {
   return (
     <SafeAreaView edges={['top']} style={styles.container}>
       <View style={styles.header}>
-        <Text maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Sessions</Text>
+        <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Sessions</Text>
       </View>
 
       <View style={styles.content}>
-        <Text maxFontSizeMultiplier={1.35} style={styles.bolt}>⚡</Text>
-        <Text maxFontSizeMultiplier={1.35} style={styles.heading}>Build a session plan</Text>
+        <Text accessibilityElementsHidden importantForAccessibility="no" maxFontSizeMultiplier={1.35} style={styles.bolt}>⚡</Text>
+        <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.heading}>Build a session plan</Text>
         <Text maxFontSizeMultiplier={1.35} style={styles.subheading}>
           Open any article in Browse and tap{'\n'}"Generate session plan" to get started.
         </Text>
@@ -39,7 +39,7 @@ export default function Sessions() {
         <Text maxFontSizeMultiplier={1.35} style={styles.quickLabel}>QUICK START — RECENT ARTICLES</Text>
 
         {recentArticles.map((article) => (
-          <Pressable
+          <Pressable accessibilityRole="button"
             key={article.id}
             style={styles.quickCard}
             onPress={() => {
@@ -58,7 +58,7 @@ export default function Sessions() {
                 {article.authorShort} · {article.year}
               </Text>
             </View>
-            <Text allowFontScaling={false} style={styles.quickCardArrow}>→</Text>
+            <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.quickCardArrow}>→</Text>
           </Pressable>
         ))}
       </View>

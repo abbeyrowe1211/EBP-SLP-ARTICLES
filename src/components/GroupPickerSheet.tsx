@@ -54,7 +54,7 @@ export const GroupPickerSheet: React.FC<Props> = ({ visible, articleIds, title, 
     <Modal visible={visible} transparent animationType="slide" onRequestClose={onClose}>
       {/* Lift the sheet above the keyboard so the group name box stays visible */}
       <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
-      <Pressable style={styles.backdrop} onPress={onClose} accessibilityLabel="Close" />
+      <Pressable accessibilityRole="button" style={styles.backdrop} onPress={onClose} accessibilityLabel="Close" />
       <View style={[styles.sheet, adding && styles.sheetTyping]}>
         <View style={styles.handle} />
         <Text maxFontSizeMultiplier={1.35} style={styles.title}>
@@ -74,7 +74,7 @@ export const GroupPickerSheet: React.FC<Props> = ({ visible, articleIds, title, 
                 accessibilityState={{ checked: on }}
               >
                 <View style={[styles.check, on && styles.checkOn]}>
-                  {on && <Text allowFontScaling={false} style={styles.checkMark}>✓</Text>}
+                  {on && <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.checkMark}>✓</Text>}
                 </View>
                 <Text maxFontSizeMultiplier={1.35} style={styles.rowText} numberOfLines={1}>{g.name}</Text>
                 <Text maxFontSizeMultiplier={1.35} style={styles.rowCount}>{g.articleIds.length}</Text>
@@ -99,7 +99,7 @@ export const GroupPickerSheet: React.FC<Props> = ({ visible, articleIds, title, 
               returnKeyType="done"
               onSubmitEditing={addGroup}
             />
-            <Pressable style={[styles.addBtn, !newName.trim() && { opacity: 0.5 }]} onPress={addGroup} disabled={!newName.trim()}>
+            <Pressable accessibilityRole="button" style={[styles.addBtn, !newName.trim() && { opacity: 0.5 }]} onPress={addGroup} disabled={!newName.trim()}>
               <Text maxFontSizeMultiplier={1.35} style={styles.addBtnText}>Add</Text>
             </Pressable>
           </View>

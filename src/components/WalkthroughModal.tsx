@@ -97,11 +97,11 @@ export const WalkthroughModal: React.FC<Props> = ({ visible, onDone }) => {
 
           <View style={styles.actions}>
             {!isLast && (
-              <Pressable style={styles.skipBtn} onPress={skip}>
+              <Pressable accessibilityRole="button" style={styles.skipBtn} onPress={skip}>
                 <Text maxFontSizeMultiplier={1.35} style={styles.skipText}>Skip</Text>
               </Pressable>
             )}
-            <Pressable
+            <Pressable accessibilityRole="button"
               style={[styles.nextBtn, isLast && { flex: 1 }]}
               onPress={next}
             >

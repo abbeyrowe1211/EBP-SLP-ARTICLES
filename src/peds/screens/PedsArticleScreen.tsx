@@ -38,10 +38,10 @@ export const PedsArticleScreen: React.FC<{ article: PedsArticle }> = ({ article 
   return (
     <SafeAreaView edges={['top']} style={styles.container}>
       <View style={styles.topBar}>
-        <Pressable onPress={() => router.back()}>
+        <Pressable accessibilityRole="button" onPress={() => router.back()}>
           <Text maxFontSizeMultiplier={1.35} style={styles.back}>← Back</Text>
         </Pressable>
-        <Pressable
+        <Pressable accessibilityState={{ selected: !!(saved) }}
           onPress={async () => {
             hapticLight();
             const nowSaved = await toggleSavedArticle(article.id);
@@ -82,7 +82,7 @@ export const PedsArticleScreen: React.FC<{ article: PedsArticle }> = ({ article 
         <Text maxFontSizeMultiplier={1.35} style={styles.summary}>{article.summary}</Text>
 
         {link && (
-          <Pressable style={styles.linkBtn} onPress={() => Linking.openURL(link)}>
+          <Pressable accessibilityRole="button" style={styles.linkBtn} onPress={() => Linking.openURL(link)}>
             <Text maxFontSizeMultiplier={1.35} style={styles.linkText}>🔗  See full article</Text>
           </Pressable>
         )}
@@ -120,7 +120,7 @@ export const PedsArticleScreen: React.FC<{ article: PedsArticle }> = ({ article 
         )}
 
         {article.isTreatmentFocused !== false ? (
-          <Pressable
+          <Pressable accessibilityRole="button"
             style={styles.cta}
             onPress={() =>
               premium

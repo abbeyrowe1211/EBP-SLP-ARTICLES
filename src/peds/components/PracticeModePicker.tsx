@@ -24,7 +24,7 @@ export const PracticeModePicker: React.FC = () => {
         {OPTIONS.map((o) => {
           const on = o.mode === mode;
           return (
-            <Pressable key={o.mode} style={[styles.opt, on && styles.optOn]} onPress={() => setPracticeMode(o.mode)}>
+            <Pressable accessibilityState={{ selected: !!(on) }} accessibilityRole="button" key={o.mode} style={[styles.opt, on && styles.optOn]} onPress={() => setPracticeMode(o.mode)}>
               <Text maxFontSizeMultiplier={1.35} style={[styles.optLabel, on && styles.optLabelOn]}>{o.label}</Text>
               <Text maxFontSizeMultiplier={1.35} style={[styles.optSub, on && styles.optSubOn]}>{o.sub}</Text>
             </Pressable>

@@ -147,7 +147,7 @@ const SessionRow: React.FC<{
     pct >= 80 ? '#16A34A' : pct >= 60 ? '#D97706' : '#DC2626';
 
   return (
-    <Pressable style={styles.sessionRow} onPress={onPress}>
+    <Pressable accessibilityRole="button" style={styles.sessionRow} onPress={onPress}>
       {/* Accuracy dot */}
       <View style={[styles.accuracyDot, { backgroundColor: color }]}>
         <Text allowFontScaling={false} style={styles.accuracyDotText}>{pct}%</Text>
@@ -163,7 +163,7 @@ const SessionRow: React.FC<{
       </View>
 
       <View style={styles.sessionActions}>
-        <Text allowFontScaling={false} style={styles.sessionArrow}>→</Text>
+        <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.sessionArrow}>→</Text>
         <Pressable
           style={styles.deleteBtn}
           onPress={(e) => { e.stopPropagation?.(); onDelete(); }}
@@ -171,7 +171,7 @@ const SessionRow: React.FC<{
           accessibilityLabel="Delete session"
           accessibilityRole="button"
         >
-          <Text maxFontSizeMultiplier={1.35} style={styles.deleteBtnText}>✕</Text>
+          <Text accessibilityElementsHidden importantForAccessibility="no" maxFontSizeMultiplier={1.35} style={styles.deleteBtnText}>✕</Text>
         </Pressable>
       </View>
     </Pressable>
@@ -236,25 +236,25 @@ const PlanCard: React.FC<{
           accessibilityLabel="Delete plan"
           accessibilityRole="button"
         >
-          <Text maxFontSizeMultiplier={1.35} style={styles.deleteBtnText}>✕</Text>
+          <Text accessibilityElementsHidden importantForAccessibility="no" maxFontSizeMultiplier={1.35} style={styles.deleteBtnText}>✕</Text>
         </Pressable>
       </View>
 
       {/* Action buttons */}
       <View style={styles.planActionRow}>
-        <Pressable style={styles.viewPlanBtn} onPress={onOpen}>
+        <Pressable accessibilityRole="button" style={styles.viewPlanBtn} onPress={onOpen}>
           <Text maxFontSizeMultiplier={1.35} style={styles.viewPlanBtnText} numberOfLines={1}>📋 View plan</Text>
         </Pressable>
-        <Pressable style={styles.newSessionBtnCard} onPress={onStartSession}>
+        <Pressable accessibilityRole="button" style={styles.newSessionBtnCard} onPress={onStartSession}>
           <Text maxFontSizeMultiplier={1.35} style={styles.newSessionBtnCardText} numberOfLines={1}>＋ New session</Text>
         </Pressable>
         <Pressable style={styles.shareBtnCard} onPress={handleShare} accessibilityLabel="Share plan" accessibilityRole="button">
-          <Text maxFontSizeMultiplier={1.35} style={styles.shareBtnCardText}>📤</Text>
+          <Text accessibilityElementsHidden importantForAccessibility="no" maxFontSizeMultiplier={1.35} style={styles.shareBtnCardText}>📤</Text>
         </Pressable>
       </View>
 
       {/* Session history toggle */}
-      <Pressable
+      <Pressable accessibilityRole="button"
         style={styles.sessionBar}
         onPress={() => setShowSessions((v) => !v)}
       >
@@ -313,7 +313,7 @@ const PatientGroupCard: React.FC<{
 
   return (
     <View style={styles.groupCard}>
-      <Pressable style={styles.groupHeader} onPress={onToggle}>
+      <Pressable accessibilityRole="button" style={styles.groupHeader} onPress={onToggle}>
         <View style={styles.groupHeaderLeft}>
           <View style={styles.patientIcon}>
             <Text allowFontScaling={false} style={styles.patientIconText}>
@@ -336,7 +336,7 @@ const PatientGroupCard: React.FC<{
             accessibilityLabel="Rename patient"
             accessibilityRole="button"
           >
-            <Text maxFontSizeMultiplier={1.35} style={styles.groupMenuBtnText}>✎</Text>
+            <Text accessibilityElementsHidden importantForAccessibility="no" maxFontSizeMultiplier={1.35} style={styles.groupMenuBtnText}>✎</Text>
           </Pressable>
           <Pressable
             style={[styles.groupMenuBtn, styles.groupDeleteBtn]}
@@ -345,7 +345,7 @@ const PatientGroupCard: React.FC<{
             accessibilityLabel="Delete patient group"
             accessibilityRole="button"
           >
-            <Text maxFontSizeMultiplier={1.35} style={[styles.groupMenuBtnText, styles.groupDeleteBtnText]}>🗑</Text>
+            <Text accessibilityElementsHidden importantForAccessibility="no" maxFontSizeMultiplier={1.35} style={[styles.groupMenuBtnText, styles.groupDeleteBtnText]}>🗑</Text>
           </Pressable>
           <Text allowFontScaling={false} style={styles.chevron}>{expanded ? '▾' : '▸'}</Text>
         </View>
@@ -382,12 +382,12 @@ const PatientGroupCard: React.FC<{
 
 const EmptyState: React.FC<{ onBrowse: () => void }> = ({ onBrowse }) => (
   <View style={styles.emptyState}>
-    <Text allowFontScaling={false} style={styles.emptyIcon}>📋</Text>
+    <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.emptyIcon}>📋</Text>
     <Text maxFontSizeMultiplier={1.35} style={styles.emptyTitle}>No saved sessions yet</Text>
     <Text maxFontSizeMultiplier={1.35} style={styles.emptyBody}>
       Generate a session plan from any article and tap "Save to Plans" to store it here.
     </Text>
-    <Pressable style={styles.emptyBtn} onPress={onBrowse}>
+    <Pressable accessibilityRole="button" style={styles.emptyBtn} onPress={onBrowse}>
       <Text maxFontSizeMultiplier={1.35} style={styles.emptyBtnText}>Browse articles →</Text>
     </Pressable>
   </View>
@@ -628,7 +628,7 @@ export const LibraryScreen: React.FC = () => {
   return (
     <SafeAreaView edges={['top']} style={styles.container}>
       <View style={styles.header}>
-        <Text maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Plans</Text>
+        <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Plans</Text>
         {groups.length > 0 && (
           <Text maxFontSizeMultiplier={1.35} style={styles.headerMeta}>
             {totalPlans} plan{totalPlans !== 1 ? 's' : ''}
@@ -719,7 +719,7 @@ export const LibraryScreen: React.FC = () => {
           behavior={Platform.OS === 'ios' ? 'padding' : undefined}
           style={styles.modalBackdrop}
         >
-          <Pressable style={StyleSheet.absoluteFill} onPress={() => setRenameModalGroup(null)} />
+          <Pressable accessibilityRole="button" accessibilityLabel="Close" style={StyleSheet.absoluteFill} onPress={() => setRenameModalGroup(null)} />
           <View style={styles.renameSheet}>
             <Text maxFontSizeMultiplier={1.35} style={styles.renameTitle}>Rename patient label</Text>
             <TextInput maxFontSizeMultiplier={1.35}
@@ -734,13 +734,13 @@ export const LibraryScreen: React.FC = () => {
               onSubmitEditing={confirmRename}
             />
             <View style={styles.renameActions}>
-              <Pressable
+              <Pressable accessibilityRole="button"
                 style={styles.renameCancelBtn}
                 onPress={() => setRenameModalGroup(null)}
               >
                 <Text maxFontSizeMultiplier={1.35} style={styles.renameCancelText}>Cancel</Text>
               </Pressable>
-              <Pressable
+              <Pressable accessibilityRole="button"
                 style={[styles.renameSaveBtn, !renameText.trim() && { opacity: 0.4 }]}
                 onPress={confirmRename}
                 disabled={!renameText.trim()}

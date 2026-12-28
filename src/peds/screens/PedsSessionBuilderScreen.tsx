@@ -180,10 +180,10 @@ export const PedsSessionBuilderScreen: React.FC = () => {
   return (
     <SafeAreaView edges={['top']} style={styles.container}>
       <View style={styles.topBar}>
-        <Pressable onPress={() => router.back()}>
+        <Pressable accessibilityRole="button" onPress={() => router.back()}>
           <Text maxFontSizeMultiplier={1.35} style={styles.backText}>← Article</Text>
         </Pressable>
-        <Text maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Build session</Text>
+        <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Build session</Text>
         <View style={{ width: 60 }} />
       </View>
       <FreePlanBanner />
@@ -205,7 +205,7 @@ export const PedsSessionBuilderScreen: React.FC = () => {
 
         {/* PHI warning */}
         <View style={styles.phiBanner}>
-          <Text allowFontScaling={false} style={styles.phiIcon}>🛡</Text>
+          <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.phiIcon}>🛡</Text>
           <View style={{ flex: 1 }}>
             <Text maxFontSizeMultiplier={1.35} style={styles.phiBold}>Do not enter patient information.</Text>
             <Text maxFontSizeMultiplier={1.35} style={styles.phiBody}>
@@ -328,7 +328,7 @@ export const PedsSessionBuilderScreen: React.FC = () => {
               onSubmitEditing={addCustomMaterial}
               returnKeyType="done"
             />
-            <Pressable
+            <Pressable accessibilityRole="button"
               style={[styles.addMaterialButton, !customInput.trim() && styles.addMaterialButtonDisabled]}
               onPress={addCustomMaterial}
               disabled={!customInput.trim()}
@@ -340,14 +340,14 @@ export const PedsSessionBuilderScreen: React.FC = () => {
 
         {/* AI disclaimer */}
         <View style={styles.aiDisclaimerBanner}>
-          <Text allowFontScaling={false} style={styles.aiDisclaimerIcon}>⚠️</Text>
+          <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.aiDisclaimerIcon}>⚠️</Text>
           <Text maxFontSizeMultiplier={1.35} style={styles.aiDisclaimerText}>
             AI can make mistakes. As the licensed SLP, you are responsible for all clinical decisions. Always review the generated plan before use.
           </Text>
         </View>
 
         {/* Generate button */}
-        <Pressable style={[styles.generateBtn, loading && styles.generateBtnDisabled]} onPress={handleGenerate} disabled={loading}>
+        <Pressable accessibilityRole="button" style={[styles.generateBtn, loading && styles.generateBtnDisabled]} onPress={handleGenerate} disabled={loading}>
           {loading ? (
             <View style={styles.loadingRow}>
               <ActivityIndicator color={colors.surface} size="small" />

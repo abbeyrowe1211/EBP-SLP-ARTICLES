@@ -26,7 +26,7 @@ function timeAgo(ts?: number): string {
 }
 
 export const ResumeCard: React.FC<Props> = ({ label, title, authors, lastOpenedAt, onPress }) => (
-  <Pressable onPress={onPress}>
+  <Pressable accessibilityRole="button" onPress={onPress}>
     <LinearGradient colors={[colors.primary, '#B794F6']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={styles.card}>
       <Text maxFontSizeMultiplier={1.35} style={styles.label}>{label}</Text>
       <Text maxFontSizeMultiplier={1.35} style={styles.title}>{title}</Text>

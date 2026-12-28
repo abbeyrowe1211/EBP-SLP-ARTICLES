@@ -375,10 +375,10 @@ export const ArticleDetailScreen: React.FC<Props> = ({ article }) => {
     <SafeAreaView edges={['top']} style={styles.container}>
       {/* Back bar */}
       <View style={styles.topBar}>
-        <Pressable style={styles.backBtn} onPress={() => router.back()}>
+        <Pressable accessibilityRole="button" style={styles.backBtn} onPress={() => router.back()}>
           <Text maxFontSizeMultiplier={1.35} style={styles.backText}>← Browse</Text>
         </Pressable>
-        <Pressable style={[styles.saveBtn, saved && styles.saveBtnActive]} onPress={handleToggleSave}>
+        <Pressable accessibilityState={{ selected: !!(saved) }} accessibilityRole="button" style={[styles.saveBtn, saved && styles.saveBtnActive]} onPress={handleToggleSave}>
           <SavedIcon color={saved ? colors.surface : colors.primaryDeep} size={14} filled={saved} />
           <Text maxFontSizeMultiplier={1.35} style={[styles.saveBtnText, saved && styles.saveBtnTextActive]}>{saved ? 'Saved' : 'Save'}</Text>
         </Pressable>
@@ -422,7 +422,7 @@ export const ArticleDetailScreen: React.FC<Props> = ({ article }) => {
         </Text>
 
         {/* See full article link — always shown */}
-        <Pressable
+        <Pressable accessibilityRole="button"
           style={styles.fullArticleBtn}
           onPress={() => {
             let link: string;
@@ -521,7 +521,7 @@ export const ArticleDetailScreen: React.FC<Props> = ({ article }) => {
             {relatedArticles.map((a) => {
               const rc = EVIDENCE_COLORS[a.evidenceLevel];
               return (
-                <Pressable
+                <Pressable accessibilityRole="button"
                   key={a.id}
                   style={styles.relatedRow}
                   onPress={() => router.push({ pathname: '/article/[id]', params: { id: a.id } })}
@@ -535,7 +535,7 @@ export const ArticleDetailScreen: React.FC<Props> = ({ article }) => {
                     <Text maxFontSizeMultiplier={1.35} style={styles.relatedRowTitle} numberOfLines={2}>{a.shortTitle}</Text>
                     <Text maxFontSizeMultiplier={1.35} style={styles.relatedRowMeta}>{a.authorShort} · {a.year}</Text>
                   </View>
-                  <Text allowFontScaling={false} style={styles.relatedArrow}>›</Text>
+                  <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.relatedArrow}>›</Text>
                 </Pressable>
               );
             })}
@@ -544,7 +544,7 @@ export const ArticleDetailScreen: React.FC<Props> = ({ article }) => {
 
         {/* CTA — treatment-focused articles get the generator; others get an explanation */}
         {article.isTreatmentFocused !== false ? (
-          <Pressable
+          <Pressable accessibilityRole="button"
             style={styles.ctaBtn}
             onPress={() => {
               if (!canBuildPlan()) {
@@ -561,7 +561,7 @@ export const ArticleDetailScreen: React.FC<Props> = ({ article }) => {
           </Pressable>
         ) : (
           <View style={styles.noCtaNote}>
-            <Text allowFontScaling={false} style={styles.noCtaIcon}>📋</Text>
+            <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.noCtaIcon}>📋</Text>
             <Text maxFontSizeMultiplier={1.35} style={styles.noCtaText}>
               This article is a research framework, literature review, or assessment guide. Session plan generation is available for treatment-focused articles.
             </Text>
@@ -569,7 +569,7 @@ export const ArticleDetailScreen: React.FC<Props> = ({ article }) => {
         )}
 
         {/* Export article summary */}
-        <Pressable
+        <Pressable accessibilityRole="button"
           style={[styles.exportBtn, printingArticle && styles.exportBtnDisabled]}
           onPress={handleExportPress}
           disabled={printingArticle}

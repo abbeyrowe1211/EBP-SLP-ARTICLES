@@ -45,7 +45,7 @@ export const PillGroup: React.FC<{
 }> = ({ options, selected, onSelect }) => (
   <View style={styles.pillGroup}>
     {options.map((opt) => (
-      <Pressable
+      <Pressable accessibilityState={{ selected: !!(selected === opt) }} accessibilityRole="button"
         key={opt}
         style={[styles.pill, selected === opt && styles.pillActive]}
         onPress={() => onSelect(opt)}
@@ -71,7 +71,7 @@ export const MultiPillGroup: React.FC<{
       const active = selected.includes(opt);
       const canDelete = !!deletable?.includes(opt);
       return (
-        <Pressable
+        <Pressable accessibilityState={{ selected: !!(active) }} accessibilityRole="button"
           key={opt}
           style={[styles.pill, active && styles.pillActive]}
           onPress={() => onToggle(opt)}
@@ -93,7 +93,7 @@ export const DropdownSelect: React.FC<{
 }> = ({ options, selected, onSelect }) => (
   <View style={styles.dropdownWrap}>
     {options.map((opt) => (
-      <Pressable
+      <Pressable accessibilityState={{ selected: !!(selected === opt) }} accessibilityRole="button"
         key={opt}
         style={[styles.dropdownRow, selected === opt && styles.dropdownRowActive]}
         onPress={() => onSelect(opt)}
@@ -119,13 +119,13 @@ export const CheckList: React.FC<{
     {options.map((o, i) => {
       const active = selected.includes(o.label);
       return (
-        <Pressable
+        <Pressable accessibilityState={{ selected: !!(active) }} accessibilityRole="button"
           key={o.label}
           style={[styles.dropdownRow, active && styles.dropdownRowActive, i === options.length - 1 && { borderBottomWidth: 0 }]}
           onPress={() => onToggle(o.label)}
         >
           <View style={[styles.checkBox, active && styles.checkBoxActive]}>
-            {active && <Text allowFontScaling={false} style={styles.checkMark}>✓</Text>}
+            {active && <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.checkMark}>✓</Text>}
           </View>
           <View style={{ flex: 1 }}>
             <Text allowFontScaling={false} style={[styles.dropdownText, active && styles.dropdownTextActive]}>{o.label}</Text>
@@ -164,7 +164,7 @@ export const SmartGoalBox: React.FC<{
         </View>
       ))}
     </View>
-    <Pressable onPress={() => Linking.openURL(ASHA_SMART_GOALS_URL)} hitSlop={6}>
+    <Pressable accessibilityRole="button" onPress={() => Linking.openURL(ASHA_SMART_GOALS_URL)} hitSlop={6}>
       <Text maxFontSizeMultiplier={1.35} style={styles.smartLink}>ASHA: Writing SMART goals ↗</Text>
     </Pressable>
     <TextInput maxFontSizeMultiplier={1.35}
@@ -252,7 +252,7 @@ export const CueTypePicker: React.FC<{
           const active = selected.includes(o.label);
           const isCustom = custom.includes(o.label);
           return (
-            <Pressable
+            <Pressable accessibilityState={{ selected: !!(active) }} accessibilityRole="button"
               key={o.label}
               style={[styles.dropdownRow, active && styles.dropdownRowActive, i === all.length - 1 && { borderBottomWidth: 0 }]}
               onPress={() => onChange(active ? selected.filter((x) => x !== o.label) : [...selected, o.label])}
@@ -260,7 +260,7 @@ export const CueTypePicker: React.FC<{
               delayLongPress={400}
             >
               <View style={[styles.checkBox, active && styles.checkBoxActive]}>
-                {active && <Text allowFontScaling={false} style={styles.checkMark}>✓</Text>}
+                {active && <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.checkMark}>✓</Text>}
               </View>
               <View style={{ flex: 1 }}>
                 <Text allowFontScaling={false} style={[styles.dropdownText, active && styles.dropdownTextActive]}>{o.label}</Text>
@@ -280,7 +280,7 @@ export const CueTypePicker: React.FC<{
           onSubmitEditing={add}
           returnKeyType="done"
         />
-        <Pressable
+        <Pressable accessibilityRole="button"
           style={[styles.addMaterialButton, !input.trim() && styles.addMaterialButtonDisabled]}
           onPress={add}
           disabled={!input.trim()}
@@ -517,10 +517,10 @@ export const SessionBuilderScreen: React.FC = () => {
     <SafeAreaView edges={['top']} style={styles.container}>
       {/* Header */}
       <View style={styles.topBar}>
-        <Pressable onPress={() => router.back()}>
+        <Pressable accessibilityRole="button" onPress={() => router.back()}>
           <Text maxFontSizeMultiplier={1.35} style={styles.backText}>← Article</Text>
         </Pressable>
-        <Text maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Build session</Text>
+        <Text accessibilityRole="header" maxFontSizeMultiplier={1.35} style={styles.screenTitle}>Build session</Text>
         <View style={{ width: 60 }} />
       </View>
       <FreePlanBanner />
@@ -547,7 +547,7 @@ export const SessionBuilderScreen: React.FC = () => {
 
         {/* PHI warning */}
         <View style={styles.phiBanner}>
-          <Text allowFontScaling={false} style={styles.phiIcon}>🛡</Text>
+          <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.phiIcon}>🛡</Text>
           <View style={{ flex: 1 }}>
             <Text maxFontSizeMultiplier={1.35} style={styles.phiBold}>Do not enter patient information.</Text>
             <Text maxFontSizeMultiplier={1.35} style={styles.phiBody}>
@@ -598,7 +598,7 @@ export const SessionBuilderScreen: React.FC = () => {
             {goals.map((g, i) => {
               const active = selectedGoals.includes(g);
               return (
-                <Pressable
+                <Pressable accessibilityRole="button"
                   key={g}
                   style={[
                     styles.dropdownRow,
@@ -608,7 +608,7 @@ export const SessionBuilderScreen: React.FC = () => {
                   onPress={() => toggleGoal(g)}
                 >
                   <View style={[styles.checkBox, active && styles.checkBoxActive]}>
-                    {active && <Text allowFontScaling={false} style={styles.checkMark}>✓</Text>}
+                    {active && <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.checkMark}>✓</Text>}
                   </View>
                   <Text allowFontScaling={false} style={[styles.dropdownText, active && styles.dropdownTextActive]}>
                     {g}
@@ -679,7 +679,7 @@ export const SessionBuilderScreen: React.FC = () => {
               onSubmitEditing={addCustomMaterial}
               returnKeyType="done"
             />
-            <Pressable
+            <Pressable accessibilityRole="button"
               style={[styles.addMaterialButton, !customMaterialInput.trim() && styles.addMaterialButtonDisabled]}
               onPress={addCustomMaterial}
               disabled={!customMaterialInput.trim()}
@@ -691,14 +691,14 @@ export const SessionBuilderScreen: React.FC = () => {
 
         {/* AI disclaimer — always visible */}
         <View style={styles.aiDisclaimerBanner}>
-          <Text allowFontScaling={false} style={styles.aiDisclaimerIcon}>⚠️</Text>
+          <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.aiDisclaimerIcon}>⚠️</Text>
           <Text maxFontSizeMultiplier={1.35} style={styles.aiDisclaimerText}>
             AI can make mistakes. As the licensed SLP, you are responsible for all clinical decisions. Always review the generated plan before use.
           </Text>
         </View>
 
         {/* Generate button */}
-        <Pressable
+        <Pressable accessibilityRole="button"
           style={[styles.generateBtn, loading && styles.generateBtnDisabled]}
           onPress={handleGenerate}
           disabled={loading}

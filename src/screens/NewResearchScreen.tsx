@@ -37,7 +37,7 @@ export const NewResearchScreen = () => {
   return (
     <SafeAreaView style={styles.container} edges={['top']}>
       <View style={styles.header}>
-        <Pressable style={styles.backBtn} onPress={() => router.back()} hitSlop={10}>
+        <Pressable accessibilityRole="button" style={styles.backBtn} onPress={() => router.back()} hitSlop={10}>
           <Text maxFontSizeMultiplier={1.35} style={styles.backText}>‹ Back</Text>
         </Pressable>
       </View>
@@ -51,7 +51,7 @@ export const NewResearchScreen = () => {
             <Text maxFontSizeMultiplier={1.35} style={styles.emptyText}>
               New articles land on the 1st of every month. Check back soon!
             </Text>
-            <Pressable style={styles.browseBtn} onPress={() => router.push('/(tabs)/browse')}>
+            <Pressable accessibilityRole="button" style={styles.browseBtn} onPress={() => router.push('/(tabs)/browse')}>
               <Text maxFontSizeMultiplier={1.35} style={styles.browseText}>Browse the library</Text>
             </Pressable>
           </View>
@@ -66,7 +66,7 @@ export const NewResearchScreen = () => {
                 {[null, ...areas].map((a) => {
                   const on = area === a;
                   return (
-                    <Pressable key={a ?? 'all'} onPress={() => setArea(a)} style={[styles.chip, on && styles.chipOn]}>
+                    <Pressable accessibilityState={{ selected: !!(on) }} accessibilityRole="button" key={a ?? 'all'} onPress={() => setArea(a)} style={[styles.chip, on && styles.chipOn]}>
                       <Text maxFontSizeMultiplier={1.35} style={[styles.chipText, on && styles.chipTextOn]}>
                         {a ?? `All (${drop.articles.length})`}
                       </Text>
@@ -79,7 +79,7 @@ export const NewResearchScreen = () => {
             {shown.map((a) => {
               const ev = EVIDENCE_COLORS[a.evidenceLevel];
               return (
-                <Pressable
+                <Pressable accessibilityRole="button"
                   key={a.id}
                   style={styles.card}
                   onPress={() => router.push({ pathname: '/article/[id]', params: { id: a.id } })}

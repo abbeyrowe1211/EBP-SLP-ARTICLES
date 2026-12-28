@@ -56,6 +56,7 @@ function LoadingSplash({ opacity }: { opacity: Animated.Value }) {
     <Animated.View style={[styles.splash, { opacity }]}>
       <View style={styles.logoWrap}>
         <Image
+          accessibilityLabel="EBP-SLP logo"
           source={require('../assets/icon.png')}
           style={styles.logo}
           resizeMode="contain"

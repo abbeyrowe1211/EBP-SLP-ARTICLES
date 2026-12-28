@@ -55,7 +55,7 @@ export const AboutArticlesScreen: React.FC = () => {
       colors={[colors.pastelBlue, colors.pastelLavender]}
       style={styles.iconCircle}
     >
-      <Text allowFontScaling={false} style={styles.iconEmoji}>📖</Text>
+      <Text accessibilityElementsHidden importantForAccessibility="no" allowFontScaling={false} style={styles.iconEmoji}>📖</Text>
     </LinearGradient>
     <Text maxFontSizeMultiplier={1.35} style={styles.slideTitle}>About the articles</Text>
     <Text maxFontSizeMultiplier={1.35} style={styles.slideSubtitle}>Where they come from and how to read them</Text>
