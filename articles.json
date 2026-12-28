@@ -6420,16 +6420,18 @@
       "Nutrition",
       "Texture Modified"
     ],
-    "summary": "Meta-analysis of 16 RCTs (1,812 adults with dysphagia). Texture-modified diets increased energy (g 0.37) and protein intake (g 0.56); thickened fluids reduced aspiration risk (OR 0.59); and thickened fluids combined with a water protocol greatly increased fluid intake (g 3.96).",
+    "summary": "Meta-analysis of 16 RCTs (1,812 adults with dysphagia) on texture-modified diets and thickened fluids. Texture-modified diets increased energy (g 0.37) and protein intake (g 0.56). Thickened fluids were linked to less aspiration (OR 0.59), but aspiration was measured during swallow testing or screening, and pneumonia, dehydration and quality of life were not analyzed.",
     "isFoundation": false,
     "isTreatmentFocused": true,
     "researchFindings": [
       "16 RCTs with 1,812 adults with dysphagia were included (searched to November 2023).",
-      "Texture-modified diets had a small effect on energy intake (g 0.37, 95% CI 0.05\u20130.68) and a medium effect on protein intake (g 0.56, 95% CI 0.13\u20130.99).",
-      "Thickening fluids lowered the risk of aspiration (OR 0.59, 95% CI 0.44\u20130.79).",
-      "Thickened fluids combined with a water protocol had a large effect on fluid intake (g 3.96, 95% CI 0.75\u20137.16)."
+      "Texture-modified diets had a small effect on energy intake (g 0.37, 95% CI 0.05\u20130.68) and a medium effect on protein intake (g 0.56, 95% CI 0.13\u20130.99). Fat, carbohydrate, sodium, fiber, BMI and body weight did not change significantly.",
+      "Across 6 studies, thickened fluids were linked to less aspiration (OR 0.59, 95% CI 0.44\u20130.79). Aspiration was measured during a single test (videofluoroscopy, nasoendoscopy, pulse oximetry or a screening scale), not as pneumonia.",
+      "Two of those six studies (Logemann 2008 and Robbins 2008) compared thickened liquids with chin-down posture, not with thin liquids.",
+      "Thickened fluids combined with a water protocol increased fluid intake (g 3.96, 95% CI 0.75\u20137.16), but results varied widely between studies (I\u00b2 97.8%).",
+      "Aspiration pneumonia, dehydration, mortality and quality of life were not analyzed. The authors cite earlier reviews that found no clear evidence that thickened liquids prevent pneumonia or death."
     ],
-    "clinicalApplication": "Texture-modified diets can help adults with dysphagia take in more energy and protein, and thickened fluids reduce aspiration risk. Pairing thickened fluids with a water protocol may protect hydration.",
+    "clinicalApplication": "Texture-modified diets may help adults with dysphagia take in more energy and protein. Thickened fluids reduced aspiration seen during swallow testing, but this review didn't measure pneumonia, dehydration or quality of life, and the authors note earlier reviews found no clear evidence that thickening prevents pneumonia or death. The authors stress balancing complication risk with hydration; a water protocol may help support fluid intake.",
     "sessionStats": {
       "bestFit": "Adults with dysphagia on modified diets"
     },
