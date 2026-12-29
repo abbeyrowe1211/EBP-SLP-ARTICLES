@@ -4,6 +4,10 @@
   // no manual updates, no redeploys, it just tracks the same live data.
   var AOW_URL = 'https://raw.githubusercontent.com/abbeyrowe1211/EBP-SLP-ARTICLES/main/articles.json';
   var PAST_WEEKS = 3;
+  // The App Store version (1.0) only uses the score rotation. The scheduled
+  // aowWeek picks take effect in the 1.2.0 update: set this to true the day
+  // that update is released so the website keeps matching the app.
+  var USE_SCHEDULE = false;
   var ALL_ARTICLES = [];
   var EV_SCORE = { '1a': 4, '1b': 3, '2': 2, '3': 1 };
 
@@ -32,7 +36,7 @@
   }
 
   function articleForOffset(pool, offset) {
-    var scheduled = scheduledForOffset(ALL_ARTICLES, offset);
+    var scheduled = USE_SCHEDULE ? scheduledForOffset(ALL_ARTICLES, offset) : null;
     if (scheduled) return scheduled;
     if (!pool.length) return null;
     var idx = weekIndex(offset);
