@@ -1,56 +1,21 @@
 @import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap');
 
 :root {
-  --bg: #FAF9FC;
+  color-scheme: light;
+  --bg: #EFE6FC;
   --surface: #FFFFFF;
-  --surface-2: #F3F0F9;
-  --text: #201B33;
-  --text-muted: #675F79;
-  --border: #E6E1F0;
-  --accent: #5B21B6;
+  --surface-2: #EAE1FA;
+  --text: #2E1065;
+  --text-muted: #5B4A85;
+  --border: #DCCFF4;
+  --accent: #6D28D9;
   --accent-ink: #ffffff;
-  --accent-soft: #EEE6FB;
-  --ev-1a-fg: #059669; --ev-1a-bg: #D1FAE5;
+  --accent-soft: #E4D8FA;
+  --ev-1a-fg: #047857; --ev-1a-bg: #D1FAE5;
   --ev-1b-fg: #1D4ED8; --ev-1b-bg: #DBEAFE;
-  --ev-2-fg: #7E22CE; --ev-2-bg: #E9D5FF;
-  --ev-3-fg: #C2410C; --ev-3-bg: #FED7AA;
-  --shadow: 0 1px 2px rgba(32, 27, 51, 0.04), 0 8px 24px -12px rgba(32, 27, 51, 0.10);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #131022;
-    --surface: #1B1730;
-    --surface-2: #221D3B;
-    --text: #EFEBF9;
-    --text-muted: #A79FC0;
-    --border: #322A4B;
-    --accent: #A78BFA;
-    --accent-ink: #1B1730;
-    --accent-soft: #2A2347;
-    --ev-1a-fg: #6EE7B7; --ev-1a-bg: #0F3D31;
-    --ev-1b-fg: #93C5FD; --ev-1b-bg: #17305C;
-    --ev-2-fg: #D8B4FE; --ev-2-bg: #3B1F63;
-    --ev-3-fg: #FDBA74; --ev-3-bg: #4A2712;
-    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px -12px rgba(0,0,0,0.5);
-  }
-}
-
-:root[data-theme="dark"] {
-  --bg: #131022;
-  --surface: #1B1730;
-  --surface-2: #221D3B;
-  --text: #EFEBF9;
-  --text-muted: #A79FC0;
-  --border: #322A4B;
-  --accent: #A78BFA;
-  --accent-ink: #1B1730;
-  --accent-soft: #2A2347;
-  --ev-1a-fg: #6EE7B7; --ev-1a-bg: #0F3D31;
-  --ev-1b-fg: #93C5FD; --ev-1b-bg: #17305C;
-  --ev-2-fg: #D8B4FE; --ev-2-bg: #3B1F63;
-  --ev-3-fg: #FDBA74; --ev-3-bg: #4A2712;
-  --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px -12px rgba(0,0,0,0.5);
+  --ev-2-fg: #7E22CE; --ev-2-bg: #F3E8FF;
+  --ev-3-fg: #C2410C; --ev-3-bg: #FFEDD5;
+  --shadow: 0 1px 2px rgba(46, 16, 101, 0.05), 0 8px 24px -12px rgba(46, 16, 101, 0.14);
 }
 
 * { box-sizing: border-box; }
@@ -68,7 +33,7 @@ body {
 .wrap {
   max-width: 640px;
   margin: 0 auto;
-  padding: 4.5rem 1.5rem 5rem;
+  padding: 3rem 1.5rem 5rem;
 }
 
 header.masthead {
@@ -425,4 +390,36 @@ footer .notice {
   text-transform: uppercase;
   color: var(--accent);
   margin: 0 0 0.9rem;
+}
+
+/* ── Top navigation ─────────────────────────────────────────────────────── */
+.site-nav {
+  position: sticky; top: 0; z-index: 10;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: saturate(1.4) blur(8px);
+  -webkit-backdrop-filter: saturate(1.4) blur(8px);
+  border-bottom: 1px solid var(--border);
+}
+.nav-inner {
+  max-width: 1040px; margin: 0 auto; padding: 0.7rem 1.5rem;
+  display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;
+}
+.brand { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; color: var(--text); margin-right: auto; }
+.brand img { width: 34px; height: 34px; border-radius: 9px; display: block; }
+.brand span { font-weight: 600; font-size: 1.02rem; line-height: 1.15; }
+.brand small { display: block; font-weight: 400; font-size: 0.74rem; color: var(--text-muted); }
+.nav-links { display: flex; align-items: center; gap: 0.25rem; flex-wrap: wrap; }
+.nav-links a {
+  color: var(--text); text-decoration: none; font-size: 0.93rem; font-weight: 500;
+  padding: 0.5rem 0.7rem; border-radius: 8px; white-space: nowrap;
+}
+.nav-links a:hover, .nav-links a:focus-visible { background: var(--accent-soft); color: var(--accent); }
+.nav-links a[aria-current="page"] { color: var(--accent); background: var(--accent-soft); }
+.nav-links a.nav-cta { background: var(--accent); color: var(--accent-ink); margin-left: 0.35rem; }
+.nav-links a.nav-cta:hover, .nav-links a.nav-cta:focus-visible { background: var(--text); color: #fff; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 720px) {
+  .nav-inner { padding: 0.6rem 1rem; }
+  .nav-links { width: 100%; flex-wrap: nowrap; overflow-x: auto; margin: 0 -0.3rem; padding-bottom: 0.15rem; }
+  .nav-links a { font-size: 0.9rem; padding: 0.5rem 0.6rem; }
 }
