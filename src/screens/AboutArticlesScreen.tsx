@@ -68,7 +68,7 @@ export const AboutArticlesScreen: React.FC = () => {
     <View style={styles.accessNote}>
       <Text maxFontSizeMultiplier={1.35} style={styles.accessNoteTitle}>ℹ️  A note on access</Text>
       <Text maxFontSizeMultiplier={1.35} style={styles.accessNoteBody}>
-        The creator does not have access to paid institutional journal subscriptions, so articles are limited to those with free full text, free abstracts, or free access with an ASHA membership. Some relevant paywalled research may not be represented here.
+        Most articles have free full text. Some are free with an ASHA member login, and a few landmark studies without free full text are kept because the field relies on them; these are labeled on each card. Because the creator doesn't have paid journal subscriptions, some relevant paywalled research may not be represented here.
       </Text>
     </View>
 
