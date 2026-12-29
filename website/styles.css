@@ -423,3 +423,9 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   .nav-links { width: 100%; flex-wrap: nowrap; overflow-x: auto; margin: 0 -0.3rem; padding-bottom: 0.15rem; }
   .nav-links a { font-size: 0.9rem; padding: 0.5rem 0.6rem; }
 }
+
+/* ── Announcement banner ─────────────────────────────────────────────────── */
+.announce {
+  background: var(--text); color: #fff; text-align: center;
+  font-size: 0.9rem; font-weight: 500; padding: 0.55rem 1rem; line-height: 1.4;
+}
